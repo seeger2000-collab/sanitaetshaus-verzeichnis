@@ -31734,5 +31734,110 @@
     "name": "Kempten (Allgäu)"
    }
   }
+ },
+ {
+  "id": "extra/rehabewegt-e-v-rehasport-bei-positiv-fitness-welln-ingolstadt",
+  "cat": "reha",
+  "quelle": "https://rehabewegt.de/standorte/ ; E-Mail: https://www.positiv-fitness.de/club-standorte/ingolstadt (2026-11-28)",
+  "tags": {
+   "name": "rehabewegt e.V. – Rehasport bei Positiv Fitness & Wellness Ingolstadt",
+   "addr:street": "Münchener Straße",
+   "addr:housenumber": "144",
+   "addr:postcode": "85051",
+   "addr:city": "Ingolstadt",
+   "phone": "+49 841 77791",
+   "website": "https://rehabewegt.de/standorte/",
+   "email": "ingolstadt@positiv-gruppe.de"
+  },
+  "location": {
+   "lat": 48.737404,
+   "lon": 11.438147
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62381",
+    "name": "Ingolstadt"
+   }
+  }
+ },
+ {
+  "id": "extra/ruhepunkt-ingolstadt",
+  "cat": "reha",
+  "quelle": "https://www.ruhepunktyoga.de/rehasport (2026-11-28)",
+  "tags": {
+   "name": "Ruhepunkt",
+   "addr:street": "Schäffbräustraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "85049",
+   "addr:city": "Ingolstadt",
+   "phone": "+49 1575 4072522",
+   "website": "https://www.ruhepunktyoga.de/rehasport",
+   "email": "ruhepunktyoga@gmail.com"
+  },
+  "location": {
+   "lat": 48.762324,
+   "lon": 11.423013
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62381",
+    "name": "Ingolstadt"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-landesverband-bayern-e-v-ag-i-ingolstadt",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-bayern.de/rheuma-liga-vor-ort/ag-ingolstadt (2026-11-28)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Landesverband Bayern e.V. – AG Ingolstadt",
+   "addr:street": null,
+   "addr:housenumber": null,
+   "addr:postcode": "85051",
+   "addr:city": "Ingolstadt",
+   "phone": "+49 841 98178007",
+   "website": "https://www.rheuma-liga-bayern.de/rheuma-liga-vor-ort/ag-ingolstadt",
+   "email": "rheuma-liga-ingolstadt@gmx.de"
+  },
+  "location": {
+   "lat": 48.763016,
+   "lon": 11.42504
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62381",
+    "name": "Ingolstadt"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
  }
 ]
