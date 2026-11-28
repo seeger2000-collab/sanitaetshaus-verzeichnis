@@ -46,7 +46,8 @@ const adminNominatim = async (r) => {
 const dist = (a, b) => Math.hypot(a.lat - b.lat, (a.lon - b.lon) * 0.67) * 111000;
 const STOP = new Set(['ambulante', 'ambulanter', 'pflege', 'pflegedienst', 'sozialdienst', 'gmbh', 'sozialstation']);
 const tokens = (n) => new Set((n.toLowerCase().match(/[a-zäöüß]{4,}/g) || []).filter((w) => !STOP.has(w)));
-const overlap = (a, b) => [...tokens(a)].some((t) => tokens(b).has(t));
+// Namensgleichheit ohne Ortsnamen (sonst gilt „… Ingolstadt“ als gleich wie jeder andere Eintrag „… Ingolstadt“)
+const overlap = (a, b, ort = '') => { const o = tokens(ort); return [...tokens(a)].some((t) => !o.has(t) && tokens(b).has(t)); };
 const clean = (n) => n.replace(/\s*\((ehem\.|[^)]*GbR|[^)]*Wagner)[^)]*\)/g, '').replace(/\s+[–-]\s+(Ambulante Pflege|Ambulanter Dienst.*)$/, '').trim();
 const slug = (n) => n.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 const fahrt = (f) => f && /fahrdienst|fahrten|fahren|fahrmöglichkeit|beförder/i.test(f);
@@ -62,14 +63,15 @@ for (const file of files) {
     if (CAT === 'pflege' && fahrt(r.fahrdienst)) feats.fahrt = ['begleitfahrt'];
     if (CAT !== 'pflege' && r.angebote?.length) feats[CAT] = r.angebote;
     // schon in OSM? Dann nur Kontaktdaten ergänzen
-    const m = osm.find((s) => s.location && dist(s.location, r) < 250 && overlap(s.tags.name || '', r.name));
+    const m = osm.find((s) => s.location && dist(s.location, r) < 250 && overlap(s.tags.name || '', r.name, r.city));
     if (m) {
       overrides[m.id] = { ...(overrides[m.id] || {}), _quelle: `${r.quelle} (${heute})`, street: `${r.street} ${r.housenumber}`.trim(), postcode: r.postcode, phone: r.phone, website: r.website, ...(r.email ? { email: r.email } : {}), ...(Object.keys(feats).length ? { featuresByCat: feats } : {}) };
       korr++;
       continue;
     }
     const id = `extra/${slug(name)}-${slug(r.city)}`.slice(0, 70);
-    if (extra.some((e) => e.id === id || (dist(e.location, r) < 250 && overlap(e.tags.name, r.name)))) continue;
+    // Doppelt nur innerhalb derselben Kategorie
+    if (extra.some((e) => e.cat === CAT && (e.id === id || (dist(e.location, r) < 250 && overlap(e.tags.name, r.name, r.city))))) continue;
     const a = adminFor(r) || (await adminNominatim(r));
     if (!a) { ohne.push(`${name} (${r.city})`); continue; }
     const tags = { name, 'addr:street': r.street, 'addr:housenumber': r.housenumber, 'addr:postcode': r.postcode, 'addr:city': r.city, phone: r.phone, website: r.website, ...(r.email ? { email: r.email } : {}) };

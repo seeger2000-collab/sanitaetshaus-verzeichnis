@@ -31839,5 +31839,914 @@
     "wasser"
    ]
   }
+ },
+ {
+  "id": "extra/behinderten-und-versehrten-sportverein-ingolstadt--ingolstadt",
+  "cat": "reha",
+  "quelle": "https://www.bvsv-ingolstadt.de/so-finden-sie-uns/postweg-und-telefon/ ; https://www.bvsv-ingolstadt.de/die-abteilungen/wirbelsäulengymnastik/ (2026-11-28)",
+  "tags": {
+   "name": "Behinderten- und Versehrten-Sportverein Ingolstadt e.V. (BVSV Ingolstadt)",
+   "addr:street": "Friedhofstraße",
+   "addr:housenumber": "4 1/2",
+   "addr:postcode": "85049",
+   "addr:city": "Ingolstadt",
+   "phone": "+49 841 88197544",
+   "website": "https://www.bvsv-ingolstadt.de/",
+   "email": "bvsv.ingolstadt@t-online.de"
+  },
+  "location": {
+   "lat": 48.764555,
+   "lon": 11.415678
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62381",
+    "name": "Ingolstadt"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/reha-fit-gesundheitszentrum-ingolstadt-ingolstadt",
+  "cat": "reha",
+  "quelle": "https://www.rehafit-gruppe.de/standorte/ingolstadt/ ; https://www.rehafit-gruppe.de/reha/rehasport/ (2026-11-28)",
+  "tags": {
+   "name": "Reha-Fit Gesundheitszentrum Ingolstadt",
+   "addr:street": "Am Westpark",
+   "addr:housenumber": "1",
+   "addr:postcode": "85057",
+   "addr:city": "Ingolstadt",
+   "phone": "+49 841 9937999",
+   "website": "https://www.rehafit-gruppe.de/standorte/ingolstadt/",
+   "email": "anmeldung@rehafit-ingolstadt.de"
+  },
+  "location": {
+   "lat": 48.773265,
+   "lon": 11.386943
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62381",
+    "name": "Ingolstadt"
+   }
+  }
+ },
+ {
+  "id": "extra/tsv-haunstetten-1892-e-v-augsburg",
+  "cat": "reha",
+  "quelle": "https://www.tsvhaunstetten.de/kurse-gesundheitssport/gesundheitssport (2026-11-28)",
+  "tags": {
+   "name": "TSV Haunstetten 1892 e.V.",
+   "addr:street": "Landsberger Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "86179",
+   "addr:city": "Augsburg",
+   "phone": "+49 821 811099",
+   "website": "https://www.tsvhaunstetten.de/kurse-gesundheitssport/gesundheitssport",
+   "email": "kontakt@tsvhaunstetten.de"
+  },
+  "location": {
+   "lat": 48.315754,
+   "lon": 10.908599
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62407",
+    "name": "Augsburg"
+   }
+  }
+ },
+ {
+  "id": "extra/mtv-muenchen-von-1879-e-v-vifit-rehasport-muenchen",
+  "cat": "reha",
+  "quelle": "https://mtv-vifit.de/gesundheit-2/rehasport/ (2026-11-28)",
+  "tags": {
+   "name": "MTV München von 1879 e.V. (ViFit Rehasport)",
+   "addr:street": "Häberlstraße",
+   "addr:housenumber": "11b",
+   "addr:postcode": "80337",
+   "addr:city": "München",
+   "phone": "+49 89 5388603-21",
+   "website": "https://mtv-vifit.de/gesundheit-2/rehasport/",
+   "email": "rehasport@mtv-muenchen.de"
+  },
+  "location": {
+   "lat": 48.128141,
+   "lon": 11.559762
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62428",
+    "name": "München"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/physioteam-kern-body-up-sendling-rehasport-funktio-muenchen",
+  "cat": "reha",
+  "quelle": "https://www.physioteam-kern.de/ (2026-11-28)",
+  "tags": {
+   "name": "Physioteam Kern / Body Up Sendling (Rehasport & Funktionstraining, Reha-Sport-Bildung e.V.)",
+   "addr:street": "Luise-Kiesselbach-Platz",
+   "addr:housenumber": "2",
+   "addr:postcode": "81377",
+   "addr:city": "München",
+   "phone": "+49 89 741278180",
+   "website": "https://www.physioteam-kern.de/",
+   "email": "sendling@bodyup.de"
+  },
+  "location": {
+   "lat": 48.11426,
+   "lon": 11.518293
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62428",
+    "name": "München"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-altomuenster-markt-altomuenste-altomuenster",
+  "cat": "pflege",
+  "quelle": "https://altomuenster.de/leben-in-altomuenster/soziale-einrichtungen/nachbarschaftshilfe/ (2026-11-28)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Altomünster (Markt Altomünster)",
+   "addr:street": "St.-Altohof",
+   "addr:housenumber": "1",
+   "addr:postcode": "85250",
+   "addr:city": "Altomünster",
+   "phone": "+49 8254 9203990",
+   "website": "https://altomuenster.de/leben-in-altomuenster/soziale-einrichtungen/nachbarschaftshilfe/",
+   "email": "buergerbuero@altomuenster.de"
+  },
+  "location": {
+   "lat": 48.3875726,
+   "lon": 11.2568761
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62556",
+    "name": "Landkreis Dachau"
+   },
+   "8": {
+    "id": "relation/167317",
+    "name": "Altomünster"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-altomuenster-markt-altomuenste-altomuenster",
+  "cat": "fahrt",
+  "quelle": "https://altomuenster.de/leben-in-altomuenster/soziale-einrichtungen/nachbarschaftshilfe/ (2026-11-28)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Altomünster (Markt Altomünster)",
+   "addr:street": "St.-Altohof",
+   "addr:housenumber": "1",
+   "addr:postcode": "85250",
+   "addr:city": "Altomünster",
+   "phone": "+49 8254 9203990",
+   "website": "https://altomuenster.de/leben-in-altomuenster/soziale-einrichtungen/nachbarschaftshilfe/",
+   "email": "buergerbuero@altomuenster.de"
+  },
+  "location": {
+   "lat": 48.3875726,
+   "lon": 11.2568761
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62556",
+    "name": "Landkreis Dachau"
+   },
+   "8": {
+    "id": "relation/167317",
+    "name": "Altomünster"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/regens-wagner-dillingen-dillingen-an-der-donau",
+  "cat": "pflege",
+  "quelle": "https://regens-wagner-dillingen.de/impressum/ (2026-11-28)",
+  "tags": {
+   "name": "Regens Wagner Dillingen",
+   "addr:street": "Prälat-Hummel-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "89407",
+   "addr:city": "Dillingen an der Donau",
+   "phone": "+49 9071 502115",
+   "website": "https://regens-wagner-dillingen.de/unsere-angebote-fuer-menschen-mit-und-ohne-behinderung/pflege/",
+   "email": "rw-dillingen@regens-wagner.de"
+  },
+  "location": {
+   "lat": 48.578021,
+   "lon": 10.489186
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62521",
+    "name": "Landkreis Dillingen an der Donau"
+   },
+   "8": {
+    "id": "relation/957026",
+    "name": "Dillingen an der Donau"
+   }
+  }
+ },
+ {
+  "id": "extra/care-for-you-pflege-fuer-dich-gmbh-donauwoerth-donauwoerth",
+  "cat": "pflege",
+  "quelle": "https://pflege-fuer-dich.de/kontakt/ (2026-11-28)",
+  "tags": {
+   "name": "CARE FOR YOU – Pflege für dich GmbH (Donauwörth)",
+   "addr:street": "Pflegstraße",
+   "addr:housenumber": "3a",
+   "addr:postcode": "86609",
+   "addr:city": "Donauwörth",
+   "phone": "+49 906 96838484",
+   "website": "https://pflege-fuer-dich.de/",
+   "email": "info@pflege-fuer-dich.de"
+  },
+  "location": {
+   "lat": 48.720086,
+   "lon": 10.776702
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62389",
+    "name": "Landkreis Donau-Ries"
+   },
+   "8": {
+    "id": "relation/582215",
+    "name": "Donauwörth"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegewerk-sozialstation-erding-erding",
+  "cat": "pflege",
+  "quelle": "https://www.pflegewerk.com/ambulant/standorte/erding.html (2026-11-28)",
+  "tags": {
+   "name": "Pflegewerk Sozialstation Erding",
+   "addr:street": "Dorfener Straße",
+   "addr:housenumber": "7a",
+   "addr:postcode": "85435",
+   "addr:city": "Erding",
+   "phone": "+49 8122 943040",
+   "website": "https://www.pflegewerk.com/ambulant/standorte/erding.html",
+   "email": "info@pflegewerk-erding.de"
+  },
+  "location": {
+   "lat": 48.3060035,
+   "lon": 11.9123754
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62356",
+    "name": "Landkreis Erding"
+   },
+   "8": {
+    "id": "relation/934743",
+    "name": "Erding"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/malteser-erding-mobile-soziale-dienste-alltagsbegl-erding",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/fileadmin/Files_sites/Standorte/B/Muenchen/Erzbistum_Muenchen_und_Freising/pdf/OOB_2026_MSD_Flyer-web.pdf (2026-11-28)",
+  "tags": {
+   "name": "Malteser Erding – Mobile soziale Dienste (Alltagsbegleitung)",
+   "addr:street": "Landshuter Straße",
+   "addr:housenumber": "55",
+   "addr:postcode": "85435",
+   "addr:city": "Erding",
+   "phone": "+49 8122 9955180",
+   "website": "https://www.malteser.de/standorte/erding.html",
+   "email": "malteser.erding@malteser.org"
+  },
+  "location": {
+   "lat": 48.3093658,
+   "lon": 11.9152324
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62356",
+    "name": "Landkreis Erding"
+   },
+   "8": {
+    "id": "relation/934743",
+    "name": "Erding"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/mobiler-pflegedienst-der-heiliggeistspital-stiftun-freising",
+  "cat": "pflege",
+  "quelle": "https://heiliggeistspital-freising.de/mobiler-pflegedienst/ (2026-11-28)",
+  "tags": {
+   "name": "Mobiler Pflegedienst der Heiliggeistspital-Stiftung Freising",
+   "addr:street": "Rotkreuzstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "85354",
+   "addr:city": "Freising",
+   "phone": "+49 8161 603603",
+   "website": "https://heiliggeistspital-freising.de/mobiler-pflegedienst/",
+   "email": "mobile-dienste@heiliggeistspital-freising.de"
+  },
+  "location": {
+   "lat": 48.408982,
+   "lon": 11.742614
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62633",
+    "name": "Landkreis Freising"
+   },
+   "8": {
+    "id": "relation/30005",
+    "name": "Freising"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflegeservice-schneider-thannhausen-thannhausen",
+  "cat": "pflege",
+  "quelle": "https://pflegeservice-schneider.de/impressum (2026-11-28)",
+  "tags": {
+   "name": "Pflegeservice Schneider Thannhausen",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "86470",
+   "addr:city": "Thannhausen",
+   "phone": "+49 8281 9991540",
+   "website": "https://pflegeservice-schneider.de/",
+   "email": "info@pss-th.de"
+  },
+  "location": {
+   "lat": 48.291328,
+   "lon": 10.463767
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62664",
+    "name": "Landkreis Günzburg"
+   },
+   "7": {
+    "id": "relation/2943882",
+    "name": "Thannhausen"
+   },
+   "8": {
+    "id": "relation/963832",
+    "name": "Thannhausen"
+   }
+  }
+ },
+ {
+  "id": "extra/die-kolping-akademie-landsberg-haushaltsnahe-diens-landsberg-am-",
+  "cat": "pflege",
+  "quelle": "https://www.die-kolping-akademie.de/ueber-uns/standorte/landsberg/ (2026-11-28)",
+  "tags": {
+   "name": "Die Kolping Akademie Landsberg – Haushaltsnahe Dienstleistungen & Alltagsbegleitung",
+   "addr:street": "Adolph-Kolping-Straße",
+   "addr:housenumber": "130c",
+   "addr:postcode": "86899",
+   "addr:city": "Landsberg am Lech",
+   "phone": "+49 8191 94640",
+   "website": "https://www.die-kolping-akademie.de/unterstuetzung/alltag/",
+   "email": "landsberg@die-kolping-akademie.de"
+  },
+  "location": {
+   "lat": 48.0498226,
+   "lon": 10.874724
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62498",
+    "name": "Landkreis Landsberg am Lech"
+   },
+   "8": {
+    "id": "relation/932270",
+    "name": "Landsberg am Lech"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-landsberg-caritasverband-lands-landsberg-am-",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-landsberg.de/nachbarschaftshilfe (2026-11-28)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Landsberg (Caritasverband Landsberg am Lech e.V.)",
+   "addr:street": "Lechstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "86899",
+   "addr:city": "Landsberg am Lech",
+   "phone": "+49 8191 9699717",
+   "website": "https://www.caritas-landsberg.de/nachbarschaftshilfe",
+   "email": "mail@caritas-landsberg.de"
+  },
+  "location": {
+   "lat": 48.0530457,
+   "lon": 10.8743767
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62498",
+    "name": "Landkreis Landsberg am Lech"
+   },
+   "8": {
+    "id": "relation/932270",
+    "name": "Landsberg am Lech"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-landsberg-caritasverband-lands-landsberg-am-",
+  "cat": "fahrt",
+  "quelle": "https://www.caritas-landsberg.de/nachbarschaftshilfe (2026-11-28)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Landsberg (Caritasverband Landsberg am Lech e.V.)",
+   "addr:street": "Lechstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "86899",
+   "addr:city": "Landsberg am Lech",
+   "phone": "+49 8191 9699717",
+   "website": "https://www.caritas-landsberg.de/nachbarschaftshilfe",
+   "email": "mail@caritas-landsberg.de"
+  },
+  "location": {
+   "lat": 48.0530457,
+   "lon": 10.8743767
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62498",
+    "name": "Landkreis Landsberg am Lech"
+   },
+   "8": {
+    "id": "relation/932270",
+    "name": "Landsberg am Lech"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/home-instead-landsberg-am-lech-hisb-betreuungsdien-landsberg-am-",
+  "cat": "pflege",
+  "quelle": "https://www.homeinstead.de/landsberg/ (2026-11-28)",
+  "tags": {
+   "name": "Home Instead Landsberg am Lech (HISB Betreuungsdienst Herrmann GmbH)",
+   "addr:street": "Hinterer Anger",
+   "addr:housenumber": "309/310",
+   "addr:postcode": "86899",
+   "addr:city": "Landsberg am Lech",
+   "phone": "+49 8191 4285454",
+   "website": "https://www.homeinstead.de/landsberg/",
+   "email": "landsberg@homeinstead.de"
+  },
+  "location": {
+   "lat": 48.0522867,
+   "lon": 10.8774866
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62498",
+    "name": "Landkreis Landsberg am Lech"
+   },
+   "8": {
+    "id": "relation/932270",
+    "name": "Landsberg am Lech"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-gruenwald-die-mitterfelder-ggmbh-gruenwald",
+  "cat": "pflege",
+  "quelle": "https://www.die-mitterfelder.de/pflege-betreuung/ambulante-pflegedienste (2026-11-28)",
+  "tags": {
+   "name": "Pflegedienst Grünwald (Die Mitterfelder gGmbH)",
+   "addr:street": "Tobrukstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "82031",
+   "addr:city": "Grünwald",
+   "phone": "+49 89 6411306",
+   "website": "https://www.die-mitterfelder.de/pflege-betreuung/ambulante-pflegedienste",
+   "email": "kontakt@die-mitterfelder.de"
+  },
+  "location": {
+   "lat": 48.038935,
+   "lon": 11.528451
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/62580",
+    "name": "Landkreis München"
+   },
+   "8": {
+    "id": "relation/415806",
+    "name": "Grünwald"
+   }
+  }
+ },
+ {
+  "id": "extra/illersenio-sozialstation-buch-caritasverein-illert-buch",
+  "cat": "pflege",
+  "quelle": "https://www.illersenio.de/aktiv-im-alter/ambulante-pflege (2026-11-28)",
+  "tags": {
+   "name": "illerSENIO Sozialstation Buch (Caritasverein Illertissen)",
+   "addr:street": "Untere Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "89290",
+   "addr:city": "Buch",
+   "phone": "+49 7343 238969192",
+   "website": "https://www.illersenio.de/",
+   "email": "info@illersenio.de"
+  },
+  "location": {
+   "lat": 48.224399,
+   "lon": 10.17846
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62469",
+    "name": "Landkreis Neu-Ulm"
+   },
+   "7": {
+    "id": "relation/2617749",
+    "name": "Buch (VGem)"
+   },
+   "8": {
+    "id": "relation/941086",
+    "name": "Buch"
+   }
+  }
+ },
+ {
+  "id": "extra/besser-leben-gmbh-ambulanter-pflegedienst-standort-bad-aibling",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-besserleben.de/impressum/ (2026-11-28)",
+  "tags": {
+   "name": "Besser Leben GmbH - Ambulanter Pflegedienst (Standort Bad Aibling)",
+   "addr:street": "Marienplatz",
+   "addr:housenumber": "8",
+   "addr:postcode": "83043",
+   "addr:city": "Bad Aibling",
+   "phone": "+49 8061 9393456",
+   "website": "https://www.pflegedienst-besserleben.de/",
+   "email": "info@pflegedienst-besserleben.de"
+  },
+  "location": {
+   "lat": 47.863516,
+   "lon": 12.010081
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/2156362",
+    "name": "Landkreis Rosenheim"
+   },
+   "8": {
+    "id": "relation/2186911",
+    "name": "Bad Aibling"
+   }
+  }
+ },
+ {
+  "id": "extra/malteser-hilfsdienst-rosenheim-einkaufshilfen-allt-rosenheim",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/standorte/rosenheim.html (2026-11-28)",
+  "tags": {
+   "name": "Malteser Hilfsdienst Rosenheim - Einkaufshilfen / Alltagsbegleitung",
+   "addr:street": "Rathausstraße",
+   "addr:housenumber": "25",
+   "addr:postcode": "83022",
+   "addr:city": "Rosenheim",
+   "phone": "+49 8031 809570",
+   "website": "https://www.malteser.de/standorte/rosenheim/dienstleistungen.html",
+   "email": "malteser.rosenheim@malteser.org"
+  },
+  "location": {
+   "lat": 47.851321,
+   "lon": 12.13317
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/2168233",
+    "name": "Rosenheim"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/malteser-hilfsdienst-rosenheim-einkaufshilfen-allt-rosenheim",
+  "cat": "fahrt",
+  "quelle": "https://www.malteser.de/standorte/rosenheim.html (2026-11-28)",
+  "tags": {
+   "name": "Malteser Hilfsdienst Rosenheim - Einkaufshilfen / Alltagsbegleitung",
+   "addr:street": "Rathausstraße",
+   "addr:housenumber": "25",
+   "addr:postcode": "83022",
+   "addr:city": "Rosenheim",
+   "phone": "+49 8031 809570",
+   "website": "https://www.malteser.de/standorte/rosenheim/dienstleistungen.html",
+   "email": "malteser.rosenheim@malteser.org"
+  },
+  "location": {
+   "lat": 47.851321,
+   "lon": 12.13317
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/2168233",
+    "name": "Rosenheim"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/gip-bayern-gesellschaft-fuer-medizinische-intensiv-traunstein",
+  "cat": "pflege",
+  "quelle": "https://www.gip-intensivpflege.de/impressum/ (2026-11-28)",
+  "tags": {
+   "name": "GIP Bayern – Gesellschaft für medizinische Intensivpflege Bayern mbH (Zentrale Traunstein)",
+   "addr:street": "St.-Oswald-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "83278",
+   "addr:city": "Traunstein",
+   "phone": "+49 861 2091811",
+   "website": "https://www.gip-intensivpflege.de/"
+  },
+  "location": {
+   "lat": 47.866682,
+   "lon": 12.643894
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/2145274",
+    "name": "Oberbayern"
+   },
+   "6": {
+    "id": "relation/2156363",
+    "name": "Landkreis Traunstein"
+   },
+   "8": {
+    "id": "relation/941745",
+    "name": "Traunstein"
+   }
+  }
  }
 ]
