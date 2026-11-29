@@ -33273,5 +33273,230 @@
     "alltag"
    ]
   }
+ },
+ {
+  "id": "extra/vital-sportverein-wuerzburg-e-v-vsv-wuerzburg",
+  "cat": "reha",
+  "quelle": "https://www.vsvwuerzburg.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Vital-Sportverein Würzburg e.V. (VSV)",
+   "addr:street": "Ohmstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "97076",
+   "addr:city": "Würzburg",
+   "phone": "+49 931 273715",
+   "website": "https://www.vsvwuerzburg.de/reha-sport-in-wuerzburg/"
+  },
+  "location": {
+   "lat": 49.80099,
+   "lon": 9.968209
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17585",
+    "name": "Unterfranken"
+   },
+   "6": {
+    "id": "relation/62464",
+    "name": "Würzburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/schwimmverein-wuerzburg-05-e-v-aqua-rehasport-wuerzburg",
+  "cat": "reha",
+  "quelle": "https://svw05.de/impressum/ (2026-11-29)",
+  "tags": {
+   "name": "Schwimmverein Würzburg 05 e.V. (Aqua-Rehasport)",
+   "addr:street": "Oberer Bogenweg",
+   "addr:housenumber": "1",
+   "addr:postcode": "97074",
+   "addr:city": "Würzburg",
+   "phone": "+49 931 797950",
+   "website": "https://svw05.de/bad/kurse/",
+   "email": "office@svw05.de"
+  },
+  "location": {
+   "lat": 49.778936,
+   "lon": 9.956591
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17585",
+    "name": "Unterfranken"
+   },
+   "6": {
+    "id": "relation/62464",
+    "name": "Würzburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/annettes-kinderturnen-e-v-neuroreha-kurse-wuerzburg",
+  "cat": "reha",
+  "quelle": "https://www.annettes-kinderturnen-ev.com/kontakt-anmeldung/ (2026-11-29)",
+  "tags": {
+   "name": "Annettes Kinderturnen e.V. (Neuroreha-Kurse)",
+   "addr:street": "Steinbachtal",
+   "addr:housenumber": "63a",
+   "addr:postcode": "97082",
+   "addr:city": "Würzburg",
+   "phone": "+49 931 7843915",
+   "website": "https://www.annettes-kinderturnen-ev.com/neurorehakurse/"
+  },
+  "location": {
+   "lat": 49.771676,
+   "lon": 9.907746
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17585",
+    "name": "Unterfranken"
+   },
+   "6": {
+    "id": "relation/62464",
+    "name": "Würzburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/turngemeinde-wuerzburg-von-1848-e-v-tgw-rehasport-wuerzburg",
+  "cat": "reha",
+  "quelle": "https://tgw-online.de/angebote/reha-und-praeventionssport/kontakt (2026-11-29)",
+  "tags": {
+   "name": "Turngemeinde Würzburg von 1848 e.V. (TGW Rehasport)",
+   "addr:street": "Milly-Marbe-Fries-Weg",
+   "addr:housenumber": "1",
+   "addr:postcode": "97074",
+   "addr:city": "Würzburg",
+   "phone": "+49 931 781072",
+   "website": "https://tgw-online.de/angebote/reha-und-praeventionssport",
+   "email": "rehasport@tgw-online.de"
+  },
+  "location": {
+   "lat": 49.771085,
+   "lon": 9.945161
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17585",
+    "name": "Unterfranken"
+   },
+   "6": {
+    "id": "relation/62464",
+    "name": "Würzburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-bayern-arbeitsgemeinschaft-wu-wuerzburg",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-wuerzburg.de/ (2026-11-29)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Bayern, Arbeitsgemeinschaft Würzburg (Funktionstraining)",
+   "addr:street": "Ludwigkai",
+   "addr:housenumber": "11",
+   "addr:postcode": "97072",
+   "addr:city": "Würzburg",
+   "phone": "+49 931 32987461",
+   "website": "https://www.rheuma-liga-wuerzburg.de/Bewegung/",
+   "email": "info@rheuma-liga-wuerzburg.de"
+  },
+  "location": {
+   "lat": 49.778419,
+   "lon": 9.931903
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17585",
+    "name": "Unterfranken"
+   },
+   "6": {
+    "id": "relation/62464",
+    "name": "Würzburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/aktiv-punkt-sanderau-gmbh-rehasport-wuerzburg",
+  "cat": "reha",
+  "quelle": "https://www.aktiv-punkt.com/praxis-sanderau/ (2026-11-29)",
+  "tags": {
+   "name": "Aktiv-Punkt Sanderau GmbH (Rehasport)",
+   "addr:street": "Eichendorffstraße",
+   "addr:housenumber": "14c",
+   "addr:postcode": "97072",
+   "addr:city": "Würzburg",
+   "phone": "+49 931 797570",
+   "website": "https://www.aktiv-punkt.com/praxis-sanderau/",
+   "email": "info@rehasport-wuerzburg.de"
+  },
+  "location": {
+   "lat": 49.783899,
+   "lon": 9.929818
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17585",
+    "name": "Unterfranken"
+   },
+   "6": {
+    "id": "relation/62464",
+    "name": "Würzburg"
+   }
+  }
  }
 ]
