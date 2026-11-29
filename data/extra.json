@@ -32748,5 +32748,530 @@
     "name": "Traunstein"
    }
   }
+ },
+ {
+  "id": "extra/krankenpflegeverein-buchenberg-weitnau-missen-e-v-buchenberg",
+  "cat": "pflege",
+  "quelle": "https://www.krankenpflege-bwm.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Krankenpflegeverein Buchenberg-Weitnau-Missen e.V.",
+   "addr:street": "Lindauer Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "87474",
+   "addr:city": "Buchenberg",
+   "phone": "+49 8378 7505",
+   "website": "https://www.krankenpflege-bwm.de/",
+   "email": "info@krankenpflege-bwm.de"
+  },
+  "location": {
+   "lat": 47.695232,
+   "lon": 10.238666
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957769",
+    "name": "Buchenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/verein-fuer-ambulante-kranken-und-altenpflege-diet-dietmannsried",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-dietmannsried.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Verein für ambulante Kranken- und Altenpflege Dietmannsried und Umgebung e.V.",
+   "addr:street": "Falkenweg",
+   "addr:housenumber": "1",
+   "addr:postcode": "87463",
+   "addr:city": "Dietmannsried",
+   "phone": "+49 8374 587187",
+   "website": "https://www.pflegedienst-dietmannsried.de/",
+   "email": "info@pflegedienst-dietmannsried.de"
+  },
+  "location": {
+   "lat": 47.81102,
+   "lon": 10.289543
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957646",
+    "name": "Dietmannsried"
+   }
+  }
+ },
+ {
+  "id": "extra/verein-fuer-ambulante-krankenpflege-in-oberstdorf--oberstdorf",
+  "cat": "pflege",
+  "quelle": "https://www.pflege-oberstdorf.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Verein für Ambulante Krankenpflege in Oberstdorf e.V.",
+   "addr:street": "Im Haslach",
+   "addr:housenumber": "2",
+   "addr:postcode": "87561",
+   "addr:city": "Oberstdorf",
+   "phone": "+49 8322 2405",
+   "website": "https://www.pflege-oberstdorf.de/",
+   "email": "info@pflege-oberstdorf.de"
+  },
+  "location": {
+   "lat": 47.403818,
+   "lon": 10.277223
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/958128",
+    "name": "Oberstdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-kranken-und-altenpflege-durach-seniorenz-durach",
+  "cat": "pflege",
+  "quelle": "https://www.seniorenzentrum-durach.de/ambulante_pflege.php (2026-11-29)",
+  "tags": {
+   "name": "Ambulante Kranken- und Altenpflege Durach (Seniorenzentrum Durach)",
+   "addr:street": "Am Leitenacker",
+   "addr:housenumber": "9",
+   "addr:postcode": "87471",
+   "addr:city": "Durach",
+   "phone": "+49 831 564260",
+   "website": "https://www.seniorenzentrum-durach.de/ambulante_pflege.php",
+   "email": "sz@seniorenzentrum-durach.de"
+  },
+  "location": {
+   "lat": 47.699365,
+   "lon": 10.344893
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957723",
+    "name": "Durach"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-horizont-rettenberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-horizont.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Horizont",
+   "addr:street": "Burgberger Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "87549",
+   "addr:city": "Rettenberg",
+   "phone": "+49 8327 932685",
+   "website": "https://www.pflegedienst-horizont.de/",
+   "email": "info@pflegedienst-horizont.de"
+  },
+  "location": {
+   "lat": 47.573976,
+   "lon": 10.290376
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957834",
+    "name": "Rettenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/allgaeupflege-ggmbh-ambulante-pflege-und-betreuung-sonthofen",
+  "cat": "pflege",
+  "quelle": "https://www.allgaeupflege.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "AllgäuPflege gGmbH – Ambulante Pflege und Betreuung",
+   "addr:street": "Grüntenstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "87527",
+   "addr:city": "Sonthofen",
+   "phone": "+49 8321 665966",
+   "website": "https://www.allgaeupflege.de/ambulante-pflege",
+   "email": "info@allgaeupflege.de"
+  },
+  "location": {
+   "lat": 47.512385,
+   "lon": 10.278686
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/156999",
+    "name": "Sonthofen"
+   }
+  }
+ },
+ {
+  "id": "extra/verein-fuer-ambulante-krankenpflege-im-gemeindegeb-waltenhofen",
+  "cat": "pflege",
+  "quelle": "https://www.krankenpflege-waltenhofen.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Verein für ambulante Krankenpflege im Gemeindegebiet Waltenhofen e.V.",
+   "addr:street": "Immenstädter Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "87448",
+   "addr:city": "Waltenhofen",
+   "phone": "+49 8303 929616",
+   "website": "https://www.krankenpflege-waltenhofen.de/",
+   "email": "krankenpflege-whf@gmx.de"
+  },
+  "location": {
+   "lat": 47.670603,
+   "lon": 10.302907
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957741",
+    "name": "Waltenhofen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-krankenpflegeverein-sulzberg-e-v-sulzberg",
+  "cat": "pflege",
+  "quelle": "https://www.sulzberg.de/buergerservice/soziales/angebote-fuer-senioren/ambulanter-krankenpflegeverein-sulzberg (2026-11-29)",
+  "tags": {
+   "name": "Ambulanter Krankenpflegeverein Sulzberg e.V.",
+   "addr:street": "Ifenstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "87477",
+   "addr:city": "Sulzberg",
+   "phone": "+49 8376 1677",
+   "website": "https://www.sulzberg.de/buergerservice/soziales/angebote-fuer-senioren/ambulanter-krankenpflegeverein-sulzberg",
+   "email": "info@akv-sulzberg.de"
+  },
+  "location": {
+   "lat": 47.662588,
+   "lon": 10.348855
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957730",
+    "name": "Sulzberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegezentrum-am-entenmoos-sonthofen",
+  "cat": "pflege",
+  "quelle": "https://www.pflegezentrum-am-entenmoos.de/impressum.html (2026-11-29)",
+  "tags": {
+   "name": "Pflegezentrum am Entenmoos",
+   "addr:street": "Am Entenmoos",
+   "addr:housenumber": "17",
+   "addr:postcode": "87527",
+   "addr:city": "Sonthofen",
+   "phone": "+49 8321 65629",
+   "website": "https://www.pflegezentrum-am-entenmoos.de/",
+   "email": "info@pflegezentrum-am-entenmoos.de"
+  },
+  "location": {
+   "lat": 47.508899,
+   "lon": 10.274636
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/156999",
+    "name": "Sonthofen"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-oberallgaeu-sued-sonthofen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-allgaeu.de/pflege/haeusliche-versorgung/ambulante-pflege (2026-11-29)",
+  "tags": {
+   "name": "Caritas Sozialstation Oberallgäu-Süd",
+   "addr:street": "Martin-Luther-Straße",
+   "addr:housenumber": "10b",
+   "addr:postcode": "87527",
+   "addr:city": "Sonthofen",
+   "phone": "+49 8321 660120",
+   "website": "https://www.caritas-allgaeu.de/pflege/haeusliche-versorgung/ambulante-pflege"
+  },
+  "location": {
+   "lat": 47.515968,
+   "lon": 10.276991
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/156999",
+    "name": "Sonthofen"
+   }
+  }
+ },
+ {
+  "id": "extra/johanniter-sozialstation-sonthofen-sonthofen",
+  "cat": "pflege",
+  "quelle": "https://www.johanniter.de/juh/lv-bayern/rv-bayerisch-schwaben/unsere-standorte-einrichtungen-in-bayerisch-schwaben/einrichtung-detailseite/johanniter-sozialstation-sonthofen-794 (2026-11-29)",
+  "tags": {
+   "name": "Johanniter-Sozialstation Sonthofen",
+   "addr:street": "Grüntenstraße",
+   "addr:housenumber": "15",
+   "addr:postcode": "87527",
+   "addr:city": "Sonthofen",
+   "phone": "+49 8321 7106101",
+   "website": "https://www.johanniter.de/juh/lv-bayern/rv-bayerisch-schwaben/unsere-standorte-einrichtungen-in-bayerisch-schwaben/einrichtung-detailseite/johanniter-sozialstation-sonthofen-794"
+  },
+  "location": {
+   "lat": 47.516365,
+   "lon": 10.280685
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/156999",
+    "name": "Sonthofen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-e-v-betzigau-haldenwang-wi-wildpoldsried",
+  "cat": "pflege",
+  "quelle": "https://www.kpv-wildpoldsried.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Ambulante Krankenpflege e.V. Betzigau - Haldenwang - Wildpoldsried",
+   "addr:street": "Salzstraße",
+   "addr:housenumber": "13",
+   "addr:postcode": "87499",
+   "addr:city": "Wildpoldsried",
+   "phone": "+49 8304 5209",
+   "website": "https://www.kpv-wildpoldsried.de/",
+   "email": "info@kpv-wildpoldsried.de"
+  },
+  "location": {
+   "lat": 47.768633,
+   "lon": 10.400517
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957703",
+    "name": "Wildpoldsried"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-hoernerdoerfer-e-v-mir-healfed-fischen-im-al",
+  "cat": "pflege",
+  "quelle": "https://www.mirhealfed.de/impressum (2026-11-29)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Hörnerdörfer e.V. (Mir healfed)",
+   "addr:street": "Am Anger",
+   "addr:housenumber": "15",
+   "addr:postcode": "87538",
+   "addr:city": "Fischen im Allgäu",
+   "phone": "+49 8326 364646",
+   "website": "https://www.mirhealfed.de/",
+   "email": "info@mirhealfed.de"
+  },
+  "location": {
+   "lat": 47.457246,
+   "lon": 10.270882
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "7": {
+    "id": "relation/958212",
+    "name": "Hörnergruppe (VGem)"
+   },
+   "8": {
+    "id": "relation/957925",
+    "name": "Fischen im Allgäu"
+   }
+  }
+ },
+ {
+  "id": "extra/kuemmerei-sulzberg-sulzberg",
+  "cat": "pflege",
+  "quelle": "https://www.sulzberg.de/buergerservice/soziales/kuemmerei (2026-11-29)",
+  "tags": {
+   "name": "Kümmerei Sulzberg",
+   "addr:street": "Rathausplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "87477",
+   "addr:city": "Sulzberg",
+   "phone": "+49 8376 920160",
+   "website": "https://www.sulzberg.de/buergerservice/soziales/kuemmerei",
+   "email": "info@kuemmerei.sulzberg.de"
+  },
+  "location": {
+   "lat": 47.660537,
+   "lon": 10.349489
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62415",
+    "name": "Landkreis Oberallgäu"
+   },
+   "8": {
+    "id": "relation/957730",
+    "name": "Sulzberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
  }
 ]
