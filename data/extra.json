@@ -33498,5 +33498,315 @@
     "name": "Würzburg"
    }
   }
+ },
+ {
+  "id": "extra/sozialstation-lindau-lindau-bodensee",
+  "cat": "pflege",
+  "quelle": "https://www.sozialstation-lindau.de/kontakt/ (2026-11-30)",
+  "tags": {
+   "name": "Sozialstation Lindau",
+   "addr:street": "Leiblachstraße",
+   "addr:housenumber": "8a",
+   "addr:postcode": "88131",
+   "addr:city": "Lindau (Bodensee)",
+   "phone": "+49 8382 96740",
+   "website": "https://www.sozialstation-lindau.de/",
+   "email": "info@sozialstation-lindau.de"
+  },
+  "location": {
+   "lat": 47.539898,
+   "lon": 9.733821
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/959426",
+    "name": "Lindau (Bodensee)"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialstation-westallgaeu-lindenberg-im-allgaeu",
+  "cat": "pflege",
+  "quelle": "https://www.sozialstation-westallgaeu.de/kontakt (2026-11-30)",
+  "tags": {
+   "name": "Sozialstation Westallgäu",
+   "addr:street": "Hirschstraße",
+   "addr:housenumber": "13",
+   "addr:postcode": "88161",
+   "addr:city": "Lindenberg im Allgäu",
+   "phone": "+49 8381 92090",
+   "website": "https://www.sozialstation-westallgaeu.de/",
+   "email": "info@sozialstation-westallgaeu.de"
+  },
+  "location": {
+   "lat": 47.598532,
+   "lon": 9.887334
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/454330",
+    "name": "Lindenberg im Allgäu"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-kreisverband-lindau-ambulanter-pflegedienst-lindau-bodensee",
+  "cat": "pflege",
+  "quelle": "https://www.kvlindau.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-11-30)",
+  "tags": {
+   "name": "BRK Kreisverband Lindau – Ambulanter Pflegedienst",
+   "addr:street": "Rotkreuzplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "88131",
+   "addr:city": "Lindau (Bodensee)",
+   "phone": "+49 8382 277035",
+   "website": "https://www.kvlindau.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 47.548731,
+   "lon": 9.687784
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/959426",
+    "name": "Lindau (Bodensee)"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-kreisverband-lindau-ambulanter-pflegedienst-lindau-bodensee",
+  "cat": "fahrt",
+  "quelle": "https://www.kvlindau.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-11-30)",
+  "tags": {
+   "name": "BRK Kreisverband Lindau – Ambulanter Pflegedienst",
+   "addr:street": "Rotkreuzplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "88131",
+   "addr:city": "Lindau (Bodensee)",
+   "phone": "+49 8382 277035",
+   "website": "https://www.kvlindau.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 47.548731,
+   "lon": 9.687784
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/959426",
+    "name": "Lindau (Bodensee)"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/das-pflegeteam-am-see-lindau-bodensee",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeteam-am-see.de/impressum (2026-11-30)",
+  "tags": {
+   "name": "Das Pflegeteam am See",
+   "addr:street": "Schönauer Straße",
+   "addr:housenumber": "10a",
+   "addr:postcode": "88131",
+   "addr:city": "Lindau (Bodensee)",
+   "phone": "+49 8382 9470074",
+   "website": "https://www.pflegeteam-am-see.de/",
+   "email": "info@pflegeteam-am-see.de"
+  },
+  "location": {
+   "lat": 47.565202,
+   "lon": 9.680783
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/959426",
+    "name": "Lindau (Bodensee)"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-insel-lindau-bodensee",
+  "cat": "pflege",
+  "quelle": "https://www.pflege-insel.de/kontakt/ (2026-11-30)",
+  "tags": {
+   "name": "Pflege-Insel",
+   "addr:street": "Schoblochweg",
+   "addr:housenumber": "15",
+   "addr:postcode": "88131",
+   "addr:city": "Lindau (Bodensee)",
+   "phone": "+49 8382 5043180",
+   "website": "https://www.pflege-insel.de/",
+   "email": "info@pflege-insel.de"
+  },
+  "location": {
+   "lat": 47.552882,
+   "lon": 9.695517
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/959426",
+    "name": "Lindau (Bodensee)"
+   }
+  }
+ },
+ {
+  "id": "extra/aktivpflege-allgaeu-ambulanter-alten-und-krankenpf-heimenkirch",
+  "cat": "pflege",
+  "quelle": "https://xn--aktivpflege-allgu-5qb.de/kontakt.html (2026-11-30)",
+  "tags": {
+   "name": "Aktivpflege Allgäu – Ambulanter Alten- und Krankenpflegedienst",
+   "addr:street": "Kappen",
+   "addr:housenumber": "11",
+   "addr:postcode": "88178",
+   "addr:city": "Heimenkirch",
+   "phone": "+49 8381 6625",
+   "website": "https://xn--aktivpflege-allgu-5qb.de/",
+   "email": "info@aktivpflege-allgaeu.de"
+  },
+  "location": {
+   "lat": 47.630682,
+   "lon": 9.879609
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/959842",
+    "name": "Heimenkirch"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-thomas-schneider-lindenberg-im-allgaeu",
+  "cat": "pflege",
+  "quelle": "https://pflege-schneider.de/ (2026-11-30)",
+  "tags": {
+   "name": "Pflegedienst Thomas Schneider",
+   "addr:street": "Hirschstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "88161",
+   "addr:city": "Lindenberg im Allgäu",
+   "phone": "+49 8381 940094",
+   "website": "https://pflege-schneider.de/",
+   "email": "pflege.schneider@t-online.de"
+  },
+  "location": {
+   "lat": 47.600064,
+   "lon": 9.886956
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17657",
+    "name": "Schwaben"
+   },
+   "6": {
+    "id": "relation/62672",
+    "name": "Landkreis Lindau"
+   },
+   "8": {
+    "id": "relation/454330",
+    "name": "Lindenberg im Allgäu"
+   }
+  }
  }
 ]
