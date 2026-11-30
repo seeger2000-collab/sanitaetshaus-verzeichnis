@@ -33808,5 +33808,182 @@
     "name": "Lindenberg im Allgäu"
    }
   }
+ },
+ {
+  "id": "extra/behinderten-und-vital-sportverein-bvs-fuerth-e-v-fuerth",
+  "cat": "reha",
+  "quelle": "http://www.bvs-fuerth.de/cms2/das-sportangebot (2026-11-30)",
+  "tags": {
+   "name": "Behinderten- und Vital-Sportverein BVS Fürth e.V.",
+   "addr:street": "Kreuzsteinweg",
+   "addr:housenumber": "15",
+   "addr:postcode": "90765",
+   "addr:city": "Fürth",
+   "phone": "+49 911 7909843",
+   "website": "http://www.bvs-fuerth.de/cms2/",
+   "email": "bvs.fuerth@t-online.de"
+  },
+  "location": {
+   "lat": 49.47627,
+   "lon": 11.023547
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/tv-fuerth-1860-e-v-rehasport-fuerth",
+  "cat": "reha",
+  "quelle": "https://tv-fuerth-1860.de/abteilungssport/rehasport/trainingszeiten-und-gruppen/ (2026-11-30)",
+  "tags": {
+   "name": "TV Fürth 1860 e.V., Rehasport",
+   "addr:street": "Coubertinstraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "90768",
+   "addr:city": "Fürth",
+   "phone": "+49 911 720120",
+   "website": "https://tv-fuerth-1860.de/abteilungssport/rehasport/",
+   "email": "rehasport@tv-fuerth-1860.de"
+  },
+  "location": {
+   "lat": 49.463732,
+   "lon": 10.955752
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/physiowerk-mielack-rehasport-fuerth",
+  "cat": "reha",
+  "quelle": "https://www.physiowerk-mielack.de/ (2026-11-30)",
+  "tags": {
+   "name": "Physiowerk Mielack (Rehasport)",
+   "addr:street": "Hans-Vogel-Straße",
+   "addr:housenumber": "35",
+   "addr:postcode": "90765",
+   "addr:city": "Fürth",
+   "phone": "+49 911 81674860",
+   "website": "https://www.physiowerk-mielack.de/",
+   "email": "info@physiowerk-mielack.de"
+  },
+  "location": {
+   "lat": 49.478405,
+   "lon": 11.012018
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/healthness-fitness-physio-fuerth-rehasport-fuerth",
+  "cat": "reha",
+  "quelle": "https://healthness-fuerth.de/impressum/ (2026-11-30)",
+  "tags": {
+   "name": "Healthness Fitness & Physio Fürth (Rehasport)",
+   "addr:street": "Erlanger Straße",
+   "addr:housenumber": "46",
+   "addr:postcode": "90765",
+   "addr:city": "Fürth",
+   "phone": "+49 911 7905544",
+   "website": "https://healthness-fuerth.de/reha/rehasport/",
+   "email": "info@healthness-fuerth.de"
+  },
+  "location": {
+   "lat": 49.482662,
+   "lon": 10.998288
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/emeis-therapiezentrum-fuerth-rehasport-fuerth",
+  "cat": "reha",
+  "quelle": "https://salvea.de/standorte/therapiezentrum-fuerth (2026-11-30)",
+  "tags": {
+   "name": "emeis Therapiezentrum Fürth (Rehasport)",
+   "addr:street": "Gustav-Schickedanz-Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "90762",
+   "addr:city": "Fürth",
+   "phone": "+49 911 8911930",
+   "website": "https://salvea.de/standorte/therapiezentrum-fuerth"
+  },
+  "location": {
+   "lat": 49.471296,
+   "lon": 10.99087
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
  }
 ]
