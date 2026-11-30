@@ -32,7 +32,7 @@ const snippet = (href: string, v = variants[0]) =>
       {variants.map((v, i) => (
         <label class="variant">
           <input type="radio" name="sg-v" value={v.key} data-w={v.w} data-h={v.h} checked={i === 0} />
-          <img src={u(`/siegel/siegel-${v.key}.svg`)} alt="" width={v.w} height={v.h} />
+          <img src={u(`/siegel/siegel-${v.key}.svg`)} alt={`Siegel ${v.label}`} width={v.w} height={v.h} />
           <span>{v.label}</span>
         </label>
       ))}
