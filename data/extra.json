@@ -33985,5 +33985,71 @@
     "name": "Fürth"
    }
   }
+ },
+ {
+  "id": "extra/diakonie-sozialstation-landshut-landshut",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-altenpflege.de/kontakt-5.html (2026-12-01)",
+  "tags": {
+   "name": "Diakonie Sozialstation Landshut",
+   "addr:street": "Ludwig-Erhard-Straße",
+   "addr:housenumber": "8",
+   "addr:postcode": "84034",
+   "addr:city": "Landshut",
+   "phone": "+49 871 609100",
+   "website": "https://www.diakonie-altenpflege.de/sozialstation-2.html",
+   "email": "sst@diakonie-landshut.de"
+  },
+  "location": {
+   "lat": 48.539344,
+   "lon": 12.0980995
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62484",
+    "name": "Landshut"
+   }
+  }
+ },
+ {
+  "id": "extra/vitolus-landshut-landshut",
+  "cat": "pflege",
+  "quelle": "https://www.vitolus.de/standorte (2026-12-01)",
+  "tags": {
+   "name": "Vitolus Landshut",
+   "addr:street": "Stethaimerstraße",
+   "addr:housenumber": "32-34",
+   "addr:postcode": "84034",
+   "addr:city": "Landshut",
+   "phone": "+49 871 20659440",
+   "website": "https://www.vitolus.de/standorte/landshut",
+   "email": "landshut@vitolus.de"
+  },
+  "location": {
+   "lat": 48.5462342,
+   "lon": 12.153771
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62484",
+    "name": "Landshut"
+   }
+  }
  }
 ]
