@@ -34051,5 +34051,192 @@
     "name": "Landshut"
    }
   }
+ },
+ {
+  "id": "extra/herz-kreislauf-initiative-erlangen-e-v-hki-erlangen",
+  "cat": "reha",
+  "quelle": "https://www.hki-erlangen.de/die-hki/kontakt/ (2026-12-01)",
+  "tags": {
+   "name": "Herz-Kreislauf-Initiative Erlangen e.V. (HKI)",
+   "addr:street": "Wetterkreuz",
+   "addr:housenumber": "17",
+   "addr:postcode": "91058",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 6102983",
+   "website": "https://www.hki-erlangen.de/",
+   "email": "geschaeftsstelle@hki-erlangen.de"
+  },
+  "location": {
+   "lat": 49.543924,
+   "lon": 11.023597
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-landesverband-bayern-e-v-arbe-erlangen",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-erlangen.de/bewegung/ (2026-12-01)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Landesverband Bayern e.V., Arbeitsgemeinschaft Erlangen",
+   "addr:street": "Karl-Zucker-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 6873513",
+   "website": "https://rheuma-liga-erlangen.de/",
+   "email": "info@rheuma-liga-erlangen.de"
+  },
+  "location": {
+   "lat": 49.583132,
+   "lon": 11.004111
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/integrative-sportgemeinschaft-erlangen-e-v-isg-erl-erlangen",
+  "cat": "reha",
+  "quelle": "https://isg-erlangen.de/kontakt/ (2026-12-01)",
+  "tags": {
+   "name": "Integrative Sportgemeinschaft Erlangen e.V. (ISG Erlangen)",
+   "addr:street": "Schiestlstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "91056",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 5390419",
+   "website": "https://isg-erlangen.de/",
+   "email": "info@isg-erlangen.de"
+  },
+  "location": {
+   "lat": 49.599196,
+   "lon": 10.984315
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-1848-erlangen-e-v-tv-1848-herzsport-und-erlangen",
+  "cat": "reha",
+  "quelle": "https://www.tv48-erlangen.de/de/servicepoint/impressum/ (2026-12-01)",
+  "tags": {
+   "name": "Turnverein 1848 Erlangen e.V. (TV 1848), Herzsport und Rehasport",
+   "addr:street": "Kosbacher Weg",
+   "addr:housenumber": "75",
+   "addr:postcode": "91056",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 42911",
+   "website": "https://www.tv48-erlangen.de/de/angebote/fitnessstudio/rehapraevention/",
+   "email": "info@tv48-erlangen.de"
+  },
+  "location": {
+   "lat": 49.60375,
+   "lon": 10.973946
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/physio-first-erlangen-im-lady-s-first-rehasport-erlangen",
+  "cat": "reha",
+  "quelle": "https://physio-first-erlangen.de/impressum/ (2026-12-01)",
+  "tags": {
+   "name": "Physio first Erlangen (im lady´s first), Rehasport",
+   "addr:street": "Dreikönigstraße",
+   "addr:housenumber": "6-8",
+   "addr:postcode": "91054",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 1235416",
+   "website": "https://physio-first-erlangen.de/",
+   "email": "kontakt@physio-first-erlangen.de"
+  },
+  "location": {
+   "lat": 49.598456,
+   "lon": 11.003034
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
  }
 ]
