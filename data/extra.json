@@ -35665,5 +35665,92 @@
     "alltag"
    ]
   }
+ },
+ {
+  "id": "extra/herzhaus-sportverein-herzhaus-reha-sport-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://herzhausberlin.de/kontakt-sportverein (2026-12-02)",
+  "tags": {
+   "name": "herzhaus Sportverein (herzhaus Reha-Sport e.V.)",
+   "addr:street": "Krausenstraße",
+   "addr:housenumber": "40/41",
+   "addr:postcode": "10117",
+   "addr:city": "Berlin",
+   "phone": "+49 30 25949613",
+   "website": "https://herzhausberlin.de/"
+  },
+  "location": {
+   "lat": 52.509811,
+   "lon": 13.3989436
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/zar-berlin-zentrum-fuer-ambulante-rehabilitation-berlin",
+  "cat": "reha",
+  "quelle": "https://www.zar.de/berlin/rehasport (2026-12-02)",
+  "tags": {
+   "name": "ZAR Berlin – Zentrum für ambulante Rehabilitation",
+   "addr:street": "Gartenstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "10115",
+   "addr:city": "Berlin",
+   "phone": "+49 30 285184448",
+   "website": "https://www.zar.de/berlin",
+   "email": "rehasport@zar-berlin.de"
+  },
+  "location": {
+   "lat": 52.5295439,
+   "lon": 13.3935407
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/tsv-gutsmuths-1861-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.tsvgutsmuths-berlin.de/kontakt/ (2026-12-02)",
+  "tags": {
+   "name": "TSV GutsMuths 1861 e.V.",
+   "addr:street": "Wullenweberstraße",
+   "addr:housenumber": "15",
+   "addr:postcode": "10555",
+   "addr:city": "Berlin",
+   "phone": "+49 30 3932440",
+   "website": "https://www.tsvgutsmuths-berlin.de/",
+   "email": "info@tsvgutsmuths-berlin.de"
+  },
+  "location": {
+   "lat": 52.5181946,
+   "lon": 13.3316792
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
  }
 ]
