@@ -34238,5 +34238,1432 @@
     "name": "Erlangen"
    }
   }
+ },
+ {
+  "id": "extra/awo-pflege-und-betreuungsdienst-landshut-ergolding",
+  "cat": "pflege",
+  "quelle": "https://www.awo-landshut.de/senioren.php?page=landshut-pflegedienst (2026-12-02)",
+  "tags": {
+   "name": "AWO Pflege- und Betreuungsdienst Landshut",
+   "addr:street": "Bargrabenstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "84030",
+   "addr:city": "Ergolding",
+   "phone": "+49 871 14389706",
+   "website": "https://www.awo-landshut.de/senioren.php?page=landshut-pflegedienst",
+   "email": "sozialstation@awo-landshut.de"
+  },
+  "location": {
+   "lat": 48.567591,
+   "lon": 12.167487
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179445",
+    "name": "Ergolding"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-pflege-und-betreuungsdienst-neufahrn-i-nb-neufahrn-in-nieder",
+  "cat": "pflege",
+  "quelle": "https://www.awo-landshut.de/senioren.php?page=neufahrn-pflegedienst (2026-12-02)",
+  "tags": {
+   "name": "AWO Pflege- und Betreuungsdienst Neufahrn i. NB",
+   "addr:street": "Niederfeldstraße",
+   "addr:housenumber": "11",
+   "addr:postcode": "84088",
+   "addr:city": "Neufahrn in Niederbayern",
+   "phone": "+49 8773 1608",
+   "website": "https://www.awo-landshut.de/senioren.php?page=neufahrn-pflegedienst",
+   "email": "neufahrn@awo-landshut.de"
+  },
+  "location": {
+   "lat": 48.740964,
+   "lon": 12.195538
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179321",
+    "name": "Neufahrn in Niederbayern"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-adlkofen-adlkofen",
+  "cat": "pflege",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Adlkofen",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "84166",
+   "addr:city": "Adlkofen",
+   "phone": "+49 8707 939164",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.546304,
+   "lon": 12.260731
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/191347",
+    "name": "Adlkofen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-adlkofen-adlkofen",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Adlkofen",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "84166",
+   "addr:city": "Adlkofen",
+   "phone": "+49 8707 939164",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.546304,
+   "lon": 12.260731
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/191347",
+    "name": "Adlkofen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-buch-am-erlbach-buch-am-erlbach",
+  "cat": "pflege",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Buch am Erlbach",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "44",
+   "addr:postcode": "84172",
+   "addr:city": "Buch am Erlbach",
+   "phone": "+49 8709 927149",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.448115,
+   "lon": 12.034984
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/190922",
+    "name": "Buch am Erlbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-buch-am-erlbach-buch-am-erlbach",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Buch am Erlbach",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "44",
+   "addr:postcode": "84172",
+   "addr:city": "Buch am Erlbach",
+   "phone": "+49 8709 927149",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.448115,
+   "lon": 12.034984
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/190922",
+    "name": "Buch am Erlbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-guendlkofen-bruckberg",
+  "cat": "pflege",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Gündlkofen",
+   "addr:street": "Schulstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "84079",
+   "addr:city": "Bruckberg",
+   "phone": "+49 8765 920183",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.534463,
+   "lon": 12.029288
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/190865",
+    "name": "Bruckberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-guendlkofen-bruckberg",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Gündlkofen",
+   "addr:street": "Schulstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "84079",
+   "addr:city": "Bruckberg",
+   "phone": "+49 8765 920183",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.534463,
+   "lon": 12.029288
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/190865",
+    "name": "Bruckberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-landshut-kumhausen-kumhausen",
+  "cat": "pflege",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Landshut/Kumhausen",
+   "addr:street": "Weißdornstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "84036",
+   "addr:city": "Kumhausen",
+   "phone": "+49 871 9622170",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.497562,
+   "lon": 12.155089
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/191258",
+    "name": "Kumhausen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-landshut-kumhausen-kumhausen",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Landshut/Kumhausen",
+   "addr:street": "Weißdornstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "84036",
+   "addr:city": "Kumhausen",
+   "phone": "+49 871 9622170",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.497562,
+   "lon": 12.155089
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/191258",
+    "name": "Kumhausen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-vilsbiburg-vilsbiburg",
+  "cat": "pflege",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Vilsbiburg",
+   "addr:street": "Stadtplatz",
+   "addr:housenumber": "29",
+   "addr:postcode": "84137",
+   "addr:city": "Vilsbiburg",
+   "phone": "+49 8741 963731",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.448715,
+   "lon": 12.355123
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192229",
+    "name": "Vilsbiburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-team-vilsbiburg-vilsbiburg",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html (2026-12-02)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Team Vilsbiburg",
+   "addr:street": "Stadtplatz",
+   "addr:housenumber": "29",
+   "addr:postcode": "84137",
+   "addr:city": "Vilsbiburg",
+   "phone": "+49 8741 963731",
+   "website": "https://www.brk-landshut.de/angebote/pflege-betreuung/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.448715,
+   "lon": 12.355123
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192229",
+    "name": "Vilsbiburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/krankenpflegestation-st-elisabeth-obersuessbach-furth",
+  "cat": "pflege",
+  "quelle": "https://pflegestation-obersuessbach.jimdofree.com/kontakt/ (2026-12-02)",
+  "tags": {
+   "name": "Krankenpflegestation St. Elisabeth Obersüßbach",
+   "addr:street": "Schulstraße",
+   "addr:housenumber": "10a",
+   "addr:postcode": "84101",
+   "addr:city": "Furth",
+   "phone": "+49 8708 921045",
+   "website": "https://www.pflegestation-os.de",
+   "email": "info@pflegestation-os.de"
+  },
+  "location": {
+   "lat": 48.61379,
+   "lon": 11.947554
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192274",
+    "name": "Furth (VGem)"
+   },
+   "8": {
+    "id": "relation/190859",
+    "name": "Furth"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflegestation-ortscaritasverein-e-ergoldsbach",
+  "cat": "pflege",
+  "quelle": "https://caritas-ergoldsbach.de/impressum/ (2026-12-02)",
+  "tags": {
+   "name": "Ambulante Krankenpflegestation Ortscaritasverein Ergoldsbach e.V.",
+   "addr:street": "Lindenweg",
+   "addr:housenumber": "15",
+   "addr:postcode": "84061",
+   "addr:city": "Ergoldsbach",
+   "phone": "+49 8771 1088",
+   "website": "https://caritas-ergoldsbach.de/",
+   "email": "info@caritas-ergoldsbach.de"
+  },
+  "location": {
+   "lat": 48.688788,
+   "lon": 12.202592
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192263",
+    "name": "Ergoldsbach (VGem)"
+   },
+   "8": {
+    "id": "relation/179310",
+    "name": "Ergoldsbach"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialstation-essenbach-essenbach",
+  "cat": "pflege",
+  "quelle": "https://www.sozialstation-essenbach.de/impressum.php (2026-12-02)",
+  "tags": {
+   "name": "Sozialstation Essenbach",
+   "addr:street": "Osterangerstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "84051",
+   "addr:city": "Essenbach",
+   "phone": "+49 8703 91652",
+   "website": "https://www.sozialstation-essenbach.de",
+   "email": "info@sozialstation-essenbach.de"
+  },
+  "location": {
+   "lat": 48.611629,
+   "lon": 12.220228
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179470",
+    "name": "Essenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-rottenburg-pfeffenhausen-hoh-rottenburg-a-",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/rottenburg/sozialstation-rottenburg (2026-12-02)",
+  "tags": {
+   "name": "Caritas-Sozialstation Rottenburg-Pfeffenhausen-Hohenthann",
+   "addr:street": "Georg-Pöschl-Straße",
+   "addr:housenumber": "16",
+   "addr:postcode": "84056",
+   "addr:city": "Rottenburg a.d.Laaber",
+   "phone": "+49 8781 915527",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/rottenburg/sozialstation-rottenburg",
+   "email": "sozialstation.rottenburg@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.703834,
+   "lon": 12.04102
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179380",
+    "name": "Rottenburg a.d.Laaber"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-schoener-leben-ergolding-ergolding",
+  "cat": "pflege",
+  "quelle": "https://ihr-pflegedienst.net/standorte/pflegedienst-ergolding (2026-12-02)",
+  "tags": {
+   "name": "Pflegedienst Schöner Leben Ergolding",
+   "addr:street": "Schinderstraßl",
+   "addr:housenumber": "36",
+   "addr:postcode": "84030",
+   "addr:city": "Ergolding",
+   "phone": "+49 871 97108609",
+   "website": "https://ihr-pflegedienst.net/standorte/pflegedienst-ergolding",
+   "email": "ergolding@sl-pflegedienst.net"
+  },
+  "location": {
+   "lat": 48.563164,
+   "lon": 12.16663
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179445",
+    "name": "Ergolding"
+   }
+  }
+ },
+ {
+  "id": "extra/die-chefpfleger-lenhardt-gerzen",
+  "cat": "pflege",
+  "quelle": "https://chefpfleger-lenhardt.de/kontakt/ (2026-12-02)",
+  "tags": {
+   "name": "Die Chefpfleger Lenhardt",
+   "addr:street": "Frontenhausener Straße",
+   "addr:housenumber": "14",
+   "addr:postcode": "84175",
+   "addr:city": "Gerzen",
+   "phone": "+49 8744 9661710",
+   "website": "https://chefpfleger-lenhardt.de",
+   "email": "verwaltung@chefpfleger-lenhardt.de"
+  },
+  "location": {
+   "lat": 48.508441,
+   "lon": 12.432044
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192269",
+    "name": "Gerzen (VGem)"
+   },
+   "8": {
+    "id": "relation/191734",
+    "name": "Gerzen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-lena-geisenhausen",
+  "cat": "pflege",
+  "quelle": "https://www.lena-pflegedienst.de/impressum (2026-12-02)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Lena",
+   "addr:street": "Benzstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "84144",
+   "addr:city": "Geisenhausen",
+   "phone": "+49 8743 9690477",
+   "website": "https://www.lena-pflegedienst.de",
+   "email": "info@lena-pflegedienst.de"
+  },
+  "location": {
+   "lat": 48.481702,
+   "lon": 12.246273
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192227",
+    "name": "Geisenhausen"
+   }
+  }
+ },
+ {
+  "id": "extra/voli-pflegedienst-vilsbiburg-vilsbiburg",
+  "cat": "pflege",
+  "quelle": "https://www.voli-pflege.de/standorte/vilsbiburg (2026-12-02)",
+  "tags": {
+   "name": "VOLI Pflegedienst Vilsbiburg",
+   "addr:street": "Stadtplatz",
+   "addr:housenumber": "33",
+   "addr:postcode": "84137",
+   "addr:city": "Vilsbiburg",
+   "phone": "+49 8741 925747",
+   "website": "https://www.voli-pflege.de/standorte/vilsbiburg",
+   "email": "kontakt.vilsbiburg@voli-pflege.de"
+  },
+  "location": {
+   "lat": 48.449082,
+   "lon": 12.354386
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192229",
+    "name": "Vilsbiburg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-gerbeth-gmbh-hohenthann",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-gerbeth.de/impressum/ (2026-12-02)",
+  "tags": {
+   "name": "Pflegedienst Gerbeth GmbH",
+   "addr:street": "Gewerbestraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "84098",
+   "addr:city": "Hohenthann",
+   "phone": "+49 8784 9693990",
+   "website": "https://pflegedienst-gerbeth.de",
+   "email": "info@pflegedienst-gerbeth.de"
+  },
+  "location": {
+   "lat": 48.662689,
+   "lon": 12.089149
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179420",
+    "name": "Hohenthann"
+   }
+  }
+ },
+ {
+  "id": "extra/sama-ambulanter-pflegedienst-ergolding",
+  "cat": "pflege",
+  "quelle": "https://www.sama-pflege.de (2026-12-02)",
+  "tags": {
+   "name": "SAMA Ambulanter Pflegedienst",
+   "addr:street": "Käufelkofener Schreinerfeld",
+   "addr:housenumber": "31",
+   "addr:postcode": "84030",
+   "addr:city": "Ergolding",
+   "phone": "+49 8784 9697692",
+   "website": "https://www.sama-pflege.de",
+   "email": "service@sama-pflege.de"
+  },
+  "location": {
+   "lat": 48.608185,
+   "lon": 12.122722
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179445",
+    "name": "Ergolding"
+   }
+  }
+ },
+ {
+  "id": "extra/senioren-service-yvonne-stelzer-ergolding",
+  "cat": "pflege",
+  "quelle": "https://seniorenservice-landshut.de/impressum/ (2026-12-02)",
+  "tags": {
+   "name": "SENIOREN-Service Yvonne Stelzer",
+   "addr:street": "Therese-Giehse-Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "84030",
+   "addr:city": "Ergolding",
+   "phone": "+49 871 97106673",
+   "website": "https://seniorenservice-landshut.de",
+   "email": "info@seniorenservice-landshut.de"
+  },
+  "location": {
+   "lat": 48.57775,
+   "lon": 12.165485
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179445",
+    "name": "Ergolding"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/senioren-service-yvonne-stelzer-ergolding",
+  "cat": "fahrt",
+  "quelle": "https://seniorenservice-landshut.de/impressum/ (2026-12-02)",
+  "tags": {
+   "name": "SENIOREN-Service Yvonne Stelzer",
+   "addr:street": "Therese-Giehse-Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "84030",
+   "addr:city": "Ergolding",
+   "phone": "+49 871 97106673",
+   "website": "https://seniorenservice-landshut.de",
+   "email": "info@seniorenservice-landshut.de"
+  },
+  "location": {
+   "lat": 48.57775,
+   "lon": 12.165485
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179445",
+    "name": "Ergolding"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/somitas-kranken-und-altenpflege-gmbh-vilsbiburg",
+  "cat": "pflege",
+  "quelle": "https://www.somitas.de/impressum (2026-12-02)",
+  "tags": {
+   "name": "Somitas Kranken- und Altenpflege GmbH",
+   "addr:street": "Herrnfeldener Straße",
+   "addr:housenumber": "27a",
+   "addr:postcode": "84137",
+   "addr:city": "Vilsbiburg",
+   "phone": "+49 8741 9259970",
+   "website": "https://www.somitas.de",
+   "email": "info@somitas.de"
+  },
+  "location": {
+   "lat": 48.445358,
+   "lon": 12.350279
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192229",
+    "name": "Vilsbiburg"
+   }
+  }
+ },
+ {
+  "id": "extra/umanita-intensivpflege-betreuung-und-heimbeatmung--essenbach",
+  "cat": "pflege",
+  "quelle": "https://www.umanita.de/impressum/ (2026-12-02)",
+  "tags": {
+   "name": "Umanita Intensivpflege, Betreuung und Heimbeatmung Petra Kölnberger",
+   "addr:street": "Eisvogelweg",
+   "addr:housenumber": "9",
+   "addr:postcode": "84051",
+   "addr:city": "Essenbach",
+   "phone": "+49 8703 9389974",
+   "website": "https://www.umanita.de",
+   "email": "info@umanita.de"
+  },
+  "location": {
+   "lat": 48.605118,
+   "lon": 12.258242
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/179470",
+    "name": "Essenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-geisenhausen-genahi-geisenhausen",
+  "cat": "pflege",
+  "quelle": "https://www.geisenhausen.de/soziales/nachbarschaftshilfe-geisenhausen/ (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Geisenhausen (GeNaHi)",
+   "addr:street": "Marktplatz",
+   "addr:housenumber": "6",
+   "addr:postcode": "84144",
+   "addr:city": "Geisenhausen",
+   "phone": "+49 8743 961626",
+   "website": "https://www.geisenhausen.de/soziales/nachbarschaftshilfe-geisenhausen/",
+   "email": "nachbarschaftshilfe@geisenhausen.de"
+  },
+  "location": {
+   "lat": 48.4734,
+   "lon": 12.257501
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192227",
+    "name": "Geisenhausen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-geisenhausen-genahi-geisenhausen",
+  "cat": "fahrt",
+  "quelle": "https://www.geisenhausen.de/soziales/nachbarschaftshilfe-geisenhausen/ (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Geisenhausen (GeNaHi)",
+   "addr:street": "Marktplatz",
+   "addr:housenumber": "6",
+   "addr:postcode": "84144",
+   "addr:city": "Geisenhausen",
+   "phone": "+49 8743 961626",
+   "website": "https://www.geisenhausen.de/soziales/nachbarschaftshilfe-geisenhausen/",
+   "email": "nachbarschaftshilfe@geisenhausen.de"
+  },
+  "location": {
+   "lat": 48.4734,
+   "lon": 12.257501
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192227",
+    "name": "Geisenhausen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/anna-altdorfs-nette-nachbarn-nachbarschaftshilfe-m-altdorf",
+  "cat": "pflege",
+  "quelle": "https://www.markt-altdorf.de/anna-altdorfer-nachbarschaftshilfe (2026-12-02)",
+  "tags": {
+   "name": "ANNA – Altdorfs nette Nachbarn (Nachbarschaftshilfe Markt Altdorf)",
+   "addr:street": "Dekan-Wagner-Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "84032",
+   "addr:city": "Altdorf",
+   "phone": "+49 871 9538160",
+   "website": "https://www.markt-altdorf.de/anna-altdorfer-nachbarschaftshilfe"
+  },
+  "location": {
+   "lat": 48.554973,
+   "lon": 12.107902
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/190875",
+    "name": "Altdorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-im-markt-velden-velden",
+  "cat": "pflege",
+  "quelle": "https://www.markt-velden.de/nachbarschaftshilfe-markt-velden.html (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe im Markt Velden",
+   "addr:street": "Rathausplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "84149",
+   "addr:city": "Velden",
+   "phone": "+49 8742 2880",
+   "website": "https://www.markt-velden.de/nachbarschaftshilfe-markt-velden.html"
+  },
+  "location": {
+   "lat": 48.365029,
+   "lon": 12.253711
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192268",
+    "name": "Velden (VGem)"
+   },
+   "8": {
+    "id": "relation/191728",
+    "name": "Velden"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-im-markt-velden-velden",
+  "cat": "fahrt",
+  "quelle": "https://www.markt-velden.de/nachbarschaftshilfe-markt-velden.html (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe im Markt Velden",
+   "addr:street": "Rathausplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "84149",
+   "addr:city": "Velden",
+   "phone": "+49 8742 2880",
+   "website": "https://www.markt-velden.de/nachbarschaftshilfe-markt-velden.html"
+  },
+  "location": {
+   "lat": 48.365029,
+   "lon": 12.253711
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192268",
+    "name": "Velden (VGem)"
+   },
+   "8": {
+    "id": "relation/191728",
+    "name": "Velden"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-furth-gemeinde-furth-bei-lands-furth",
+  "cat": "pflege",
+  "quelle": "https://www.furth-bei-landshut.de/wp-content/uploads/2024/06/Nachbarschaftshilfe_2022_fertig.pdf (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Furth (Gemeinde Furth bei Landshut)",
+   "addr:street": "Am Rathaus",
+   "addr:housenumber": "6",
+   "addr:postcode": "84095",
+   "addr:city": "Furth",
+   "phone": "+49 8704 911966",
+   "website": "https://www.furth-bei-landshut.de/nachbarschaftshilfe/",
+   "email": "nachbarschaftshilfe@furth-bei-landshut.de"
+  },
+  "location": {
+   "lat": 48.58986,
+   "lon": 12.025729
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192274",
+    "name": "Furth (VGem)"
+   },
+   "8": {
+    "id": "relation/190859",
+    "name": "Furth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-furth-gemeinde-furth-bei-lands-furth",
+  "cat": "fahrt",
+  "quelle": "https://www.furth-bei-landshut.de/wp-content/uploads/2024/06/Nachbarschaftshilfe_2022_fertig.pdf (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Furth (Gemeinde Furth bei Landshut)",
+   "addr:street": "Am Rathaus",
+   "addr:housenumber": "6",
+   "addr:postcode": "84095",
+   "addr:city": "Furth",
+   "phone": "+49 8704 911966",
+   "website": "https://www.furth-bei-landshut.de/nachbarschaftshilfe/",
+   "email": "nachbarschaftshilfe@furth-bei-landshut.de"
+  },
+  "location": {
+   "lat": 48.58986,
+   "lon": 12.025729
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "7": {
+    "id": "relation/192274",
+    "name": "Furth (VGem)"
+   },
+   "8": {
+    "id": "relation/190859",
+    "name": "Furth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-binatal-gemeinde-bodenkirchen-bodenkirchen",
+  "cat": "pflege",
+  "quelle": "https://www.bodenkirchen.de/soziales/nachbarschaftshilfe-binatal/ (2026-12-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Binatal (Gemeinde Bodenkirchen)",
+   "addr:street": "Ebenhauserstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "84155",
+   "addr:city": "Bodenkirchen",
+   "phone": "+49 8745 2139991",
+   "website": "https://www.bodenkirchen.de/soziales/nachbarschaftshilfe-binatal/",
+   "email": "nachbarschaftshilfe@binatal.de"
+  },
+  "location": {
+   "lat": 48.3833,
+   "lon": 12.3833
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62657",
+    "name": "Landkreis Landshut"
+   },
+   "8": {
+    "id": "relation/192241",
+    "name": "Bodenkirchen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
  }
 ]

@@ -201,5 +201,13 @@
   "website": "https://thera-plus.com/physiotherapie-muenchen/reha-sport/",
   "lat": 48.094495,
   "lon": 11.533613
+ },
+ "node/2450707802": {
+  "_quelle": "https://www.engelindernot.de (2026-12-02)",
+  "street": "Bauhofstraße 6",
+  "postcode": "84030",
+  "phone": "+49 174 6047335",
+  "website": "https://www.engelindernot.de",
+  "email": "kontakt@engelindernot.de"
  }
 }
