@@ -37,7 +37,13 @@ jobs:
         env:
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
         run: |
-          npm run fetch:osm
+          # QLever sperrt Anfragen von GitHub-Servern (HTTP 403, 01.11. und 01.12.2026).
+          # Dann bleibt der letzte OSM-Stand (wird in den Claude-Runden aktualisiert), Bau und Veröffentlichung laufen weiter.
+          if ! npm run fetch:osm; then
+            echo "::warning::OSM-Abruf gesperrt, Daten bleiben auf dem letzten Stand"
+            git checkout -- data
+            exit 0
+          fi
           npm run enrich
           node scripts/enrich-hours.mjs
           node scripts/enrich-phone.mjs
