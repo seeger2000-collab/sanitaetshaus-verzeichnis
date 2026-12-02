@@ -5,7 +5,7 @@
 # Ergebnis: reports/backlinks/<graph>/links.tsv (ziel, quelle) und ranks.tsv
 # Dauer: ca. 15-30 Min., lädt ~12 GB per Stream (nichts wird gespeichert außer den Treffern).
 set -euo pipefail
-GRAPH="${GRAPH:-cc-main-2026-jul-aug-sep}"
+GRAPH="${GRAPH:-cc-main-2026-sep-oct-nov}"
 BASE="https://data.commoncrawl.org/projects/hyperlinkgraph/$GRAPH/domain"
 OUT="reports/backlinks/$GRAPH"
 mkdir -p "$OUT"
