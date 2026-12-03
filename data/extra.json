@@ -36350,5 +36350,109 @@
     "name": "Eichendorf"
    }
   }
+ },
+ {
+  "id": "extra/kiezturner-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://kiezturner.de/impressum/ (2026-12-03)",
+  "tags": {
+   "name": "KiezTurner e.V.",
+   "addr:street": "Am Tempelhofer Berg",
+   "addr:housenumber": "6",
+   "addr:postcode": "10965",
+   "addr:city": "Berlin",
+   "phone": "+49 30 61201555",
+   "website": "https://www.kiezturner.de/",
+   "email": "mail@kiezturner.de"
+  },
+  "location": {
+   "lat": 52.4888648,
+   "lon": 13.3875653
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/allgemeiner-turn-verein-zu-berlin-1861-e-v-atv-186-berlin",
+  "cat": "reha",
+  "quelle": "https://www.atv-berlin.de/impressum (2026-12-03)",
+  "tags": {
+   "name": "Allgemeiner Turn-Verein zu Berlin 1861 e.V. (ATV 1861)",
+   "addr:street": "Vor dem Schlesischen Tor",
+   "addr:housenumber": "1",
+   "addr:postcode": "10997",
+   "addr:city": "Berlin",
+   "phone": "+49 30 61074336",
+   "website": "https://www.atv-berlin.de/",
+   "email": "info@atv-berlin.de"
+  },
+  "location": {
+   "lat": 52.4967292,
+   "lon": 13.448424
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/fitness-company-berlin-berlin",
+  "cat": "reha",
+  "quelle": "https://www.fitnesscompany-berlin.de/impressum.html (2026-12-03)",
+  "tags": {
+   "name": "Fitness Company Berlin",
+   "addr:street": "Rüdersdorfer Straße",
+   "addr:housenumber": "71",
+   "addr:postcode": "10243",
+   "addr:city": "Berlin",
+   "phone": "+49 30 70236023",
+   "website": "https://www.fitnesscompany-berlin.de/",
+   "email": "info@fitnesscompany-berlin.de"
+  },
+  "location": {
+   "lat": 52.5129482,
+   "lon": 13.4409043
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/lungensport-havelhoehe-gruppe-kreuzberg-gemeindeha-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheit-havelhoehe.de/lungensport (2026-12-03)",
+  "tags": {
+   "name": "Lungensport Havelhöhe – Gruppe Kreuzberg (Gemeindehaus Ev. Jesus-Christus-Kirchengemeinde)",
+   "addr:street": "Wartenburgstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "10963",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36501137",
+   "website": "https://www.gesundheit-havelhoehe.de/lungensport"
+  },
+  "location": {
+   "lat": 52.4963645,
+   "lon": 13.380852
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
  }
 ]
