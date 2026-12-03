@@ -209,5 +209,21 @@
   "phone": "+49 174 6047335",
   "website": "https://www.engelindernot.de",
   "email": "kontakt@engelindernot.de"
+ },
+ "node/9664891290": {
+  "_quelle": "https://www.pflegedienst-helmer.de (2026-12-03)",
+  "street": "Marienplatz 28a",
+  "postcode": "84130",
+  "phone": "+49 8731 8258",
+  "website": "https://www.pflegedienst-helmer.de",
+  "email": "info@pflegedienst-helmer.de"
+ },
+ "way/83693130": {
+  "_quelle": "https://www.pflegedienstregenbogen.net/impressum/ (2026-12-03)",
+  "street": "Höckinger Straße 61",
+  "postcode": "94405",
+  "phone": "+49 9951 6919805",
+  "website": "https://www.pflegedienstregenbogen.net",
+  "email": "info@pflegetreuhand.de"
  }
 }

@@ -35752,5 +35752,603 @@
     "lunge"
    ]
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-dingolfing-loiching-dingolfing",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-dingolfing.de/pflege/hilfe-im-haushalt/hilfe-im-haushalt (2026-12-03)",
+  "tags": {
+   "name": "Caritas Sozialstation Dingolfing-Loiching",
+   "addr:street": "Stauseestraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "84130",
+   "addr:city": "Dingolfing",
+   "phone": "+49 8731 2198",
+   "website": "https://www.caritas-dingolfing.de/pflege/sozialstationen/sozialstation-dingolfing-loiching/sozialstation-dingolfing-loiching",
+   "email": "pflege-dingolfing@caritas-dingolfing.de"
+  },
+  "location": {
+   "lat": 48.6393224,
+   "lon": 12.4817944
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959903",
+    "name": "Dingolfing"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-mengkofen-mengkofen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-dingolfing.de/pflege/hilfe-im-haushalt/hilfe-im-haushalt (2026-12-03)",
+  "tags": {
+   "name": "Caritas Sozialstation Mengkofen",
+   "addr:street": "Limbacher Straße",
+   "addr:housenumber": "1a",
+   "addr:postcode": "84152",
+   "addr:city": "Mengkofen",
+   "phone": "+49 8733 1545",
+   "website": "https://www.caritas-dingolfing.de/pflege/sozialstationen/sozialstation-mengkofen/sozialstation-mengkofen",
+   "email": "pflege-mengkofen@caritas-dingolfing.de"
+  },
+  "location": {
+   "lat": 48.7218635,
+   "lon": 12.4381748
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959904",
+    "name": "Mengkofen"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-vilstal-frontenhausen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-dingolfing.de/pflege/hilfe-im-haushalt/hilfe-im-haushalt (2026-12-03)",
+  "tags": {
+   "name": "Caritas Sozialstation Vilstal",
+   "addr:street": "Vilsbiburger Straße",
+   "addr:housenumber": "40",
+   "addr:postcode": "84160",
+   "addr:city": "Frontenhausen",
+   "phone": "+49 8732 2836",
+   "website": "https://www.caritas-dingolfing.de/pflege/sozialstationen/sozialstation-vilstal/sozialstation-vilstal",
+   "email": "pflege-vilstal@caritas-dingolfing.de"
+  },
+  "location": {
+   "lat": 48.5447975,
+   "lon": 12.5205817
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959897",
+    "name": "Frontenhausen"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-ambulanter-pflegedienst-dingolfing-dingolfing",
+  "cat": "pflege",
+  "quelle": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-03)",
+  "tags": {
+   "name": "BRK Ambulanter Pflegedienst Dingolfing",
+   "addr:street": "Krankenhausstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "84130",
+   "addr:city": "Dingolfing",
+   "phone": "+49 8731 314122",
+   "website": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.6217045,
+   "lon": 12.4907345
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959903",
+    "name": "Dingolfing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulanter-pflegedienst-dingolfing-dingolfing",
+  "cat": "fahrt",
+  "quelle": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-03)",
+  "tags": {
+   "name": "BRK Ambulanter Pflegedienst Dingolfing",
+   "addr:street": "Krankenhausstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "84130",
+   "addr:city": "Dingolfing",
+   "phone": "+49 8731 314122",
+   "website": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.6217045,
+   "lon": 12.4907345
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959903",
+    "name": "Dingolfing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulanter-pflegedienst-aussenstelle-landau-landau-an-der-is",
+  "cat": "pflege",
+  "quelle": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-03)",
+  "tags": {
+   "name": "BRK Ambulanter Pflegedienst Außenstelle Landau",
+   "addr:street": "Thalhamerstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "94405",
+   "addr:city": "Landau an der Isar",
+   "phone": "+49 9951 599932",
+   "website": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.6664152,
+   "lon": 12.7044156
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959908",
+    "name": "Landau an der Isar"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulanter-pflegedienst-aussenstelle-landau-landau-an-der-is",
+  "cat": "fahrt",
+  "quelle": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-03)",
+  "tags": {
+   "name": "BRK Ambulanter Pflegedienst Außenstelle Landau",
+   "addr:street": "Thalhamerstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "94405",
+   "addr:city": "Landau an der Isar",
+   "phone": "+49 9951 599932",
+   "website": "https://www.kvdingolfing.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.6664152,
+   "lon": 12.7044156
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959908",
+    "name": "Landau an der Isar"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-landau-landau-an-der-isar",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-landau.de/hilfeundberatung/sozialstation/ihr-partner-fuer-die-haeusliche-alten-und-krankenpflege/ihr-partner-fuer-die-haeusliche-alten-und-krankenpflege (2026-12-03)",
+  "tags": {
+   "name": "Caritas Sozialstation Landau",
+   "addr:street": "Dr.-Godron-Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "94405",
+   "addr:city": "Landau an der Isar",
+   "phone": "+49 9951 985110",
+   "website": "https://www.caritas-landau.de/hilfeundberatung/sozialstation/sozialstation",
+   "email": "sst@caritas-landau.de"
+  },
+  "location": {
+   "lat": 48.6683957,
+   "lon": 12.693583
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959908",
+    "name": "Landau an der Isar"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-protschka-dingolfing-gmbh-dingolfing",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-protschka.de/kontakt/ (2026-12-03)",
+  "tags": {
+   "name": "Pflegedienst Protschka Dingolfing GmbH",
+   "addr:street": "Geratsberger Straße",
+   "addr:housenumber": "9a",
+   "addr:postcode": "84130",
+   "addr:city": "Dingolfing",
+   "phone": "+49 8731 3269277",
+   "website": "https://pflegedienst-protschka.de"
+  },
+  "location": {
+   "lat": 48.6396102,
+   "lon": 12.4979798
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959903",
+    "name": "Dingolfing"
+   }
+  }
+ },
+ {
+  "id": "extra/prolivo-ambulanter-pflegedienst-reisbach-reisbach",
+  "cat": "pflege",
+  "quelle": "https://www.prolivo.de/ambulanter-pflegedienst-reisbach/ (2026-12-03)",
+  "tags": {
+   "name": "Prolivo Ambulanter Pflegedienst Reisbach",
+   "addr:street": "Schreinerstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "94419",
+   "addr:city": "Reisbach",
+   "phone": "+49 8734 9384488",
+   "website": "https://www.prolivo.de/ambulanter-pflegedienst-reisbach/",
+   "email": "reisbach@prolivo.de"
+  },
+  "location": {
+   "lat": 48.5771268,
+   "lon": 12.6381029
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959902",
+    "name": "Reisbach"
+   }
+  }
+ },
+ {
+  "id": "extra/vilstaler-herzn-sozialstation-frontenhausen",
+  "cat": "pflege",
+  "quelle": "https://www.vilstaler-herzn.de/kontakt-and-anfahrt/ (2026-12-03)",
+  "tags": {
+   "name": "Vilstaler Herzn Sozialstation",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "66",
+   "addr:postcode": "84160",
+   "addr:city": "Frontenhausen",
+   "phone": "+49 8732 9380460",
+   "website": "https://www.vilstaler-herzn.de/unsere-leistungen/sozialstation/",
+   "email": "vilstaler-herzn@gmx.net"
+  },
+  "location": {
+   "lat": 48.548268,
+   "lon": 12.5357392
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959897",
+    "name": "Frontenhausen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-suess-und-lichtinger-gbr-eichendorf",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-eichendorf.de (2026-12-03)",
+  "tags": {
+   "name": "Ambulante Pflege Süß und Lichtinger GbR",
+   "addr:street": "Bergstraße",
+   "addr:housenumber": "10b",
+   "addr:postcode": "94428",
+   "addr:city": "Eichendorf",
+   "phone": "+49 9952 9336593",
+   "website": "https://www.pflegedienst-eichendorf.de",
+   "email": "info@pflegedienst-eichendorf.de"
+  },
+  "location": {
+   "lat": 48.6187348,
+   "lon": 12.8728619
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959906",
+    "name": "Eichendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-suess-und-lichtinger-gbr-eichendorf",
+  "cat": "fahrt",
+  "quelle": "https://www.pflegedienst-eichendorf.de (2026-12-03)",
+  "tags": {
+   "name": "Ambulante Pflege Süß und Lichtinger GbR",
+   "addr:street": "Bergstraße",
+   "addr:housenumber": "10b",
+   "addr:postcode": "94428",
+   "addr:city": "Eichendorf",
+   "phone": "+49 9952 9336593",
+   "website": "https://www.pflegedienst-eichendorf.de",
+   "email": "info@pflegedienst-eichendorf.de"
+  },
+  "location": {
+   "lat": 48.6187348,
+   "lon": 12.8728619
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959906",
+    "name": "Eichendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/elisabeth-s-pflege-pflege-und-hilfe-daheim-simbach",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-simbach.de (2026-12-03)",
+  "tags": {
+   "name": "Elisabeth's Pflege – Pflege und Hilfe Daheim",
+   "addr:street": "Alte Bergstraße",
+   "addr:housenumber": "15-18",
+   "addr:postcode": "94436",
+   "addr:city": "Simbach",
+   "phone": "+49 9954 90274",
+   "website": "https://pflegedienst-simbach.de",
+   "email": "pflege.baumann@t-online.de"
+  },
+  "location": {
+   "lat": 48.5669919,
+   "lon": 12.7387855
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959909",
+    "name": "Simbach"
+   }
+  }
+ },
+ {
+  "id": "extra/zu-hause-gut-betreut-ambulante-pflege-eichendorf-p-eichendorf",
+  "cat": "pflege",
+  "quelle": "https://www.parkwohnstift.com/ueber-uns/unsere-standorte (2026-12-03)",
+  "tags": {
+   "name": "Zu Hause gut betreut – Ambulante Pflege Eichendorf (PARKWOHNSTIFT Arnstorf)",
+   "addr:street": "Marktplatz",
+   "addr:housenumber": "16",
+   "addr:postcode": "94428",
+   "addr:city": "Eichendorf",
+   "phone": "+49 9952 933435",
+   "website": "https://www.parkwohnstift.com/senioren/ambulante-pflege",
+   "email": "info@parkwohnstift.com"
+  },
+  "location": {
+   "lat": 48.6340171,
+   "lon": 12.8568787
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62707",
+    "name": "Landkreis Dingolfing-Landau"
+   },
+   "8": {
+    "id": "relation/959906",
+    "name": "Eichendorf"
+   }
+  }
  }
 ]
