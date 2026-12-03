@@ -73,6 +73,11 @@ const pages = bedarf.map((b) => ({ label: b.key === 'sanitaetshaus' ? T.allShops
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
       pins = L.featureGroup().addTo(map);
     };
+    // Klick auf eine Rubrik, bevor die Ortsdaten geladen sind (langsame Verbindung): merken und danach ausführen
+    const bedarfEl = root.dataset.preset ? null : document.querySelector('.bedarf');
+    let early = null;
+    const earlyClick = (ev) => { const b = ev.target.closest('button'); if (!b) return; early = +b.dataset.i; document.querySelectorAll('.bedarf .bd').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); };
+    if (bedarfEl) bedarfEl.addEventListener('click', earlyClick);
     data = await dataP;
     data.e = [];
     // Einträge je Kategorie erst laden, wenn sie gebraucht werden. Zeilenformat: [Kat, lat, lon, Name, Adresse, Link, Bedarf, Telefon, Zeiten, Website, E-Mail, Termin, Leistungen]
@@ -199,6 +204,7 @@ const pages = bedarf.map((b) => ({ label: b.key === 'sanitaetshaus' ? T.allShops
       root.scrollIntoView({ block: 'start', behavior: 'smooth' });
       if (!here) input.focus({ preventScroll: true });
     });
+    if (bedarfEl) { bedarfEl.removeEventListener('click', earlyClick); if (early != null) setTimeout(() => { pickRubrik(early); shown = 30; draw(); }, 0); }
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ here, r: rad.value })); } catch {} };
     rad.addEventListener('change', () => { shown = 30; save(); draw(); });
     const setHere = (h) => { here = h; shown = 30; save(); input.value = h.label; sug.hidden = true; input.setAttribute('aria-expanded', 'false'); draw(); };
