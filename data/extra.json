@@ -36454,5 +36454,930 @@
     "lunge"
    ]
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-abensberg-aussenstelle-langq-langquaid",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/abensberg/sozialstation-abensberg-neustadt-d (2026-12-04)",
+  "tags": {
+   "name": "Caritas-Sozialstation Abensberg, Außenstelle Langquaid",
+   "addr:street": "Rottenburger Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "84085",
+   "addr:city": "Langquaid",
+   "phone": "+49 9452 933062",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/abensberg/sozialstation-abensberg-neustadt-d",
+   "email": "sozialstation.abensberg@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.820376,
+   "lon": 12.05
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2983709",
+    "name": "Langquaid (VGem)"
+   },
+   "8": {
+    "id": "relation/956648",
+    "name": "Langquaid"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-bad-abbach-bad-abbach",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/bad-abbach/sozialstation-bad-abbach (2026-12-04)",
+  "tags": {
+   "name": "Caritas-Sozialstation Bad Abbach",
+   "addr:street": "Goldtalstraße",
+   "addr:housenumber": "15",
+   "addr:postcode": "93077",
+   "addr:city": "Bad Abbach",
+   "phone": "+49 9405 96055",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/bad-abbach/sozialstation-bad-abbach",
+   "email": "sozialstation.badabbach@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.93804,
+   "lon": 12.05595
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956650",
+    "name": "Bad Abbach"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-kelheim-kelheim",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/kelheim/sozialstation-kelheim (2026-12-04)",
+  "tags": {
+   "name": "Caritas-Sozialstation Kelheim",
+   "addr:street": "Pfarrhofgasse",
+   "addr:housenumber": "1",
+   "addr:postcode": "93309",
+   "addr:city": "Kelheim",
+   "phone": "+49 9441 500733",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/kelheim/sozialstation-kelheim",
+   "email": "sozialstation.kelheim@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.918943,
+   "lon": 11.873868
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956667",
+    "name": "Kelheim"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-mainburg-mainburg",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/mainburg/sozialstation-mainburg (2026-12-04)",
+  "tags": {
+   "name": "Caritas-Sozialstation Mainburg",
+   "addr:street": "Maurer-Jackl-Weg",
+   "addr:housenumber": "10",
+   "addr:postcode": "84048",
+   "addr:city": "Mainburg",
+   "phone": "+49 8751 8455999",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/mainburg/sozialstation-mainburg",
+   "email": "sozialstation.mainburg@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.646003,
+   "lon": 11.779019
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956643",
+    "name": "Mainburg"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-riedenburg-riedenburg",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/riedenburg/sozialstation-riedenburg (2026-12-04)",
+  "tags": {
+   "name": "Caritas-Sozialstation Riedenburg",
+   "addr:street": "Mühlstraße",
+   "addr:housenumber": "19",
+   "addr:postcode": "93339",
+   "addr:city": "Riedenburg",
+   "phone": "+49 9442 90090",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/riedenburg/sozialstation-riedenburg",
+   "email": "sozialstation.riedenburg@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.958026,
+   "lon": 11.680703
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2978656",
+    "name": "Ihrlerstein (VGem)"
+   },
+   "8": {
+    "id": "relation/956669",
+    "name": "Riedenburg"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-abensberg-abensberg",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/abensberg/sozialstation-abensberg-neustadt-d (2026-12-04)",
+  "tags": {
+   "name": "Caritas-Sozialstation Abensberg",
+   "addr:street": "Max-Bronold-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "93326",
+   "addr:city": "Abensberg",
+   "phone": "+49 9443 9184220",
+   "website": "https://www.caritas-kelheim.de/alter-pflege/sozialstationen/abensberg/sozialstation-abensberg-neustadt-d",
+   "email": "sozialstation.abensberg@caritas-kelheim.de"
+  },
+  "location": {
+   "lat": 48.814035,
+   "lon": 11.849645
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956651",
+    "name": "Abensberg"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-mainburg-mainburg",
+  "cat": "pflege",
+  "quelle": "https://kvkelheim.brk.de/ambulante-dienste.html (2026-12-04)",
+  "tags": {
+   "name": "BRK-Sozialstation Mainburg",
+   "addr:street": "Freisinger Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "84048",
+   "addr:city": "Mainburg",
+   "phone": "+49 9441 50286000",
+   "website": "https://kvkelheim.brk.de/ambulante-dienste.html",
+   "email": "ambulante-pflege@kvkelheim.brk.de"
+  },
+  "location": {
+   "lat": 48.640158,
+   "lon": 11.77973
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956643",
+    "name": "Mainburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-mainburg-mainburg",
+  "cat": "fahrt",
+  "quelle": "https://kvkelheim.brk.de/ambulante-dienste.html (2026-12-04)",
+  "tags": {
+   "name": "BRK-Sozialstation Mainburg",
+   "addr:street": "Freisinger Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "84048",
+   "addr:city": "Mainburg",
+   "phone": "+49 9441 50286000",
+   "website": "https://kvkelheim.brk.de/ambulante-dienste.html",
+   "email": "ambulante-pflege@kvkelheim.brk.de"
+  },
+  "location": {
+   "lat": 48.640158,
+   "lon": 11.77973
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956643",
+    "name": "Mainburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/pro-lebensfreude-pflegedienst-kelheim-kelheim",
+  "cat": "pflege",
+  "quelle": "https://pro-lebensfreude.com/standorte/pflegedienst-kelheim/ (2026-12-04)",
+  "tags": {
+   "name": "Pro Lebensfreude Pflegedienst Kelheim",
+   "addr:street": "Schäfflerstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "93309",
+   "addr:city": "Kelheim",
+   "phone": "+49 9441 1853810",
+   "website": "https://pro-lebensfreude.com/standorte/pflegedienst-kelheim/",
+   "email": "kelheim@pro-lebensfreude.com"
+  },
+  "location": {
+   "lat": 48.92049,
+   "lon": 11.884491
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956667",
+    "name": "Kelheim"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pro-lebensfreude-pflegedienst-neustadt-an-der-dona-neustadt-an-d",
+  "cat": "pflege",
+  "quelle": "https://pro-lebensfreude.com/standorte/pflegedienst-neustadt/ (2026-12-04)",
+  "tags": {
+   "name": "Pro Lebensfreude Pflegedienst Neustadt an der Donau",
+   "addr:street": "Kirchplatz",
+   "addr:housenumber": "2",
+   "addr:postcode": "93333",
+   "addr:city": "Neustadt an der Donau",
+   "phone": "+49 9445 2054170",
+   "website": "https://pro-lebensfreude.com/standorte/pflegedienst-neustadt/",
+   "email": "neustadt@pro-lebensfreude.com"
+  },
+  "location": {
+   "lat": 48.808894,
+   "lon": 11.762934
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956656",
+    "name": "Neustadt an der Donau"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pro-lebensfreude-beratungsbuero-riedenburg-riedenburg",
+  "cat": "pflege",
+  "quelle": "https://pro-lebensfreude.com/standorte/pflegedienst-riedenburg/ (2026-12-04)",
+  "tags": {
+   "name": "Pro Lebensfreude Beratungsbüro Riedenburg",
+   "addr:street": "Am Gewerbepark",
+   "addr:housenumber": "3",
+   "addr:postcode": "93339",
+   "addr:city": "Riedenburg",
+   "phone": "+49 9442 921190",
+   "website": "https://pro-lebensfreude.com/standorte/pflegedienst-riedenburg/",
+   "email": "riedenburg@pro-lebensfreude.com"
+  },
+  "location": {
+   "lat": 48.95867,
+   "lon": 11.69919
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2978656",
+    "name": "Ihrlerstein (VGem)"
+   },
+   "8": {
+    "id": "relation/956669",
+    "name": "Riedenburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/guad-pflegt-heike-kastner-neustadt-an-der-donau",
+  "cat": "pflege",
+  "quelle": "https://guad-pflegt.de/impressum (2026-12-04)",
+  "tags": {
+   "name": "guad pflegt Heike Kastner",
+   "addr:street": "Heiligenstadt",
+   "addr:housenumber": "18",
+   "addr:postcode": "93333",
+   "addr:city": "Neustadt an der Donau",
+   "phone": "+49 9445 2052349",
+   "website": "https://guad-pflegt.de/",
+   "email": "info@guad-pflegt.com"
+  },
+  "location": {
+   "lat": 48.815343,
+   "lon": 11.791009
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956656",
+    "name": "Neustadt an der Donau"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/wedel-pflege-gmbh-langquaid",
+  "cat": "pflege",
+  "quelle": "https://wedel-pflege.de/impressum/ (2026-12-04)",
+  "tags": {
+   "name": "Wedel-Pflege GmbH",
+   "addr:street": "Krankenhausstraße",
+   "addr:housenumber": "12c",
+   "addr:postcode": "84085",
+   "addr:city": "Langquaid",
+   "phone": "+49 9452 321450",
+   "website": "https://wedel-pflege.de/",
+   "email": "info@wedel-pflege.de"
+  },
+  "location": {
+   "lat": 48.819868,
+   "lon": 12.049148
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2983709",
+    "name": "Langquaid (VGem)"
+   },
+   "8": {
+    "id": "relation/956648",
+    "name": "Langquaid"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/care-with-care-pflege-mit-herz-langquaid",
+  "cat": "pflege",
+  "quelle": "https://carewithcare.de/ (2026-12-04)",
+  "tags": {
+   "name": "Care with Care – Pflege mit Herz",
+   "addr:street": "Carl-Strecker-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "84085",
+   "addr:city": "Langquaid",
+   "phone": "+49 9452 3740158",
+   "website": "https://carewithcare.de/",
+   "email": "crispin@carewithcare.de"
+  },
+  "location": {
+   "lat": 48.833116,
+   "lon": 12.046498
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2983709",
+    "name": "Langquaid (VGem)"
+   },
+   "8": {
+    "id": "relation/956648",
+    "name": "Langquaid"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflege-askari-ambulanter-pflegedienst-e-k-abensberg",
+  "cat": "pflege",
+  "quelle": "https://pflege-askari.de/ (2026-12-04)",
+  "tags": {
+   "name": "Pflege Askari Ambulanter Pflegedienst e.K.",
+   "addr:street": "Ulrichstraße",
+   "addr:housenumber": "28",
+   "addr:postcode": "93326",
+   "addr:city": "Abensberg",
+   "phone": "+49 9443 9922772",
+   "website": "https://pflege-askari.de/",
+   "email": "info@pflege-askari.de"
+  },
+  "location": {
+   "lat": 48.81608,
+   "lon": 11.846636
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956651",
+    "name": "Abensberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflege-askari-ambulanter-pflegedienst-e-k-abensberg",
+  "cat": "fahrt",
+  "quelle": "https://pflege-askari.de/ (2026-12-04)",
+  "tags": {
+   "name": "Pflege Askari Ambulanter Pflegedienst e.K.",
+   "addr:street": "Ulrichstraße",
+   "addr:housenumber": "28",
+   "addr:postcode": "93326",
+   "addr:city": "Abensberg",
+   "phone": "+49 9443 9922772",
+   "website": "https://pflege-askari.de/",
+   "email": "info@pflege-askari.de"
+  },
+  "location": {
+   "lat": 48.81608,
+   "lon": 11.846636
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956651",
+    "name": "Abensberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflege-aktiv-mainburg-gmbh-mainburg",
+  "cat": "pflege",
+  "quelle": "http://www.pflege-aktiv-mainburg.de/impressum.html (2026-12-04)",
+  "tags": {
+   "name": "PFLEGE aktiv! Mainburg GmbH",
+   "addr:street": "Köglmühle",
+   "addr:housenumber": "2",
+   "addr:postcode": "84048",
+   "addr:city": "Mainburg",
+   "phone": "+49 8751 8763170",
+   "website": "http://www.pflege-aktiv-mainburg.de/",
+   "email": "info@pflege-aktiv-mainburg.de"
+  },
+  "location": {
+   "lat": 48.647011,
+   "lon": 11.786951
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956643",
+    "name": "Mainburg"
+   }
+  }
+ },
+ {
+  "id": "extra/aib-ambulante-intensivpflege-bayern-a-i-b-wohngrup-kelheim",
+  "cat": "pflege",
+  "quelle": "https://ai-bayern.de/impressum/ (2026-12-04)",
+  "tags": {
+   "name": "AIB – Ambulante Intensivpflege Bayern (A.I.B.-Wohngruppen GmbH)",
+   "addr:street": "Alleestraße",
+   "addr:housenumber": "27",
+   "addr:postcode": "93309",
+   "addr:city": "Kelheim",
+   "phone": "+49 9441 1746215",
+   "website": "https://ai-bayern.de/",
+   "email": "info@ai-bayern.de"
+  },
+  "location": {
+   "lat": 48.920029,
+   "lon": 11.869378
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956667",
+    "name": "Kelheim"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-bad-abbach-markt-bad-abbach-bad-abbach",
+  "cat": "pflege",
+  "quelle": "https://www.bad-abbach.de/pdf/buergertreff/flyer-nachbarschaftshilfe-def.pdf (2026-12-04)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Bad Abbach (Markt Bad Abbach)",
+   "addr:street": "Am Markt",
+   "addr:housenumber": "20",
+   "addr:postcode": "93077",
+   "addr:city": "Bad Abbach",
+   "phone": "+49 151 42047675",
+   "website": "https://www.bad-abbach.de/",
+   "email": "nachbarschaftshilfe@bad-abbach.de"
+  },
+  "location": {
+   "lat": 48.935772,
+   "lon": 12.040371
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956650",
+    "name": "Bad Abbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-bad-abbach-markt-bad-abbach-bad-abbach",
+  "cat": "fahrt",
+  "quelle": "https://www.bad-abbach.de/pdf/buergertreff/flyer-nachbarschaftshilfe-def.pdf (2026-12-04)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Bad Abbach (Markt Bad Abbach)",
+   "addr:street": "Am Markt",
+   "addr:housenumber": "20",
+   "addr:postcode": "93077",
+   "addr:city": "Bad Abbach",
+   "phone": "+49 151 42047675",
+   "website": "https://www.bad-abbach.de/",
+   "email": "nachbarschaftshilfe@bad-abbach.de"
+  },
+  "location": {
+   "lat": 48.935772,
+   "lon": 12.040371
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "8": {
+    "id": "relation/956650",
+    "name": "Bad Abbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/dahoam-betreut-betreuungs-und-entlastungsdienst-saal-an-der-dona",
+  "cat": "pflege",
+  "quelle": "https://www.dahoambetreut.de/kontaktieren-sie-uns (2026-12-04)",
+  "tags": {
+   "name": "Dahoam Betreut – Betreuungs- und Entlastungsdienst",
+   "addr:street": "Haunersdorfer Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "93342",
+   "addr:city": "Saal an der Donau",
+   "phone": "+49 9441 7036941",
+   "website": "https://www.dahoambetreut.de/",
+   "email": "info@dahoambetreut.de"
+  },
+  "location": {
+   "lat": 48.890433,
+   "lon": 11.928567
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2978656",
+    "name": "Ihrlerstein (VGem)"
+   },
+   "8": {
+    "id": "relation/2978658",
+    "name": "Saal an der Donau"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflege-an-der-abens-ambulanter-pflegedienst-train",
+  "cat": "pflege",
+  "quelle": "https://www.pflege-abens.de/impressum (2026-12-04)",
+  "tags": {
+   "name": "Pflege An der Abens – Ambulanter Pflegedienst",
+   "addr:street": "Neukirchen",
+   "addr:housenumber": "10",
+   "addr:postcode": "93358",
+   "addr:city": "Train",
+   "phone": "+49 9444 88360",
+   "website": "https://www.pflege-abens.de/",
+   "email": "info@pflege-abens.de"
+  },
+  "location": {
+   "lat": 48.74058,
+   "lon": 11.821118
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62614",
+    "name": "Landkreis Kelheim"
+   },
+   "7": {
+    "id": "relation/2978656",
+    "name": "Ihrlerstein (VGem)"
+   },
+   "8": {
+    "id": "relation/956657",
+    "name": "Train"
+   }
+  }
  }
 ]
