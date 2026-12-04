@@ -48,7 +48,7 @@ const dist = (a, b) => Math.hypot(a.lat - b.lat, (a.lon - b.lon) * 0.67) * 11100
 const STOP = new Set(['ambulante', 'ambulanter', 'pflege', 'pflegedienst', 'sozialdienst', 'gmbh', 'sozialstation']);
 const tokens = (n) => new Set((n.toLowerCase().match(/[a-zäöüß]{4,}/g) || []).filter((w) => !STOP.has(w)));
 // Namensgleichheit ohne Ortsnamen (sonst gilt „… Ingolstadt“ als gleich wie jeder andere Eintrag „… Ingolstadt“)
-const overlap = (a, b, ort = '') => { const o = tokens(ort); return [...tokens(a)].some((t) => !o.has(t) && tokens(b).has(t)); };
+const overlap = (a, b, ort = '') => { const o = [...tokens(ort)]; return [...tokens(a)].some((t) => !o.some((w) => t.startsWith(w)) && tokens(b).has(t)); }; // auch „Berliner …“ zählt als Ortsname
 const clean = (n) => n.replace(/\s*\((ehem\.|[^)]*GbR|[^)]*Wagner)[^)]*\)/g, '').replace(/\s+[–-]\s+(Ambulante Pflege|Ambulanter Dienst.*)$/, '').trim();
 const slug = (n) => n.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 const fahrt = (f) => f && /fahrdienst|fahrten|fahren|fahrmöglichkeit|beförder/i.test(f);

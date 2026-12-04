@@ -37379,5 +37379,471 @@
     "name": "Train"
    }
   }
+ },
+ {
+  "id": "extra/taram-fit-berlin-taram-reha-sport-gmbh-berlin",
+  "cat": "reha",
+  "quelle": "https://taram-fit.berlin/impressum/ (Kursort laut Website: Obergeschoss im Rathauscenter Pankow; Hausnummer = Rathaus-Center Breite Str. 20) (2026-12-04)",
+  "tags": {
+   "name": "TARAM fit Berlin (Taram Reha Sport GmbH)",
+   "addr:street": "Breite Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "13187",
+   "addr:city": "Berlin",
+   "phone": "+49 30 60594168",
+   "website": "https://taram-fit.berlin/",
+   "email": "buero@taram-reha-sport.berlin"
+  },
+  "location": {
+   "lat": 52.570331,
+   "lon": 13.404098
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/vitalone-gesundheits-und-figurstudio-berlin",
+  "cat": "reha",
+  "quelle": "https://www.vitalone-berlin.de/kontakt-anmeldung/impressum/ (2026-12-04)",
+  "tags": {
+   "name": "VitalOne Gesundheits- und Figurstudio",
+   "addr:street": "Hugenottenplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "13127",
+   "addr:city": "Berlin",
+   "phone": "+49 30 55495940",
+   "website": "https://www.vitalone-berlin.de/",
+   "email": "info@vitalone-berlin.de"
+  },
+  "location": {
+   "lat": 52.607368,
+   "lon": 13.41997
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/aktiv-berlin-e-v-im-rueckenwind-berlin-berlin",
+  "cat": "reha",
+  "quelle": "https://www.rueckenwind-berlin.de/kontakt/ ; https://www.aktiv-berlin.de/kursplaene/berlin-pankow/ (2026-12-04)",
+  "tags": {
+   "name": "Aktiv Berlin e.V. im Rückenwind Berlin",
+   "addr:street": "Schönhauser Allee",
+   "addr:housenumber": "118",
+   "addr:postcode": "10437",
+   "addr:city": "Berlin",
+   "phone": "+49 30 47375912",
+   "website": "https://www.rueckenwind-berlin.de/",
+   "email": "pankow@aktiv-berlin.de"
+  },
+  "location": {
+   "lat": 52.549205,
+   "lon": 13.412847
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/berliner-tsc-e-v-gesundheitssport-rehasport-berlin",
+  "cat": "reha",
+  "quelle": "https://berlinertsc.de/gesundheitssport/ (2026-12-04)",
+  "tags": {
+   "name": "Berliner TSC e.V. – Gesundheitssport/Rehasport",
+   "addr:street": "Paul-Heyse-Straße",
+   "addr:housenumber": "29",
+   "addr:postcode": "10407",
+   "addr:city": "Berlin",
+   "phone": "+49 30 42028593",
+   "website": "https://berlinertsc.de/gesundheitssport/",
+   "email": "info@berlinertsc.de"
+  },
+  "location": {
+   "lat": 52.532001,
+   "lon": 13.450188
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/dem-leben-zuliebe-e-v-sportverein-am-immanuel-kran-berlin",
+  "cat": "reha",
+  "quelle": "https://therapiewelt.immanuel.de/sportvereine/sportverein-dem-leben-zuliebe-in-berlin-buch/kontakt-und-kosten/ (2026-12-04)",
+  "tags": {
+   "name": "Dem Leben zuliebe e.V. (Sportverein am Immanuel Krankenhaus, Standort Buch)",
+   "addr:street": "Lindenberger Weg",
+   "addr:housenumber": "19",
+   "addr:postcode": "13125",
+   "addr:city": "Berlin",
+   "phone": "+49 30 94792340",
+   "website": "https://therapiewelt.immanuel.de/sportvereine/sportverein-dem-leben-zuliebe-in-berlin-buch/"
+  },
+  "location": {
+   "lat": 52.632606,
+   "lon": 13.503056
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sc-drehscheibe-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://sc-drehscheibe.de/impressum/ (2026-12-04)",
+  "tags": {
+   "name": "SC Drehscheibe e.V.",
+   "addr:street": "Binzstraße",
+   "addr:housenumber": "61c",
+   "addr:postcode": "13189",
+   "addr:city": "Berlin",
+   "phone": "+49 30 21607282",
+   "website": "https://sc-drehscheibe.de/",
+   "email": "sc_drehscheibe2001@yahoo.de"
+  },
+  "location": {
+   "lat": 52.563713,
+   "lon": 13.414962
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/therapiezentrum-rathaus-center-pankow-berlin",
+  "cat": "reha",
+  "quelle": "https://www.physiotherapie-rathauscenterpankow.de/ (2026-12-04)",
+  "tags": {
+   "name": "Therapiezentrum Rathaus-Center Pankow",
+   "addr:street": "Breite Straße",
+   "addr:housenumber": "20a",
+   "addr:postcode": "13187",
+   "addr:city": "Berlin",
+   "phone": "+49 30 98194656",
+   "website": "https://www.physiotherapie-rathauscenterpankow.de/",
+   "email": "rathauscenterpankow@gz-pb.de"
+  },
+  "location": {
+   "lat": 52.569486,
+   "lon": 13.404839
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sporttreff-karower-dachse-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://karowerdachse.de/ (2026-12-04)",
+  "tags": {
+   "name": "Sporttreff Karower Dachse e.V.",
+   "addr:street": "Achillesstraße",
+   "addr:housenumber": "57",
+   "addr:postcode": "13125",
+   "addr:city": "Berlin",
+   "phone": "+49 30 94633570",
+   "website": "https://karowerdachse.de/",
+   "email": "info@karowerdachse.de"
+  },
+  "location": {
+   "lat": 52.618023,
+   "lon": 13.488382
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/apollo-reha-sport-e-v-apollo-fitness-world-berlin",
+  "cat": "reha",
+  "quelle": "https://www.apollo-fitness-world.de/Reha-Sport/ (2026-12-04)",
+  "tags": {
+   "name": "Apollo Reha-Sport e.V. (Apollo Fitness World)",
+   "addr:street": "Borodinstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "13088",
+   "addr:city": "Berlin",
+   "phone": "+49 30 9274231",
+   "website": "https://www.apollo-fitness-world.de/Reha-Sport/",
+   "email": "info@apollo-fitness-world.de"
+  },
+  "location": {
+   "lat": 52.546031,
+   "lon": 13.452396
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/dokan-berlin",
+  "cat": "reha",
+  "quelle": "https://dokan.de/gesundheit/rehasport-orthopaedie/ (2026-12-04)",
+  "tags": {
+   "name": "DOKAN",
+   "addr:street": "Berliner Allee",
+   "addr:housenumber": "127",
+   "addr:postcode": "13088",
+   "addr:city": "Berlin",
+   "phone": "+49 30 92091119",
+   "website": "https://dokan.de/gesundheit/rehasport-orthopaedie/",
+   "email": "hallo@dokan.de"
+  },
+  "location": {
+   "lat": 52.551857,
+   "lon": 13.46135
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/green-gym-berlin-gesundheits-und-fitnessclub-berlin",
+  "cat": "reha",
+  "quelle": "https://www.greengymberlin.de/impressum.html (2026-12-04)",
+  "tags": {
+   "name": "Green Gym Berlin – Gesundheits- und Fitnessclub",
+   "addr:street": "Immanuelkirchstraße",
+   "addr:housenumber": "3-4",
+   "addr:postcode": "10405",
+   "addr:city": "Berlin",
+   "phone": "+49 30 4437940",
+   "website": "https://www.greengymberlin.de/rehasport.html",
+   "email": "info@greengymberlin.de"
+  },
+  "location": {
+   "lat": 52.532605,
+   "lon": 13.422225
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/balance-frauenfitness-berlin",
+  "cat": "reha",
+  "quelle": "https://www.balance-frauenfit.de/impressum.html (2026-12-04)",
+  "tags": {
+   "name": "Balance Frauenfitness",
+   "addr:street": "Rennbahnstraße",
+   "addr:housenumber": "22-23",
+   "addr:postcode": "13086",
+   "addr:city": "Berlin",
+   "phone": "+49 30 92401007",
+   "website": "https://www.balance-frauenfit.de/rehasport.html",
+   "email": "info.balancefrauenfit@gmail.com"
+  },
+  "location": {
+   "lat": 52.56044,
+   "lon": 13.45924
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/ainex-fitness-berlin",
+  "cat": "reha",
+  "quelle": "https://www.ainex-fitness.de/rehasport/ (2026-12-04)",
+  "tags": {
+   "name": "AINEX Fitness",
+   "addr:street": "Lessingstraße",
+   "addr:housenumber": "79",
+   "addr:postcode": "13158",
+   "addr:city": "Berlin",
+   "phone": "+49 30 70073031",
+   "website": "https://www.ainex-fitness.de/rehasport/",
+   "email": "info@ainex-fitness.de"
+  },
+  "location": {
+   "lat": 52.589298,
+   "lon": 13.357466
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sv-preussen-berlin-e-v-herzsport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sv-preussen-berlin.de/ (2026-12-04)",
+  "tags": {
+   "name": "SV Preußen Berlin e.V. – Herzsport",
+   "addr:street": "Hansastraße",
+   "addr:housenumber": "190",
+   "addr:postcode": "13088",
+   "addr:city": "Berlin",
+   "phone": "+49 30 9268309",
+   "website": "https://www.sv-preussen-berlin.de/sportangebot/herzsport/",
+   "email": "svpreussen@t-online.de"
+  },
+  "location": {
+   "lat": 52.556358,
+   "lon": 13.487699
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/physiotherapie-5-elemente-berlin",
+  "cat": "reha",
+  "quelle": "https://www.5elemente-praxis.de/ (2026-12-04)",
+  "tags": {
+   "name": "Physiotherapie 5 Elemente",
+   "addr:street": "Kastanienallee",
+   "addr:housenumber": "38",
+   "addr:postcode": "13158",
+   "addr:city": "Berlin",
+   "phone": "+49 30 91743066",
+   "website": "https://www.5elemente-praxis.de/",
+   "email": "info@5elemente-praxis.de"
+  },
+  "location": {
+   "lat": 52.591583,
+   "lon": 13.382629
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/fitness-unlimited-pankow-berlin",
+  "cat": "reha",
+  "quelle": "https://www.activ-fitness-deutschland.de/berlin-pankow/ (2026-12-04)",
+  "tags": {
+   "name": "Fitness Unlimited Pankow",
+   "addr:street": "Neumannstraße",
+   "addr:housenumber": "13",
+   "addr:postcode": "13189",
+   "addr:city": "Berlin",
+   "phone": "+49 30 74072670",
+   "website": "https://www.activ-fitness-deutschland.de/berlin-pankow/reha/",
+   "email": "pankow@fitness-unlimited.de"
+  },
+  "location": {
+   "lat": 52.561109,
+   "lon": 13.422743
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/spok-e-v-spok-sport-und-kultur-reha-sport-berlin",
+  "cat": "reha",
+  "quelle": "https://spok.de/sport-freizeit/fitness/reha-sport/ (2026-12-04)",
+  "tags": {
+   "name": "spok e.V. / spok sport und kultur – Reha-Sport",
+   "addr:street": "Nordendstraße",
+   "addr:housenumber": "56",
+   "addr:postcode": "13156",
+   "addr:city": "Berlin",
+   "phone": "+49 30 586013080",
+   "website": "https://spok.de/sport-freizeit/fitness/reha-sport/",
+   "email": "spok@bildungsmarkt.de"
+  },
+  "location": {
+   "lat": 52.588974,
+   "lon": 13.390741
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/berliner-turn-verein-olympia-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.btv-olympia.de/impressum/ (2026-12-04)",
+  "tags": {
+   "name": "Berliner Turn-Verein Olympia e.V.",
+   "addr:street": "Paul-Heyse-Straße",
+   "addr:housenumber": "25",
+   "addr:postcode": "10407",
+   "addr:city": "Berlin",
+   "phone": "+49 30 4230687",
+   "website": "https://www.btv-olympia.de/gesundheitssport/",
+   "email": "info@btv-olympia.de"
+  },
+  "location": {
+   "lat": 52.531624,
+   "lon": 13.447025
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
  }
 ]
