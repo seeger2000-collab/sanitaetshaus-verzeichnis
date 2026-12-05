@@ -37845,5 +37845,513 @@
     "name": "Berlin"
    }
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-bogen-bogen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pflege-straubing.de/ambulante-pflege (2026-12-05)",
+  "tags": {
+   "name": "Caritas Sozialstation Bogen",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "94327",
+   "addr:city": "Bogen",
+   "phone": "+49 9422 805160",
+   "website": "https://www.caritas-pflege-straubing.de/ambulante-pflege",
+   "email": "sozialstation-bogen@caritas-sr-bog.de"
+  },
+  "location": {
+   "lat": 48.909329,
+   "lon": 12.691432
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959664",
+    "name": "Bogen"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-labertal-laberweinting",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pflege-straubing.de/ambulante-pflege (2026-12-05)",
+  "tags": {
+   "name": "Caritas Sozialstation Labertal",
+   "addr:street": "Straubinger Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "84082",
+   "addr:city": "Laberweinting",
+   "phone": "+49 8772 8227",
+   "website": "https://www.caritas-pflege-straubing.de/ambulante-pflege",
+   "email": "sozialstation-labertal@caritas-sr-bog.de"
+  },
+  "location": {
+   "lat": 48.798099,
+   "lon": 12.324013
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959651",
+    "name": "Laberweinting"
+   }
+  }
+ },
+ {
+  "id": "extra/mami-pflegedienst-gmbh-mallersdorf-pfaffenberg",
+  "cat": "pflege",
+  "quelle": "https://mami-pflegedienst.de/?page_id=12 (2026-12-05)",
+  "tags": {
+   "name": "MaMi Pflegedienst GmbH",
+   "addr:street": "Sackgasse",
+   "addr:housenumber": "1",
+   "addr:postcode": "84066",
+   "addr:city": "Mallersdorf-Pfaffenberg",
+   "phone": "+49 8772 6640",
+   "website": "https://mami-pflegedienst.de/",
+   "email": "info@mami-pflegedienst.de"
+  },
+  "location": {
+   "lat": 48.769272,
+   "lon": 12.224131
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959637",
+    "name": "Mallersdorf-Pfaffenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/sofia-ambulanter-pflegedienst-altenwohn-und-pflege-geiselhoering",
+  "cat": "pflege",
+  "quelle": "https://www.seniorenzentrumgeiselhoering.de/sofia-ambulanter-pflegedienst (2026-12-05)",
+  "tags": {
+   "name": "SofiA ambulanter Pflegedienst (Altenwohn- und Pflegeheim Geiselhöring)",
+   "addr:street": "Breslauer Straße",
+   "addr:housenumber": "23",
+   "addr:postcode": "94333",
+   "addr:city": "Geiselhöring",
+   "phone": "+49 9423 911400",
+   "website": "https://www.seniorenzentrumgeiselhoering.de/sofia-ambulanter-pflegedienst",
+   "email": "info@seniorenzentrum-geiselhoering.de"
+  },
+  "location": {
+   "lat": 48.829581,
+   "lon": 12.396172
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959646",
+    "name": "Geiselhöring"
+   }
+  }
+ },
+ {
+  "id": "extra/in-domo-betreutes-wohnen-zu-hause-geiselhoering-geiselhoering",
+  "cat": "pflege",
+  "quelle": "https://www.seniorenzentrumgeiselhoering.de/in-domobetreuteswohnenzuhause (2026-12-05)",
+  "tags": {
+   "name": "in domo – Betreutes Wohnen zu Hause Geiselhöring",
+   "addr:street": "Breslauer Straße",
+   "addr:housenumber": "23",
+   "addr:postcode": "94333",
+   "addr:city": "Geiselhöring",
+   "phone": "+49 9423 911500",
+   "website": "https://www.seniorenzentrumgeiselhoering.de/in-domobetreuteswohnenzuhause",
+   "email": "info@seniorenzentrum-geiselhoering.de"
+  },
+  "location": {
+   "lat": 48.829581,
+   "lon": 12.396172
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959646",
+    "name": "Geiselhöring"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflege-mit-hand-und-herz-gmbh-bogen",
+  "cat": "pflege",
+  "quelle": "https://pflegemithandundherz.de/impressum (2026-12-05)",
+  "tags": {
+   "name": "Pflege mit Hand und Herz GmbH",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "24",
+   "addr:postcode": "94327",
+   "addr:city": "Bogen",
+   "phone": "+49 9422 8096523",
+   "website": "https://pflegemithandundherz.de/",
+   "email": "info@pflegemithandundherz.de"
+  },
+  "location": {
+   "lat": 48.910314,
+   "lon": 12.686837
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959664",
+    "name": "Bogen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflegedienst-ditho-ambulante-kranken-und-seniorenp-bogen",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-ditho.com/index.php/impressum (2026-12-05)",
+  "tags": {
+   "name": "Pflegedienst dITHO – Ambulante Kranken- und Seniorenpflege",
+   "addr:street": "Veit-Höser-Straße",
+   "addr:housenumber": "27",
+   "addr:postcode": "94327",
+   "addr:city": "Bogen",
+   "phone": "+49 9422 2039900",
+   "website": "https://www.pflegedienst-ditho.com/",
+   "email": "info@pflegedienst-ditho.com"
+  },
+  "location": {
+   "lat": 48.917934,
+   "lon": 12.667618
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959664",
+    "name": "Bogen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-hunderdorf-oxylis-hunderdorf",
+  "cat": "pflege",
+  "quelle": "https://oxylis.de/ambulante-pflege-hunderdorf/ (2026-12-05)",
+  "tags": {
+   "name": "Ambulante Pflege Hunderdorf (OXYLIS)",
+   "addr:street": "Am Sportplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "94336",
+   "addr:city": "Hunderdorf",
+   "phone": "+49 9422 2060080",
+   "website": "https://oxylis.de/ambulante-pflege-hunderdorf/",
+   "email": "hunderdorf@oxylis.de"
+  },
+  "location": {
+   "lat": 48.943002,
+   "lon": 12.729501
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "7": {
+    "id": "relation/2980094",
+    "name": "Hunderdorf (VGem)"
+   },
+   "8": {
+    "id": "relation/959647",
+    "name": "Hunderdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/mobilamed-haeusliche-krankenpflege-salching",
+  "cat": "pflege",
+  "quelle": "https://www.mobilamed.de/Kontakt (2026-12-05)",
+  "tags": {
+   "name": "MobilaMed häusliche Krankenpflege",
+   "addr:street": "Rosengasse",
+   "addr:housenumber": "2",
+   "addr:postcode": "94330",
+   "addr:city": "Salching",
+   "phone": "+49 9426 7632353",
+   "website": "https://www.mobilamed.de/",
+   "email": "info@mobilamed.de"
+  },
+  "location": {
+   "lat": 48.811992,
+   "lon": 12.571051
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "7": {
+    "id": "relation/2980093",
+    "name": "Aiterhofen (VGem)"
+   },
+   "8": {
+    "id": "relation/959657",
+    "name": "Salching"
+   }
+  }
+ },
+ {
+  "id": "extra/daheim-nicht-ins-heim-ambulanter-betreuungsdienst-strasskirchen",
+  "cat": "pflege",
+  "quelle": "https://betreuung-straubing.de/willkommen-bei-daheim-nicht-ins-heim/kontakt/ (2026-12-05)",
+  "tags": {
+   "name": "Daheim nicht ins Heim – Ambulanter Betreuungsdienst",
+   "addr:street": "Robert-Koch-Straße",
+   "addr:housenumber": "37",
+   "addr:postcode": "94342",
+   "addr:city": "Straßkirchen",
+   "phone": "+49 9421 9680893",
+   "website": "https://betreuung-straubing.de/",
+   "email": "info24hbetreuung@gmail.com"
+  },
+  "location": {
+   "lat": 48.826072,
+   "lon": 12.721594
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "7": {
+    "id": "relation/2980099",
+    "name": "Straßkirchen (VGem)"
+   },
+   "8": {
+    "id": "relation/959666",
+    "name": "Straßkirchen"
+   }
+  }
+ },
+ {
+  "id": "extra/careville-buero-geiselhoering-helmer-gmbh-geiselhoering",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-helmer.de/pflegebedurftige (2026-12-05)",
+  "tags": {
+   "name": "Careville Büro Geiselhöring (Helmer GmbH)",
+   "addr:street": "Dingolfinger Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "94333",
+   "addr:city": "Geiselhöring",
+   "phone": "+49 9423 9436220",
+   "website": "https://www.pflegedienst-helmer.de/",
+   "email": "info@pflegedienst-helmer.de"
+  },
+  "location": {
+   "lat": 48.8251,
+   "lon": 12.395416
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959646",
+    "name": "Geiselhöring"
+   }
+  }
+ },
+ {
+  "id": "extra/careville-buero-windberg-helmer-gmbh-windberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-helmer.de/pflegebedurftige (2026-12-05)",
+  "tags": {
+   "name": "Careville Büro Windberg (Helmer GmbH)",
+   "addr:street": "Schulgasse",
+   "addr:housenumber": "2",
+   "addr:postcode": "94336",
+   "addr:city": "Windberg",
+   "phone": "+49 9422 8279595",
+   "website": "https://www.pflegedienst-helmer.de/",
+   "email": "info@pflegedienst-helmer.de"
+  },
+  "location": {
+   "lat": 48.942115,
+   "lon": 12.746953
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959668",
+    "name": "Windberg"
+   }
+  }
+ },
+ {
+  "id": "extra/careville-buero-oberschneiding-helmer-gmbh-oberschneiding",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-helmer.de/pflegebedurftige (2026-12-05)",
+  "tags": {
+   "name": "Careville Büro Oberschneiding (Helmer GmbH)",
+   "addr:street": "Straubinger Straße",
+   "addr:housenumber": "9",
+   "addr:postcode": "94363",
+   "addr:city": "Oberschneiding",
+   "phone": "+49 8731 8258",
+   "website": "https://www.pflegedienst-helmer.de/",
+   "email": "info@pflegedienst-helmer.de"
+  },
+  "location": {
+   "lat": 48.79818,
+   "lon": 12.642164
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62727",
+    "name": "Landkreis Straubing-Bogen"
+   },
+   "8": {
+    "id": "relation/959650",
+    "name": "Oberschneiding"
+   }
+  }
  }
 ]
