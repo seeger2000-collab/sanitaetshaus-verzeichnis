@@ -45,7 +45,7 @@ const adminNominatim = async (r) => {
 };
 
 const dist = (a, b) => Math.hypot(a.lat - b.lat, (a.lon - b.lon) * 0.67) * 111000;
-const STOP = new Set(['ambulante', 'ambulanter', 'pflege', 'pflegedienst', 'sozialdienst', 'gmbh', 'sozialstation']);
+const STOP = new Set(['ambulante', 'ambulanter', 'pflege', 'pflegedienst', 'sozialdienst', 'gmbh', 'sozialstation', 'sport', 'reha', 'rehasport', 'verein', 'standort', 'studio', 'fitness']);
 const tokens = (n) => new Set((n.toLowerCase().match(/[a-zäöüß]{4,}/g) || []).filter((w) => !STOP.has(w)));
 // Namensgleichheit ohne Ortsnamen (sonst gilt „… Ingolstadt“ als gleich wie jeder andere Eintrag „… Ingolstadt“)
 const overlap = (a, b, ort = '') => { const o = [...tokens(ort)]; return [...tokens(a)].some((t) => !o.some((w) => t.startsWith(w)) && tokens(b).has(t)); }; // auch „Berliner …“ zählt als Ortsname
@@ -72,7 +72,9 @@ for (const file of files) {
     }
     const id = `extra/${slug(name)}-${slug(r.city)}`.slice(0, 70);
     // Doppelt nur innerhalb derselben Kategorie
-    if (extra.some((e) => e.cat === CAT && (e.id === id || (dist(e.location, r) < 250 && overlap(e.tags.name, r.name, r.city))))) continue;
+    // Andere Hausnummer = anderer Anbieter (z. B. zwei Studios in derselben Straße mit dem Stadtteil im Namen)
+    const andereAdresse = (e) => e.tags['addr:housenumber'] && r.housenumber && (e.tags['addr:street'] !== r.street || e.tags['addr:housenumber'] !== r.housenumber);
+    if (extra.some((e) => e.cat === CAT && (e.id === id || (dist(e.location, r) < 250 && !andereAdresse(e) && overlap(e.tags.name, r.name, r.city))))) continue;
     const a = adminFor(r) || (await adminNominatim(r));
     if (!a) { ohne.push(`${name} (${r.city})`); continue; }
     const tags = { name, 'addr:street': r.street, 'addr:housenumber': r.housenumber, 'addr:postcode': r.postcode, 'addr:city': r.city, phone: r.phone, website: r.website, ...(r.email ? { email: r.email } : {}) };

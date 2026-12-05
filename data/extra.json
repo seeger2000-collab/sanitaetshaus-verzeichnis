@@ -38353,5 +38353,243 @@
     "name": "Oberschneiding"
    }
   }
+ },
+ {
+  "id": "extra/gesundheitszentrum-esthera-physiotherapie-und-med--berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitszentrum-esthera.de/ (2026-12-05)",
+  "tags": {
+   "name": "Gesundheitszentrum esthera – Physiotherapie und Med. Fitness",
+   "addr:street": "Wilmersdorfer Straße",
+   "addr:housenumber": "54",
+   "addr:postcode": "10627",
+   "addr:city": "Berlin",
+   "phone": "+49 30 50569707",
+   "website": "https://www.gesundheitszentrum-esthera.de/",
+   "email": "info@gesundheitszentrum-esthera.de"
+  },
+  "location": {
+   "lat": 52.508585,
+   "lon": 13.3059
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-gesundheitspark-berlin-e-v-standort-charlott-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sportgesundheitspark.de/verein/standorte/charlottenburg-olympiapark (2026-12-05)",
+  "tags": {
+   "name": "Sport-Gesundheitspark Berlin e.V. – Standort Charlottenburg (Olympiapark)",
+   "addr:street": "Hanns-Braun-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "14053",
+   "addr:city": "Berlin",
+   "phone": "+49 30 818120",
+   "website": "https://www.sportgesundheitspark.de/verein/standorte/charlottenburg-olympiapark"
+  },
+  "location": {
+   "lat": 52.52088,
+   "lon": 13.243956
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/sport-gesundheitspark-berlin-e-v-standort-wilmersd-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sportgesundheitspark.de/verein/standorte/wilmersdorf (2026-12-05)",
+  "tags": {
+   "name": "Sport-Gesundheitspark Berlin e.V. – Standort Wilmersdorf",
+   "addr:street": "Forckenbeckstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "14199",
+   "addr:city": "Berlin",
+   "phone": "+49 30 8979170",
+   "website": "https://www.sportgesundheitspark.de/verein/standorte/wilmersdorf"
+  },
+  "location": {
+   "lat": 52.481511,
+   "lon": 13.299964
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/rsv-vitalis-berlin-e-v-vitalis-charlottenburg-berlin",
+  "cat": "reha",
+  "quelle": "https://www.vitalis-berlin.de/berlin-charlottenburg.html (2026-12-05)",
+  "tags": {
+   "name": "RSV Vitalis Berlin e.V. – Vitalis Charlottenburg",
+   "addr:street": "Wundtstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "14059",
+   "addr:city": "Berlin",
+   "phone": "+49 30 43209661",
+   "website": "https://www.vitalis-berlin.de/berlin-charlottenburg.html",
+   "email": "rsvvitalis.berlin@gmail.com"
+  },
+  "location": {
+   "lat": 52.511812,
+   "lon": 13.293168
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/kneipp-verein-berlin-e-v-fuer-naturgemaesses-leben-berlin",
+  "cat": "reha",
+  "quelle": "https://www.kneipp-verein-berlin.de/kontakt (2026-12-05)",
+  "tags": {
+   "name": "Kneipp-Verein Berlin e.V. für naturgemäßes Leben (Kneipp-Haus)",
+   "addr:street": "Aßmannshauser Straße",
+   "addr:housenumber": "23a",
+   "addr:postcode": "14197",
+   "addr:city": "Berlin",
+   "phone": "+49 30 8224317",
+   "website": "https://www.kneipp-verein-berlin.de/",
+   "email": "info@kneipp-verein-berlin.de"
+  },
+  "location": {
+   "lat": 52.477534,
+   "lon": 13.313349
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/pro-sport-berlin-24-e-v-prosportstudio-charlottenb-berlin",
+  "cat": "reha",
+  "quelle": "https://pro-sport-berlin24.de/sportstudio/sportstudio-charlottenburg/kontakt/ (2026-12-05)",
+  "tags": {
+   "name": "Pro Sport Berlin 24 e.V. – Prosportstudio Charlottenburg",
+   "addr:street": "Glockenturmstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "14053",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36434780",
+   "website": "https://pro-sport-berlin24.de/sportstudio/sportstudio-charlottenburg/rehasport/",
+   "email": "studiocharlottenburg@pro-sport-berlin24.de"
+  },
+  "location": {
+   "lat": 52.512256,
+   "lon": 13.225243
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/charlottenburger-turn-und-sportverein-von-1858-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.tsv58.de/de/fitness--gesundheit/reha-sport/ (2026-12-05)",
+  "tags": {
+   "name": "Charlottenburger Turn- und Sportverein von 1858 e.V. (TSV 58)",
+   "addr:street": "Krumme Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "10585",
+   "addr:city": "Berlin",
+   "phone": "+49 30 93931741",
+   "website": "https://www.tsv58.de/de/fitness--gesundheit/reha-sport/",
+   "email": "info@tsv58.de"
+  },
+  "location": {
+   "lat": 52.514525,
+   "lon": 13.308833
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/berliner-familien-sport-club-e-v-gymnastikstudio-s-berlin",
+  "cat": "reha",
+  "quelle": "https://www.berliner-familiensportclub.de/site/reha-sport.php (2026-12-05)",
+  "tags": {
+   "name": "Berliner Familien-Sport-Club e.V. (Gymnastikstudio Schlanke Linie)",
+   "addr:street": "Georg-Wilhelm-Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "10711",
+   "addr:city": "Berlin",
+   "phone": "+49 30 95613972",
+   "website": "https://www.berliner-familiensportclub.de/site/reha-sport.php",
+   "email": "info@berliner-familiensportclub.de"
+  },
+  "location": {
+   "lat": 52.498706,
+   "lon": 13.290216
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/pro-sport-berlin-24-e-v-prosportstudio-wilmersdorf-berlin",
+  "cat": "reha",
+  "quelle": "https://pro-sport-berlin24.de/sportstudio/sportstudio-wilmersdorf/kontakt/ (2026-12-05)",
+  "tags": {
+   "name": "Pro Sport Berlin 24 e.V. – Prosportstudio Wilmersdorf",
+   "addr:street": "Forckenbeckstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "14199",
+   "addr:city": "Berlin",
+   "phone": "+49 30 89779715",
+   "website": "https://pro-sport-berlin24.de/sportstudio/sportstudio-wilmersdorf/rehasport/",
+   "email": "studiowilmersdorf@pro-sport-berlin24.de"
+  },
+  "location": {
+   "lat": 52.48081,
+   "lon": 13.300585
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
  }
 ]
