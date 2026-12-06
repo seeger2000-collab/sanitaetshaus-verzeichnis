@@ -70,10 +70,12 @@ for (const file of files) {
       korr++;
       continue;
     }
-    const id = `extra/${slug(name)}-${slug(r.city)}`.slice(0, 70);
+    const andereAdresse = (e) => e.tags['addr:housenumber'] && r.housenumber && (e.tags['addr:street'] !== r.street || e.tags['addr:housenumber'] !== r.housenumber);
+    let id = `extra/${slug(name)}-${slug(r.city)}`.slice(0, 70);
+    // Lange Namen werden abgeschnitten: gleicher Anfang, andere Adresse = anderer Standort, eigene ID
+    if (extra.some((e) => e.cat === CAT && e.id === id && andereAdresse(e))) id = `extra/${slug(name).slice(0, 40)}-${slug(r.street + ' ' + r.housenumber)}-${slug(r.city)}`.slice(0, 90);
     // Doppelt nur innerhalb derselben Kategorie
     // Andere Hausnummer = anderer Anbieter (z. B. zwei Studios in derselben Straße mit dem Stadtteil im Namen)
-    const andereAdresse = (e) => e.tags['addr:housenumber'] && r.housenumber && (e.tags['addr:street'] !== r.street || e.tags['addr:housenumber'] !== r.housenumber);
     if (extra.some((e) => e.cat === CAT && (e.id === id || (dist(e.location, r) < 250 && !andereAdresse(e) && overlap(e.tags.name, r.name, r.city))))) continue;
     const a = adminFor(r) || (await adminNominatim(r));
     if (!a) { ohne.push(`${name} (${r.city})`); continue; }

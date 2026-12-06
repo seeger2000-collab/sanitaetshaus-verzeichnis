@@ -39026,5 +39026,320 @@
     "alltag"
    ]
   }
+ },
+ {
+  "id": "extra/spannkraft-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://spannkraft-ev.de/rehasport/ (2026-12-06)",
+  "tags": {
+   "name": "Spannkraft e.V.",
+   "addr:street": "Wilhelmstraße",
+   "addr:housenumber": "23",
+   "addr:postcode": "13593",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36289170",
+   "website": "https://spannkraft-ev.de/",
+   "email": "info@spannkraft-ev.de"
+  },
+  "location": {
+   "lat": 52.520746,
+   "lon": 13.186751
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/physio-fit-e-v-im-ev-waldkrankenhaus-spandau-berlin",
+  "cat": "reha",
+  "quelle": "https://www.physio-fit-ev.de/de/impressum/ (2026-12-06)",
+  "tags": {
+   "name": "Physio-Fit e.V. im Ev. Waldkrankenhaus Spandau",
+   "addr:street": "Stadtrandstraße",
+   "addr:housenumber": "555",
+   "addr:postcode": "13589",
+   "addr:city": "Berlin",
+   "phone": "+49 30 370229010",
+   "website": "https://www.physio-fit-ev.de/",
+   "email": "info@physio-fit-ev.de"
+  },
+  "location": {
+   "lat": 52.562999,
+   "lon": 13.156943
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/wasserkraft-berlin-berlin",
+  "cat": "reha",
+  "quelle": "https://www.wasserkraft-berlin.de/Kontakt/ (2026-12-06)",
+  "tags": {
+   "name": "Wasserkraft Berlin",
+   "addr:street": "Gatower Straße",
+   "addr:housenumber": "241",
+   "addr:postcode": "14089",
+   "addr:city": "Berlin",
+   "phone": "+49 155 66915365",
+   "website": "https://www.wasserkraft-berlin.de/",
+   "email": "info@wasserkraft-berlin.de"
+  },
+  "location": {
+   "lat": 52.498004,
+   "lon": 13.180519
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/zar-spandau-zentrum-fuer-ambulante-rehabilitation-berlin",
+  "cat": "reha",
+  "quelle": "https://www.zar.de/spandau/rehasport (2026-12-06)",
+  "tags": {
+   "name": "ZAR Spandau – Zentrum für ambulante Rehabilitation",
+   "addr:street": "Neuendorfer Straße",
+   "addr:housenumber": "25",
+   "addr:postcode": "13585",
+   "addr:city": "Berlin",
+   "phone": "+49 30 290292113",
+   "website": "https://www.zar.de/spandau/rehasport",
+   "email": "rehasport@zar-spandau.de"
+  },
+  "location": {
+   "lat": 52.54689,
+   "lon": 13.209529
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/fitness-kladow-berlin",
+  "cat": "reha",
+  "quelle": "https://fitness-kladow.de/ (2026-12-06)",
+  "tags": {
+   "name": "Fitness Kladow",
+   "addr:street": "Eichelmatenweg",
+   "addr:housenumber": "1",
+   "addr:postcode": "14089",
+   "addr:city": "Berlin",
+   "phone": "+49 30 33936640",
+   "website": "https://fitness-kladow.de/",
+   "email": "info@fitness-kladow.de"
+  },
+  "location": {
+   "lat": 52.455192,
+   "lon": 13.143453
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-club-siemensstadt-berlin-e-v-scs-berlin",
+  "cat": "reha",
+  "quelle": "https://www.scs-berlin.de/de/sportangebote/rehasport/ (2026-12-06)",
+  "tags": {
+   "name": "Sport Club Siemensstadt Berlin e.V. (SCS)",
+   "addr:street": "Buolstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "13629",
+   "addr:city": "Berlin",
+   "phone": "+49 30 3800214",
+   "website": "https://www.scs-berlin.de/de/sportangebote/rehasport/",
+   "email": "rehasport@scs-berlin.de"
+  },
+  "location": {
+   "lat": 52.545453,
+   "lon": 13.258462
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/reha-und-gesundheitszentrum-spandauer-see-berlin",
+  "cat": "reha",
+  "quelle": "https://reha-spandau.de/reha-sport/ (2026-12-06)",
+  "tags": {
+   "name": "Reha- und Gesundheitszentrum Spandauer See",
+   "addr:street": "Streitstraße",
+   "addr:housenumber": "9-12",
+   "addr:postcode": "13587",
+   "addr:city": "Berlin",
+   "phone": "+49 30 30678100",
+   "website": "https://reha-spandau.de/",
+   "email": "info@reha-spandau.de"
+  },
+  "location": {
+   "lat": 52.55656,
+   "lon": 13.20892
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesellschaft-fuer-gesundheit-und-praevention-havel-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheit-havelhoehe.de/lungensport (2026-12-06)",
+  "tags": {
+   "name": "Gesellschaft für Gesundheit und Prävention Havelhöhe – Rehasport Spandau (Ev. Kirchengemeinde Nathan-Söderblom)",
+   "addr:street": "Ulrikenstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "13581",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36501137",
+   "website": "https://www.gesundheit-havelhoehe.de/lungensport"
+  },
+  "location": {
+   "lat": 52.527611,
+   "lon": 13.175833
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesellschaft-fuer-gesundheit-und-praeven-kladower-damm-221-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheit-havelhoehe.de/rehabilitationssport (2026-12-06)",
+  "tags": {
+   "name": "Gesellschaft für Gesundheit und Prävention Havelhöhe – Rehasport Campus Havelhöhe",
+   "addr:street": "Kladower Damm",
+   "addr:housenumber": "221",
+   "addr:postcode": "14089",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36501137",
+   "website": "https://www.gesundheit-havelhoehe.de/lungensport"
+  },
+  "location": {
+   "lat": 52.462233,
+   "lon": 13.163992
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gelenk-und-wi-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-spandau (2026-12-06)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Gesundheitsamt Spandau)",
+   "addr:street": "Im Spektefeld",
+   "addr:housenumber": "27a",
+   "addr:postcode": "13597",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-spandau",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.548328,
+   "lon": 13.159223
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-wassergymnast-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-spandau (2026-12-06)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Katharinenhof im Uferpalais)",
+   "addr:street": "Brauereihof",
+   "addr:housenumber": "19",
+   "addr:postcode": "13585",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-spandau",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.546738,
+   "lon": 13.211526
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
  }
 ]
