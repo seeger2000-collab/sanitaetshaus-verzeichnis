@@ -225,5 +225,13 @@
   "phone": "+49 9951 6919805",
   "website": "https://www.pflegedienstregenbogen.net",
   "email": "info@pflegetreuhand.de"
+ },
+ "node/2951174437": {
+  "_quelle": "https://www.caritas-pflege-straubing.de/ambulante-pflege (2026-12-06)",
+  "street": "Ittlinger Straße 11",
+  "postcode": "94315",
+  "phone": "+49 9421 23700",
+  "website": "https://www.caritas-pflege-straubing.de/ambulante-pflege",
+  "email": "pflegedienst@caritas-sr-bog.de"
  }
 }

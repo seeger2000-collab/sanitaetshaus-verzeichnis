@@ -38591,5 +38591,440 @@
     "name": "Berlin"
    }
   }
+ },
+ {
+  "id": "extra/haeusliche-krankenpflege-renate-protschka-gmbh-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-protschka.de/impressum/ (2026-12-06)",
+  "tags": {
+   "name": "Häusliche Krankenpflege Renate Protschka GmbH",
+   "addr:street": "Azlburger Straße",
+   "addr:housenumber": "19",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 189960",
+   "website": "https://www.pflegedienst-protschka.de",
+   "email": "straubing@pflegedienst-protschka.de"
+  },
+  "location": {
+   "lat": 48.8843124,
+   "lon": 12.5920551
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-sozialstation-straubing-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.awo-straubing.de/angebot/senioren-behinderte/sozialstation (2026-12-06)",
+  "tags": {
+   "name": "AWO Sozialstation Straubing",
+   "addr:street": "Wittelsbacherhöhe",
+   "addr:housenumber": "77",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 551911",
+   "website": "https://www.awo-straubing.de/angebot/senioren-behinderte/sozialstation",
+   "email": "sozial@awo-straubing.de"
+  },
+  "location": {
+   "lat": 48.8713372,
+   "lon": 12.5548113
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-kreisverband-straubing-bogen-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.kvstraubing.brk.de/unsere-angebote/pflege/ambulante-pflege.html (2026-12-06)",
+  "tags": {
+   "name": "BRK Kreisverband Straubing-Bogen",
+   "addr:street": "Siemensstraße",
+   "addr:housenumber": "11a",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 99527500",
+   "website": "https://www.kvstraubing.brk.de/unsere-angebote/pflege/ambulante-pflege.html",
+   "email": "pflege@kvstraubing.brk.de"
+  },
+  "location": {
+   "lat": 48.8702349,
+   "lon": 12.5777844
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  }
+ },
+ {
+  "id": "extra/buergerspitalstiftung-straubing-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.buergerspitalstiftung-straubing.de/index.cfm?resid=1&res=1024&sid=2&skt=5745&suid=21&pid=0&id=16168 (2026-12-06)",
+  "tags": {
+   "name": "Bürgerspitalstiftung Straubing",
+   "addr:street": "Pfauenstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 94475444",
+   "website": "https://www.buergerspitalstiftung-straubing.de/index.cfm?resid=1&res=1024&sid=2&skt=5745&suid=21&pid=0&id=16168",
+   "email": "ambulant@straubing.de"
+  },
+  "location": {
+   "lat": 48.8834173,
+   "lon": 12.5954556
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/cosmea-pflege-ostbayern-gmbh-straubing",
+  "cat": "pflege",
+  "quelle": "https://cosmea-pflege.de/standorte/pflegedienst-in-straubing/ (2026-12-06)",
+  "tags": {
+   "name": "Cosmea Pflege Ostbayern GmbH",
+   "addr:street": "Amselstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 867650",
+   "website": "https://cosmea-pflege.de/standorte/pflegedienst-in-straubing/",
+   "email": "ostbayern@cosmea-pflege.de"
+  },
+  "location": {
+   "lat": 48.8815269,
+   "lon": 12.594111
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  }
+ },
+ {
+  "id": "extra/b-a-ambulante-intensivpflege-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.ba-intensivpflege.de/impressum/ (2026-12-06)",
+  "tags": {
+   "name": "B&A ambulante Intensivpflege",
+   "addr:street": "Ittlinger Straße",
+   "addr:housenumber": "175",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 7889119",
+   "website": "https://www.ba-intensivpflege.de/",
+   "email": "info@ba-intensivpflege.de"
+  },
+  "location": {
+   "lat": 48.8864019,
+   "lon": 12.6111333
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  }
+ },
+ {
+  "id": "extra/home-instead-ostbayern-helfende-haende-ostbayern-g-straubing",
+  "cat": "pflege",
+  "quelle": "https://homeinstead.de/region-ostbayern/ (2026-12-06)",
+  "tags": {
+   "name": "Home Instead Ostbayern (Helfende Hände Ostbayern GmbH)",
+   "addr:street": "Ittlinger Hauptstraße",
+   "addr:housenumber": "23",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 7554500",
+   "website": "https://homeinstead.de/region-ostbayern/",
+   "email": "Region-Ostbayern@homeinstead.de"
+  },
+  "location": {
+   "lat": 48.8845623,
+   "lon": 12.6380818
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/seniorcare-gmbh-standort-straubing-alltagsbegleitu-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.seniorcare-gmbh.de/standorte/straubing/ (2026-12-06)",
+  "tags": {
+   "name": "Seniorcare GmbH – Standort Straubing (Alltagsbegleitung und Haushaltshilfe)",
+   "addr:street": "Schlesische Straße",
+   "addr:housenumber": "108-112",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 8699770",
+   "website": "https://www.seniorcare-gmbh.de/standorte/straubing/",
+   "email": "straubing@seniorcare-gmbh.de"
+  },
+  "location": {
+   "lat": 48.888885,
+   "lon": 12.6049963
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-straubing-freiwilligen-zentrum-straubing",
+  "cat": "pflege",
+  "quelle": "https://freiwilligenzentrum-sr.de/impressum/ (2026-12-06)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Straubing (Freiwilligen-Zentrum Straubing e.V.)",
+   "addr:street": "Obere Bachstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 989635",
+   "website": "https://freiwilligenzentrum-sr.de/eigene-projekte/nachbarschaftshilfe-straubing/"
+  },
+  "location": {
+   "lat": 48.8781941,
+   "lon": 12.5698654
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/dimetria-vdk-ggmbh-haushaltsnahe-dienstleistungen-straubing",
+  "cat": "pflege",
+  "quelle": "https://dimetria.de/haushaltsnahe-dienstleistungen/ (2026-12-06)",
+  "tags": {
+   "name": "Dimetria-VdK gGmbH – Haushaltsnahe Dienstleistungen",
+   "addr:street": "Rennbahnstraße",
+   "addr:housenumber": "48",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 9290170",
+   "website": "https://dimetria.de/haushaltsnahe-dienstleistungen/",
+   "email": "hnd@dimetria.de"
+  },
+  "location": {
+   "lat": 48.8723483,
+   "lon": 12.5649996
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/malteser-hilfsdienst-straubing-haushaltsnahe-diens-straubing",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/standorte/straubing/dienstleistungen.html (2026-12-06)",
+  "tags": {
+   "name": "Malteser Hilfsdienst Straubing – Haushaltsnahe Dienstleistungen und Besuchsdienst",
+   "addr:street": "Johannes-Kepler-Straße",
+   "addr:housenumber": "11a",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 7879514",
+   "website": "https://www.malteser.de/standorte/straubing/dienstleistungen.html",
+   "email": "kontakt.straubing@malteser.org"
+  },
+  "location": {
+   "lat": 48.8718655,
+   "lon": 12.5748403
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflege-1-1-betreuungsverein-1-1-soziale-partnersch-straubing",
+  "cat": "pflege",
+  "quelle": "https://betreuungsverein-1zu1.de/pflege/ (2026-12-06)",
+  "tags": {
+   "name": "Pflege 1:1 (Betreuungsverein 1:1 soziale Partnerschaften e.V.)",
+   "addr:street": "Heerstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "94315",
+   "addr:city": "Straubing",
+   "phone": "+49 9421 7883868",
+   "website": "https://betreuungsverein-1zu1.de/pflege/",
+   "email": "pflegedienst@betreuung.verein-1zu1.de"
+  },
+  "location": {
+   "lat": 48.8811424,
+   "lon": 12.5770714
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62636",
+    "name": "Straubing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
  }
 ]
