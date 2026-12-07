@@ -1,7 +1,7 @@
 // Holt alle Einträge je Kategorie (siehe categories.mjs) in Deutschland aus OpenStreetMap
 // über den QLever-SPARQL-Endpunkt (Overpass ist aus manchen Umgebungen nicht erreichbar).
 // Ergebnis: data/osm/<kategorie>.json   Aufruf: node scripts/fetch-osm.mjs [kategorie …]
-import { writeFile, mkdir } from 'node:fs/promises';
+import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { CATEGORIES } from './categories.mjs';
 
 const ENDPOINT = 'https://qlever.dev/api/osm-planet';
@@ -96,6 +96,13 @@ for (const cat of CATEGORIES.filter((c) => !wanted.length || wanted.includes(c.k
   }
 
   const list = [...shops.values()].sort((a, b) => a.id.localeCompare(b.id));
+  // Schutz: Liefert QLever plötzlich viel weniger (z. B. Index ohne Gebietsbeziehungen, 07.12.2026: 0 Treffer), alte Daten behalten und abbrechen
+  const alt = await readFile(`data/osm/${cat.key}.json`, 'utf8').then((t) => JSON.parse(t).shops.length).catch(() => 0);
+  const ohneGebiet = list.filter((s) => !s.admin?.['4']).length;
+  if (alt > 50 && (list.length < alt * 0.8 || ohneGebiet > list.length * 0.2)) {
+    console.error(`ABBRUCH ${cat.key}: ${list.length} Einträge (vorher ${alt}, ohne Bundesland ${ohneGebiet}). Alte Daten bleiben.`);
+    process.exit(2);
+  }
   await mkdir('data/osm', { recursive: true });
   await writeFile(`data/osm/${cat.key}.json`, JSON.stringify({ fetchedAt: new Date().toISOString(), source: 'OpenStreetMap via QLever', shops: list }, null, 1));
   console.log(`data/osm/${cat.key}.json geschrieben (${list.length} Einträge)`);
