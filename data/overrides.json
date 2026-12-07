@@ -233,5 +233,31 @@
   "phone": "+49 9421 23700",
   "website": "https://www.caritas-pflege-straubing.de/ambulante-pflege",
   "email": "pflegedienst@caritas-sr-bog.de"
+ },
+ "node/8949507570": {
+  "_quelle": "Mail des Inhabers Pascal Fieberg vom 2026-12-07 an info@, Daten geprüft auf https://tsp-wtal.de/ (Impressum, /leistungen) am 2026-12-07",
+  "street": "Bleicherstraße 5–7",
+  "postcode": "42283",
+  "phone": "+49 202 9791900",
+  "email": "info@tsp-wtal.de",
+  "website": "https://tsp-wtal.de/",
+  "openingHours": "Mo 08:00-20:00; Tu 08:00-17:00; We 08:00-20:00; Th 08:00-17:00; Fr 08:00-17:00",
+  "hoursSource": "website",
+  "featuresByCat": {
+   "physio": [
+    "manuelle",
+    "lymphdrainage",
+    "neuro",
+    "kgg",
+    "hausbesuch"
+   ]
+  },
+  "evidence": {
+   "manuelle": "https://tsp-wtal.de/manuelle-therapie",
+   "lymphdrainage": "https://tsp-wtal.de/lymphdrainage",
+   "neuro": "https://tsp-wtal.de/neurologie-bobath",
+   "kgg": "https://tsp-wtal.de/krankengymnastik-am-geraet",
+   "hausbesuch": "https://tsp-wtal.de/hausbesuche"
+  }
  }
 }
