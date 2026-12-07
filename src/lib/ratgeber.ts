@@ -159,8 +159,8 @@ export const GUIDES: Guide[] = [
         'Probefahrten vereinbaren Sie direkt mit ZOXBIKES. Ob ein Modell für Ihre Einschränkung passt und ob die Krankenkasse es bezahlt, klären Sie vorher mit Ihrem Arzt und Ihrer Kasse.',
       ],
       bilder: [
-        { src: '/img/ratgeber/zox-trike.jpg', w: 900, h: 600, alt: 'Liege-Dreirad ZOX Trike mit Lenker oben, von vorn', caption: 'Dreirad: ZOX Trike' },
-        { src: '/img/ratgeber/zox-4-hi.jpg', w: 900, h: 600, alt: 'Rotes Vierrad ZOX 4 Hi mit hohem Sitz an einem See', caption: 'Vierrad: ZOX 4 Hi' },
+        { src: '/img/ratgeber/zox-trike.jpg', w: 900, h: 600, alt: 'Liege-Dreirad von ZOXBIKES mit grünem Rahmen, Rückenlehne und Windschutz', caption: 'Dreirad: ZOX Trike' },
+        { src: '/img/ratgeber/zox-4-hi.jpg', w: 900, h: 600, alt: 'Rotes Vierrad ZOX 4 Hi mit hohem Sitz vor dem Festspielhaus Füssen', caption: 'Vierrad: ZOX 4 Hi' },
       ],
       href: 'https://www.zoxbikes.com/',
       cta: 'Dreiräder und Vierräder bei ZOXBIKES ansehen',
