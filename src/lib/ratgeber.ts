@@ -20,7 +20,7 @@ export type Guide = {
   local?: { feature?: string; cat?: string; label: string; extra?: { feature: string; label: string } };
   related?: string[];
   // Kooperationspartner (Werbung, § 5a Abs. 4 UWG): Kasten mit Kennzeichnung, Link rel="sponsored". eid für die Klickzählung (klick/website/<eid>).
-  partner?: { name: string; eid: string; text: string[]; href: string; cta: string; hinweis: string };
+  partner?: { name: string; eid: string; text: string[]; href: string; cta: string; hinweis: string; bilder?: { src: string; alt: string; caption: string; w: number; h: number }[] };
 };
 
 export const GUIDES: Guide[] = [
@@ -157,6 +157,10 @@ export const GUIDES: Guide[] = [
       text: [
         'ZOXBIKES (Inhaber Sergio Gomez, Erlangen) baut Liegeräder und dazu ein Dreirad und Vierräder: das ZOX Trike, ein Liege-Dreirad mit Lenker oben für einen bequemen Einstieg, und die Vierräder ZOX 4 (Sitzhöhe 43 cm) und ZOX 4 Hi (Sitzhöhe 70 cm, aufrechte Sitzposition). Die Vierräder gibt es mit Elektromotor, gekoppelten Bremsen und teilbarem Rahmen für den Kofferraum.',
         'Probefahrten vereinbaren Sie direkt mit ZOXBIKES. Ob ein Modell für Ihre Einschränkung passt und ob die Krankenkasse es bezahlt, klären Sie vorher mit Ihrem Arzt und Ihrer Kasse.',
+      ],
+      bilder: [
+        { src: '/img/ratgeber/zox-trike.jpg', w: 900, h: 600, alt: 'Liege-Dreirad ZOX Trike mit Lenker oben, von vorn', caption: 'Dreirad: ZOX Trike' },
+        { src: '/img/ratgeber/zox-4-hi.jpg', w: 900, h: 600, alt: 'Rotes Vierrad ZOX 4 Hi mit hohem Sitz an einem See', caption: 'Vierrad: ZOX 4 Hi' },
       ],
       href: 'https://www.zoxbikes.com/',
       cta: 'Dreiräder und Vierräder bei ZOXBIKES ansehen',
