@@ -39341,5 +39341,724 @@
     "wasser"
    ]
   }
+ },
+ {
+  "id": "extra/pflegedienst-eder-lalling",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-eder.de/kontakt (2026-12-07)",
+  "tags": {
+   "name": "Pflegedienst Eder",
+   "addr:street": "St.-Gunther-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "94551",
+   "addr:city": "Lalling",
+   "phone": "+49 9904 8116560",
+   "website": "https://pflegedienst-eder.de",
+   "email": "info@edde-pflege.de"
+  },
+  "location": {
+   "lat": 48.841301,
+   "lon": 13.141486
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "7": {
+    "id": "relation/2979475",
+    "name": "Lalling (VGem)"
+   },
+   "8": {
+    "id": "relation/959807",
+    "name": "Lalling"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-deggendorf-deggendorf",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-deggendorf.de/seniorenundpflege/pflegezuhause/pflege-zu-hause (2026-12-07)",
+  "tags": {
+   "name": "Caritas-Sozialstation Deggendorf",
+   "addr:street": "Pferdemarkt",
+   "addr:housenumber": "20",
+   "addr:postcode": "94469",
+   "addr:city": "Deggendorf",
+   "phone": "+49 991 389726",
+   "website": "https://www.caritas-deggendorf.de/seniorenundpflege/pflegezuhause/pflege-zu-hause",
+   "email": "sozialstation@caritas-deggendorf.de"
+  },
+  "location": {
+   "lat": 48.829701,
+   "lon": 12.963033
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959809",
+    "name": "Deggendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-hengersberg-hengersberg",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-hengersberg.de/sozialstationen-donau-wald/hengersberg/hengersberg (2026-12-07)",
+  "tags": {
+   "name": "Caritas Sozialstation Hengersberg",
+   "addr:street": "Lindachweg",
+   "addr:housenumber": "1",
+   "addr:postcode": "94491",
+   "addr:city": "Hengersberg",
+   "phone": "+49 9901 200673",
+   "website": "https://www.caritas-hengersberg.de/sozialstationen-donau-wald/hengersberg/hengersberg",
+   "email": "sozialstation@caritas-hengersberg.de"
+  },
+  "location": {
+   "lat": 48.77756,
+   "lon": 13.054676
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959811",
+    "name": "Hengersberg"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-osterhofen-osterhofen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-hengersberg.de/sozialstationen-donau-wald/osterhofen/osterhofen (2026-12-07)",
+  "tags": {
+   "name": "Caritas Sozialstation Osterhofen",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "54",
+   "addr:postcode": "94486",
+   "addr:city": "Osterhofen",
+   "phone": "+49 9932 909880",
+   "website": "https://www.caritas-hengersberg.de/sozialstationen-donau-wald/osterhofen/osterhofen",
+   "email": "so@caritas-hengersberg.de"
+  },
+  "location": {
+   "lat": 48.69189,
+   "lon": 13.013528
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959824",
+    "name": "Osterhofen"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-deggendorf-deggendorf",
+  "cat": "pflege",
+  "quelle": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-07)",
+  "tags": {
+   "name": "BRK-Sozialstation Deggendorf",
+   "addr:street": "Wiesenstraße",
+   "addr:housenumber": "8",
+   "addr:postcode": "94469",
+   "addr:city": "Deggendorf",
+   "phone": "+49 991 3604400",
+   "website": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "sozialstation.deg@brk.de"
+  },
+  "location": {
+   "lat": 48.833388,
+   "lon": 12.956743
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959809",
+    "name": "Deggendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-deggendorf-deggendorf",
+  "cat": "fahrt",
+  "quelle": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-07)",
+  "tags": {
+   "name": "BRK-Sozialstation Deggendorf",
+   "addr:street": "Wiesenstraße",
+   "addr:housenumber": "8",
+   "addr:postcode": "94469",
+   "addr:city": "Deggendorf",
+   "phone": "+49 991 3604400",
+   "website": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "sozialstation.deg@brk.de"
+  },
+  "location": {
+   "lat": 48.833388,
+   "lon": 12.956743
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959809",
+    "name": "Deggendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-osterhofen-osterhofen",
+  "cat": "pflege",
+  "quelle": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-07)",
+  "tags": {
+   "name": "BRK-Sozialstation Osterhofen",
+   "addr:street": "Mühlhamer Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "94486",
+   "addr:city": "Osterhofen",
+   "phone": "+49 9932 95406650",
+   "website": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.708416,
+   "lon": 13.016458
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959824",
+    "name": "Osterhofen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-osterhofen-osterhofen",
+  "cat": "fahrt",
+  "quelle": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-07)",
+  "tags": {
+   "name": "BRK-Sozialstation Osterhofen",
+   "addr:street": "Mühlhamer Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "94486",
+   "addr:city": "Osterhofen",
+   "phone": "+49 9932 95406650",
+   "website": "https://www.kvdeggendorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 48.708416,
+   "lon": 13.016458
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959824",
+    "name": "Osterhofen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/pflegedienst-atzenberger-deggendorf",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-atzenberger.de/impressum (2026-12-07)",
+  "tags": {
+   "name": "Pflegedienst Atzenberger",
+   "addr:street": "Hopfenstraße",
+   "addr:housenumber": "4",
+   "addr:postcode": "94469",
+   "addr:city": "Deggendorf",
+   "phone": "+49 991 29793939",
+   "website": "https://pflegedienst-atzenberger.de",
+   "email": "info@pflegedienst-atzenberger.de"
+  },
+  "location": {
+   "lat": 48.83685,
+   "lon": 12.941724
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959809",
+    "name": "Deggendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-klessinger-niederalteich",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-klessinger.de/impressum (2026-12-07)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Klessinger",
+   "addr:street": "Gotthardstraße",
+   "addr:housenumber": "13",
+   "addr:postcode": "94557",
+   "addr:city": "Niederalteich",
+   "phone": "+49 9901 200587",
+   "website": "https://www.pflegedienst-klessinger.de",
+   "email": "pflegedienst-klessinger@t-online.de"
+  },
+  "location": {
+   "lat": 48.767825,
+   "lon": 13.030591
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "7": {
+    "id": "relation/2979478",
+    "name": "Schöllnach (VGem)"
+   },
+   "8": {
+    "id": "relation/959826",
+    "name": "Niederalteich"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-geiger-und-stautner-deggendorf",
+  "cat": "pflege",
+  "quelle": "https://www.geiger-stautner.de/impressum/ (2026-12-07)",
+  "tags": {
+   "name": "Ambulante Krankenpflege Geiger und Stautner",
+   "addr:street": "Ruselbergstraße",
+   "addr:housenumber": "85",
+   "addr:postcode": "94469",
+   "addr:city": "Deggendorf",
+   "phone": "+49 991 343594",
+   "website": "https://www.geiger-stautner.de"
+  },
+  "location": {
+   "lat": 48.858233,
+   "lon": 13.004288
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959809",
+    "name": "Deggendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-alten-und-krankenpflegedienst-osterhofe-osterhofen",
+  "cat": "pflege",
+  "quelle": "https://www.aako-gmbh.de/impressum (2026-12-07)",
+  "tags": {
+   "name": "Ambulanter Alten- und Krankenpflegedienst Osterhofen GmbH (AAKO)",
+   "addr:street": "Ottacher Straße",
+   "addr:housenumber": "19",
+   "addr:postcode": "94486",
+   "addr:city": "Osterhofen",
+   "phone": "+49 9932 402222",
+   "website": "https://www.aako-gmbh.de",
+   "email": "mail@aako-gmbh.de"
+  },
+  "location": {
+   "lat": 48.697489,
+   "lon": 13.059353
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959824",
+    "name": "Osterhofen"
+   }
+  }
+ },
+ {
+  "id": "extra/haeuslicher-krankenpflegedienst-dietz-schoellnach",
+  "cat": "pflege",
+  "quelle": "https://www.krankenpflege-dietz.de/impressum/ (2026-12-07)",
+  "tags": {
+   "name": "Häuslicher Krankenpflegedienst Dietz",
+   "addr:street": "Schosserweg",
+   "addr:housenumber": "9",
+   "addr:postcode": "94508",
+   "addr:city": "Schöllnach",
+   "phone": "+49 9903 1065",
+   "website": "https://www.krankenpflege-dietz.de",
+   "email": "krankenpflege-dietz@gmx.de"
+  },
+  "location": {
+   "lat": 48.75758,
+   "lon": 13.181977
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "7": {
+    "id": "relation/2979478",
+    "name": "Schöllnach (VGem)"
+   },
+   "8": {
+    "id": "relation/959812",
+    "name": "Schöllnach"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-christoph-hengersberg",
+  "cat": "pflege",
+  "quelle": "https://pflegedienstchristoph.de/impressum/ (2026-12-07)",
+  "tags": {
+   "name": "Pflegedienst Christoph",
+   "addr:street": "Simon-Breu-Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "94491",
+   "addr:city": "Hengersberg",
+   "phone": "+49 9901 7479",
+   "website": "https://pflegedienstchristoph.de",
+   "email": "Christoph-Pflegedienst@t-online.de"
+  },
+  "location": {
+   "lat": 48.774368,
+   "lon": 13.051887
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959811",
+    "name": "Hengersberg"
+   }
+  }
+ },
+ {
+  "id": "extra/maria-schutz-betreuungsdienst-iggensbach",
+  "cat": "pflege",
+  "quelle": "https://mariaschutz-betreuung.de/impressum.html (2026-12-07)",
+  "tags": {
+   "name": "Maria Schutz Betreuungsdienst",
+   "addr:street": "Handlab",
+   "addr:housenumber": "22",
+   "addr:postcode": "94547",
+   "addr:city": "Iggensbach",
+   "phone": "+49 9903 9421400",
+   "website": "https://mariaschutz-betreuung.de",
+   "email": "info@mariaschutz-betreuung.de"
+  },
+  "location": {
+   "lat": 48.730933,
+   "lon": 13.141065
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "7": {
+    "id": "relation/2979478",
+    "name": "Schöllnach (VGem)"
+   },
+   "8": {
+    "id": "relation/959821",
+    "name": "Iggensbach"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-und-service-mit-herz-deggendorf",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeundservicemitherz.de/impressum/ (2026-12-07)",
+  "tags": {
+   "name": "Pflege und Service mit Herz",
+   "addr:street": "Am Stadtpark",
+   "addr:housenumber": "32",
+   "addr:postcode": "94469",
+   "addr:city": "Deggendorf",
+   "phone": "+49 991 37191810",
+   "website": "https://www.pflegeundservicemitherz.de",
+   "email": "info@pflegeundservicemitherz.de"
+  },
+  "location": {
+   "lat": 48.846607,
+   "lon": 12.958704
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "8": {
+    "id": "relation/959809",
+    "name": "Deggendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-manfred-weber-offenberg",
+  "cat": "pflege",
+  "quelle": "http://www.ambulante-pflege-weber.de/ (2026-12-07)",
+  "tags": {
+   "name": "Ambulante Krankenpflege Manfred Weber",
+   "addr:street": "Kastanienweg",
+   "addr:housenumber": "2",
+   "addr:postcode": "94560",
+   "addr:city": "Offenberg",
+   "phone": "+49 991 91174",
+   "website": "http://www.ambulante-pflege-weber.de",
+   "email": "pflege-dahoam@gmx.de"
+  },
+  "location": {
+   "lat": 48.868829,
+   "lon": 12.890647
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "7": {
+    "id": "relation/2979478",
+    "name": "Schöllnach (VGem)"
+   },
+   "8": {
+    "id": "relation/959802",
+    "name": "Offenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-kammerer-auerbach",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-kammerer.de/impressum (2026-12-07)",
+  "tags": {
+   "name": "Pflegedienst Kammerer",
+   "addr:street": "Am Lehmhügel",
+   "addr:housenumber": "11",
+   "addr:postcode": "94530",
+   "addr:city": "Auerbach",
+   "phone": "+49 9901 9481290",
+   "website": "https://www.pflegedienst-kammerer.de",
+   "email": "info@pflegedienst-kammerer.de"
+  },
+  "location": {
+   "lat": 48.802041,
+   "lon": 13.091426
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62711",
+    "name": "Landkreis Deggendorf"
+   },
+   "7": {
+    "id": "relation/2979478",
+    "name": "Schöllnach (VGem)"
+   },
+   "8": {
+    "id": "relation/959825",
+    "name": "Auerbach"
+   }
+  }
  }
 ]

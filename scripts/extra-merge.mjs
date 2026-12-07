@@ -34,7 +34,7 @@ const adminNominatim = async (r) => {
   let near = null, nd = Infinity;
   for (const p of places) { const d = dist(p, r); if (d < nd) { nd = d; near = p.admin; } }
   if (!near || nd > 30000) return null;
-  const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=5&q=${encodeURIComponent(r.city)}`, { headers: { 'User-Agent': 'sanitaetshaus-suche.de verzeichnis' } }).then((x) => x.json()).catch(() => []);
+  const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=5&q=${encodeURIComponent([r.postcode, r.city].filter(Boolean).join(" "))}`, { headers: { 'User-Agent': 'sanitaetshaus-suche.de verzeichnis' } }).then((x) => x.json()).catch(() => []);
   await new Promise((ok) => setTimeout(ok, 1200));
   // Landkreis aus dem Nominatim-Treffer; Gebietsdaten von einem OSM-Eintrag in diesem Landkreis (nicht unbedingt dem nächsten)
   for (const h of res.filter((x) => x.osm_type === 'relation' && x.type === 'administrative')) {
