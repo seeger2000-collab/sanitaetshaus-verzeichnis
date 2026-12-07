@@ -1,5 +1,5 @@
 // Ratgeber-Seiten. Themen und Fragen stammen aus der Keyword-Recherche (reports/keywords/keywords.json).
-import { sgb5, sgb11, sgb9, ktRL, hmv, estg, bgb, sgg, hilfsmRL } from './recht';
+import { sgb5, sgb11, sgb9, ktRL, hmv, estg, bgb, sgg, hilfsmRL, stvg, stvzo, stvo, bsg } from './recht';
 // Häufige Suchanfrage (Keywords November 2026): „Rezept Gültigkeit“. Fassung der Richtlinie vom 20.02.2025, geprüft am 2.11.2026.
 const REZEPT_GUELTIG = { q: 'Wie lange ist das Rezept gültig?', a: `28 Kalendertage ab Ausstellung. Beginnt die Versorgung im Sanitätshaus nicht innerhalb dieser Zeit, verliert das Rezept seine Gültigkeit. Geht der Antrag in dieser Zeit bei der Krankenkasse ein, ist die Frist gewahrt (${hilfsmRL('§ 8 Abs. 2')}). Ein Rezept aus dem Krankenhaus bei der Entlassung gilt nur bis sieben Kalendertage nach der Entlassung (${hilfsmRL('§ 6a Abs. 2')}).` };
 const Z = 'mindestens 5 € und höchstens 10 €';
@@ -19,6 +19,8 @@ export type Guide = {
   // „Vor Ort finden“: Städte mit mindestens 3 passenden Einträgen (nur indexierte Ortsseiten), Leistung (feature) oder Kategorie (cat)
   local?: { feature?: string; cat?: string; label: string; extra?: { feature: string; label: string } };
   related?: string[];
+  // Kooperationspartner (Werbung, § 5a Abs. 4 UWG): Kasten mit Kennzeichnung, Link rel="sponsored". eid für die Klickzählung (klick/website/<eid>).
+  partner?: { name: string; eid: string; text: string[]; href: string; cta: string; hinweis: string };
 };
 
 export const GUIDES: Guide[] = [
@@ -83,6 +85,87 @@ export const GUIDES: Guide[] = [
     local: { feature: 'rollator', label: 'Sanitätshäuser mit Rollatoren und Gehhilfen' },
     related: ['pflegegrad-beantragen', 'badumbau-pflegekasse', 'orthopaedische-einlagen-krankenkasse'],
     finder: { href: '/leistung/rollator/', label: 'Sanitätshaus mit Rollatoren finden' },
+  },
+  {
+    slug: 'dreirad-vierrad-erwachsene',
+    title: 'Dreirad und Vierrad für Erwachsene und Senioren: Ratgeber',
+    h1: 'Dreirad und Vierrad für Erwachsene',
+    description: 'Dreirad oder Vierrad für Erwachsene und Senioren: welche Bauart passt, worauf Sie beim Kauf achten, was im Straßenverkehr gilt und wann die Krankenkasse ein Therapiedreirad zahlt (§ 33 SGB V, BSG 2024).',
+    lead: `Wer auf dem Fahrrad unsicher geworden ist, muss nicht aufs Radfahren verzichten. Ein Dreirad oder Vierrad steht von selbst und kippt beim Anhalten nicht um. Rechtlich ist es ein Fahrrad (${stvzo('63a', 'Abs. 1')}). Die Krankenkasse zahlt es nur im Einzelfall, wenn Sie wegen einer Behinderung anders nicht mehr zumutbar zum Einkaufen oder zum Arzt kommen (${sgb5('33', 'Abs. 1')}, ${bsg('2024_04_18_B_03_KR_07_23_R', 'BSG, Urteil vom 18.04.2024, B 3 KR 7/23 R')}).`,
+    begriffe: ['nahbereich', 'hilfsmittel', 'pedelec', 'zuzahlung', 'genehmigungsfiktion'],
+    sections: [
+      { h: 'Für wen ein Dreirad oder Vierrad passt', p: [
+        'Auf zwei Rädern muss man beim Anfahren, Anhalten und langsamen Fahren das Gleichgewicht halten. Genau das fällt vielen mit den Jahren schwerer, etwa nach einem Sturz, bei Schwindel, Gleichgewichtsstörungen, Gelenkproblemen oder nach einem Schlaganfall. Auf drei oder vier Rädern können Sie anhalten und sitzen bleiben, ohne einen Fuß auf den Boden zu setzen.',
+        'Ein Dreirad oder Vierrad fährt sich aber anders als ein Fahrrad. Man legt sich nicht in die Kurve, sondern lenkt nur. In schnellen, engen Kurven kann ein Dreirad über das äußere Rad kippen, und an Hängen quer zum Gefälle neigt es sich. Nehmen Sie sich deshalb Zeit zum Üben, zuerst auf einem ruhigen Platz. Ob Ihre Erkrankung das Radfahren überhaupt zulässt, besprechen Sie mit Ihrem Arzt.',
+      ] },
+      { h: 'Die Bauarten', p: [
+        'Es gibt nicht „das“ Seniorendreirad. Die Bauarten unterscheiden sich vor allem darin, wie hoch Sie sitzen und wie leicht Sie auf- und absteigen.',
+      ], list: [
+        '<strong>Klassisches Dreirad:</strong> ein Rad vorn, zwei hinten, aufrechter Sitz wie auf dem Fahrrad, oft mit tiefem Einstieg und großem Korb hinten. Gut für kurze Alltagswege und Einkäufe.',
+        '<strong>Sesseldreirad:</strong> breiter Sitz mit Rückenlehne, oft mit Armlehnen. Man setzt sich hinein wie in einen Stuhl. Geeignet, wenn Rücken oder Rumpf Halt brauchen.',
+        '<strong>Liegedreirad (Trike):</strong> Sie sitzen tief und angelehnt, die Pedale liegen vorn. Sehr stabil und bequem für längere Strecken, aber der Sitz ist niedrig, das Aufstehen braucht Kraft in den Beinen.',
+        '<strong>Vierrad:</strong> zwei Räder vorn, zwei hinten. Es steht noch ruhiger als ein Dreirad, auch in Kurven und auf unebenem Boden. Manche Vierräder haben einen höheren Sitz für leichteres Aufsteigen.',
+        '<strong>Tandem und Rikscha:</strong> für zwei Personen, zum Beispiel wenn eine Begleitperson mitfährt oder mittritt.',
+      ] },
+      { h: 'Worauf Sie beim Kauf achten', p: [
+        'Machen Sie immer eine Probefahrt, am besten mit dem Modell, das Sie kaufen wollen, und auf Wegen, die Sie später fahren. Achten Sie dabei besonders auf diese Punkte:',
+      ], list: [
+        '<strong>Sitzhöhe und Einstieg:</strong> Können Sie bequem auf- und absteigen, ohne das Bein hoch über den Rahmen zu heben? Kommen Sie aus dem Sitz wieder hoch?',
+        '<strong>Breite:</strong> Messen Sie Haustür, Gartentor, Garage oder Kellerabgang. Mehrspurige Räder sind oft 80 cm bis 1 m breit.',
+        `<strong>Bremsen und Feststellbremse:</strong> Jedes Fahrrad braucht zwei voneinander unabhängige Bremsen, die das Rad auch feststellen können (${stvzo('65', 'Abs. 1 und 2')}). Eine Feststellbremse ist bei Drei- und Vierrädern besonders wichtig, damit das Rad beim Auf- und Absteigen nicht wegrollt.`,
+        `<strong>Motor:</strong> Ein Elektromotor hilft an Steigungen und beim Anfahren. Bleibt er bei höchstens 250 Watt und 25 km/h, bleibt das Rad rechtlich ein Fahrrad (${stvg('1', 'Abs. 3')}).`,
+        '<strong>Gewicht und Transport:</strong> Lässt sich das Rad teilen oder falten, damit es in den Kofferraum passt? Wo stellen Sie es trocken und sicher ab?',
+        '<strong>Service:</strong> Wer wartet und repariert das Rad in Ihrer Nähe? Nicht jede Fahrradwerkstatt arbeitet an Drei- und Vierrädern.',
+      ] },
+      { h: 'Im Straßenverkehr', p: [
+        `Ein Fahrzeug mit mindestens zwei Rädern, das mit Pedalen angetrieben wird, ist rechtlich ein Fahrrad (${stvzo('63a', 'Abs. 1')}). Für Dreiräder und Vierräder gelten also dieselben Regeln wie für jedes Fahrrad: kein Führerschein, kein Kennzeichen, Glocke (${stvzo('64a')}) und zwei unabhängige Bremsen (${stvzo('65', 'Abs. 1')}).`,
+        `Mit Elektromotor gilt das nur, solange der Motor höchstens 0,25 kW leistet, nur beim Treten hilft und bei 25 km/h abschaltet. Eine Anfahr- oder Schiebehilfe bis 6 km/h ist erlaubt (${stvg('1', 'Abs. 3')}, ${stvzo('63a', 'Abs. 2')}). Schnellere Modelle sind Kraftfahrzeuge und brauchen Zulassung und Versicherung.`,
+        `Radwege müssen Sie nur benutzen, wenn ein blaues Radweg-Schild (Zeichen 237, 240 oder 241) das anordnet. Andere rechte Radwege dürfen Sie benutzen, müssen es aber nicht (${stvo('2', 'Abs. 4')}). Ist ein schmaler Radweg für Ihr breites Rad zu eng, ist die Fahrbahn also oft erlaubt.`,
+      ] },
+      { h: 'Zahlt die Krankenkasse ein Dreirad?', p: [
+        `Ein Dreirad oder Vierrad ist für die meisten Menschen ein Freizeitgerät, das die Kasse nicht zahlt. Die Krankenkasse zahlt Hilfsmittel nur, wenn sie im Einzelfall erforderlich sind, um den Erfolg einer Behandlung zu sichern, einer drohenden Behinderung vorzubeugen oder eine Behinderung auszugleichen (${sgb5('33', 'Abs. 1')} Satz 1). Im ${hmv} stehen Therapiedreiräder in der Produktgruppe 22 (Mobilitätshilfen).`,
+        `Für Erwachsene hat das Bundessozialgericht die Tür aber geöffnet: Kann jemand wegen seiner Behinderung den Nahbereich der Wohnung, also die wichtigen Wege zum Einkaufen, zum Arzt oder zur Apotheke, nicht mehr zumutbar mit eigener Kraft erreichen, muss die Kasse ein Dreirad zahlen, wenn es dafür nötig ist, auch mit Motorunterstützung. Maßgeblich sind die Wege vor Ort, auch wenn sie weiter sind, als man üblicherweise zu Fuß geht (${bsg('2024_04_18_B_03_KR_07_23_R', 'BSG, Urteil vom 18.04.2024, B 3 KR 7/23 R')}). Die Kasse darf Sie nicht von vornherein auf eine Minimalversorgung verweisen, und dass Sie das Rad auch in der Freizeit nutzen, schadet nicht (${bsg('2020_05_07_B_03_KR_07_19_R', 'BSG, Urteil vom 07.05.2020, B 3 KR 7/19 R')}).`,
+        `Zahlt die Kasse, zahlen Sie ab 18 Jahren 10 % zu, höchstens 10 € (${sgb5('33', 'Abs. 8')}, ${sgb5('61')} Satz 1). Einen Abzug, weil Sie sich ein normales Fahrrad sparen, darf die Kasse nicht machen (${bsg('2024_04_18_B_03_KR_07_23_R', 'BSG, Urteil vom 18.04.2024, B 3 KR 7/23 R')}). Wählen Sie ein teureres Modell als nötig, zahlen Sie die Mehrkosten selbst (${sgb5('33', 'Abs. 1')} Satz 9).`,
+      ], steps: [
+        'Lassen Sie sich das Dreirad ärztlich verordnen. Der Arzt sollte begründen, warum Sie mit Rollator oder normalem Fahrrad Ihre Alltagswege nicht mehr sicher schaffen.',
+        'Holen Sie bei einem Sanitätshaus mit Reha-Technik oder einem Fachhändler einen Kostenvoranschlag für ein passendes Modell ein, nach einer Probefahrt.',
+        `Stellen Sie den Antrag bei der Krankenkasse, bevor Sie kaufen. Schreiben Sie dazu, welche Wege Sie regelmäßig zurücklegen müssen und wie weit sie sind. Kaufen Sie erst nach der Entscheidung: Selbst gekaufte Hilfsmittel erstattet die Kasse nur, wenn sie den Antrag zu Unrecht abgelehnt hat (${sgb5('13', 'Abs. 3')}).`,
+        `Entscheidet die Kasse nicht innerhalb von drei Wochen, mit Gutachten fünf Wochen, und nennt keinen hinreichenden Grund, kann der Antrag als genehmigt gelten (${sgb5('13', 'Abs. 3a')}). Gegen eine Ablehnung legen Sie innerhalb eines Monats Widerspruch ein (${sgg('84', 'Abs. 1')}).`,
+      ], after: [
+        'Lehnt die Krankenkasse ab, können je nach Lage auch andere Stellen zuständig sein, etwa die Eingliederungshilfe. Fragen Sie bei einer unabhängigen Beratungsstelle oder einem Sozialverband nach.',
+      ] },
+    ],
+    table: { caption: 'Dreirad und Vierrad: das Wichtigste auf einen Blick', head: ['Frage', 'Antwort', 'Quelle'], rows: [
+      ['Ist es ein Fahrrad?', 'Ja, ab zwei Rädern mit Pedalantrieb', stvzo('63a', 'Abs. 1')],
+      ['Mit Motor?', 'Fahrrad, wenn höchstens 250 W und Abschaltung bei 25 km/h', stvg('1', 'Abs. 3')],
+      ['Führerschein, Kennzeichen?', 'Nein (bei Pedelec bis 25 km/h)', stvg('1', 'Abs. 3')],
+      ['Bremsen', 'zwei unabhängige Bremsen, die das Rad auch feststellen', stvzo('65', 'Abs. 1 und 2')],
+      ['Zahlt die Krankenkasse?', 'Nur im Einzelfall, wenn der Nahbereich anders nicht zumutbar erreichbar ist', `${sgb5('33', 'Abs. 1')}, ${bsg('2024_04_18_B_03_KR_07_23_R', 'BSG, Urteil vom 18.04.2024, B 3 KR 7/23 R')}`],
+      ['Zuzahlung', '10 %, mindestens 5 €, höchstens 10 €', `${sgb5('33', 'Abs. 8')}, ${sgb5('61')}`],
+      ['Teureres Wunschmodell', 'Mehrkosten zahlen Sie selbst', `${sgb5('33', 'Abs. 1')} Satz 9`],
+    ] },
+    faq: [
+      { q: 'Kippt ein Dreirad für Erwachsene leicht um?', a: 'Im Stand und bei langsamer Fahrt nicht. In schnellen, engen Kurven und quer am Hang kann es kippen, weil man sich nicht in die Kurve legt. Fahren Sie Kurven langsam und üben Sie anfangs auf einem ruhigen Platz. Ein Vierrad steht noch stabiler.' },
+      { q: 'Brauche ich für ein Elektro-Dreirad einen Führerschein?', a: `Nein, wenn der Motor höchstens 250 Watt hat, nur beim Treten hilft und bei 25 km/h abschaltet. Dann gilt es als Fahrrad (${stvg('1', 'Abs. 3')}).` },
+      { q: 'Zahlt die Krankenkasse ein Dreirad für Senioren?', a: `Nicht wegen des Alters. Sie zahlt nur, wenn das Dreirad wegen einer Krankheit oder Behinderung im Einzelfall erforderlich ist, zum Beispiel weil Sie Ihre Alltagswege sonst nicht mehr zumutbar erreichen (${sgb5('33', 'Abs. 1')}, ${bsg('2024_04_18_B_03_KR_07_23_R', 'BSG, Urteil vom 18.04.2024, B 3 KR 7/23 R')}). Stellen Sie den Antrag vor dem Kauf.` },
+      { q: 'Zahlt die Pflegekasse ein Dreirad?', a: `Ein Dreirad gehört nicht zu den typischen Pflegehilfsmitteln, die die Pflege erleichtern (${sgb11('40', 'Abs. 1')}). Zuständig für Hilfsmittel zum Ausgleich einer Behinderung ist zuerst die Krankenkasse (${sgb5('33', 'Abs. 1')}).` },
+      { q: 'Darf ich mit dem Dreirad auf dem Gehweg fahren?', a: `In der Regel nicht. Erwachsene fahren mit dem Rad auf Radweg, Seitenstreifen oder Fahrbahn (${stvo('2', 'Abs. 1 und 4')}). Mit dem Rad auf den Gehweg dürfen nur Kinder bis zehn Jahre und Erwachsene, die ein Kind unter acht Jahren begleiten (${stvo('2', 'Abs. 5')}), oder wenn ein Zusatzschild das Radfahren dort erlaubt.` },
+      { q: 'Dreirad oder Vierrad: was ist besser?', a: 'Ein Dreirad ist meist leichter, schmaler und günstiger. Ein Vierrad steht in Kurven und auf unebenem Boden ruhiger und kippt schwerer. Entscheiden Sie nach einer Probefahrt auf Ihren eigenen Wegen.' },
+    ],
+    partner: {
+      name: 'ZOXBIKES aus Erlangen',
+      eid: 'partner/zoxbikes',
+      text: [
+        'ZOXBIKES (Inhaber Sergio Gomez, Erlangen) baut Liegeräder und dazu ein Dreirad und Vierräder: das ZOX Trike, ein Liege-Dreirad mit Lenker oben für einen bequemen Einstieg, und die Vierräder ZOX 4 (Sitzhöhe 43 cm) und ZOX 4 Hi (Sitzhöhe 70 cm, aufrechte Sitzposition). Die Vierräder gibt es mit Elektromotor, gekoppelten Bremsen und teilbarem Rahmen für den Kofferraum. Mit der ZOX Rikscha kann eine zweite Person mitfahren.',
+        'Probefahrten vereinbaren Sie direkt mit ZOXBIKES. Ob ein Modell für Ihre Einschränkung passt und ob die Krankenkasse es bezahlt, klären Sie vorher mit Ihrem Arzt und Ihrer Kasse.',
+      ],
+      href: 'https://www.zoxbikes.com/',
+      cta: 'Dreiräder und Vierräder bei ZOXBIKES ansehen',
+      hinweis: 'Werbung: Wir arbeiten mit ZOXBIKES zusammen, ZOXBIKES verlinkt auf diesen Ratgeber. Die Angaben stammen von zoxbikes.com (Stand Dezember 2026).',
+    },
+    local: { feature: 'rollstuhl', label: 'Sanitätshäuser mit Reha-Technik' },
+    related: ['rollator-auf-rezept', 'pflegegrad-beantragen', 'treppenlift-zuschuss'],
+    finder: { href: '/leistung/rollstuhl-werkstatt/', label: 'Sanitätshaus mit Reha-Technik finden' },
   },
   {
     slug: 'kompressionsstruempfe-stuetzstruempfe',

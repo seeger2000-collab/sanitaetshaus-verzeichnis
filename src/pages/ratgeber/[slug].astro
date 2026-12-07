@@ -89,6 +89,15 @@ const related = (g.related || []).map((s) => GUIDES.find((x) => x.slug === s)).f
         ))}
       </section>
     )}
+    {g.partner && (
+      <aside class="card partner" data-eid={g.partner.eid} data-n={g.partner.name}>
+        <p class="partner-label">Werbung · Kooperation</p>
+        <h2>{g.partner.name}</h2>
+        {g.partner.text.map((t) => <p set:html={t} />)}
+        <p><a class="btn k" href={g.partner.href} rel="sponsored noopener" target="_blank">{g.partner.cta}</a></p>
+        <p class="muted"><small>{g.partner.hinweis}</small></p>
+      </aside>
+    )}
     {g.buy && <Kaufen items={g.buy} />}
     {g.pflegebox && <PflegeboxHinweis />}
     {g.hausnotruf && AFFILIATE.hausnotrufUrl && (
@@ -137,6 +146,9 @@ const related = (g.related || []).map((s) => GUIDES.find((x) => x.slug === s)).f
   .begriff-term { font-weight: 700; color: var(--brand); }
   .begriff-quelle { margin: 0 !important; color: var(--muted); }
   h3 { font-size: 1rem; margin: 1em 0 0.3em; }
+  .partner { border: 2px solid var(--line); margin: 1.5em 0; }
+  .partner h2 { margin-top: 0.2em; }
+  .partner-label { display: inline-block; margin: 0; padding: 2px 8px; border: 1px solid var(--muted); border-radius: var(--radius); font-size: 0.85rem; color: var(--muted); }
   /* Handy: Tabelle als Karten, eine Zeile je Kasten, Spaltenname davor */
   @media (max-width: 600px) {
     thead { display: none; }
