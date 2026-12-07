@@ -105,7 +105,6 @@ export const GUIDES: Guide[] = [
         '<strong>Sesseldreirad:</strong> breiter Sitz mit Rückenlehne, oft mit Armlehnen. Man setzt sich hinein wie in einen Stuhl. Geeignet, wenn Rücken oder Rumpf Halt brauchen.',
         '<strong>Liegedreirad (Trike):</strong> Sie sitzen tief und angelehnt, die Pedale liegen vorn. Sehr stabil und bequem für längere Strecken, aber der Sitz ist niedrig, das Aufstehen braucht Kraft in den Beinen.',
         '<strong>Vierrad:</strong> zwei Räder vorn, zwei hinten. Es steht noch ruhiger als ein Dreirad, auch in Kurven und auf unebenem Boden. Manche Vierräder haben einen höheren Sitz für leichteres Aufsteigen.',
-        '<strong>Tandem und Rikscha:</strong> für zwei Personen, zum Beispiel wenn eine Begleitperson mitfährt oder mittritt.',
       ] },
       { h: 'Worauf Sie beim Kauf achten', p: [
         'Machen Sie immer eine Probefahrt, am besten mit dem Modell, das Sie kaufen wollen, und auf Wegen, die Sie später fahren. Achten Sie dabei besonders auf diese Punkte:',
@@ -156,7 +155,7 @@ export const GUIDES: Guide[] = [
       name: 'ZOXBIKES aus Erlangen',
       eid: 'partner/zoxbikes',
       text: [
-        'ZOXBIKES (Inhaber Sergio Gomez, Erlangen) baut Liegeräder und dazu ein Dreirad und Vierräder: das ZOX Trike, ein Liege-Dreirad mit Lenker oben für einen bequemen Einstieg, und die Vierräder ZOX 4 (Sitzhöhe 43 cm) und ZOX 4 Hi (Sitzhöhe 70 cm, aufrechte Sitzposition). Die Vierräder gibt es mit Elektromotor, gekoppelten Bremsen und teilbarem Rahmen für den Kofferraum. Mit der ZOX Rikscha kann eine zweite Person mitfahren.',
+        'ZOXBIKES (Inhaber Sergio Gomez, Erlangen) baut Liegeräder und dazu ein Dreirad und Vierräder: das ZOX Trike, ein Liege-Dreirad mit Lenker oben für einen bequemen Einstieg, und die Vierräder ZOX 4 (Sitzhöhe 43 cm) und ZOX 4 Hi (Sitzhöhe 70 cm, aufrechte Sitzposition). Die Vierräder gibt es mit Elektromotor, gekoppelten Bremsen und teilbarem Rahmen für den Kofferraum.',
         'Probefahrten vereinbaren Sie direkt mit ZOXBIKES. Ob ein Modell für Ihre Einschränkung passt und ob die Krankenkasse es bezahlt, klären Sie vorher mit Ihrem Arzt und Ihrer Kasse.',
       ],
       href: 'https://www.zoxbikes.com/',
