@@ -40060,5 +40060,628 @@
     "name": "Auerbach"
    }
   }
+ },
+ {
+  "id": "extra/verein-fuer-koerperkultur-berlin-suedwest-e-v-vfk--berlin",
+  "cat": "reha",
+  "quelle": "https://www.vfk-suedwest.de/kontakt/ (2026-12-07)",
+  "tags": {
+   "name": "Verein für Körperkultur Berlin-Südwest e.V. (VfK) – Herz-/Koronarsport",
+   "addr:street": "Ostpreußendamm",
+   "addr:housenumber": "85 B",
+   "addr:postcode": "12207",
+   "addr:city": "Berlin",
+   "phone": "+49 30 71389310",
+   "website": "https://www.vfk-suedwest.de/kurse/koronarsport/",
+   "email": "verein@vfk-suedwest.de"
+  },
+  "location": {
+   "lat": 52.416506,
+   "lon": 13.301794
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-wannsee-1896-e-v-koronarsport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.tus-wannsee.de/de/sportangebot/sportangebote-und-abteilungen/koronarsport/ (2026-12-07)",
+  "tags": {
+   "name": "TuS Wannsee 1896 e.V. – Koronarsport",
+   "addr:street": "Königstraße",
+   "addr:housenumber": "42a",
+   "addr:postcode": "14109",
+   "addr:city": "Berlin",
+   "phone": "+49 30 80105931",
+   "website": "https://www.tus-wannsee.de/de/sportangebot/sportangebote-und-abteilungen/koronarsport/",
+   "email": "info@tus-wannsee.de"
+  },
+  "location": {
+   "lat": 52.417841,
+   "lon": 13.148816
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/scc-berlin-e-v-gesundheitssport-lungensport-forum--berlin",
+  "cat": "reha",
+  "quelle": "https://www.scc-berlin-gesundheitssport.de/lungensport ; Telefon: https://scc-berlin.de/verein/scc-berlin/ansprechpartner-der-abteilungen (2026-12-07)",
+  "tags": {
+   "name": "SCC Berlin e.V. – Gesundheitssport, Lungensport Forum Steglitz",
+   "addr:street": "Schloßstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "12163",
+   "addr:city": "Berlin",
+   "phone": "+49 30 3028434",
+   "website": "https://www.scc-berlin-gesundheitssport.de/lungensport"
+  },
+  "location": {
+   "lat": 52.464738,
+   "lon": 13.326416
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/zehlendorfer-turn-und-sportverein-von-1888-e-v-zeh-berlin",
+  "cat": "reha",
+  "quelle": "https://www.zehlendorf88.de/herzsport (2026-12-07)",
+  "tags": {
+   "name": "Zehlendorfer Turn- und Sportverein von 1888 e.V. (Zehlendorf 88) – Herzsport",
+   "addr:street": "Sven-Hedin-Straße",
+   "addr:housenumber": "85",
+   "addr:postcode": "14163",
+   "addr:city": "Berlin",
+   "phone": "+49 30 8137229",
+   "website": "https://www.zehlendorf88.de/herzsport",
+   "email": "info@zehlendorf88.de"
+  },
+  "location": {
+   "lat": 52.444386,
+   "lon": 13.24998
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/injoy-berlin-steglitz-berlin",
+  "cat": "reha",
+  "quelle": "https://www.injoy-berlin.de/ (2026-12-07)",
+  "tags": {
+   "name": "INJOY Berlin Steglitz",
+   "addr:street": "Kamenzer Damm",
+   "addr:housenumber": "30",
+   "addr:postcode": "12249",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7717059",
+   "website": "https://www.injoy-berlin.de/",
+   "email": "info@injoy-berlin.de"
+  },
+  "location": {
+   "lat": 52.433247,
+   "lon": 13.355866
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/vitaworxx-funktionstraining-im-wasser-lichterfelde-berlin",
+  "cat": "reha",
+  "quelle": "https://vitaworxx.com/ (PLZ für Grunewald-/Bahnhofstr. nicht auf der Seite, über Nominatim ergänzt) (2026-12-07)",
+  "tags": {
+   "name": "VITAWORXX – Funktionstraining im Wasser, Lichterfelde (Ferdinandstraße)",
+   "addr:street": "Ferdinandstraße",
+   "addr:housenumber": "33",
+   "addr:postcode": "12209",
+   "addr:city": "Berlin",
+   "phone": "+49 30 76687224",
+   "website": "https://vitaworxx.com/",
+   "email": "info@vitaworxx.com"
+  },
+  "location": {
+   "lat": 52.427678,
+   "lon": 13.328531
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/vitaworxx-funktionstraining-im-wasser-steglitz-gru-berlin",
+  "cat": "reha",
+  "quelle": "https://vitaworxx.com/ (PLZ für Grunewald-/Bahnhofstr. nicht auf der Seite, über Nominatim ergänzt) (2026-12-07)",
+  "tags": {
+   "name": "VITAWORXX – Funktionstraining im Wasser, Steglitz (Grunewaldstraße)",
+   "addr:street": "Grunewaldstraße",
+   "addr:housenumber": "14a",
+   "addr:postcode": "12165",
+   "addr:city": "Berlin",
+   "phone": "+49 30 76687224",
+   "website": "https://vitaworxx.com/",
+   "email": "info@vitaworxx.com"
+  },
+  "location": {
+   "lat": 52.459332,
+   "lon": 13.314743
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/vitaworxx-funktionstraining-im-wasser-li-bahnhofstrasse-39-berlin",
+  "cat": "reha",
+  "quelle": "https://vitaworxx.com/ (PLZ für Grunewald-/Bahnhofstr. nicht auf der Seite, über Nominatim ergänzt) (2026-12-07)",
+  "tags": {
+   "name": "VITAWORXX – Funktionstraining im Wasser, Lichterfelde-Ost (Bahnhofstraße)",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "39",
+   "addr:postcode": "12207",
+   "addr:city": "Berlin",
+   "phone": "+49 30 76687224",
+   "website": "https://vitaworxx.com/",
+   "email": "info@vitaworxx.com"
+  },
+  "location": {
+   "lat": 52.430059,
+   "lon": 13.323485
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/elan-lifestyle-club-berlin",
+  "cat": "reha",
+  "quelle": "https://www.elan-studios.de/ (2026-12-07)",
+  "tags": {
+   "name": "ELAN Lifestyle Club",
+   "addr:street": "Drakestraße",
+   "addr:housenumber": "51",
+   "addr:postcode": "12205",
+   "addr:city": "Berlin",
+   "phone": "+49 30 8439880",
+   "website": "https://www.elan-studios.de/",
+   "email": "info@elan-studios.de"
+  },
+  "location": {
+   "lat": 52.441452,
+   "lon": 13.297834
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/nido-sport-reha-sport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.nido-sport.de/reha-sport (2026-12-07)",
+  "tags": {
+   "name": "nido sport – Reha-Sport",
+   "addr:street": "Gärtnerstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "12207",
+   "addr:city": "Berlin",
+   "phone": "+49 30 85711965",
+   "website": "https://www.nido-sport.de/reha-sport",
+   "email": "info@nido-sport.de"
+  },
+  "location": {
+   "lat": 52.436438,
+   "lon": 13.328288
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-schuetzenstrasse-52-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf (2026-12-07)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Rheuma-Liga-Bezirkstreffpunkt Steglitz-Zehlendorf)",
+   "addr:street": "Schützenstraße",
+   "addr:housenumber": "52",
+   "addr:postcode": "12165",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.454764,
+   "lon": 13.324742
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-potsdamer-chaussee-70-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf (2026-12-07)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Theodor-Wenzel-Werk)",
+   "addr:street": "Potsdamer Chaussee",
+   "addr:housenumber": "70",
+   "addr:postcode": "14129",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.423703,
+   "lon": 13.205067
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-lindenthaler-allee-11-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf (2026-12-07)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Ballett- und Gymnastikschule)",
+   "addr:street": "Lindenthaler Allee",
+   "addr:housenumber": "11",
+   "addr:postcode": "14163",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.434874,
+   "lon": 13.229598
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-promenadenstrasse-3-5-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf (2026-12-07)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik und Gelenk- und Wirbelsäulengymnastik (Krankenhaus Bethel)",
+   "addr:street": "Promenadenstraße",
+   "addr:housenumber": "3-5",
+   "addr:postcode": "12207",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.43243,
+   "lon": 13.3266
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-dillgesstrasse-14a-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf (2026-12-07)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Residenz Lankwitz)",
+   "addr:street": "Dillgesstraße",
+   "addr:housenumber": "14a",
+   "addr:postcode": "12247",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-steglitz-zehlendorf",
+   "email": "kurse@rheuma-liga-berlin.de"
+  },
+  "location": {
+   "lat": 52.434623,
+   "lon": 13.342479
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/turn-und-sportgemeinde-berlin-steglitz-1878-e-v-ts-berlin",
+  "cat": "reha",
+  "quelle": "https://www.tsgsteglitz.de/copy-of-work-life-balance-1 (2026-12-07)",
+  "tags": {
+   "name": "Turn- und Sportgemeinde Berlin Steglitz 1878 e.V. (TSG Steglitz) – Herzsport",
+   "addr:street": "Schildhornstraße",
+   "addr:housenumber": "13",
+   "addr:postcode": "12163",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7919019",
+   "website": "https://www.tsgsteglitz.de/copy-of-work-life-balance-1",
+   "email": "info@tsgsteglitz.de"
+  },
+  "location": {
+   "lat": 52.463487,
+   "lon": 13.319372
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/askana-zgs-berlin-lankwitz-rehasport-zentrum-fuer--berlin",
+  "cat": "reha",
+  "quelle": "https://askanaphysio.de/rehasport/ ; Adresse: https://www.askanaphysio.de (ASKANA ZGS Aktay und Alemdar GbR Kaiser-Wilhelm-Str 38, 12247 Berlin) (2026-12-07)",
+  "tags": {
+   "name": "ASKANA ZGS Berlin-Lankwitz – Rehasport & Zentrum für Gesundheit",
+   "addr:street": "Kaiser-Wilhelm-Straße",
+   "addr:housenumber": "38",
+   "addr:postcode": "12247",
+   "addr:city": "Berlin",
+   "phone": "+49 30 34099940",
+   "website": "https://askanaphysio.de/rehasport/"
+  },
+  "location": {
+   "lat": 52.432763,
+   "lon": 13.339074
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gesuvita-health-club-rehasport-mit-forum-bewegung--berlin",
+  "cat": "reha",
+  "quelle": "http://www.berlin-gesund.de/Kurse/ ; https://forum-bewegung.de/bezirke/steglitz-zehlendorf/ (2026-12-07)",
+  "tags": {
+   "name": "GesuVita Health Club (Rehasport mit Forum Bewegung e.V.)",
+   "addr:street": "Kleinmachnower Weg",
+   "addr:housenumber": "9-11",
+   "addr:postcode": "14165",
+   "addr:city": "Berlin",
+   "phone": "+49 30 47370560",
+   "website": "http://www.berlin-gesund.de/",
+   "email": "info@gesuvita.de"
+  },
+  "location": {
+   "lat": 52.408412,
+   "lon": 13.265251
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-ev-dreifaltigkeitsgem-berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/steglitz-zehlendorf/ (2026-12-07)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport (Ev. Dreifaltigkeitsgemeinde Lankwitz)",
+   "addr:street": "Gallwitzallee",
+   "addr:housenumber": "4-6",
+   "addr:postcode": "12249",
+   "addr:city": "Berlin",
+   "phone": "+49 30 77059014",
+   "website": "https://forum-bewegung.de/bezirke/steglitz-zehlendorf/",
+   "email": "forum-bewegung@web.de"
+  },
+  "location": {
+   "lat": 52.424389,
+   "lon": 13.347858
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-impuls-fitness-berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/steglitz-zehlendorf/ (2026-12-07)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport (Impuls Fitness)",
+   "addr:street": "Kaiser-Wilhelm-Straße",
+   "addr:housenumber": "55",
+   "addr:postcode": "12249",
+   "addr:city": "Berlin",
+   "phone": "+49 30 77007810",
+   "website": "https://forum-bewegung.de/bezirke/steglitz-zehlendorf/",
+   "email": "forum-bewegung@web.de"
+  },
+  "location": {
+   "lat": 52.433841,
+   "lon": 13.341918
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-physiotherapie-braun--berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/steglitz-zehlendorf/ (2026-12-07)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport (Physiotherapie Braun-Brüning)",
+   "addr:street": "Ebersteinweg",
+   "addr:housenumber": "7",
+   "addr:postcode": "14165",
+   "addr:city": "Berlin",
+   "phone": "+49 30 84723797",
+   "website": "https://forum-bewegung.de/bezirke/steglitz-zehlendorf/",
+   "email": "forum-bewegung@web.de"
+  },
+  "location": {
+   "lat": 52.41158,
+   "lon": 13.259085
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-und-gesundheitsstudio-nippon-judo-karate-klu-berlin",
+  "cat": "reha",
+  "quelle": "http://www.sportstudio-nippon.com/gesundheit-fitness (2026-12-07)",
+  "tags": {
+   "name": "Sport- und Gesundheitsstudio Nippon (Judo-Karate-Klub Nippon Berlin e.V.)",
+   "addr:street": "Mittelstraße",
+   "addr:housenumber": "34",
+   "addr:postcode": "12167",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7912884",
+   "website": "http://www.sportstudio-nippon.com/gesundheit-fitness",
+   "email": "info@sportstudio-nippon.com"
+  },
+  "location": {
+   "lat": 52.454343,
+   "lon": 13.326312
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
  }
 ]
