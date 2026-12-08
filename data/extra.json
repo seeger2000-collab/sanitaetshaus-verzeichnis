@@ -41053,5 +41053,391 @@
     "name": "Regen"
    }
   }
+ },
+ {
+  "id": "extra/rsv-vitalis-berlin-e-v-vitalis-friedenau-berlin",
+  "cat": "reha",
+  "quelle": "https://www.vitalis-berlin.de/berlin-friedenau.html (2026-12-08)",
+  "tags": {
+   "name": "RSV Vitalis Berlin e.V. – Vitalis Friedenau",
+   "addr:street": "Laubacher Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "14197",
+   "addr:city": "Berlin",
+   "phone": "+49 30 83222015",
+   "website": "https://www.vitalis-berlin.de/berlin-friedenau.html",
+   "email": "clubfriedenau@gmail.com"
+  },
+  "location": {
+   "lat": 52.470946,
+   "lon": 13.320275
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/physio-fit-e-v-standort-mariendorf-berlin",
+  "cat": "reha",
+  "quelle": "http://www.physio-fit-ev.de/de/kontakt/ (2026-12-08)",
+  "tags": {
+   "name": "Physio-Fit e.V. – Standort Mariendorf",
+   "addr:street": "Mariendorfer Damm",
+   "addr:housenumber": "165",
+   "addr:postcode": "12107",
+   "addr:city": "Berlin",
+   "phone": "+49 30 70072030",
+   "website": "http://www.physio-fit-ev.de/de/trainingsstaetten/berlin-tempelhof/",
+   "email": "info@pf165.de"
+  },
+  "location": {
+   "lat": 52.437076,
+   "lon": 13.388732
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/scc-berlin-e-v-gesundheitssport-rehasport-im-aerzt-berlin",
+  "cat": "reha",
+  "quelle": "https://www.scc-berlin-gesundheitssport.de/kontakt (Ort); Telefon: https://scc-berlin.de/impressum (2026-12-08)",
+  "tags": {
+   "name": "SCC Berlin e.V. – Gesundheitssport, Rehasport im Ärztehaus Friedenau",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "87",
+   "addr:postcode": "12159",
+   "addr:city": "Berlin",
+   "phone": "+49 30 3028434",
+   "website": "https://www.scc-berlin-gesundheitssport.de/"
+  },
+  "location": {
+   "lat": 52.474667,
+   "lon": 13.33954
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-rheumarium-funktionstraining-tr-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/geoeffnete-therapiestaetten-und-kurse-in-den-bezirken/kurse-in-tempelhof-schoeneberg (2026-12-08)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – rheumarium (Funktionstraining Trocken- und Wassergymnastik)",
+   "addr:street": "Reißeckstraße",
+   "addr:housenumber": "6a",
+   "addr:postcode": "12107",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/rheumarium/trocken-und-wassergymnastik-funktionstraining"
+  },
+  "location": {
+   "lat": 52.438233,
+   "lon": 13.389313
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-steinstrasse-41c-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/geoeffnete-therapiestaetten-und-kurse-in-den-bezirken/kurse-in-tempelhof-schoeneberg (2026-12-08)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Die Schwimmerei Lichtenrade)",
+   "addr:street": "Steinstraße",
+   "addr:housenumber": "41c",
+   "addr:postcode": "12307",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/geoeffnete-therapiestaetten-und-kurse-in-den-bezirken/kurse-in-tempelhof-schoeneberg"
+  },
+  "location": {
+   "lat": 52.387467,
+   "lon": 13.397288
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesellschaft-fuer-gesundheit-und-praeven-rubensstrasse-125-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheit-havelhoehe.de/herzsport ; https://www.gesundheit-havelhoehe.de/lungensport ; Kontakt: https://www.gesundheit-havelhoehe.de/kontakt (2026-12-08)",
+  "tags": {
+   "name": "Gesellschaft für Gesundheit und Prävention Havelhöhe – Herz- und Lungensport Friedenau (Auguste-Viktoria-Klinikum, Haus 36)",
+   "addr:street": "Rubensstraße",
+   "addr:housenumber": "125",
+   "addr:postcode": "12157",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36501137",
+   "website": "https://www.gesundheit-havelhoehe.de/herzsport",
+   "email": "info@gesundheit-havelhoehe.de"
+  },
+  "location": {
+   "lat": 52.464116,
+   "lon": 13.346534
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/lungensport-havelhoehe-gruppe-schoeneberg-paul-ger-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheit-havelhoehe.de/lungensport ; Kontakt: https://www.gesundheit-havelhoehe.de/kontakt (2026-12-08)",
+  "tags": {
+   "name": "Lungensport Havelhöhe – Gruppe Schöneberg (Paul-Gerhardt-Saal, Kirchengemeinde Alt-Schöneberg)",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "46-48",
+   "addr:postcode": "10827",
+   "addr:city": "Berlin",
+   "phone": "+49 30 36501137",
+   "website": "https://www.gesundheit-havelhoehe.de/lungensport",
+   "email": "info@gesundheit-havelhoehe.de"
+  },
+  "location": {
+   "lat": 52.482993,
+   "lon": 13.349477
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/vfl-lichtenrade-1894-e-v-herzsport-sporthalle-brun-berlin",
+  "cat": "reha",
+  "quelle": "https://www.vfl-lichtenrade.de/abteilungen/gesundheitssport/herzsport/ (2026-12-08)",
+  "tags": {
+   "name": "VfL Lichtenrade 1894 e.V. – Herzsport (Sporthalle Bruno-H.-Bürgel-Schule)",
+   "addr:street": "Rackebüller Weg",
+   "addr:housenumber": "70",
+   "addr:postcode": "12305",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7440477",
+   "website": "https://www.vfl-lichtenrade.de/abteilungen/gesundheitssport/herzsport/",
+   "email": "herzsport@vfl-lichtenrade.de"
+  },
+  "location": {
+   "lat": 52.404463,
+   "lon": 13.401485
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/zgs-e-v-zentrum-fuer-gesundheitssport-standort-lic-berlin",
+  "cat": "reha",
+  "quelle": "https://www.zgs-berlin.de/ ; https://www.zgs-berlin.de/rehabilitationssportfunktionstraining ; https://www.zgs-berlin.de/standortteam (2026-12-08)",
+  "tags": {
+   "name": "ZGS e.V. – Zentrum für Gesundheitssport (Standort Lichtenrade)",
+   "addr:street": "Steinstraße",
+   "addr:housenumber": "41",
+   "addr:postcode": "12307",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7109943",
+   "website": "https://www.zgs-berlin.de/",
+   "email": "info@zgs-berlin.de"
+  },
+  "location": {
+   "lat": 52.387873,
+   "lon": 13.397154
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/zgs-e-v-zentrum-fuer-gesundheitssport-standort-mar-berlin",
+  "cat": "reha",
+  "quelle": "https://www.zgs-berlin.de/standortteam (2026-12-08)",
+  "tags": {
+   "name": "ZGS e.V. – Zentrum für Gesundheitssport (Standort Marienfelde)",
+   "addr:street": "Malteserstraße",
+   "addr:housenumber": "170-172",
+   "addr:postcode": "12277",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7109943",
+   "website": "https://www.zgs-berlin.de/standortteam",
+   "email": "info@zgs-berlin.de"
+  },
+  "location": {
+   "lat": 52.416358,
+   "lon": 13.361703
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/frehe-watzl-gesundheitszentrum-sternwarte-reha-spo-berlin",
+  "cat": "reha",
+  "quelle": "https://frehe-watzl.de/standorte/ ; https://frehe-watzl.de/reha-sport/ (2026-12-08)",
+  "tags": {
+   "name": "Frehe + Watzl – Gesundheitszentrum Sternwarte (Reha-Sport)",
+   "addr:street": "Daimlerstraße",
+   "addr:housenumber": "112",
+   "addr:postcode": "12277",
+   "addr:city": "Berlin",
+   "phone": "+49 30 70550709",
+   "website": "https://frehe-watzl.de/reha-sport/",
+   "email": "sternwarte@frehe-watzl.de"
+  },
+  "location": {
+   "lat": 52.423335,
+   "lon": 13.382484
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-dynamic-fitness-world-berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/tempelhof-schoeneberg/ ; Adresse/E-Mail auch auf http://www.dynamic-fitness-world.de (2026-12-08)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport (Dynamic Fitness World)",
+   "addr:street": "Straße 9",
+   "addr:housenumber": "3",
+   "addr:postcode": "12309",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7755502",
+   "website": "https://forum-bewegung.de/bezirke/tempelhof-schoeneberg/",
+   "email": "info@dynamic-fitness-world.de"
+  },
+  "location": {
+   "lat": 52.401397,
+   "lon": 13.413535
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-im-wasser-lore-lipsch-berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/tempelhof-schoeneberg/ (2026-12-08)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport im Wasser (Lore-Lipschitz-Haus)",
+   "addr:street": "Horstwalder Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "12307",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32663357",
+   "website": "https://forum-bewegung.de/bezirke/tempelhof-schoeneberg/"
+  },
+  "location": {
+   "lat": 52.381782,
+   "lon": 13.411053
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/sporteve-berlin-mariendorf-frauenfitness-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sporteve.de/clubs/berlin-mariendorf/ (2026-12-08)",
+  "tags": {
+   "name": "Sporteve Berlin-Mariendorf (Frauenfitness)",
+   "addr:street": "Mariendorfer Damm",
+   "addr:housenumber": "349",
+   "addr:postcode": "12107",
+   "addr:city": "Berlin",
+   "phone": "+49 30 70763710",
+   "website": "https://www.sporteve.de/clubs/berlin-mariendorf/",
+   "email": "mariendorf@sporteve.de"
+  },
+  "location": {
+   "lat": 52.422596,
+   "lon": 13.397369
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
  }
 ]
