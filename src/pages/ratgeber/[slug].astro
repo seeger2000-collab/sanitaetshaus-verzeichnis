@@ -7,12 +7,14 @@ import PflegeboxHinweis from '../../components/PflegeboxHinweis.astro';
 import { AFFILIATE } from '../../config';
 import { u } from '../../lib/url';
 import { GUIDES } from '../../lib/ratgeber';
+import { guideStand } from '../../lib/ratgeberStand';
 import { BEGRIFFE } from '../../lib/begriffe';
 import { meta, fmtDate, shops, allCities, featureByKey, categories } from '../../lib/data';
 export function getStaticPaths() { return GUIDES.map((g) => ({ params: { slug: g.slug }, props: { g } })); }
 const { g } = Astro.props;
+const stand = guideStand(g);
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) } })) };
-const article = { '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.description, dateModified: meta.builtAt, inLanguage: 'de' };
+const article = { '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.description, dateModified: stand, inLanguage: 'de' };
 const begriffe = (g.begriffe || []).map((k) => BEGRIFFE[k]).filter(Boolean);
 const toc = g.sections.length >= 4;
 const anchor = (h: string) => h.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -114,7 +116,7 @@ const related = (g.related || []).map((s) => GUIDES.find((x) => x.slug === s)).f
         <ul class="grid">{related.map((r) => <li><a class="tile" href={u(`/ratgeber/${r!.slug}/`)}>{r!.h1}</a></li>)}</ul>
       </section>
     )}
-    <p class="muted"><small>Stand: {fmtDate(meta.builtAt)}. Normen geprüft auf gesetze-im-internet.de. Allgemeine Informationen, keine Rechts- oder Gesundheitsberatung. Im Einzelfall entscheidet Ihre Kasse.</small></p>
+    <p class="muted"><small>Stand: {fmtDate(stand)}. Normen geprüft auf gesetze-im-internet.de. Allgemeine Informationen, keine Rechts- oder Gesundheitsberatung. Im Einzelfall entscheidet Ihre Kasse.</small></p>
     <p class="muted"><small>Rechtlich geprüft von Rechtsanwalt Jan Seeger (<a href={u('/impressum/')}>Impressum</a>).</small></p>
   </article>
 </Base>

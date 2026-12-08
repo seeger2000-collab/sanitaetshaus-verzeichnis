@@ -1,0 +1,46 @@
+{
+ "badumbau-pflegekasse": {
+  "hash": "7752040e774d",
+  "date": "2026-10-11"
+ },
+ "fusspflege-podologie": {
+  "hash": "f4847d0b27eb",
+  "date": "2026-12-08"
+ },
+ "hausnotruf-kosten-pflegekasse": {
+  "hash": "466ea3bef533",
+  "date": "2026-10-11"
+ },
+ "kompressionsstruempfe-stuetzstruempfe": {
+  "hash": "049597f75379",
+  "date": "2026-12-08"
+ },
+ "krankenfahrt-kostenuebernahme": {
+  "hash": "0783c1ccf88c",
+  "date": "2026-10-05"
+ },
+ "orthopaedische-einlagen-krankenkasse": {
+  "hash": "7a2e963a7164",
+  "date": "2026-12-08"
+ },
+ "pflegebett-beantragen-mieten": {
+  "hash": "b58e0f7e5b8c",
+  "date": "2026-11-27"
+ },
+ "pflegebox-pflegehilfsmittel": {
+  "hash": "44b53ceecdd9",
+  "date": "2026-10-05"
+ },
+ "pflegegrad-beantragen": {
+  "hash": "8aefab87a66c",
+  "date": "2026-11-27"
+ },
+ "rollator-auf-rezept": {
+  "hash": "f1d2f3a63d2c",
+  "date": "2026-11-27"
+ },
+ "treppenlift-zuschuss": {
+  "hash": "599ae58b4144",
+  "date": "2026-10-11"
+ }
+}
