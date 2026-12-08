@@ -34,6 +34,8 @@ const hours = shop.openingHours ? formatHours(shop.openingHours) : null;
 const nm = shop.name.toLowerCase().includes(shop.city.toLowerCase()) ? shop.name : `${shop.name} ${shop.city}`;
 const sameName = shops.filter((s) => s.name === shop.name && s.city === shop.city).length > 1;
 const base = sameName ? (shop.street ? `${nm}, ${shop.street}` : `${nm} (${shop.slug.split('-').pop()})`) : nm;
+// Einzelseiten ohne erkannte Leistung sind dünn (nur Name, Adresse, Telefon): noindex und raus aus der Sitemap,
+// bis eine Leistung erkannt oder der Eintrag vom Betrieb bestätigt ist (Qualitäts-Check JS 8.12.2026).
 const pageTitle = fit([
   found.length >= 2 ? `${base}: ${found[0].short}, ${found[1].short}` : '',
   found.length ? `${base}: ${found[0].short}` : '',
@@ -44,7 +46,7 @@ const pageTitle = fit([
 import Kontakt from '../../components/Kontakt.astro';
 import Bestaetigt from '../../components/Bestaetigt.astro';
 ---
-<Base title={pageTitle} description={`${shop.name}, Sanitätshaus in ${shop.postcode ? shop.postcode + ' ' : ''}${shop.city}${shop.street ? ', ' + shop.street : ''}: Adresse, Telefon, Öffnungszeiten${found.length ? ' und Leistungen wie ' + found.slice(0, 3).map((f) => f.label).join(', ') : ', Barrierefreiheit und Sanitätshäuser in der Nähe'}.`} jsonLd={[jsonLd]} crumbs={[{ href: `/bundesland/${shop.stateSlug}/`, label: shop.state }, { href: `/stadt/${shop.citySlug}/`, label: shop.city }, { href: `/sanitaetshaus/${shop.slug}/`, label: shop.name }]}>
+<Base noindex={found.length === 0 && !shop.confirmedAt} title={pageTitle} description={`${shop.name}, Sanitätshaus in ${shop.postcode ? shop.postcode + ' ' : ''}${shop.city}${shop.street ? ', ' + shop.street : ''}: Adresse, Telefon, Öffnungszeiten${found.length ? ' und Leistungen wie ' + found.slice(0, 3).map((f) => f.label).join(', ') : ', Barrierefreiheit und Sanitätshäuser in der Nähe'}.`} jsonLd={[jsonLd]} crumbs={[{ href: `/bundesland/${shop.stateSlug}/`, label: shop.state }, { href: `/stadt/${shop.citySlug}/`, label: shop.city }, { href: `/sanitaetshaus/${shop.slug}/`, label: shop.name }]}>
   <h1>{shop.name}</h1>
   <Bestaetigt date={shop.confirmedAt} />
   <p class="lead">Sanitätshaus in {shop.city}{shop.district && shop.district !== shop.city ? `, ${shop.district}` : ''}, {shop.state}</p>
