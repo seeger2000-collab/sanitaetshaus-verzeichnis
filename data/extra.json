@@ -40683,5 +40683,43 @@
     "herz"
    ]
   }
+ },
+ {
+  "id": "extra/praxis-ute-isenberg-rueckold-stuttgart",
+  "cat": "physio",
+  "quelle": "https://www.praxis-ute-i-r.de/impressum/ und /honorar/ (Hausbesuch), gemeldet von JS (2026-12-07)",
+  "tags": {
+   "name": "Praxis Ute Isenberg-Rückold",
+   "addr:street": "Vollmoellerstraße",
+   "addr:housenumber": "17a",
+   "addr:postcode": "70563",
+   "addr:city": "Stuttgart",
+   "phone": "+49 171 6154488",
+   "website": "https://www.praxis-ute-i-r.de/",
+   "email": "mail@praxis-ute-i-r.de"
+  },
+  "location": {
+   "lat": 48.7272456,
+   "lon": 9.1087806
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "physio": [
+    "hausbesuch"
+   ]
+  }
  }
 ]
