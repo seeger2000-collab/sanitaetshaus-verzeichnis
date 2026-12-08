@@ -40721,5 +40721,337 @@
     "hausbesuch"
    ]
   }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-petra-stangl-regen",
+  "cat": "pflege",
+  "quelle": "https://ambulanter-pflegedienst-stangl.de/kontakt/ (2026-12-08)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Petra Stangl",
+   "addr:street": "Bayerwaldstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "94209",
+   "addr:city": "Regen",
+   "phone": "+49 9921 2217",
+   "website": "https://ambulanter-pflegedienst-stangl.de/",
+   "email": "info@ambulanter-pflegedienst-stangl.de"
+  },
+  "location": {
+   "lat": 48.967642,
+   "lon": 13.123546
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959158",
+    "name": "Regen"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-ambulanter-pflegedienst-zwieseler-winkel-zwiesel",
+  "cat": "pflege",
+  "quelle": "https://awo-pflegedienst-zwiesel.de/kontakt/ (2026-12-08)",
+  "tags": {
+   "name": "AWO Ambulanter Pflegedienst Zwieseler Winkel",
+   "addr:street": "Karl-Herold-Straße",
+   "addr:housenumber": "9",
+   "addr:postcode": "94227",
+   "addr:city": "Zwiesel",
+   "phone": "+49 9922 50049911",
+   "website": "https://awo-pflegedienst-zwiesel.de/",
+   "email": "sozialstation@awo-zwiesel.de"
+  },
+  "location": {
+   "lat": 49.024507,
+   "lon": 13.219081
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959161",
+    "name": "Zwiesel"
+   }
+  }
+ },
+ {
+  "id": "extra/curatio-pflegeteam-zwiesel",
+  "cat": "pflege",
+  "quelle": "https://www.curatio-pflegeteam.de/contact.html (2026-12-08)",
+  "tags": {
+   "name": "CURATIO Pflegeteam",
+   "addr:street": "Stadtplatz",
+   "addr:housenumber": "43",
+   "addr:postcode": "94227",
+   "addr:city": "Zwiesel",
+   "phone": "+49 9922 500780",
+   "website": "https://www.curatio-pflegeteam.de/",
+   "email": "buero@curatio-pflegeteam.de"
+  },
+  "location": {
+   "lat": 49.014145,
+   "lon": 13.2325
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959161",
+    "name": "Zwiesel"
+   }
+  }
+ },
+ {
+  "id": "extra/haeusliche-pflege-andreas-stoeger-hoamatcare-kollnburg",
+  "cat": "pflege",
+  "quelle": "https://hoamatcare.de/kontakt/ (2026-12-08)",
+  "tags": {
+   "name": "Häusliche Pflege Andreas Stöger – HoamatCare",
+   "addr:street": "Dörfl",
+   "addr:housenumber": "9",
+   "addr:postcode": "94262",
+   "addr:city": "Kollnburg",
+   "phone": "+49 9942 9493197",
+   "website": "https://hoamatcare.de/",
+   "email": "info@hoamatcare.de"
+  },
+  "location": {
+   "lat": 49.014716,
+   "lon": 12.883607
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959176",
+    "name": "Kollnburg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-harmonie-patersdorf",
+  "cat": "pflege",
+  "quelle": "https://www.pd-harmonie.de/index.php/impressum (2026-12-08)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Harmonie",
+   "addr:street": "Kreuzhöhstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "94265",
+   "addr:city": "Patersdorf",
+   "phone": "+49 9923 8428303",
+   "website": "https://www.pd-harmonie.de/"
+  },
+  "location": {
+   "lat": 49.016188,
+   "lon": 12.987911
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959156",
+    "name": "Patersdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-peter-kuhn-prackenbach",
+  "cat": "pflege",
+  "quelle": "https://pflegeeinrichtungen-hoffmann.de/kontakt/ (2026-12-08)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Peter Kuhn",
+   "addr:street": "Ringstraße",
+   "addr:housenumber": "15",
+   "addr:postcode": "94267",
+   "addr:city": "Prackenbach",
+   "phone": "+49 9942 902895",
+   "website": "https://pflegeeinrichtungen-hoffmann.de/",
+   "email": "info@krankenpflege-kuhn.de"
+  },
+  "location": {
+   "lat": 49.093148,
+   "lon": 12.828389
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959170",
+    "name": "Prackenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-regen-caritas-sozialzentrum--regen",
+  "cat": "pflege",
+  "quelle": "https://www.sozialzentrum-regen.de/sozialstation/sozialstation (2026-12-08)",
+  "tags": {
+   "name": "Caritas Sozialstation Regen (Caritas Sozialzentrum St. Elisabeth)",
+   "addr:street": "Am Grubhügel",
+   "addr:housenumber": "6-8",
+   "addr:postcode": "94209",
+   "addr:city": "Regen",
+   "phone": "+49 9921 946852",
+   "website": "https://www.sozialzentrum-regen.de/sozialstation/sozialstation",
+   "email": "sozialstation-regen@sozialzentrum-regen.de"
+  },
+  "location": {
+   "lat": 48.978198,
+   "lon": 13.121513
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959158",
+    "name": "Regen"
+   }
+  }
+ },
+ {
+  "id": "extra/lebenswert-dahoam-haeuslicher-entlastungsdienst-le-regen",
+  "cat": "pflege",
+  "quelle": "https://lebenswert-dahoam.de/impressum/ (2026-12-08)",
+  "tags": {
+   "name": "LebensWert dahoam – Häuslicher Entlastungsdienst (LebensWert UG)",
+   "addr:street": "Straßfeld",
+   "addr:housenumber": "6",
+   "addr:postcode": "94209",
+   "addr:city": "Regen",
+   "phone": "+49 151 42813154",
+   "website": "https://lebenswert-dahoam.de/",
+   "email": "info@lebenswert-dahoam.de"
+  },
+  "location": {
+   "lat": 48.980439,
+   "lon": 13.083281
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959158",
+    "name": "Regen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-sturm-regen",
+  "cat": "pflege",
+  "quelle": "https://www.ambulante-pflege-sturm.de/kontakt (2026-12-08)",
+  "tags": {
+   "name": "Ambulante Pflege Sturm",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "94209",
+   "addr:city": "Regen",
+   "phone": "+49 9921 9062355",
+   "website": "https://www.ambulante-pflege-sturm.de/",
+   "email": "ambulantepflegesturm@outlook.de"
+  },
+  "location": {
+   "lat": 48.970291,
+   "lon": 13.132495
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62709",
+    "name": "Landkreis Regen"
+   },
+   "8": {
+    "id": "relation/959158",
+    "name": "Regen"
+   }
+  }
  }
 ]
