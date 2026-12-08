@@ -27,7 +27,7 @@ const available = features.filter((f) => shops.some((s) => s.features.includes(f
   <ul class="list">
     {shops.map((s) => <ShopCard shop={s} showCity={showCity} />)}
   </ul>
-  <p class="empty" hidden>Kein Sanitätshaus erfüllt alle gewählten Leistungen. Nimm einen Filter heraus.</p>
+  <p class="empty" hidden>Kein Sanitätshaus erfüllt alle gewählten Leistungen. Bitte nehmen Sie einen Filter heraus.</p>
 </div>
 <style>
   .tophinweis { margin: 0 0 12px; padding: 8px 12px; border-left: 4px solid var(--gold); background: var(--gold-bg); border-radius: 6px; font-size: 0.9rem; }

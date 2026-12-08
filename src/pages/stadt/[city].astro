@@ -1,5 +1,5 @@
 ---
-import { stripTags, sgb5 } from '../../lib/recht';
+import { stripTags } from '../../lib/recht';
 import Base from '../../layouts/Base.astro';
 import ShopList from '../../components/ShopList.astro';
 import Map from '../../components/Map.astro';
@@ -23,11 +23,12 @@ const featCount = (k: string) => feats.find((f) => f.key === k)?.shops.length ??
 const names = (k: string) => feats.find((f) => f.key === k)?.shops.slice(0, 3).map((s) => s.name).join(', ');
 const where = `in ${city.label}`;
 
+// Nur Fragen mit echten Angaben aus diesem Ort. Allgemeines (Rezept, Zuzahlung, Kassenvertrag) steht in den Ratgebern,
+// nicht wortgleich auf jeder Ortsseite (Qualitäts-Check 8.12.2026, Wunsch JS: nur dort mehr Inhalt, wo es echte Inhalte gibt).
 const faq = [
-  { q: `Welche Sanitätshäuser gibt es ${where}?`, a: `Zum Beispiel ${list.slice(0, 3).map((s) => s.name).join(', ')}. Alle Adressen mit Telefon und Route stehen oben auf dieser Seite. Stand der Adressen: ${fmtDate(meta.osmFetchedAt)}.` },
-  { q: `Welches Sanitätshaus ${where} macht Hausbesuche?`, a: featCount('hausbesuch') ? `Laut eigener Website bieten zum Beispiel diese Häuser Hausbesuche an: ${names('hausbesuch')}.` : `Auf den Websites der Häuser ${where} haben wir keinen Hinweis auf Hausbesuche gefunden. Fragen Sie trotzdem nach, viele Häuser liefern auf Rezept nach Hause. Häuser mit Hausbesuch in der Nähe finden Sie unter „Hausbesuche“.` },
-  { q: `Wo bekomme ich ${where} Flachstrick-Kompression bei Lip- oder Lymphödem?`, a: featCount('lymph') ? `Flachstrick oder Lymph-Versorgung nennen zum Beispiel ${names('lymph')}.` : `Keines der Häuser ${where} nennt Flachstrick auf seiner Website. In der Liste „Lymph- und Lipödem-Versorgung“ finden Sie Häuser in der Umgebung.` },
-  { q: 'Brauche ich ein Rezept?', html: true, a: `Für Hilfsmittel, die die Krankenkasse bezahlen soll, brauchen Sie in der Regel eine Verordnung vom Arzt (${sgb5('33', 'Abs. 5a')}). Versicherte ab 18 Jahren zahlen 10 % zu, mindestens 5 € und höchstens 10 € je Hilfsmittel (${sgb5('33', 'Abs. 8')}, ${sgb5('61')}). Ihre Kasse zahlt nur bei Häusern, mit denen sie einen Vertrag hat (${sgb5('33', 'Abs. 6')}, ${sgb5('127')}). Fragen Sie deshalb vorher telefonisch nach.` },
+  ...(n >= 3 ? [{ q: `Welche Sanitätshäuser gibt es ${where}?`, a: `Zum Beispiel ${list.slice(0, 3).map((s) => s.name).join(', ')}. Alle Adressen mit Telefon und Route stehen oben auf dieser Seite. Stand der Adressen: ${fmtDate(meta.osmFetchedAt)}.` }] : []),
+  ...(featCount('hausbesuch') ? [{ q: `Welches Sanitätshaus ${where} macht Hausbesuche?`, a: `Laut eigener Website bieten zum Beispiel diese Häuser Hausbesuche an: ${names('hausbesuch')}.` }] : []),
+  ...(featCount('lymph') ? [{ q: `Wo bekomme ich ${where} Flachstrick-Kompression bei Lip- oder Lymphödem?`, a: `Flachstrick oder Lymph-Versorgung nennen zum Beispiel ${names('lymph')}.` }] : []),
 ];
 const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: `Sanitätshäuser ${where}`, numberOfItems: n,
   itemListElement: list.slice(0, 50).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(u(`/sanitaetshaus/${s.slug}/`), Astro.site).href, name: s.name })) };
@@ -43,7 +44,7 @@ const topFeat = feats.slice().sort((a, b) => b.shops.length - a.shops.length).sl
 <Base
   title={fit([`Sanitätshaus ${city.label}: Adresse, Telefon, Öffnungszeiten (${new Date(meta.builtAt).getFullYear()})`, `Sanitätshaus ${city.label}: Adresse, Telefon, Öffnungszeiten`, `Sanitätshaus ${city.label}: Adressen nach Leistung`, `Sanitätshaus ${city.label}`])}
   description={`Sanitätshaus ${where} mit Adresse, Telefon und Öffnungszeiten.${topFeat.length ? ' Filter: ' + topFeat.join(', ') + '.' : ' Dazu Physiotherapie, Pflegedienste und Krankenfahrten in der Nähe.'}`}
-  jsonLd={[itemList, faqLd]}
+  jsonLd={faq.length ? [itemList, faqLd] : [itemList]}
   noindex={n < 3}
   crumbs={[{ href: `/bundesland/${city.stateSlug}/`, label: city.state }, { href: `/stadt/${city.slug}/`, label: city.label }]}>
   <h1>Sanitätshäuser in {city.label}</h1>
@@ -54,7 +55,7 @@ const topFeat = feats.slice().sort((a, b) => b.shops.length - a.shops.length).sl
   <nav class="jump" aria-label="Auf dieser Seite">
     <a href="#liste">Sanitätshäuser</a>
     {more.map((m) => <a href={`#${m.c.slug}`}>{m.c.label}</a>)}
-    <a href="#fragen">Fragen</a>
+    {faq.length > 0 && <a href="#fragen">Fragen</a>}
   </nav>
   {feats.length > 0 && (
     <ul class="chips">{feats.map((f) => <li><a class="chip" href={u(`/leistung/${f.slug}/${city.slug}/`)}>{f.label}</a></li>)}</ul>
@@ -69,7 +70,8 @@ const topFeat = feats.slice().sort((a, b) => b.shops.length - a.shops.length).sl
     </section>
   ))}
   <PflegeboxHinweis />
-  <Faq items={faq} kasse />
+  {faq.length > 0 && <Faq items={faq} />}
+  <p class="note">Rezept, Zuzahlung und Kassenvertrag erklären unsere <a href={u('/ratgeber/')}>Ratgeber mit Gesetzesangaben</a>, zum Beispiel <a href={u('/ratgeber/rollator-auf-rezept/')}>Rollator auf Rezept</a>.</p>
   <h2>Sanitätshäuser in der Nähe von {city.label}</h2>
   <ul class="grid">{near.map((c) => (<li><a class="tile" href={u(`/stadt/${c.slug}/`)}>{c.label}<small>{Math.round(c.km)} km entfernt</small></a></li>))}</ul>
 </Base>
