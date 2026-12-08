@@ -5,6 +5,8 @@ import Map from '../../../components/Map.astro';
 import { u } from '../../../lib/url';
 import { km } from '../../../lib/geo';
 import { features, shops, cities, meta, fit } from '../../../lib/data';
+import { LEISTUNG_TEXT } from '../../../lib/leistungText';
+import { GUIDES } from '../../../lib/ratgeber';
 export function getStaticPaths() {
   const paths = [];
   for (const f of features) {
@@ -20,6 +22,8 @@ const nearby = shops
   .filter((s) => s.citySlug !== city.slug && s.features.includes(feature.key))
   .map((s) => ({ s, d: km(city, s) })).filter((x) => x.d <= 40).sort((a, b) => a.d - b.d).slice(0, 10).map((x) => x.s);
 const n = list.length;
+const gslug = LEISTUNG_TEXT[feature.slug]?.guide;
+const guide = gslug ? GUIDES.find((g) => g.slug === gslug) : undefined;
 const one = n === 1;
 const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: `${feature.label} in ${city.label}`, numberOfItems: n,
   itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(u(`/sanitaetshaus/${s.slug}/`), Astro.site).href, name: s.name })) };
@@ -39,5 +43,6 @@ const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: 
     <p class="muted">Im Umkreis von 40 km, nach Entfernung sortiert.</p>
     <ShopList shops={nearby} filter={false} showCity={true} />
   </>)}
+  {guide && <p class="note">Ratgeber: <a href={u(`/ratgeber/${guide.slug}/`)}>{guide.title}</a></p>}
   <p class="muted"><small>Automatisch erkannt am {new Date(meta.builtAt).toLocaleDateString('de-DE')}. Bitte vor dem Besuch telefonisch bestätigen.</small></p>
 </Base>

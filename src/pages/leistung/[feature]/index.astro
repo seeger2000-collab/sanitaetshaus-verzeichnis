@@ -27,8 +27,14 @@ const orte = [...new Map(shops.filter((s) => s.features.includes(feature.key)).m
       <p>{text.intro}</p>
       <h3>Darauf sollten Sie achten</h3>
       <ul>{text.tipps.map((t) => <li>{t}</li>)}</ul>
-      {guide && <p>Was die Kasse zahlt und wie Sie es beantragen: <a href={u(`/ratgeber/${guide.slug}/`)}>{guide.title}</a></p>}
     </section>
+  )}
+  {guide && (
+    <aside class="card guide-teaser">
+      <h2>Ratgeber: {guide.h1}</h2>
+      <p>Was die Kasse zahlt und wie Sie es beantragen. {guide.description}</p>
+      <p><a class="btn" href={u(`/ratgeber/${guide.slug}/`)}>Zum Ratgeber</a></p>
+    </aside>
   )}
   {feature.key === 'pflegehilfsmittel' && <PflegeboxHinweis />}
   <OrteListe title={`${feature.short} nach Ort`} items={orte} />

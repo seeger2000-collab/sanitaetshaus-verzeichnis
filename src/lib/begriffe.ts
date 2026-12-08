@@ -1,6 +1,7 @@
 // Begriffe für die Kästen „Begriff erklärt“ in den Ratgebern und die Liste auf /ratgeber/.
 // Jede Definition nennt ihre Quelle (Norm mit Link aus recht.ts). Normen am 27.11.2026 auf gesetze-im-internet.de geprüft.
-import { sgb5, sgb11, sgg, bgb, hmv } from './recht';
+import { sgb5, sgb11, sgg, bgb, hmv, podg, heilmRLp } from './recht';
+// Begriffe zur Fußpflege/Podologie: Heilmittel-Richtlinie (Fassung 15.05.2025) und PodG am 8.12.2026 geprüft.
 
 export type Begriff = { term: string; def: string; quelle: string };
 
@@ -84,5 +85,35 @@ export const BEGRIFFE: Record<string, Begriff> = {
     term: 'Freiheitsentziehende Maßnahme',
     def: 'Werden Bettgitter, Gurte oder Medikamente bei einem Menschen mit Betreuer oder Vorsorgebevollmächtigtem in Krankenhaus, Heim oder einer sonstigen Einrichtung über längere Zeit oder regelmäßig eingesetzt, um ihn am Aufstehen zu hindern, braucht das die Genehmigung des Betreuungsgerichts.',
     quelle: `${bgb('1831', 'Abs. 2, 4 und 5')}`,
+  },
+  heilmittel: {
+    term: 'Heilmittel',
+    def: 'Medizinische Behandlungen, die Therapeuten auf ärztliche Verordnung erbringen, etwa Physiotherapie, Ergotherapie, Logopädie, Ernährungstherapie und die podologische Behandlung. Anders als Hilfsmittel sind es keine Sachen, sondern Dienstleistungen. Abrechnen dürfen nur zugelassene Praxen.',
+    quelle: `${sgb5('32', 'Abs. 1')}, ${sgb5('124', 'Abs. 1')}`,
+  },
+  'zuzahlung-heilmittel': {
+    term: 'Zuzahlung bei Heilmitteln',
+    def: 'Ab 18 Jahren zahlen Sie bei Heilmitteln wie Physiotherapie oder Podologie 10 % der Kosten und zusätzlich 10 € je Verordnung. Eine Obergrenze je Behandlung gibt es nicht, nur die jährliche Belastungsgrenze.',
+    quelle: `${sgb5('32', 'Abs. 2')}, ${sgb5('61')} Satz 3`,
+  },
+  podologe: {
+    term: 'Podologin, Podologe',
+    def: 'Geschützte Berufsbezeichnung: Podologin oder Podologe, auch Medizinische Fußpflegerin oder Medizinischer Fußpfleger, darf sich nur nennen, wer dafür eine staatliche Erlaubnis hat. „Fußpflege“ oder „Pediküre“ allein sind nicht geschützt.',
+    quelle: `${podg('1')}`,
+  },
+  'diabetisches-fusssyndrom': {
+    term: 'Diabetisches Fußsyndrom',
+    def: 'Schäden an Haut und Zehennägeln der Füße bei nachweisbaren Gefühlsstörungen infolge Diabetes, mit oder ohne Durchblutungsstörungen. Weil Verletzungen nicht gespürt werden, drohen Entzündungen und schlecht heilende Wunden. Die Podologie auf Rezept ist nur möglich, solange die Haut keinen offenen Defekt hat (Wagner-Stadium 0).',
+    quelle: `${heilmRLp('§ 27 Abs. 1 und 3')}`,
+  },
+  'hausbesuch-heilmittel': {
+    term: 'Hausbesuch auf Verordnung',
+    def: 'Der Arzt darf einen Hausbesuch nur verordnen, wenn Sie die Praxis aus medizinischen Gründen nicht aufsuchen können oder der Hausbesuch aus medizinischen Gründen zwingend nötig ist. Dass jemand in einer Einrichtung lebt oder betreut wird, reicht allein nicht.',
+    quelle: `${heilmRLp('§ 11 Abs. 1')}`,
+  },
+  nagelspange: {
+    term: 'Nagelkorrekturspange',
+    def: 'Eine kleine Spange aus Metall oder Kunststoff, die auf den eingewachsenen Zehennagel geklebt oder gehakt wird und ihn langsam aus der Haut hebt. Podologen dürfen sie auf Rezept setzen, in den Stadien 1 bis 3, für jeden Nagel mit eigener Verordnung.',
+    quelle: `${heilmRLp('§ 28 Abs. 1')}, ${heilmRLp('§ 28b Abs. 3')}`,
   },
 };

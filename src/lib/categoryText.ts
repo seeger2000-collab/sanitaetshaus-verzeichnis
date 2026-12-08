@@ -33,6 +33,7 @@ export const CATEGORY_TEXT: Record<string, { h1: (c: string) => string; title: (
       { q: 'Zahlt die Krankenkasse die Fußpflege?', a: `Nur die podologische Behandlung auf ärztliche Verordnung. Sie ist ein Heilmittel (${sgb5('32')}) und wird vor allem beim diabetischen Fußsyndrom verordnet (${heilmRL}). Abrechnen dürfen nur zugelassene Praxen (${sgb5('124')}). Ab 18 Jahren zahlen Sie 10 % der Kosten plus 10 € je Verordnung zu (${sgb5('32', 'Abs. 2')} mit ${sgb5('61')} Satz 3). Kosmetische Fußpflege zahlen Sie selbst.` },
       { q: 'Kommt die Fußpflege auch nach Hause?', a: `Viele Betriebe machen Hausbesuche, auch im Pflegeheim. In der Liste sind sie gekennzeichnet. Auf Rezept gibt es den Hausbesuch nur, wenn der Arzt ihn verordnet, weil Sie die Praxis aus medizinischen Gründen nicht aufsuchen können (${heilmRL}).` },
     ],
+    guide: '/ratgeber/fusspflege-podologie/',
   },
   reha: {
     h1: (c) => `Rehasport und Funktionstraining in ${c}`,
