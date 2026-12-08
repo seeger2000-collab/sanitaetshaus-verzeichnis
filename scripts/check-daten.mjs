@@ -9,6 +9,7 @@
 // 2. Dieselbe Telefonnummer in mehreren Orten (Zentralnummer statt Nummer des Standorts).
 // 3. Fast gleiche Namen im selben Ort und in derselben Kategorie (Dublette oder Tippfehler, z. B. „Santätshaus“).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { normName } from './namen.mjs';
 
 const shops = JSON.parse(readFileSync('src/data/shops.json', 'utf8'));
 const providers = JSON.parse(readFileSync('src/data/providers.json', 'utf8'));
@@ -82,7 +83,7 @@ for (const [, list] of byPhone) {
 zentrale.sort((a, b) => b.orte - a.orte);
 
 // 3. Fast gleiche Namen im selben Ort und in derselben Kategorie
-const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss').replace(/\b(gmbh|ug|kg|ohg|e\.?\s?v\.?|co|und|&|der|die|das)\b/g, '').replace(/[^a-z0-9]/g, '');
+const norm = normName;
 const GENERISCH = /(sanitatshaus|sanitaetshaus|orthopadietechnik|orthopadie|physiotherapie|krankengymnastik|praxis|apotheke|fusspflege|podologie|pflegedienst|seniorenzentrum|seniorenheim|pflegeheim|hausarzt|allgemeinmedizin|fur|gemeinschaftspraxis)/g;
 const core = (n) => n.replace(GENERISCH, '');
 const lev = (a, b) => {

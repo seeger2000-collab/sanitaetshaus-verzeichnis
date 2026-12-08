@@ -4,9 +4,9 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 
 | Prüfung | Treffer |
 |---|---|
-| Vorwahl passt nicht zum Ort | 244 |
+| Vorwahl passt nicht zum Ort | 240 |
 | Gleiche Nummer in mehreren Orten | 226 |
-| Fast gleiche Namen im selben Ort | 423 |
+| Fast gleiche Namen im selben Ort | 81 |
 
 ## 1. Vorwahl passt nicht zum Ort
 
@@ -116,7 +116,6 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | Hausarzt | Praxis für Allgemeinmedizin Grieben | Tangerhütte | +49 39362 90405 | 03935 | /hausarzt/tangerhuette/ |
 | Hausarzt | All&Inn | Tuttlingen | +49 7462 9242213 | 07461 | /hausarzt/tuttlingen/ |
 | Hausarzt | Hausarztpraxis Gögglingen | Ulm | +49 7305 931443 | 0731 | /hausarzt/ulm/ |
-| Hausarzt | Dr. med. Jens Keyßler | Wangerland | +49 4426 991133 | 04425 | /hausarzt/wangerland/ |
 | Hausarzt | Hausarztpraxis Janson | Worms | +49 6247 9919393 | 06241 | /hausarzt/worms/ |
 | Hausarzt | Gemeinschaftspraxis Dres. Stöter „CityPraxis“ | Wuppertal | +49 201 269829990 | 0202 | /hausarzt/wuppertal/ |
 | Hausarzt | Dr. med. Ortrud Schack | Zeitz | +49 34426 21338 | 03441 | /hausarzt/zeitz/ |
@@ -139,8 +138,6 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | Pflegeheim | Haus St. Johannes | Bottrop | +49 2045 9699-0 | 02041 | /pflegeheim/bottrop/ |
 | Pflegeheim | Seniorenwohnen Eschenhof | Burg | +49 391 50545414 | 03921 | /pflegeheim/burg/ |
 | Pflegeheim | Annengarten | Dülmen | +49 2590 943920 | 02594 | /pflegeheim/duelmen/ |
-| Pflegeheim | St.-Martinus-Stift | Emmerich am Rhein | +49 2828 22120 | 02822 | /pflegeheim/emmerich-am-rhein/ |
-| Pflegeheim | St.-Martinus-Stift | Emmerich am Rhein | +49 2828 221 20 | 02822 | /pflegeheim/emmerich-am-rhein/ |
 | Pflegeheim | Haus Vier Eichen | Espelkamp | +49 5743 9440 | 05772 | /pflegeheim/espelkamp/ |
 | Pflegeheim | 𝗕𝗲𝘁𝗿𝗲𝘂𝘁𝗲𝘀 𝗪𝗼𝗵𝗻𝗲𝗻 & Demenz WG 𝗛𝘂𝗺𝗮𝗻𝗶𝗸𝗮 | Essen | +49 231 586 8780 | 0201 | /pflegeheim/essen/ |
 | Pflegeheim | Fachpflegeheim Dänschendorf GmbH | Fehmarn | +49 4372 608 | 04371 | /pflegeheim/fehmarn/ |
@@ -173,7 +170,6 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | Pflegeheim | Wohnheim Vinzelberg | Stendal | +49 39325 91540 | 03931 | /pflegeheim/stendal/ |
 | Pflegeheim | Wohnpark Grieben | Tangerhütte | +49 39362 853000 | 03935 | /pflegeheim/tangerhuette/ |
 | Pflegeheim | Wohnpark Friedrichsbrunn | Thale | +49 39487 748360 | 03947 | /pflegeheim/thale/ |
-| Pflegeheim | Pamina | Viernheim | +49 7225 97900 | 06204 | /pflegeheim/viernheim/ |
 | Pflegeheim | Pamina | Viernheim | +49 7225 97900 | 06204 | /pflegeheim/viernheim/ |
 | Pflegeheim | St. Maria Altenheim Wadern | Wadern | +49 6871 504 0 | 06874 | /pflegeheim/wadern/ |
 | Pflegeheim | Pflegeheim Haus Mühlberg | Wadern | +49 6871 92390 | 06874 | /pflegeheim/wadern/ |
@@ -262,13 +258,13 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | Telefon | Orte | Einträge |
 |---|---|---|
 | +49 71195969797 | 11 | Haus auf dem Wimberg (Calw); Amalien Residenz (Hochdorf (Landkreis Esslingen)); Haus am Schlösslesbrunnen (Sersheim); Haus am Seeweg (Heddesheim); Haus im Wiesengrund (Albershausen); Königin-Olga-Residenz (Stuttgart) … |
-| +49 514398100 | 9 | Belia Seniorenresidenz (Gelsenkirchen); Lavendio Seniorenresidenz Ricklingen (Hannover); Belia Seniorenresidenz (Dortmund); Belia Seniorenresidenz (Dortmund); Belia Seniorenresidenz (Bochum); Belia Seniorenresidenz (Witten) … |
+| +49 514398100 | 9 | Belia Seniorenresidenz (Gelsenkirchen); Lavendio Seniorenresidenz Ricklingen (Hannover); Belia Seniorenresidenz (Dortmund); Belia Seniorenresidenz (Witten); Belia Seniorenresidenz Rheinhausen (Duisburg); Belia-Seniorenresidenz (Bochum) … |
 | +49 302309970401 | 7 | Haus Lübeck (Lübeck); Johanniter-Haus Pleidelsheim (Pleidelsheim); Johanniter-Stift Berlin-Lichterfelde (Berlin); Johanniter-Stift Karben (Karben); Johanniterhaus Braunschweig St. Annen-Konvent (Braunschweig); Johanniterhaus Bremen (Bremen) … |
 | +49 7214613920 | 6 | Curata Seniorenzentrum (Bassum); Pro Seniore Residenz Am Fontaneplatz (Cottbus - Chóśebuz); Pro Seniore Residenz Dornheimer Berg (Arnstadt); Seniorenwohnhaus Rudolf-Wissell-Haus (Berlin); Sozialtherapeutische Wohnstätte Neuhausen (Neuhausen/Erzgebirge); Wohnen im Alter (Todtnau) |
-| +49 22419080 | 5 | rahm (Schleiden); rahm - Zentrum für Gesundheit (Troisdorf); rahm - Zentrum für Gesundheit (Troisdorf); rahm Zentrum für Gesundheit - Solingen (Solingen); Sanitätshaus Rahm (Köln); Sanitätshaus Rahm (Erftstadt) |
+| +49 22419080 | 5 | rahm (Schleiden); rahm - Zentrum für Gesundheit (Troisdorf); rahm Zentrum für Gesundheit - Solingen (Solingen); Sanitätshaus Rahm (Köln); Sanitätshaus Rahm (Erftstadt) |
 | +49 8003423973 | 5 | Diabetes-Shop am Dom (Magdeburg); DiaExpert (Karlsruhe); Mediq Direkt (Wilsdruff); Mediq Direkt (Berlin); Mediq Direkt Diabetes-Fachgeschäft (Leipzig) |
 | +49 18018485863 | 5 | Pro Seniore Residenz (Sömmerda); Pro Seniore Residenz Am See (Joachimsthal); Pro Seniore Residenz Am Wald (Waghäusel); Pro Seniore Residenz Mannheim (Mannheim); Pro Seniore Residenz Parkstift (Landau in der Pfalz) |
-| +49 9281 819 420 | 4 | Jahn Orthopädie GmbH (Hof (Bayern)); Jahn Orthopädie GmbH (Hof (Bayern)); Jahn Orthopädie GmbH (Rehau); Jahn Orthopädie GmbH (Münchberg); Sanitätshaus an der Spitalkirche (Wunsiedel) |
+| +49 9281 819 420 | 4 | Jahn Orthopädie GmbH (Hof (Bayern)); Jahn Orthopädie GmbH (Rehau); Jahn Orthopädie GmbH (Münchberg); Sanitätshaus an der Spitalkirche (Wunsiedel) |
 | +49 308966850 | 4 | Haus Eterna (Bad Gandersheim); Mundus Senioren-Haus Kalefeld (Kalefeld); MUNDUS Senioren-Residenz (Mainz); Mundus Senioren-Residenzen (Kassel) |
 | +49 7141968123 | 4 | Kleeblatt Pflegeheim (Erligheim); Kleeblatt Betreutes Wohnen (Schwieberdingen); Kleeblatt Pflegeheim (Schwieberdingen); Kleeblattheim (Gemmrigheim); Kleeblattheim Pflegeheim Kleinsachsenheim (Sachsenheim) |
 | +49 89547140 | 4 | AWO Seniorenzentrum Sauerlach (Sauerlach); AWO Seniorenzentrum (Waldkraiburg); AWO Seniorenzentrum Traunreut (Traunreut); AWO-Seniorenzentrum in Kirchseeon (Kirchseeon) |
@@ -308,12 +304,12 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 344738340 | 2 | Sanitätshaus Altenburg (Leipzig); Sanitätshaus Altenburg (Altenburg) |
 | +49 26228890 | 2 | Sanitätshaus Wittlich (Bad Münstereifel); Sanitätshaus Wittlich (Neuwied) |
 | +49 30338538500 | 2 | Seeger (Potsdam); Seeger (Berlin); Seeger hilft (Berlin) |
-| +49 833195130 | 2 | Gerstberger (Kempten (Allgäu)); Gerstberger (Kempten (Allgäu)); Gerstberger Vitalcenter Sanitätshaus (Memmingen) |
+| +49 833195130 | 2 | Gerstberger (Kempten (Allgäu)); Gerstberger Vitalcenter Sanitätshaus (Memmingen) |
 | +49 275192960 | 2 | Kienzle Sanitätshaus (Winterberg); Kienzle (Bad Berleburg) |
 | +49 35955746600 | 2 | Meditech Sachsen - Sanitätshaus Gesundheitsladen (Dresden); Sanitätshaus Hermsdorf (Ottendorf-Okrilla) |
 | +49 55137071100 | 2 | ort Sanitätshaus (Bad Lauterberg im Harz); Sanitätshaus o-r-t (Göttingen) |
 | +49 432199450 | 2 | Sanitätshaus Kowsky (Bad Segeberg); Sanitätshaus Kowsky GmbH (Neumünster) |
-| +49 233139520 | 2 | Sanitätshaus Riepe (Hagen); Sanitätshaus Riepe (Hagen); Sanitätshaus Riepe (Gevelsberg) |
+| +49 233139520 | 2 | Sanitätshaus Riepe (Hagen); Sanitätshaus Riepe (Gevelsberg) |
 | +49 375 883030 | 2 | Alippi GmbH (Zwickau); Alippi Sanitätshaus Jena (Jena); Sanitätshaus Alippi (Zwickau) |
 | +49 511701500 | 2 | Brandes & Diesing (Alfeld (Leine)); Brandes & Diesing (Hannover); Brandes & Diesing Vitalcentrum (Hannover) |
 | +49 930598760 | 2 | Haas (Würzburg); Sanitätshaus Haas (Estenfeld) |
@@ -323,7 +319,7 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 91124029990 | 2 | Fuß-Fit-Forum (Zirndorf); Sanitätshaus Fuß-Fit-Forum Altdorf (Altdorf bei Nürnberg) |
 | +49 9682182543 | 2 | Heining (Weiden in der Oberpfalz); Sanitätshaus Heining Erbendorf (Erbendorf) |
 | +49 921747430 | 2 | reha team Nordbayern (Fürth (Bayern)); reha team (Bayreuth) |
-| +49 5361 29560 | 2 | Sanitätshaus Bode (Wolfsburg); Sanitätshaus Bode (Wolfsburg); Sanitätshaus Bode (Gifhorn) |
+| +49 5361 29560 | 2 | Sanitätshaus Bode (Wolfsburg); Sanitätshaus Bode (Gifhorn) |
 | +49 21156660600 | 2 | Sanitätshaus Quarg (Ratingen); Sanitätshaus Quarg (Mettmann) |
 | +49 49526382 | 2 | Sanitätshaus Tammen (Cloppenburg); Sanitätshaus Tammen (Ostrhauderfehn) |
 | +49 71152850750 | 2 | Blu Sanitätshaus (Fellbach); Sanitätshaus Gunser GmbH (Schorndorf) |
@@ -333,7 +329,7 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 4321 9794-49 | 2 | o.t.n – orthopädie.technik.nord GmbH (Zentrale) (Neumünster); o.t.n. (Büdelsdorf) |
 | +49 3643543330 | 2 | Sanitätshaus Hochheim Orthopädie-Technik GmbH (Weimar); Sanitätshaus Hochheim, Filiale Jena (Jena) |
 | +49 7252958599 | 2 | Sanitätshaus Mayer & Rexin (Ludwigshafen am Rhein); Mayer & Rexing (Bretten) |
-| +49 6184205560 | 2 | Sanitätshaus Nehls (Langenselbold); Sanitätshaus Nehls GmbH (Nidda); Sanitätshaus-Nehls GmbH (Langenselbold) |
+| +49 6184205560 | 2 | Sanitätshaus Nehls GmbH (Nidda); Sanitätshaus-Nehls GmbH (Langenselbold) |
 | +49 7131 724460 | 2 | Sanitätshaus Schmieg (Heilbronn); Sanitätshaus Schmieg (Möckmühl) |
 | +49 7071 13030 | 2 | nusser+schaal (Tübingen); Sanitätshaus Nusser + Schaal (Heidenheim an der Brenz) |
 | +49 395429370 | 2 | OTRJ (Feldberger Seenlandschaft); OTRJ (Neubrandenburg) |
@@ -349,8 +345,8 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 42099199940 | 2 | Sanitätshaus am Markt (Bremervörde); Sanitätshaus Am Markt (Schwanewede) |
 | +49 212934940 | 2 | Sanitätshaus Böge (Velbert); Sanitätshaus Böge GmbH (Haan) |
 | +49 603365741 | 2 | Sanitätshaus Müller-Horn-Wagner (Bad Nauheim); Müller Horn Wagner Sanitätshaus (Butzbach); Müller, Horn und Wagner (Butzbach) |
-| +49 727698870 | 2 | Sanitätshaus Römer (Edenkoben); Sanitätshaus Römer (Herxheim); Sanitätshaus Römer (Herxheim) |
-| +49 44717076100 | 2 | Sanitätshaus Stuppin (Friesoythe); Stuppin (Cloppenburg); Stuppin (Cloppenburg) |
+| +49 727698870 | 2 | Sanitätshaus Römer (Edenkoben); Sanitätshaus Römer (Herxheim) |
+| +49 44717076100 | 2 | Sanitätshaus Stuppin (Friesoythe); Stuppin (Cloppenburg) |
 | +49 5691 6640 | 2 | Sanitätshaus Wagener (Bad Arolsen); Sanitätshaus Wagener (Korbach) |
 | +49 3601874783 | 2 | Orthopädie-Schuhtechnik Marco Tasch (Erfurt); Schuh Tasch (Mühlhausen/Thüringen) |
 | +49 40280955500 | 2 | Orthopädie-Technik Sanitätshaus Wortmann & Beyle (Hamburg); Wortmann&Beyle (Quickborn) |
@@ -358,7 +354,7 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 2261979174 | 2 | Vierbaum Orthopädie (Siegen); Sanitätshaus Vierbaum (Meinerzhagen) |
 | +49 89 1890 875-0 | 2 | migomed (München); migomed (Haar) |
 | +49 551707000 | 2 | Nüsse Orthopädietechnik (Uslar); Sanitätshaus Nüsse (Göttingen) |
-| +49 2166126880 | 2 | Reha Team West (Krefeld); Reha Team West (Krefeld); Sanitätshaus reha team West (Mönchengladbach) |
+| +49 2166126880 | 2 | Reha Team West (Krefeld); Sanitätshaus reha team West (Mönchengladbach) |
 | +49 4331 46700 | 2 | motion-center (Schleswig); motion-center Holger Otto GmbH (Rendsburg) |
 | +49 6451 5 00 40 | 2 | Korn (Gießen); Korn Das Sanitätshaus (Frankenberg (Eder)) |
 | +49 2331 4 84 74-0 | 2 | Ortec (Hagen); Ortec Orthopädietechnik (Ennepetal) |
@@ -423,7 +419,7 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 7325 4792 | 2 | Corpus Physio (Sontheim an der Brenz); Corpus Physio (Hermaringen) |
 | +49 871966560 | 2 | Elisabethstift (Adlkofen); Matthäusstift (Landshut) |
 | +49 8005513010 | 2 | Haus Hüttener Berge (Ascheffel); Stella Vitalis (Gelsenkirchen) |
-| +49 722597900 | 2 | Haus PAMINA (Ludwigshafen am Rhein); Haus PAMINA (Ludwigshafen am Rhein); Haus PAMINA (Ludwigshafen am Rhein); Pamina (Viernheim); Pamina (Viernheim) |
+| +49 722597900 | 2 | Haus PAMINA (Ludwigshafen am Rhein); Pamina (Viernheim) |
 | +49 55150065417 | 2 | Hausarztpraxis Moringen (Moringen); Praxis für Innere Medizin Ritterplan (Göttingen) |
 | +49 4662 882050 | 2 | Hausarztzentrum Leck (Leck); Hausärzte am Holm (Flensburg) |
 | +49 814259670 | 2 | Johannes Apotheke (München); Johannes-Apotheke (Gröbenzell) |
@@ -431,9 +427,9 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | +49 55229930 | 2 | Landhaus am Pagenberg (Bad Grund); Stadthaus am Ührder Berg (Osterode am Harz) |
 | +49 9243 313 | 2 | med in Pottenstein (Pottenstein); med. in Betzenstein (Betzenstein) |
 | +49 911 376566-0 | 2 | Medicon-Apotheke (Fürth (Bayern)); Medicon-Apotheke (Lauf an der Pegnitz) |
-| +49 911612363 | 2 | Medicon-Apotheke (Stein (Landkreis Fürth)); Medicon-Apotheke (Nürnberg); Medicon-Apotheke (Nürnberg); Medicon-Apotheke (Nürnberg) |
+| +49 911612363 | 2 | Medicon-Apotheke (Stein (Landkreis Fürth)); Medicon-Apotheke (Nürnberg) |
 | +49 8006384821 | 2 | MeVita Mühlen-Residenz (Renningen); Mehrgenerationen-Haus Kalkofen (Waldenbuch) |
-| +49 20830969696 | 2 | MVZ Hausärzte Ruhr (Mülheim an der Ruhr); MVZ Hausärzte Ruhr (Oberhausen (Nordrhein-Westfalen)); MVZ Hausärzte Ruhr (Mülheim an der Ruhr) |
+| +49 20830969696 | 2 | MVZ Hausärzte Ruhr (Mülheim an der Ruhr); MVZ Hausärzte Ruhr (Oberhausen (Nordrhein-Westfalen)) |
 | +49 9861 974535 | 2 | Pflegedienst C. Philipp (Gebsattel); Pflegedienst Philipp (Rothenburg ob der Tauber) |
 | +49 72765070 | 2 | Pflegeteam Hofmark (Winhöring); St. Paulus Stift (Herxheim) |
 | +49 62052910 | 2 | Pflegezentrum Offenloch (Hockenheim); Seniorenvilla Reilingen (Reilingen) |
@@ -492,216 +488,43 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 
 | Art | Kategorie | Ort | Eintrag A | Eintrag B |
 |---|---|---|---|---|
-| wahrscheinlich doppelt | Sanitätshaus | Leipzig | Sanitätshaus Wolf, ohne Straße, +49 341711660 | Sanitätshaus Wolf, Puschstraße 6, +49 341 711660 |
-| wahrscheinlich doppelt | Sanitätshaus | Berlin | O.T. Sanitätshaus, ohne Straße, +49 30398214566 | O.T. Sanitätshaus, Gutsmuthsstraße 21, +49 30398214566 |
-| wahrscheinlich doppelt | Sanitätshaus | Bielefeld | Sanitätshaus Heigl, Ludwig-Erhard-Allee 24, +49 521 557615-0 | Sanitätshaus Heigl, Heeper Straße 224, +49 521 5576150 |
-| wahrscheinlich doppelt | Sanitätshaus | Bonn | Orthomobil, Am Fronhof 6, +49 228 351009 | Orthomobil, ohne Straße, +49 228351009 |
-| wahrscheinlich doppelt | Sanitätshaus | Troisdorf | rahm - Zentrum für Gesundheit, Dachsweg 18, +49 22419080 | rahm - Zentrum für Gesundheit, Josef-Rahm-Straße 1-3, +49 22419080 |
 | Tippfehler, doppelt | Sanitätshaus | Köln | Sanitätshaus Busch, Frankfurter Straße 28, +49 221 962080 | Sanitätshaus Bush, Kalker Hauptstraße 86, +49 221962080 |
-| wahrscheinlich doppelt | Sanitätshaus | Suhl | Sanitätshaus Waletzko Orthopädie-Technik GmbH, Puschkinstraße 4, +49 3681 7996 0 | Sanitätshaus Waletzko Orthopädie-Technik GmbH, Ruppbergstraße 1, +49 3681 7996-0 |
-| wahrscheinlich doppelt | Sanitätshaus | Kempten (Allgäu) | Gerstberger, Rottachstraße 73, +49 833195130 | Gerstberger, Rottachstraße 71, +49 833195130 |
-| wahrscheinlich doppelt | Sanitätshaus | Stuttgart | Sanitätshaus Glotz, Epplestraße 5, +49 711 760621 | Sanitätshaus Glotz, ohne Straße, +49 711 760621 |
-| wahrscheinlich doppelt | Sanitätshaus | Dresden | Sanitätshaus Iltzsche, Liebigstraße 22, +49 351 429050 | Sanitätshaus Iltzsche, Bünaustraße 1, +49 351 4 29 05-0 |
-| wahrscheinlich doppelt | Sanitätshaus | Hagen | Sanitätshaus Riepe, Elberfelder Straße 74, +49 233139520 | Sanitätshaus Riepe, Berliner Straße 114a, +49 233139520 |
-| wahrscheinlich doppelt | Sanitätshaus | Hannover | John + Bamberg, Röselerstraße 2, +49 511535840 | John+Bamberg, Haubergstraße 3, +49 511535840 |
 | Tippfehler? | Sanitätshaus | Würzburg | Schön & Endres, Schustergasse 3, +49 931 7977930 | Schøn & Endres, Karmelitenstraße 25, ohne Telefon |
 | Tippfehler? | Sanitätshaus | München | Orthopädietechnik Weißenbacher & Maurer GmbH, ohne Straße, +49 8982088980 | Orthopädietechnik Weißenbacher und Mauer GmbH, Albert-Roßhaupter-Straße 38, +49 89 51 08 82 00 |
-| wahrscheinlich doppelt | Sanitätshaus | Wiesbaden | Sanitätshaus Wiesanha, ohne Straße, +49 611990030 | Sanitätshaus Wiesanha, Daimlerring 8a, +49 611990030 |
 | Tippfehler? | Sanitätshaus | Gießen | Sanitätshaus Kaphingst, Marburger Straße 71, +49 6421 30 30 15 10 | Santätshaus Kaphingst, Frankfurter Straße 82, ohne Telefon |
-| wahrscheinlich doppelt | Sanitätshaus | Goslar | Werner & Habermalz, ohne Straße, +49 5321469710 | Werner & Habermalz, ohne Straße, +49 5321469710 |
-| wahrscheinlich doppelt | Sanitätshaus | Goslar | Werner & Habermalz, ohne Straße, +49 5321469710 | Werner & Habermalz, Jakobikirchhof 4, +49 5321469710 |
-| wahrscheinlich doppelt | Sanitätshaus | Goslar | Werner & Habermalz, ohne Straße, +49 5321469710 | Werner & Habermalz, Jakobikirchhof 4, +49 5321469710 |
-| wahrscheinlich doppelt | Sanitätshaus | Alzey | Orthopädie & Reha Bedarf GmbH, Hospitalstraße 44-46, +49 67313999 | Orthopädie & Reha Bedarf GmbH, ohne Straße, +49 67313999 |
 | Tippfehler? | Sanitätshaus | Güstrow | Sanitätshaus Beerbaum, Schwaaner Straße 20, +49 3843 466630 | Sanitätshaus C. Beerbaum, Hageböcker Straße 6, +49 3843 682513 |
-| wahrscheinlich doppelt | Sanitätshaus | Wolfsburg | Sanitätshaus Bode, Alessandro-Volta-Straße 20, +49 5361 29560 | Sanitätshaus Bode, Sauerbruchstraße 13, +49 536129560 |
-| wahrscheinlich doppelt | Sanitätshaus | Paderborn | Sanitätshaus Brinkmann, Eggertstraße 26, +49 5251 52080 | Sanitätshaus Brinkmann, Marienplatz 3, +49 5251 52 08-0 |
-| wahrscheinlich doppelt | Sanitätshaus | Aalen | Sanitätshaus Leicht GmbH, ohne Straße, +49 7361 960101 | Sanitätshaus Leicht GmbH, Johann-Gottfried-Pahl-Straße 3, +49 7361 960101 |
-| wahrscheinlich doppelt | Sanitätshaus | Cloppenburg | Stuppin, Krankenhausstraße 8-12, +49 4471 7076100 | Stuppin, Lange Straße 44, +49 4471 7076 100 |
-| wahrscheinlich doppelt | Sanitätshaus | Hof (Bayern) | Jahn Orthopädie GmbH, Luitpoldstraße 25, +49 9281 819 420 | Jahn Orthopädie GmbH, Eppenreuther Straße 28, +49 9281 819420 |
-| wahrscheinlich doppelt | Sanitätshaus | Saarbrücken | Sanitätshaus Agesa, Sulzbachstraße 5, +49 681 35031 | Sanitätshaus Agesa, Sulzbachstraße 9, +49 681 35031 |
-| wahrscheinlich doppelt | Sanitätshaus | Duisburg | Sanitätshaus Knoche, Hamborner Altmarkt 15, +49 203 555960 | Sanitätshaus Knoche, Friedrich-Wilhelm-Straße 80, +49 203 555960 |
-| wahrscheinlich doppelt | Sanitätshaus | Duisburg | Sanitätshaus Knoche, Hamborner Altmarkt 15, +49 203 555960 | Sanitätshaus Knoche, Am Bahnhof 10d, +49 203555960 |
-| wahrscheinlich doppelt | Sanitätshaus | Duisburg | Sanitätshaus Knoche, Friedrich-Wilhelm-Straße 80, +49 203 555960 | Sanitätshaus Knoche, Am Bahnhof 10d, +49 203555960 |
-| wahrscheinlich doppelt | Sanitätshaus | Krefeld | Reha Team West, Südwall 11, +49 2166126880 | Reha Team West, Mevissenstraße 64a, +49 2166126880 |
-| wahrscheinlich doppelt | Sanitätshaus | Markdorf | Sanitätshaus Kley, ohne Straße, +49 7544 9558990 | Sanitätshaus Kley, Planckstraße 10, +49 7544 9558990 |
-| wahrscheinlich doppelt | Sanitätshaus | Königs Wusterhausen | Stettnisch, Bahnhofstraße 9, +49 3375 24 44-32 | Stettnisch, Im Gewerbepark 2, +49 3375 24 44-32 |
-| wahrscheinlich doppelt | Sanitätshaus | Langenselbold | Sanitätshaus Nehls, ohne Straße, +49 6184205560 | Sanitätshaus-Nehls GmbH, Ringstraße 43, +49 6184205560 |
-| wahrscheinlich doppelt | Sanitätshaus | Halberstadt | Steinke, Voigtei 34 - 35, +49 3941 5840 | Steinke, Am Bahndamm 7, +49 3941 5840 |
-| wahrscheinlich doppelt | Sanitätshaus | Oldenburg | Sanitätshaus Lübbehusen, Ofener Straße 27, +49 441 39 01 14 90 | Sanitätshaus Lübbehusen GmbH, Grüne Straße 12a, +49 441 39 01 14 90 |
-| wahrscheinlich doppelt | Sanitätshaus | Witten | Care Center Rhein-Ruhr, ohne Straße, +49 2302 8790650 | Care Center Rhein-Ruhr, ohne Straße, +49 2302 8790650 |
-| wahrscheinlich doppelt | Sanitätshaus | Herdecke | Sanitätshaus Schulz, Hauptstraße 29, +49 2330 3905 | Sanitätshaus Schulz, ohne Straße, +49 2330 3905 |
-| wahrscheinlich doppelt | Sanitätshaus | Gelsenkirchen | MediShop, Feldhauser Straße 214, +49 8007236605 | MediShop, Nordring 36, +49 8007236605 |
-| wahrscheinlich doppelt | Sanitätshaus | Grevenbroich | Orthopädie Technik Csendes, Oelgasse 12a, +49 21819889 | Orthopädie Technik Csendes, Bahnstraße 11, +49 21819889 |
-| wahrscheinlich doppelt | Sanitätshaus | Herxheim | Sanitätshaus Römer, Gewerbepark West 8, +49 7276 98870 | Sanitätshaus Römer, Gewerbepark West 11a, +49 7276 9 88 70 |
-| wahrscheinlich doppelt | Sanitätshaus | Flensburg | Sanitätshaus Till Schiebler, ohne Straße, +49 461 59410 | Sanitätshaus Till Schiebler, Robert-Koch-Straße 56, +49 461 59410 |
-| wahrscheinlich doppelt | Sanitätshaus | Flensburg | Sanitätshaus Till Schiebler, ohne Straße, +49 461 59410 | Sanitätshaus Till Schiebler, Marrensdamm 12a, +49 461 59410 |
-| wahrscheinlich doppelt | Sanitätshaus | Flensburg | Sanitätshaus Till Schiebler, Robert-Koch-Straße 56, +49 461 59410 | Sanitätshaus Till Schiebler, Marrensdamm 12a, +49 461 59410 |
-| wahrscheinlich doppelt | Sanitätshaus | Krumbach (Schwaben) | medi-pro Sanitätshaus, Erwin-Bosch-Ring 28, +49 8282 8829950 | medi-pro Sanitätshaus, Karl-Mantel-Straße 8, +49 8282 8829950 |
-| wahrscheinlich doppelt | Sanitätshaus | Lichtenfels | Wirth GmbH, ohne Straße, +49 9571 947850 | Wirth GmbH, Robert-Koch-Straße 4, +49 9571 94785-0 |
-| wahrscheinlich doppelt | Physiotherapie | Potsdam | Physio & Sporttherapie Waldstadt, Saarmunder Straße 60B, +49 331 870 01903 | Physio & Sporttherapie Waldstadt, Saarmunder Straße 60B, ohne Telefon |
-| wahrscheinlich doppelt | Physiotherapie | Potsdam | Cellsius Point, ohne Straße, +49 33164721199 | Cellsiuspoint, Garnstraße 1, +49 331 647 21199 |
-| wahrscheinlich doppelt | Physiotherapie | Köln | Physio², Widdersdorfer Landstraße 4, +49 2234 2025889 | Physio², Severinskirchplatz 12, +49 2234 2025889 |
-| wahrscheinlich doppelt | Physiotherapie | Bochum | Krankengymnastik Herrmann GmbH, Bongardstraße 30, +49 234 6407729 | Krankengymnastik Herrmann, Bongardstraße 30, +49 234 6407729 |
-| wahrscheinlich doppelt | Physiotherapie | Bochum | sanus bodywork, Massenbergstraße 15-17, +49 2348901770 | sanus bodywork, Massenbergstraße 15, +49 234 8901770 |
 | Tippfehler, doppelt | Physiotherapie | Bochum | Anja Karrasch, Hattinger Straße 829, +49 234 5868225 | nja Karrasch, Hattinger Straße 804-806, +49 234 5868225 |
-| wahrscheinlich doppelt | Physiotherapie | Witten | Mechthild Nolte, ohne Straße, +49 2302 25539 | Mechthild Nolte, Elsa-Brändström-Straße 26, +49 2302 25539 |
-| wahrscheinlich doppelt | Physiotherapie | Mainz | home of vitality, Am Brand 41, +49 6131 3273737 | home of vitality, Große Bleiche 18-20, +49 6131 3273737 |
-| wahrscheinlich doppelt | Physiotherapie | Heidelberg | PhysioVitale, ohne Straße, +49 6221 419787 | PhysioVitale, Steubenstraße 36, +49 6221 419787 |
-| wahrscheinlich doppelt | Physiotherapie | Heidelberg | H&P Physiotherapie, Kranichweg 47, +49 62216735638 | H&P Physiotherapie, Kranichweg 47, +49 62216735638 |
-| wahrscheinlich doppelt | Pflegedienst | Berlin | Home Instead, Am Park 4, +49 3053023451 | Home Instead, Florian-Geyer-Straße 111, +49 30 530 234-51 |
-| wahrscheinlich doppelt | Pflegedienst | Berlin | Diakonie-Station Mitte, Torstraße 152, +49 30 2807752 | Diakonie-Station Mitte, Lynarstraße 39, +49 30 2807752 |
 | Tippfehler? | Physiotherapie | Berlin | Physiotherapie Schröter, Ehrlichstraße 39, +49 305090292 | Physiotherapie Schröder, Wotanstraße 16, +49 30 5593923 |
-| wahrscheinlich doppelt | Physiotherapie | Berlin | Athera, Kieler Straße 1-2, +49 2018578480 | Athera, ohne Straße, +49 2018578480 |
 | Tippfehler? | Physiotherapie | Berlin | Kurbad Steglitz, Lepsiusstraße 58, +49 307924042 | Kurbad Steglitz (2), Lepsiusstraße 48, +49 30 28035585 |
 | Tippfehler? | Physiotherapie | Berlin | Praxis für Phyiotherapie und Osteopathie, Zimmermannstraße 35, +49 1785923000 | Praxis für Physiotherapie & Osteopathie, Petersburger Straße 72a, +49 30 46794669 |
-| wahrscheinlich doppelt | Physiotherapie | Berlin | Praxis für Physiotherapie - Baldauf Dollinger, Schloßstraße 93, +49 307927780 | Praxis für Physiotherapie Baldauf Dollinger, Schloßstraße 93, ohne Telefon |
-| wahrscheinlich doppelt | Physiotherapie | Zwickau | Physiotherapie Friederike Prager, Bosestraße 17, +49 3753032942 | Physiotherapie Friederike Prager, Bosestraße 17, +49 375 292969 |
-| wahrscheinlich doppelt | Physiotherapie | Kempen | Physiopraxis van den Boom + Kallen, Paul-Ehrlich-Straße 61, +49 2152 9149717 | Physiopraxis van den Boom + Kallen, ohne Straße, +49 21529149717 |
-| wahrscheinlich doppelt | Physiotherapie | Garbsen | Physioteam Altgarbsen, Hannoversche Straße 150, +49 5137 9382 474 | PhysioTeam Altgarbsen, Hannoversche Straße 150, ohne Telefon |
-| wahrscheinlich doppelt | Physiotherapie | Garbsen | Physiotherapie Brand, ohne Straße, +49 5131 44 08 697 | Physiotherapie Brand, Im Hespe 27a, +49 5131 4408697 |
-| wahrscheinlich doppelt | Pflegedienst | Hamburg | Katharinen Pflegedienst, Nienstedtener Straße 2, ohne Telefon | Katharinen Pflegedienst, Nienstedtener Straße 2, +49 40 88358169 |
-| wahrscheinlich doppelt | Physiotherapie | Hennef (Sieg) | physiobalance, ohne Straße, +49 22429169393 | physiobalance, ohne Straße, +49 22429169393 |
-| wahrscheinlich doppelt | Physiotherapie | Göttingen | Physio C. Gerling, Reinhäuser Landstraße 12, +49 551 300100 | Physio C. Gerling, Teichstraße 2, +49 551 300100 |
 | Tippfehler? | Physiotherapie | Bonn | PhysioLessenich, Roncallistraße 49-51, +49 228 522 66 88 3 | Physio Kessenich, Pützstraße 3, +49 228 230609 |
-| wahrscheinlich doppelt | Physiotherapie | Freiberg | Physiotherapie Silke Tasler, Körnerstraße 4, +49 3731 775246 | Physiotherapie Silke Tasler, Körnerstraße 4, ohne Telefon |
-| wahrscheinlich doppelt | Physiotherapie | Erfurt | Physio4me, Lissabonner Straße 2, +49 36143040510 | Physio4me, Melchendorfer Straße 1, +49 361 43040510 |
-| wahrscheinlich doppelt | Pflegeheim | Pirmasens | Senioren-Zentrum Villa Sertel, Lemberger Straße 45, +49 6331 269-0 | Senioren-Zentrum Villa Sertel, Lemberger Straße 47, +49 6331 269-0 |
-| wahrscheinlich doppelt | Pflegeheim | Erlangen | Seniorenresidenz am Erlenfeld, Erlenfeld 1, +49 913175580 | Seniorenresidenz Am Erlenfeld, Erlenfeld 1, ohne Telefon |
-| wahrscheinlich doppelt | Physiotherapie | Mannheim | IPM Physiotherapie, Gutenbergstraße 24, +49 621 76441550 | IPM Physiotherapie, Gutenbergstraße 24, +49 621 76441550 |
-| wahrscheinlich doppelt | Physiotherapie | Hamburg | Physiotherapie Hellbrook, Hellbrookstraße 71-75, +49 40 613984 | Physiotherapie Hellbrook, Hellbrookstraße 71, +49 40 613984 |
 | Tippfehler, doppelt | Physiotherapie | Hamburg | Jannik Kellermann, Ohlsdorfer Straße 74, ohne Telefon | Jannis Kellermann, Ohlsdorfer Straße 74, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Schwerin | Augustenstift, ohne Straße, +49 385558640 | Augustenstift, Schäferstraße 17, +49 385 558640 |
-| wahrscheinlich doppelt | Pflegeheim | Schwerin | Augustenstift, ohne Straße, +49 385558640 | Augustenstift, ohne Straße, +49 385558640 |
-| wahrscheinlich doppelt | Pflegeheim | Schwerin | Augustenstift, Schäferstraße 17, +49 385 558640 | Augustenstift, ohne Straße, +49 385558640 |
-| wahrscheinlich doppelt | Pflegeheim | Berlin | Pflegewohnpark Friedrich Küter, Forddamm 6-8, +49 3076289010 | Pflegewohnpark Friedrich Küter, Großbeerenstraße 7a, +49 30 76289010 |
-| wahrscheinlich doppelt | Pflegeheim | Berlin | Pflege und Wohnen Hubertus Johannesstift Diakonie, Spanische Allee 10, ohne Telefon | Pflege und Wohnen Hubertus Johannesstift Diakonie, Spanische Allee 10, ohne Telefon |
 | Tippfehler? | Pflegeheim | Berlin | Seniorenzentrum Köpenick Haus 1, Werlseestraße 37, ohne Telefon | Seniorenzentrum Köpenick Haus 2, Werlseestraße 39, ohne Telefon |
 | Tippfehler? | Pflegeheim | Berlin | Seniorenzentrum Köpenick Haus 1, Werlseestraße 37, ohne Telefon | Seniorenzentrum Köpenick Haus 3, Werlseestraße 39A, ohne Telefon |
 | Tippfehler? | Pflegeheim | Berlin | Seniorenzentrum Köpenick Haus 2, Werlseestraße 39, ohne Telefon | Seniorenzentrum Köpenick Haus 3, Werlseestraße 39A, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | München | Seniorenzentrum Martha-Maria, Wolfratshauser Straße 101, +49 897276503 | Seniorenzentrum Martha-Maria, Wolfratshauser Straße 101, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Leipzig | SAH "Naunhofer Straße", Naunhofer Straße 12a, +49 341 86310 | SAH "Naunhofer Straße", Naunhofer Straße 12, +49 341 86310 |
-| wahrscheinlich doppelt | Pflegeheim | Leipzig | Wohnen mit Service, Robert-Blum-Straße 7, +49 341 9904141 | Wohnen mit Service, Robert-Blum-Straße 9, +49 341 9904141 |
 | Tippfehler? | Pflegeheim | Bremen | Haus am Sodenmattsee 1, Delfter Straße 25, ohne Telefon | Haus am Sodenmattsee 2, Zwischen Dorpen 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Bremen | Heimstätte am Grambker See, Hinterm Grambker Dorfe 3, ohne Telefon | Heimstätte am Grambker See, Hinterm Grambker Dorfe 3, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Bremen | Senioren Wohnpark Rotbuche, Hinter dem Vorwerk 32, +49 421 8989790 | Senioren Wohnpark Rotbuche, ohne Straße, +49 421 8989790 |
-| wahrscheinlich doppelt | Pflegeheim | Köln | Matthias-Pullem-Haus (Senioreneinrichtung), Grüner Weg, ohne Telefon | Matthias-Pullem-Haus (Senioreneinrichtung), Grüner Weg, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Köln | Matthias-Pullem-Haus (Senioreneinrichtung), Grüner Weg, ohne Telefon | Matthias-Pullem-Haus (Senioreneinrichtung), Grüner Weg, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Köln | Matthias-Pullem-Haus (Senioreneinrichtung), Grüner Weg, ohne Telefon | Matthias-Pullem-Haus (Senioreneinrichtung), Grüner Weg, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Brandenburg an der Havel | Alexa, Hausmannstraße 84, +49 3381 8914 0 | Alexa, Am Mühlengraben 14, +49 3381 8914 0 |
-| wahrscheinlich doppelt | Physiotherapie | Wipperfürth | Therapie- und Rückenzentrum, Prof.-Neugebauer-Weg 3, +49 21927588 | Therapie- und Rückenzentrum, Wupperstraße 14, +49 21927588 |
-| wahrscheinlich doppelt | Pflegedienst | Schöneiche bei Berlin | Advicura, Am Rosengarten 48, +49 30 60033150 | Advicura, Am Rosengarten 48, +49 30 60033150 |
-| wahrscheinlich doppelt | Pflegeheim | Weinböhla | Diakonie Altenpflegeheim “Stift Wilhelma”, Robert-Blum-Straße 23, ohne Telefon | Diakonie Altenpflegeheim “Stift Wilhelma”, Robert-Blum-Straße 23, ohne Telefon |
 | Tippfehler, doppelt | Pflegeheim | Riesa | PBZ Betreutes Wohnen Chemnitzer Str. 2, ohne Straße, +49 3525 50240 | PBZ Betreutes Wohnen Chemnitzer Str. 26, ohne Straße, +49 3525 50240 |
-| wahrscheinlich doppelt | Pflegeheim | Riesa | SeniorenHeim "Albert Schweitzer", ohne Straße, +49 3525 61750 | SeniorenHeim "Albert Schweitzer", Robert-Koch-Straße 7, +49 3525 6175 0 |
-| wahrscheinlich doppelt | Physiotherapie | Ostfildern | Hippo- und Physiotherapie am Schloss Scharnhausen, Am Mühlkanal 30, +49 7158 95 79 27 | Hippo- und Physiotherapie am Schloss Scharnhausen, Am Mühlkanal 30, +49 7158 95 79 27 |
-| wahrscheinlich doppelt | Physiotherapie | Ostfildern | Hippo- und Physiotherapie am Schloss Scharnhausen, Am Mühlkanal 30, +49 7158 95 79 27 | Hippo- und Physiotherapie am Schloss Scharnhausen, Am Mühlkanal 30, +49 7158 95 79 27 |
-| wahrscheinlich doppelt | Physiotherapie | Ostfildern | Hippo- und Physiotherapie am Schloss Scharnhausen, Am Mühlkanal 30, +49 7158 95 79 27 | Hippo- und Physiotherapie am Schloss Scharnhausen, Am Mühlkanal 30, +49 7158 95 79 27 |
-| wahrscheinlich doppelt | Pflegeheim | Abtsgmünd | Altenpflegeheim St. Lukas, Hallgarten 18, +49 7366969730 | Altenpflegeheim St. Lukas, Hallgarten 16, +49 7366969730 |
-| wahrscheinlich doppelt | Pflegedienst | Urmitz | Ambulanter Pflegedienst Örmser-Herz 💚, Kolpingstraße 11, ohne Telefon | Ambulanter Pflegedienst Örmser-Herz 💚, Kolpingstraße 11, ohne Telefon |
 | Tippfehler? | Pflegedienst | München | ARI Ambulanter Pflegedienst GmbH, Ottobrunner Straße 6, +49 89 64282229 | ART Ambulanter Pflegedienst, Kistlerhofstraße 170, +49 89 90180600 |
-| wahrscheinlich doppelt | Pflegeheim | Dortmund | Belia Seniorenresidenz, Castroper Straße 76, +49 514398100 | Belia Seniorenresidenz, Königshalt 1, +49 514398100 |
-| wahrscheinlich doppelt | Pflegeheim | Bonn | Itzel-Sanatorium im Collegium Augustinum, Julius-Vorster-Straße 10, +49 22897050 | Itzel-Sanatorium im Collegium Augustinum, Julius-Vorster-Straße 10, +49 22897050 |
-| wahrscheinlich doppelt | Pflegeheim | Höhr-Grenzhausen | AWO Seniorenzentrum Kannenbäckerland, St. Martin-Weg 9, +49 2624 9130 | AWO Seniorenzentrum Kannenbäckerland, St. Martin-Weg 9, +49 2624 9130 |
-| wahrscheinlich doppelt | Pflegeheim | Wangerland | AZURIT Seniorenzentrum Hooksiel, Freesenpadd 1, +49 4425 973898-0 | AZURIT Seniorenzentrum Hooksiel, Freesenpadd 2, +49 4425 973898-0 |
-| wahrscheinlich doppelt | Pflegeheim | Wangerland | AZURIT Seniorenzentrum Hooksiel, Freesenpadd 1, +49 4425 973898-0 | AZURIT Seniorenzentrum Hooksiel, Freesenpadd 3, +49 4425 973898-0 |
-| wahrscheinlich doppelt | Pflegeheim | Wangerland | AZURIT Seniorenzentrum Hooksiel, Freesenpadd 2, +49 4425 973898-0 | AZURIT Seniorenzentrum Hooksiel, Freesenpadd 3, +49 4425 973898-0 |
-| wahrscheinlich doppelt | Pflegeheim | Wangerland | Wohnpark am Freesenpadd, Freesenpadd 4, +49 4425 973-0 | Wohnpark am Freesenpadd, Freesenpadd 6, +49 4425 973-0 |
-| wahrscheinlich doppelt | Pflegeheim | Wangerland | Wohnpark am Freesenpadd, Freesenpadd 4, +49 4425 973-0 | Wohnpark am Freesenpadd, Freesenpadd 5, +49 4425 973-0 |
-| wahrscheinlich doppelt | Pflegeheim | Wangerland | Wohnpark am Freesenpadd, Freesenpadd 6, +49 4425 973-0 | Wohnpark am Freesenpadd, Freesenpadd 5, +49 4425 973-0 |
-| wahrscheinlich doppelt | Pflegedienst | Erfurt | BA Pflege, Berliner Platz 7, +49 36173778833 | BA Pflege GmbH, Mittelhäuser Straße 70, +49 36173778833 |
 | Tippfehler? | Pflegeheim | Regensburg | Domizil Kampfmühl, Simmernstraße 4, ohne Telefon | Domizil Kumpfmühl, Simmernstraße 6, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Alten- und Pflegeheim Haus Friesenheim, ohne Straße, +49 62167191193 | Alten- und Pflegeheim Haus Friesenheim, Luitpoldstraße 148, +49 62167191193 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Haus PAMINA, Weinbietstraße 34, +49 722597900 | Haus PAMINA, Weinbietstraße 36, +49 722597900 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Haus PAMINA, Weinbietstraße 34, +49 722597900 | Haus PAMINA, Weinbietstraße 38, +49 722597900 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Haus PAMINA, Weinbietstraße 36, +49 722597900 | Haus PAMINA, Weinbietstraße 38, +49 722597900 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Quartier Deichstraße, Deichstraße 52, +49 62169087160 | Quartier Deichstraße, ohne Straße, +49 62169087160 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Seniorenwohnanlage, Friedrichstraße 83, +49 62156040 | Seniorenwohnanlage, Weidenstraße 1, +49 62156040 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Seniorenwohnhaus August Wagner, ohne Straße, +49 62156040 | Seniorenwohnhaus August Wagner, Luitpoldstraße 99, +49 62156040 |
-| wahrscheinlich doppelt | Pflegeheim | Ludwigshafen am Rhein | Seniorenwohnpark Horst Schork, ohne Straße, +49 62156040 | Seniorenwohnpark Horst Schork, Horst-Schork-Straße 92, +49 62156040 |
-| wahrscheinlich doppelt | Pflegedienst | Waiblingen | Diakonie Sozialstation Waiblingen, Schorndorfer Straße 56, ohne Telefon | Diakonie Sozialstation Waiblingen, Schorndorfer Straße 56, +49 7151568186 |
-| wahrscheinlich doppelt | Pflegeheim | Großbeeren | DRK Seniorenbetreuungseinrichtung "Graf von Bülow", Berliner Straße 33, +49 33701 32 7980 | DRK Seniorenbetreuungseinrichtung "Graf von Bülow", Berliner Straße 33, +49 33701 32 7980 |
 | Tippfehler? | Pflegeheim | Rostock | Rostocker Heimstiftung, Toitenwinkel I, ohne Straße, +49 38181722301 | Rostocker Heimstiftung, Toitenwinkel II, ohne Straße, +49 38181722401 |
-| wahrscheinlich doppelt | Pflegeheim | Bochum | Belia Seniorenresidenz, ohne Straße, +49 514398100 | Belia-Seniorenresidenz, Hauptstraße 152, +49 514398100 |
-| wahrscheinlich doppelt | Pflegeheim | Erding | Fischer's Seniorenzentrum, Haager Straße 40, +49 812288025401 | Fischer´s Seniorenzentrum, Haager Straße 40, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Erding | Fischer's Seniorenzentrum, Haager Straße 40, +49 812288025401 | Fischer´s Seniorenzentrum, Haager Straße 40, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Erding | Fischer´s Seniorenzentrum, Haager Straße 40, ohne Telefon | Fischer´s Seniorenzentrum, Haager Straße 40, ohne Telefon |
-| wahrscheinlich doppelt | Pflegedienst | Kronach | Foidl, ohne Straße, +49 926163344 | Foidl, ohne Straße, +49 926163344 |
-| wahrscheinlich doppelt | Pflegeheim | Hamburg | K&S Seniorenresidenz Hamburg-Harburg, Neue Straße 26, +49 40 85186-0 | K&S Seniorenresidenz Hamburg-Harburg, Neue Straße 26, +49 40851860 |
-| wahrscheinlich doppelt | Pflegeheim | Hamburg | Johann Carl Müller Stiftung, Saseler Chaussee 135, +49 40226336800 | Johann Carl Müller Stiftung, Saselkoppel 20, +49 40226336800 |
-| wahrscheinlich doppelt | Pflegeheim | Hamburg | Johann Carl Müller Stiftung Pflegeheim, Saselkoppel 22, +49 40226336800 | Johann Carl Müller Stiftung Pflegeheim, Saselkoppel 20, +49 40226336800 |
-| wahrscheinlich doppelt | Pflegeheim | Hamburg | Seniorenheim Diesterweg Stiftung, Tierparkallee 30, ohne Telefon | Seniorenheim Diesterweg Stiftung, Tierparkallee 30, ohne Telefon |
 | Tippfehler? | Pflegeheim | Bad Bevensen | Residia SW 2, Virchowstraße 1, ohne Telefon | Residia SW1, Albert-Schweitzer-Straße 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Wolfenbüttel | Seniorenresidenz Kleine Breite, Gärtnerwinkel 1, ohne Telefon | Seniorenresidenz Kleine Breite, Gärtnerwinkel 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Schwarmstedt | Haus Dorotheenhof, Im Moorgartenfeld 4, +49 5071 961 0 | Haus Dorotheenhof, Im Moorgartenfeld 4, +49 5071 961 0 |
-| wahrscheinlich doppelt | Pflegeheim | Fürth (Bayern) | Fritz-Rupprecht-Heim, Graf-Pückler-Limpurg-Straße 77, +49 91189105000 | Fritz-Rupprecht-Heim, ohne Straße, +49 91189105000 |
-| wahrscheinlich doppelt | Pflegeheim | Lübeck | Rosenhof, Mecklenburger Landstraße, +49 4502 8603-0 | Rosenhof, Alte Werft 6, +49 4502 8603-0 |
-| wahrscheinlich doppelt | Pflegeheim | Bottrop | Malteserstift St. Suitbert, Am Quellenbusch 102, 110, +49 204130770 | Malteserstift St. Suitbert, Am Quellenbusch 100, +49 204130770 |
-| wahrscheinlich doppelt | Pflegedienst | Karlsruhe | imPuls24, Bernhard-Lichtenberg-Straße 2, +49 72114540378 | imPuls24, Mathystraße 3-5, +49 72114540378 |
-| wahrscheinlich doppelt | Pflegedienst | Euskirchen | plan a Krankenfahrdienste GmbH, Barentsstraße 9, +49 2251 9880088 | plan a Krankenfahrdienste GmbH, Augenbroicher Straße 42a, +49 2251 9880088 |
-| wahrscheinlich doppelt | Pflegeheim | Witten | Haus Buschey, Wengernstraße 53, +49 2302 93600 11 | Haus Buschey, Wengernstraße 53, +49 2302 93600 11 |
-| wahrscheinlich doppelt | Pflegeheim | Witten | Haus am Voß’schen Garten, Ruhrstraße 52, +49 2302207141 | Haus am Voß’schen Garten, Ruhrstraße 50, +49 2302207141 |
-| wahrscheinlich doppelt | Pflegeheim | Witten | Feierabendhäuser, Pferdebachstraße 43, +49 2302 1751703 | Feierabendhäuser, Pferdebachstraße 43c, +49 2302 1751703 |
-| wahrscheinlich doppelt | Pflegeheim | Lüdenscheid | Seniorenwohnheim Weststraße gemeinnützige GmbH, Weststraße 19, +49 235136420 | Seniorenwohnheim Weststraße gemeinnützige GmbH, Weststraße 21, +49 235136420 |
-| wahrscheinlich doppelt | Pflegeheim | Lüdenscheid | Seniorenzentrum Reseda Lutea, Südstraße 2, +49 1712072044 | Seniorenzentrum Reseda Lutea, Südstraße 4, +49 1712072044 |
 | Tippfehler? | Pflegeheim | Kaarst | Johanniter-Haus 1, Ober'm Garten 20a, ohne Telefon | Johanniter-Haus 2, Ober'm Garten 20b, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Würzburg | Seniorenheim Hueberspflege, Kapuzinerstraße 4, +49 9313229333 | Seniorenheim Hueberspflege, Kapuzinerstraße 4, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Essen | Alfried-Krupp-Heim, Aachener Straße 19, +49 20185460 | Alfried-Krupp-Heim, Aachener Straße 19, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Essen | Wohnanlage Drostenbusch, Drostenbusch 59, +49 20185460 | Wohnanlage Drostenbusch, Drostenbusch 55, +49 20185460 |
 | Tippfehler? | Pflegeheim | Geeste | Miteinander Pflegezentrum Geeste - Haus 1, Bahnhofstraße 44, +49 5907 3340-0 | Miteinander Pflegezentrum Geeste - Haus 2, Bahnhofstraße 50, +49 59318819010 |
-| wahrscheinlich doppelt | Pflegeheim | Kassel | Käthe-Richter-Haus, Eberhard-Wildermuth-Straße 15, ohne Telefon | Käthe-Richter-Haus, Eberhard-Wildermuth-Straße 15, ohne Telefon |
-| wahrscheinlich doppelt | Pflegedienst | Rinteln | I & K Ambulante Pflege, ohne Straße, +49 5751 8906959 | I & K Ambulante Pflege, Breite Straße 5, +49 5751 8906959 |
-| wahrscheinlich doppelt | Pflegedienst | Rinteln | I & K Ambulante Pflege, ohne Straße, +49 5751 8906959 | I & K Ambulante Pflege GmbH, Konrad-Adenauer-Straße 7, +49 5751 8 90 69 59 |
-| wahrscheinlich doppelt | Pflegedienst | Rinteln | I & K Ambulante Pflege, Breite Straße 5, +49 5751 8906959 | I & K Ambulante Pflege GmbH, Konrad-Adenauer-Straße 7, +49 5751 8 90 69 59 |
-| wahrscheinlich doppelt | Physiotherapie | Saerbeck | Physioteam Ute Dütsch, ohne Straße, +49 2574 928970 | Physioteam Ute Dütsch, Marktstraße 25, +49 2574 928970 |
-| wahrscheinlich doppelt | Physiotherapie | Pulheim | Physiopraxis Feuchter-Schuchmann, ohne Straße, +49 2238 58091 | Physiopraxis Feuchter-Schuchmann, ohne Straße, +49 2238 58091 |
-| wahrscheinlich doppelt | Krankenfahrt | Euskirchen | plan a Krankenfahrdienste GmbH, Barentsstraße 9, +49 2251 9880088 | plan a Krankenfahrdienste GmbH, Augenbroicher Straße 42a, +49 2251 9880088 |
 | Tippfehler, doppelt | Pflegeheim | Saarbrücken | Haus Franzenbrunnen 1, August-Macke-Straße 13, +49 6815009901 | Haus Franzenbrunnen 2, Louis-Pergaud-Straße 14, +49 6815009901 |
 | Tippfehler, doppelt | Pflegeheim | Saarbrücken | Haus Franzenbrunnen 1, August-Macke-Straße 13, +49 6815009901 | Haus Franzenbrunnen 3, Hans-am-Ende-Straße 1, +49 6815009901 |
 | Tippfehler, doppelt | Pflegeheim | Saarbrücken | Haus Franzenbrunnen 2, Louis-Pergaud-Straße 14, +49 6815009901 | Haus Franzenbrunnen 3, Hans-am-Ende-Straße 1, +49 6815009901 |
-| wahrscheinlich doppelt | Pflegeheim | Freinsheim | Seniorendomizil Haus Nikolas, ohne Straße, +49 635350200 | Seniorendomizil Haus Nikolas, In den Schlosswiesen 6, +49 635350200 |
-| wahrscheinlich doppelt | Pflegeheim | Gera | Betreutes Wohnen im Park, Dr.-Virchow-Straße 17, +49 365 813844 | Betreutes Wohnen im Park, Dr.-Virchow-Straße 19, +49 365 813844 |
-| wahrscheinlich doppelt | Pflegeheim | Gera | Seniorenwohnpark „Zur alten Schule II“, Lusaner Straße 24, ohne Telefon | Seniorenwohnpark „Zur alten Schule II“, Lusaner Straße 24, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Gera | Seniorenwohnpark „Zur alten Schule II“, Lusaner Straße 24, ohne Telefon | Seniorenwohnpark „Zur alten Schule II“, Lusaner Straße 24, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Gera | Seniorenwohnpark „Zur alten Schule II“, Lusaner Straße 24, ohne Telefon | Seniorenwohnpark „Zur alten Schule II“, Lusaner Straße 24, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Zeuthen | Seniorenstift am Zeuthener See, Fontaneallee 29, +49 33762 4510 | Seniorenstift am Zeuthener See, Fontaneallee 29, +49 33762 4510 |
 | Tippfehler? | Pflegeheim | Flensburg | Pro Senior I, Saturnbogen 2-6, ohne Telefon | Pro Senior II, Merkurstraße 64, +49 461 9403850 |
-| wahrscheinlich doppelt | Pflegeheim | Biederitz | Seniorenwohnpark "An der Alten Eiche", Gartenstraße 37, +49 39292 650311 | Seniorenwohnpark "An der Alten Eiche", Gartenstraße 37A, +49 39292 650311 |
-| wahrscheinlich doppelt | Pflegeheim | Leutkirch im Allgäu | Seniorenzentrum am Ringweg, Rudolph-Roth-Straße 22, +49 7561 90960 | Seniorenzentrum am Ringweg, Rudolph-Roth-Straße 26, +49 7561 90960 |
-| wahrscheinlich doppelt | Pflegedienst | Burg | Siegl Hauskrankenpflege, In der Alten Kaserne 6A, +49 3921 2563539 | Siegl Hauskrankenpflege, In der Alten Kaserne 6A, +49 3921 944770 |
-| wahrscheinlich doppelt | Pflegeheim | Emmerich am Rhein | St.-Martinus-Stift, Martinusstraße 5, +49 2828 22120 | St.-Martinus-Stift, Martinusstraße 7, +49 2828 221 20 |
-| wahrscheinlich doppelt | Pflegeheim | Bad Kreuznach | Seniorenresidenz Bellevita, Salinenstraße 147, +49 6714834252 | Seniorenresidenz Bellevita, Salinenstraße 145, +49 6714834252 |
 | Tippfehler? | Pflegeheim | Oberzent | AZURIT Seniorenzentrum Haus Cordula I, ohne Straße, +49 6275 91980 | AZURIT Seniorenzentrum Haus Cordula II, Odenwälder Landstraße 48, +49 6275 91950 |
 | Tippfehler? | Pflegeheim | Kamp-Lintfort | Friederike-Fliedner Haus Gebäude 1, Ringstraße 99-103, ohne Telefon | Friederike-Fliedner Haus Gebäude 2, Ringstraße 92, ohne Telefon |
-| wahrscheinlich doppelt | Krankenfahrt | Göttingen | Gemeinnützige Fahrdienst GmbH, Robert-Bosch-Breite 8a, +49 551 631045 | Gemeinnützige Fahrdienst GmbH, Robert-Bosch-Breite 8a, +49 551 3077500 |
-| wahrscheinlich doppelt | Pflegeheim | Leer (Ostfriesland) | Sozialwerk Leer Betreutes Wohnen, Eidtmannsweg 19, +49 491 92740 | Sozialwerk Leer Betreutes Wohnen, Eidtmannsweg 7, +49 491 92740 |
-| wahrscheinlich doppelt | Pflegeheim | Freiberg | Betreutes Wohnen "Obermarkt/Korngasse", Korngasse 5, +49 3731 3009733 | Betreutes Wohnen "Obermarkt/Korngasse", Obermarkt 4, +49 3731 3009733 |
-| wahrscheinlich doppelt | Physiotherapie | Achern | Valeofit, Hauptstraße 89, +49 7841 6406686 | Valeofit, Eisenbahnstraße 28, +49 7841 6406686 |
-| wahrscheinlich doppelt | Fußpflege | Witten | Kerstin Veit, ohne Straße, +49 2302 584322 | Kerstin Veit, ohne Straße, +49 2302 584322 |
-| wahrscheinlich doppelt | Physiotherapie | Friedrichshafen | Back2Motion, Charlottenstraße 12, +49 7541 26158 | Back2Motion, ohne Straße, +49 7541 26158 |
-| wahrscheinlich doppelt | Pflegeheim | Waldshut-Tiengen | Matthias-Claudius-Haus, ohne Straße, +49 775180150 | Matthias-Claudius-Haus, St.Blasier Straße 2, +49 7751 80150 |
-| wahrscheinlich doppelt | Physiotherapie | Frechen | Praxis für Physiotherapie Esch, Hauptstraße 170 & 172, +49 2234 13850 | Praxis für Physiotherapie Esch, Hauptstraße 170 & 172, +49 2234 13850 |
-| wahrscheinlich doppelt | Pflegeheim | Konz | Seniorenhaus Zur Buche, Granastraße 114, +49 650196930 | Seniorenhaus Zur Buche, Seif-Wald-Ring 1, +49 650196930 |
-| wahrscheinlich doppelt | Pflegeheim | Grabfeld | Seniorenlandhaus Schwickershausen, Am Hopfengarten 1, +49 36944 561-0 | Seniorenlandhaus Schwickershausen, Am Hopfengarten 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Grabfeld | Seniorenlandhaus Schwickershausen, Am Hopfengarten 1, +49 36944 561-0 | Seniorenlandhaus Schwickershausen, Am Hopfengarten 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Grabfeld | Seniorenlandhaus Schwickershausen, Am Hopfengarten 1, ohne Telefon | Seniorenlandhaus Schwickershausen, Am Hopfengarten 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Boppard | Wohnstift zum Heiligen Geist, ohne Straße, +49 6742 89544000 | Wohnstift zum Heiligen Geist, ohne Straße, +49 6742 89544000 |
-| wahrscheinlich doppelt | Pflegeheim | Euskirchen | Senioren-Park carpe diem Euskirchen, ohne Straße, +49 2251 77210 | Senioren-Park carpe diem Euskirchen, ohne Straße, +49 2251 77210 |
-| wahrscheinlich doppelt | Pflegeheim | Euskirchen | Seniorenwohnanlage „Malzfabrik“, Münstereifeler Straße 4, +49 2251900 | Seniorenwohnanlage „Malzfabrik“, Münstereifeler Straße 2, +49 2251900 |
-| wahrscheinlich doppelt | Pflegeheim | Niederwerrn | Seniorenzentrum Niederwerrn, Hohmannstraße 1, +49 9721 7302090 | Seniorenzentrum Niederwerrn, Hohmannstraße, +49 9721 7302090 |
-| wahrscheinlich doppelt | Pflegeheim | Gommern | Stiemerling Senioren-Residenz Gommern, Am Mühlenteich 1, +49 39200 7330 | Stiemerling Senioren-Residenz Gommern, Am Mühlenteich 1, ohne Telefon |
-| wahrscheinlich doppelt | Krankenfahrt | Dresden | Taxihalteplatz Lockwitz, ohne Straße, +49 351 211 211 | Taxihalteplatz Lockwitz, ohne Straße, +49 351 211 211 |
-| wahrscheinlich doppelt | Apotheke | Neuruppin | Adler Apotheke - Am Alten Rhin, Friedrich-Engels-Straße 11, +49 3391 771388 | Adler Apotheke - Am Alten Rhin, Wulkower Chaussee 2a, +49 3391 771388 |
 | Tippfehler? | Apotheke | Berlin | Cecilien-Apotheke, ohne Straße, +49 30 56400610 | Cäcilien Apotheke, Holtzendorffstraße 16, +49 303 23 81 40 |
 | Tippfehler? | Apotheke | Berlin | Löwen-Apotheke, ohne Straße, +49 30 35304740 | Möwen-Apotheke, Helgolandstraße 1, +49 30 8230 9019 |
 | Tippfehler? | Apotheke | Berlin | WitzlebenApotheke24, Kaiserdamm 24, +49 3093952030 | WitzlebenApotheke26, Kaiserdamm 26, +49 3093952000 |
 | Tippfehler? | Apotheke | Berlin | Zentrum Apotheke, Obstallee 28-30, +49 30 3633636 | Centrum Apotheke, Lipschitzallee 68, ohne Telefon |
 | Tippfehler? | Apotheke | Berlin | Kastanien Apotheke, Stendaler Straße 24, +49 30 9939169 | Kastanienaphotheke, Kastanienallee 37-38, ohne Telefon |
 | Tippfehler? | Apotheke | Berlin | Löwen Apotheke, Ollenhauerstraße 110a, +49 304122300 | Möwen-Apotheke, Helgolandstraße 1, +49 30 8230 9019 |
-| wahrscheinlich doppelt | Apotheke | Berlin | Sonnen Apotheke, Langhansstraße 82, +49 305654720 | Sonnen-Apotheke, Hultschiner Damm, +49 30 5654720 |
 | Tippfehler? | Apotheke | Berlin | Vita Apotheke, Schivelbeiner Straße 33, +49 30 4459539 | Vida Apotheke, Kleiststraße 34, ohne Telefon |
 | Tippfehler? | Apotheke | Berlin | Vita Apotheke, Schivelbeiner Straße 33, +49 30 4459539 | Vital-Apotheke, Skalitzer Straße 15, ohne Telefon |
 | Tippfehler? | Apotheke | Berlin | Aida Apotheke, Osnabrücker Straße 4, +49 30 3445656 | Vida Apotheke, Kleiststraße 34, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Berlin | Apotheke am Steubenplatz, Reichsstraße 22, ohne Telefon | Apotheke am Steubenplatz, Reichsstraße 22, ohne Telefon |
 | Tippfehler? | Apotheke | Berlin | Cäcilien Apotheke, Holtzendorffstraße 16, +49 303 23 81 40 | Cecilien-Apotheke, Gaudystraße 1, +49 30 138823550 |
 | Tippfehler? | Apotheke | Berlin | Hafen-Apotheke, Tempelhofer Damm 215, +49 307513321 | hagen apotheke, Hohenzollerndamm 94, +49 30 8264067 |
 | Tippfehler? | Apotheke | Hamburg | Vita-Apotheke, Heußweg 37, +49 40 409059 | Vital Apotheke, Scharbeutzer Straße 104b, +49 40 648 60 760 |
@@ -714,201 +537,32 @@ Automatisch erzeugt mit `node scripts/check-daten.mjs`. Nichts wurde geändert. 
 | Tippfehler? | Apotheke | Hamburg | Florian-Apotheke, Privatweg 2, ohne Telefon | Floriani-Apotheke, ohne Straße, +49 40 822286519 |
 | Tippfehler? | Apotheke | Hamburg | Hansa Apotheke, ohne Straße, +49 40 773909 | Hanse-Apotheke, Bahrenfelder Straße 175, +49 40 393474 |
 | Tippfehler? | Apotheke | Frankfurt am Main | Erlen Apotheke, ohne Straße, +49 6101 44675 | Eulen Apotheke, ohne Straße, +49 69 344464 |
-| wahrscheinlich doppelt | Apotheke | Frankfurt am Main | Struwwelpeter Apotheke, ohne Straße, +49 69 1338440 | Struwwelpeter Apotheke, ohne Straße, +49 69 1338440 |
-| wahrscheinlich doppelt | Apotheke | Nürnberg | Medicon-Apotheke, Bucher Straße 51, +49 911612363 | Medicon-Apotheke, Eibacher Hauptstraße 52-54, +49 911612363 |
-| wahrscheinlich doppelt | Apotheke | Nürnberg | Medicon-Apotheke, Bucher Straße 51, +49 911612363 | Medicon-Apotheke, Rothenburger Straße 183d, +49 911612363 |
-| wahrscheinlich doppelt | Apotheke | Nürnberg | Medicon-Apotheke, Eibacher Hauptstraße 52-54, +49 911612363 | Medicon-Apotheke, Rothenburger Straße 183d, +49 911612363 |
 | Tippfehler? | Apotheke | Nürnberg | Mohren-Apotheke, Herderstraße 9, +49 911 376672 0 | Föhren-Apotheke, Ziegelsteinstraße 22, +49 911 513530 |
-| wahrscheinlich doppelt | Pflegeheim | Urbach (Rems-Murr-Kreis) | Alexanderstift, Schloßstraße 39, +49 7181 98591-0 | Alexanderstift, Schloßstraße 37, +49 7181 98591-0 |
-| wahrscheinlich doppelt | Pflegeheim | Grömitz | Alten-, Wohn- und Pflegeheime Corinna, Mühlenstraße 3, +49 4562 1534 | Alten-, Wohn- und Pflegeheime Corinna, Kleine Weide 15, +49 4562 1534 |
-| wahrscheinlich doppelt | Apotheke | Zahna-Elster | Paracelsus-Apotheke, Friedrich-Engels Straße 4, +49 34924 20542 | Paracelsus-Apotheke, Friedrich-Engels Straße 4, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Köln | Marien-Apotheke, Schmittgasse 59, +49 2203 32498 | Marien Apotheke, ohne Straße, +49 2203 32498 |
 | Tippfehler? | Apotheke | Köln | Vita-Apotheke, Londoner Platz 2-4, +49 221 701936 | Vital-Apotheke, Olpener Straße 120, +49 221 4929390 |
 | Tippfehler? | Apotheke | Köln | Vita-Apotheke, Londoner Platz 2-4, +49 221 701936 | Viva Apotheke, Neusser Straße 280, +49 221 99029966 |
 | Tippfehler? | Apotheke | Köln | Cosmas-Apotheke, Wilhelm-Ewald-Weg 1, +49 221 7007818 | Kosmas-Apotheke, Apostelnstraße 10, +49 221 9253034 |
 | Tippfehler? | Apotheke | Köln | Kosmas-Apotheke, Apostelnstraße 10, +49 221 9253034 | Kosmos-Apotheke, Maternusplatz 9, +49 221 394555 |
-| wahrscheinlich doppelt | Apotheke | Düsseldorf | Heine Apotheke im Karree, Duisburger Straße 20, +49 211 15947760 | Heine Apotheke im Karree, Duisburger Straße 24, +49 211 15947760 |
-| wahrscheinlich doppelt | Apotheke | Düsseldorf | Apotheke Deiker Höfe, Herma-Körding-Straße 3f, ohne Telefon | Apotheke Deiker Höfe, Herma-Körding-Straße 3f, +49 211 17180900 |
-| wahrscheinlich doppelt | Apotheke | Duisburg | Bahnhof-Apotheke, Friedrich-Wilhelm-Straße 78, +49 203 20818 | Bahnhof Apotheke, Friedrich-Wilhelm-Straße 78, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Kerpen | Frings Apotheke, Kerpener Straße 157, +49 2273914888 | Frings-Apotheke, Thaliastraße 7, +49 2273 914888 |
-| wahrscheinlich doppelt | Pflegeheim | Leverkusen | St. Elisabeth, An St. Andreas, +49 21485542100 | St. Elisabeth, An Sankt Andreas, +49 21485542100 |
-| wahrscheinlich doppelt | Apotheke | Augsburg | Elisabeth Apotheke, Soldnerstraße 21, +49 821 711718 | Elisabeth Apotheke, Soldnerstraße 21, ohne Telefon |
 | Tippfehler, doppelt | Pflegeheim | Zschorlau | Betreutes Wohnen 5, An der Herr-Berge 5, +49 37752540 | Betreutes Wohnen 9, An der Herr-Berge 9, +49 37752540 |
-| wahrscheinlich doppelt | Pflegeheim | Esslingen am Neckar | Pflegeheim Obertor, Hindenburgstraße 10, +49 711 351720 | Pflegeheim Obertor, Hindenburgstraße 8, +49 711 351720 |
 | Tippfehler? | Apotheke | Bochum | Die Park Apotheke, Alte Bahnhofstraße 161, +49 234 9210445 | Mark-Apotheke, Karl-Friedrich-Straße 123, +49 234 470112 |
-| wahrscheinlich doppelt | Physiotherapie | Neubrandenburg | Träger, Friedrich-Engels-Ring 52, +49 395 56307223 | Träger, 2.Ringstraße 22, +49 395 56307223 |
-| wahrscheinlich doppelt | Pflegeheim | Pirna | Diakonisches Altenzentrum Graupa, Kastanienallee 2, +49 350156010 | Diakonisches Altenzentrum Graupa, Kastanienallee 2b, +49 350156010 |
-| wahrscheinlich doppelt | Apotheke | Dresden | City-Apotheke, Hauptstraße 7, +49 35126731960 | City-Apotheke, Schlesischer Platz 1, +49 35126731960 |
-| wahrscheinlich doppelt | Apotheke | Dresden | König Apotheke, Königstraße 29, +49 351 808470 | König-Apotheke, Königstraße 29, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Grevenbroich | Erft-Apotheke, Kölner Straße 16, +49 2181 56 53 | Erftapotheke, Kölner Straße 16, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Friedrichshafen | Seniorenzentrum Gustav-Werner-Stift Friedrichshafen, Merianstraße 12;14, +49 7541922627 | Seniorenzentrum Gustav-Werner-Stift Friedrichshafen, ohne Straße, +49 7541922627 |
-| wahrscheinlich doppelt | Apotheke | Itzehoe | Viktoria Apotheke, Kirchenstraße 23a, +49 4821 3150 | Viktoria Apotheke, Viktoriastraße 6, +49 4821 3150 |
-| wahrscheinlich doppelt | Pflegedienst | Rimbach | Helfende Hände, ohne Straße, +49 6253 860516 | Helfende Hände, Staatsstraße 33, +49 6253 860516 |
-| wahrscheinlich doppelt | Apotheke | Mühlacker | Herz Apotheke, Bahnhofstraße 32, +49 7041 817522 | Herz Apotheke, Bahnhofstraße 32, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Trebur | Gänse-Apotheke, Treburer Straße 7, +49 61477995 | Gänse-Apotheke, Treburer Straße 7, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Viernheim | Pamina, ohne Straße, +49 7225 97900 | Pamina, ohne Straße, +49 7225 97900 |
 | Tippfehler? | Apotheke | München | Barer Apotheke, Blütenstraße 20, +49 89 273 213-0 | Bären-Apotheke, Hinterbärenbadstraße 20a, +49 89 7605576 |
-| wahrscheinlich doppelt | Apotheke | München | Heideck Apotheke, Heideckstraße 31, +49 891575252 | Heideck-Apotheke, Heideckstraße 31, +49 89 1575252 |
 | Tippfehler? | Apotheke | München | TELA-Apotheke, Tegernseer Landstraße 39, +49 89 6912677 | Tell-Apotheke, Steinkirchner Straße 28, +49 89 7555515 |
 | Tippfehler? | Apotheke | München | Klosterapotheke, Max-Planck-Straße 12, +49 89 4801642 | Klösterl-Apotheke, Färbergraben 12, +49 89 54343211 |
-| wahrscheinlich doppelt | Apotheke | München | Max-Weber-Platz-Apotheke, Johannisplatz 21, +49 89 4802072 | Max-Weber-Platz-Apotheke, Innere Wiener Straße 56, +49 89 4802072 |
-| wahrscheinlich doppelt | Pflegedienst | Groß-Bieberau | Pflegedienst-Fischbachtal, Am Schaubacher Berg 28, ohne Telefon | Pflegedienst-Fischbachtal 💚, Am Schaubacher Berg 28, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Olbernhau | Altenpflegeheim »Waldblick«, Krankenhausstraße 2, +49 37360 66790 | Altenpflegeheim »Waldblick«, Krankenhausstraße 2, +49 37360 66790 |
-| wahrscheinlich doppelt | Pflegeheim | Olbernhau | Seniorenzentrum Olbernhau, Blumenauer Straße 95, +49 37360 133 | Seniorenzentrum Olbernhau, Blumenauer Straße 95, +49 37360 133 |
-| wahrscheinlich doppelt | Physiotherapie | Elmshorn | Physio Team Lieth 19, Lieth 19, +49 4121 91213 | Physioteam Lieth 19, Lieth 19, +49 4121 91213 |
-| wahrscheinlich doppelt | Physiotherapie | Eltville am Rhein | Physiomedic Eltville, Sofienstraße 2, +49 6123 794920 | Physiomedic Eltville, Ringstraße 33, +49 6123 794920 |
-| wahrscheinlich doppelt | Physiotherapie | Neukirchen (Kreis Nordfriesland) | Physiotherapie Max Heldt, Wiedingharder Weg 3, +49 4664 95571 | Physiotherapie Max Heldt, Wiedingharder Weg 3, +49 4664 95571 |
-| wahrscheinlich doppelt | Apotheke | Gera | Abakus Apotheke, Wiesestraße 202, +49 365 8008654 | Abakus Apotheke, Wiesestraße 22, +49 365 8008654 |
-| wahrscheinlich doppelt | Apotheke | Falkensee | Pegasus Apotheke, Adlerstraße 48, +49 3322 202157 | Pegasus-Apotheke, ohne Straße, +49 3322202157 |
-| wahrscheinlich doppelt | Pflegeheim | Neuhofen | Pro Seniore - Residenz Neuhofen, Speyerer Straße 8 - 10, +49 6236431000 | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10a, +49 6236431000 |
-| wahrscheinlich doppelt | Pflegeheim | Neuhofen | Pro Seniore - Residenz Neuhofen, Speyerer Straße 8 - 10, +49 6236431000 | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10b, +49 6236431000 |
-| wahrscheinlich doppelt | Pflegeheim | Neuhofen | Pro Seniore - Residenz Neuhofen, Speyerer Straße 8 - 10, +49 6236431000 | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10c, +49 6236431000 |
-| wahrscheinlich doppelt | Pflegeheim | Neuhofen | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10a, +49 6236431000 | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10b, +49 6236431000 |
-| wahrscheinlich doppelt | Pflegeheim | Neuhofen | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10a, +49 6236431000 | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10c, +49 6236431000 |
-| wahrscheinlich doppelt | Pflegeheim | Neuhofen | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10b, +49 6236431000 | Pro Seniore - Residenz Neuhofen, Speyerer Straße 10c, +49 6236431000 |
-| wahrscheinlich doppelt | Pflegeheim | Pockau-Lengefeld | Senioren- und Pflegeheim Wernsdorf, Huthaer Weg 11, +49 37367 31438 | Senioren- und Pflegeheim Wernsdorf, Huthaer Weg 11, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Huy | Seniorenzentrum Krüger, Kampweg 16, +49 39401 6360 | Seniorenzentrum Krüger, Kampweg 16, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Steinen | Seniorenzentrum Mühlehof, Mühlenweg 1, +49 762792000 | Seniorenzentrum Mühlehof, Mühlenweg 3, +49 762792000 |
-| wahrscheinlich doppelt | Fußpflege | Beverungen | Super gelaufen, ohne Straße, +49 176 76720594 | SUPER GELAUFEN, Blankenauer Straße 6, +49 176 76 72 05 94 |
-| wahrscheinlich doppelt | Pflegeheim | Wassenberg | Pflegedienste Kuijpers, Am Waldrand 3, +49 2432 919130 | Pflegedienste Kuijpers, Auf der Heide 33, +49 2432 919130 |
-| wahrscheinlich doppelt | Apotheke | Detmold | La Vie, Ernst-Hilker-Straße 15, +49 5231 3031615 | La Vie, ohne Straße, +49 5231 3031615 |
 | Tippfehler? | Apotheke | Bremerhaven | Sander Apotheke, Grashoffstraße 7, +49 471 924160 | Sander Apotheken, Pferdebade 6, +49 471 8009990 |
 | Tippfehler? | Apotheke | Bremerhaven | Sander Apotheke, Bürgermeister-Smidt-Straße 34, +49 471 944770 | Sander Apotheken, Pferdebade 6, +49 471 8009990 |
 | Tippfehler? | Pflegeheim | Königsee | Wohnstätte Johanneshof - Haus 1, Quittelsdorf, ohne Telefon | Wohnstätte Johanneshof - Haus 2, Quittelsdorf 13D, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Hennef (Sieg) | Adler-Apotheke, ohne Straße, +49 2242 2626 | Adler-Apotheke, ohne Straße, +49 2242 2626 |
-| wahrscheinlich doppelt | Apotheke | Marburg | Einhorn Apotheke, ohne Straße, +49 64211664100 | Einhorn Apotheke, ohne Straße, +49 64211664100 |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Liebknechtstraße 27, +49 3615667216 | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Liebknechtstraße 27, +49 3615667216 | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Liebknechtstraße 27, +49 3615667216 | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon | Allgemeinmedizin, Liebknechtstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Schillerstraße 35, ohne Telefon | Allgemeinmedizin, Schillerstraße 35, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, ohne Straße, +49 361 744 36990 | Allgemeinmedizin, ohne Straße, +49 361 74436990 |
-| wahrscheinlich doppelt | Hausarzt | Erfurt | Allgemeinmedizin, Klausenerstraße 29, +49 361 3731835 | Allgemeinmedizin, Klausenerstraße 29, +49 361 3735095 |
-| wahrscheinlich doppelt | Pflegeheim | Oldenburg | Seniorenwohnstift Ofenerdiek, Langenweg 152, ohne Telefon | Seniorenwohnstift Ofenerdiek, Langenweg 152, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Niedere Börde | Apotheke am Heiderand, Wolmirstedter Straße 1, +49 39202 877650 | Apotheke am Heiderand, Wolmirstedter Straße 1, ohne Telefon |
 | Tippfehler? | Apotheke | Neumünster | Friesen-Apotheke, Mühlenbrücke 5-7, +49 4321 7545448 | Freesen Apotheke, Wasbeker Straße 330, +49 4321 966880 |
 | Tippfehler? | Apotheke | Erlangen | Mohren-Apotheke, Bismarckstraße 13, +49 9131 212 67 | Föhren Apotheke, Dorfstraße 49, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Kempten (Allgäu) | Bahnhof-Apotheke, ohne Straße, +49 831 5226611 | Bahnhof-Apotheke, ohne Straße, +49 8315226611 |
-| wahrscheinlich doppelt | Hausarzt | Bad Schwalbach | Tolksdorff Löffke, ohne Straße, +49 6124 2169 | Tolksdorff, Löffke, ohne Straße, +49 6124 2169 |
-| wahrscheinlich doppelt | Hausarzt | Goslar | Gehrmann Allgemeinmedizin, ohne Straße, +49 532181959 | Gehrmann Allgemeinmedizin, ohne Straße, +49 532181959 |
-| wahrscheinlich doppelt | Hausarzt | Goslar | Gehrmann Allgemeinmedizin, ohne Straße, +49 532181959 | Gehrmann Allgemeinmedizin, ohne Straße, +49 532181959 |
-| wahrscheinlich doppelt | Hausarzt | Goslar | Gehrmann Allgemeinmedizin, ohne Straße, +49 532181959 | Gehrmann Allgemeinmedizin, ohne Straße, +49 532181959 |
-| wahrscheinlich doppelt | Apotheke | Schweich | Reuland Apotheke, Brückenstraße 20, +49 6502997550 | Reuland-Apotheke, Bei den Weiden 8, +49 6502 997550 |
-| wahrscheinlich doppelt | Pflegeheim | Hennef (Sieg) | Kurhaus Wohnresidenz, Kurhausstraße 27, ohne Telefon | Kurhaus Wohnresidenz, Kurhausstraße 27, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Ratingen | Die Hausärzte Lintorf/Hösel, ohne Straße, +49 210234440 | Die Hausärzte Lintorf/Hösel, ohne Straße, +49 210234440 |
-| wahrscheinlich doppelt | Pflegeheim | Buxtehude | Wohnstift Buxtehude, Genslerweg 4, ohne Telefon | Wohnstift Buxtehude, Genslerweg 4, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Euskirchen | Dr. med. Olaf Holstege, Christian-Schäfer-Straße 27, +49 2255 9594900 | Dr. med. Olaf Holstege, Im Reiherflug 1, +49 2255 9594900 |
-| wahrscheinlich doppelt | Pflegeheim | Hüfingen | Fürstlich Fürstenbergisches Altenpflegeheim, Hauptstraße 2, +49 771 92170 | Fürstlich Fürstenbergisches Altenpflegeheim, ohne Straße, +49 771 92170 |
-| wahrscheinlich doppelt | Hausarzt | Duisburg | Hausarztpraxis Neudorf, Mülheimer Straße 124, +49 203355663 | Hausarztpraxis Neudorf, Mülheimer Straße 124, +49 203 355663 |
-| wahrscheinlich doppelt | Apotheke | Arnsberg | Biber-Apotheke, Apothekerstraße 6, +49 2932 700077 | Biber-Apotheke, Hauptstraße 5, +49 2932 700077 |
-| wahrscheinlich doppelt | Hausarzt | Mülheim an der Ruhr | MVZ Hausärzte Ruhr, Gneisenaustraße 37, +49 20830969696 | MVZ Hausärzte Ruhr, Duisburger Straße 111, +49 208 30 96 96 96 |
-| wahrscheinlich doppelt | Pflegedienst | Borna | Nicole's Pflegedienst, Reichsstraße 18, +49 3433 2619993 | Nicole's Pflegedienst, ohne Straße, +49 3433 2619993 |
-| wahrscheinlich doppelt | Physiotherapie | Wahrenholz | Praxisteam Wahrenholz, ohne Straße, +49 1629742275 | Praxisteam Wahrenholz, ohne Straße, +49 1629742275 |
 | Tippfehler? | Pflegeheim | Zittau | Sankt Jakob - Haus I, Innere Weberstraße 41, +49 3583754130 | Sankt Jakob - Haus II, Lortzingstraße 1, +49 3583753105 |
 | Tippfehler, doppelt | Pflegeheim | Zittau | Sankt Jakob - Haus II, Lortzingstraße 1, +49 3583753105 | Sankt Jakob - Haus III, Weinauring 2, +49 3583753105 |
-| wahrscheinlich doppelt | Pflegeheim | Lemförde | Schöner Wohnen und Leben, Am Burggraben 21, +49 5443 9910 | Schöner Wohnen und Leben, Am Burggraben 13, +49 5443 9910 |
-| wahrscheinlich doppelt | Pflegeheim | Bad Orb | Seniorenwohnanlage Im Spitalgarten, Frankfurter Straße 1a, ohne Telefon | Seniorenwohnanlage Im Spitalgarten, Frankfurter Straße 1a, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Ganderkesee | Wohnpark Ellerbäke, An der Ellerbäke 1, +49 4223 9251-0 | Wohnpark Ellerbäke, An der Ellerbäke 1, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Gummersbach | Agger-Apotheke, Königstraße 4-6, +49 2261 98450 | Agger-Apotheke, Königstraße 4, +49 2261 98450 |
-| wahrscheinlich doppelt | Pflegeheim | Mellrichstadt | Franziska-Streitel-Seniorenheim, Suhlesstraße 17, ohne Telefon | Franziska-Streitel-Seniorenheim, Suhlesstraße 17, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Hanstedt | Wohnen, Theodor-Storm-Straße 38, +49 417188900 | Wohnen, Theodor-Storm-Straße 36, +49 417188900 |
-| wahrscheinlich doppelt | Apotheke | Rudolstadt | Sonnen-Apotheke, Wilhelm-Wander-Straße 27, +49 3672 315696 | Sonnen-Apotheke, Neue Schulstraße 59a, +49 3672 315696 |
-| wahrscheinlich doppelt | Hausarzt | Eisenach | Allgemeinmedizin, Karlsplatz 2, +49 3691213572 | Allgemeinmedizin, Karlsplatz 2, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Grammetal | Allgemeinmedizin, Schloßgasse 18, +49 3643 825115 | Allgemeinmedizin, Nohraer Weg 1, +49 3643 825115 |
-| wahrscheinlich doppelt | Pflegeheim | Hilgermissen | Alten- und Pflegeheim Kastanienhof, ohne Straße, +49 4256 93 000 | Alten- und Pflegeheim Kastanienhof, ohne Straße, +49 4256 93 000 |
-| wahrscheinlich doppelt | Pflegeheim | Hilgermissen | Alten- und Pflegeheim Kastanienhof, ohne Straße, +49 4256 93 000 | Alten- und Pflegeheim Kastanienhof, ohne Straße, +49 4256 93 000 |
-| wahrscheinlich doppelt | Pflegeheim | Hilgermissen | Alten- und Pflegeheim Kastanienhof, ohne Straße, +49 4256 93 000 | Alten- und Pflegeheim Kastanienhof, ohne Straße, +49 4256 93 000 |
-| wahrscheinlich doppelt | Pflegeheim | Taucha | Seniorenwohnanlage Taucha, Leipziger Straße 3c, +49 34298 489581 | Seniorenwohnanlage Taucha, Leipziger Straße 3a-b, +49 34298 489581 |
 | Tippfehler, doppelt | Krankenfahrt | Dortmund | Borsigplatz 1, Borsigplatz, +49 231 144444 | Borsigplatz 2, Borsigplatz, +49 231 144444 |
-| wahrscheinlich doppelt | Krankenfahrt | Dortmund | Studio, Hansastraße, +49 231 144444 | Studio, Hansastraße, +49 231 144444 |
-| wahrscheinlich doppelt | Apotheke | Leinefelde-Worbis | Stadt-Apotheke, Nordhäuser Straße 2, +49 36074 92233 | Stadt-Apotheke, Dr.-August-Hübenthal-Straße 1, +49 36074 92233 |
-| wahrscheinlich doppelt | Apotheke | Borna | Apotheke "Am Krankenhaus", Rudolf-Virchow-Straße 4, +49 3433 274 30 | Apotheke am Krankenhaus, Rudolf-Virchow-Straße 4, +49 3433 27430 |
 | Tippfehler? | Apotheke | Eckernförde | Löwen-Apotheke, Kieler Straße 23, +49 4351 2970 | Möwen-Apotheke, Kieler Straße 66, +49 4351 3211 |
-| wahrscheinlich doppelt | Apotheke | Wittlich | Bahnhof-Apotheke, Kurfürstenstraße 2c, +49 6571 96540 | Bahnhof-Apotheke, Am Kolpinghaus 1, +49 6571 96540 |
-| wahrscheinlich doppelt | Pflegeheim | Rheinstetten | Caritas Seniorenzentrum Sankt Martin, Kastenwörthstraße 12, +49 721 203950 | Caritas Seniorenzentrum Sankt Martin, Kastenwörthstraße 10, +49 721 203950 |
-| wahrscheinlich doppelt | Hausarzt | Rostock | Hausarztpraxis, Hannes-Meyer-Platz 13, +49 381 69 64 76 | Hausarztpraxis, Hannes-Meyer-Platz 13, +49 381 69 64 76 |
-| wahrscheinlich doppelt | Hausarzt | Groitzsch | Facharzt für Allgemeinmedizin, Friedrich-Ebert-Straße 15, +49 34296 42242 | Facharzt für Allgemeinmedizin, Friedrich-Ebert-Straße 15, +49 34296 42241 |
 | Tippfehler? | Hausarzt | Wetter (Ruhr) | Fachärzte für Allgemeinmedizin, ohne Straße, +49 2335 4317 | Facharzt für Allgemeinmedizin, ohne Straße, +49 2335 5315 |
-| wahrscheinlich doppelt | Hausarzt | Leonberg | Uwe Hinz, Graf-Ulrich-Straße 6, ohne Telefon | Uwe Hinz, Graf-Ulrich-Straße 6, +49 7152 21966 |
-| wahrscheinlich doppelt | Apotheke | Oranienbaum-Wörlitz | Park-Apotheke, Erdmannsdorffstraße 65, ohne Telefon | Park-Apotheke, Erdmannsdorffstraße 65, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Wunstorf | Praxisgemeinschaft für Familienmedizin, Hagenburger Straße 1, +49 5031 95130 | Praxisgemeinschaft für Familienmedizin, Neustädter Straße 8, +49 5031 95130 |
 | Tippfehler? | Hausarzt | Reutlingen | Hausarztpaxis Oferdingen, Lindberghstraße 3, +49 7121 1451900 | Hausarztpraxis Oferdingen, ohne Straße, +49 7121 1451909 |
-| wahrscheinlich doppelt | Hausarzt | Arnstadt | Allgemeinmedizin, Holzmarkt 24, +49 3628917650 | Allgemeinmedizin, Holzmarkt 22, +49 3628917650 |
-| wahrscheinlich doppelt | Hausarzt | Arnstadt | Allgemeinmedizin, Holzmarkt 24, +49 3628917650 | Allgemeinmedizin, Holzmarkt 22, +49 3628917650 |
-| wahrscheinlich doppelt | Hausarzt | Arnstadt | Allgemeinmedizin, Holzmarkt 22, +49 3628917650 | Allgemeinmedizin, Holzmarkt 22, +49 3628917650 |
-| wahrscheinlich doppelt | Pflegeheim | Rendsburg | Neue Heimat Rendsburg, Schleswiger Chaussee 42, ohne Telefon | Neue Heimat Rendsburg, Schleswiger Chaussee 42, ohne Telefon |
-| wahrscheinlich doppelt | Rehasport | Leipzig | Anderthalbfeldsporthalle, ohne Straße, +49 3411239425 | Anderthalbfeldsporthalle, ohne Straße, +49 3411239425 |
-| wahrscheinlich doppelt | Rehasport | Leipzig | Anderthalbfeldsporthalle, ohne Straße, +49 3411239425 | Anderthalbfeldsporthalle, ohne Straße, +49 3411239425 |
-| wahrscheinlich doppelt | Rehasport | Leipzig | Anderthalbfeldsporthalle, ohne Straße, +49 3411239425 | Anderthalbfeldsporthalle, ohne Straße, +49 3411239425 |
-| wahrscheinlich doppelt | Rehasport | Leipzig | Einfeldsporthalle, Portitzer Straße, +49 3411239425 | Einfeldsporthalle, ohne Straße, +49 3411239425 |
-| wahrscheinlich doppelt | Pflegeheim | Kempten (Allgäu) | AllgäuStift Marienpark Gesundheits- und Pflegezentrum, Rübezahlweg 1, ohne Telefon | AllgäuStift Marienpark Gesundheits- und Pflegezentrum, Rübezahlweg 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Kempten (Allgäu) | AllgäuStift Marienpark Gesundheits- und Pflegezentrum, Rübezahlweg 1, ohne Telefon | AllgäuStift Marienpark Gesundheits- und Pflegezentrum, Rübezahlweg 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Kempten (Allgäu) | AllgäuStift Marienpark Gesundheits- und Pflegezentrum, Rübezahlweg 1, ohne Telefon | AllgäuStift Marienpark Gesundheits- und Pflegezentrum, Rübezahlweg 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Kempten (Allgäu) | Seniorenbetreuung Altstadt, Mehlstraße 4, ohne Telefon | Seniorenbetreuung Altstadt, Mehlstraße 4, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Neustadt in Holstein | Dana Ostsee Seniorenresidenz, Am Kiebitzberg 11, +49 511701430 | Dana Ostsee Seniorenresidenz, Am Kiebitzberg 9, +49 511701430 |
-| wahrscheinlich doppelt | Pflegeheim | Sandhausen | Domizil am Leimbach, Bahnhofstraße 78, ohne Telefon | Domizil am Leimbach, Bahnhofstraße 78, ohne Telefon |
-| wahrscheinlich doppelt | Krankenfahrt | Riesa | Provitus Fahrdienst, Hauptstraße 101, +49 3525 6577730 | Provitus Fahrdienst, ohne Straße, +49 3525 6577730 |
-| wahrscheinlich doppelt | Apotheke | Wetter (Ruhr) | Adler Apotheke, ohne Straße, +49 2335 60221 | Adler-Apotheke, Hauptstraße 30, +49 2335 6 02 21 |
-| wahrscheinlich doppelt | Apotheke | Rotenburg | Sonnen Apotheke, Große Straße 56, ohne Telefon | Sonnenapotheke, Große Straße 56, +49 4261 3330 |
-| wahrscheinlich doppelt | Pflegeheim | Wiefelstede | Partineum Seniorenpflegeheim Wiefelstede, ohne Straße, +49 4402 9620 | Partineum Seniorenpflegeheim Wiefelstede, Hauptstraße 15c, +49 4402 9620 |
-| wahrscheinlich doppelt | Pflegeheim | Unkel | Altenheim Christinenstift, Kirchstraße 12, ohne Telefon | Altenheim Christinenstift, Kirchstraße 12, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Eutin | Voss Apotheke, Peterstraße 30, ohne Telefon | Voss-Apotheke, Peterstraße 30, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Arnsberg | Hausarztzentrum Neheim-Hüsten, Theodor-Cosack-Straße 2, ohne Telefon | Hausarztzentrum Neheim-Hüsten, Theodor-Cosack-Straße 2, ohne Telefon |
 | Tippfehler? | Pflegeheim | Walldorf | Hopp Stift I, Badstraße 5, ohne Telefon | Hopp Stift II, Bahnhofstraße 26, ohne Telefon |
 | Tippfehler? | Pflegeheim | Bad Liebenstein | Seniorenpflege "Glücksbrunn" 1, Johann-Christian-von-Weiß-Straße 7, ohne Telefon | Seniorenpflege "Glücksbrunn" 2, Johann-Christian-von-Weiß-Straße 8, ohne Telefon |
-| wahrscheinlich doppelt | Fußpflege | Wetter (Ruhr) | Irmhild Krebs, ohne Straße, +49 2335 61642 | Irmhild Krebs, ohne Straße, +49 2335 61642 |
-| wahrscheinlich doppelt | Physiotherapie | Borchen | Physiopraxis Stoppelkamp, Paderborner Straße 9, +49 5251 8738187 | Physiopraxis Stoppelkamp, Laurentiusstraße 10, +49 5251 873 8187 |
-| wahrscheinlich doppelt | Pflegeheim | Oerlenbach | Seniorenhaus Kramerswiesen, Kramerswiesen 2, ohne Telefon | Seniorenhaus Kramerswiesen, Kramerswiesen 2, +49 9725 704730 |
-| wahrscheinlich doppelt | Pflegeheim | Weinheim | GRN-Betreuungszentrum Weinheim, Röntgenstraße 5, ohne Telefon | GRN-Betreuungszentrum Weinheim, Röntgenstraße 5, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Dittelbrunn | Brunnen-Apotheke, Hauptstraße 3A, ohne Telefon | Brunnen-Apotheke, Hauptstraße 3A, ohne Telefon |
 | Tippfehler? | Pflegedienst | Wallenhorst | Caritas Sozialstations, Bergstraße 6, ohne Telefon | Caritas-Sozialstation, Bergstraße 6a, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Dittelbrunn | Die Hausärzte Dittelbrunn, Hauptstraße 3B, ohne Telefon | Die Hausärzte Dittelbrunn, Hauptstraße 3B, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Untermaßfeld | Dipl. - Med. Brigitte Plath, Friedrich-Engels-Straße 3, +49 369492302 | Dipl. - Med. Brigitte Plath, Friedrich-Engels-Straße 3, +49 49369492303 |
-| wahrscheinlich doppelt | Hausarzt | Diespeck | Dr. med. Christian Lotter praktischer Arzt Sportmedizin, Sandstraße 3, +49 9161 876747 | Dr. med. Christian Lotter praktischer Arzt Sportmedizin, Sandstraße 3, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Bernburg | Seniorenpflegeheim Rosenblick, Karl-Marx-Straße 30, ohne Telefon | Seniorenpflegeheim Rosenblick, Karl-Marx-Straße 30, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Spardorf | Europa-Apotheke, Alte Ziegelei 3, +49 91319968626 | Europa-Apotheke, Alte Ziegelei 3, +49 91319968626 |
-| wahrscheinlich doppelt | Pflegeheim | Vlotho | Fährhof, Weserstraße 32, ohne Telefon | Fährhof, Weserstraße 32, ohne Telefon |
-| wahrscheinlich doppelt | Fußpflege | Recklinghausen | Podologische Praxis Neue Mitte, Ehlingstraße 66, ohne Telefon | Podologische Praxis Neue Mitte, Ehlingstraße 66, +49 2361 4037428 |
-| wahrscheinlich doppelt | Hausarzt | Ried | Hausarztpraxis Ried, Sirchenrieder Straße 2, +49 82338489330 | Hausarztpraxis Ried, Hauptstraße 3, +49 82338489330 |
-| wahrscheinlich doppelt | Fußpflege | Seelze | Gut zu Fuß - Fußpflege - Gabi Palm, Hannoversche Straße 9, +49 172 510 50 65 | Gut zu Fuß - Fußpflege - Gabi Palm, Hannoversche Straße 9, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Bad Tölz | Haus am Park, Buchener Straße 6, ohne Telefon | Haus am Park, Buchener Straße 6, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Olpe | Service-Wohnen im WohnGut Osterseifen, Im Osterseifen 1, ohne Telefon | Service-Wohnen im WohnGut Osterseifen, Im Osterseifen 1, ohne Telefon |
-| wahrscheinlich doppelt | Hausarzt | Kemberg | Hausarztpraxis Baur, Leipziger Straße 63, +49 3492120633 | Hausarztpraxis Baur, Leipziger Straße 63, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Südlohn | Henricus-Stift, Breul 6, ohne Telefon | Henricus-Stift, Breul 6, ohne Telefon |
-| wahrscheinlich doppelt | Pflegedienst | Rabenau (Sächsische Schweiz-Osterzgebirge) | Josef Czirfusz KFZ-Wasch- und Pflegedienst, Bahnhofstraße 20, +49 351 6413976 | Josef Czirfusz KFZ-Wasch- und Pflegedienst, Bahnhofstraße 20, +49 351 6413976 |
-| wahrscheinlich doppelt | Physiotherapie | Kahl am Main | Kahlwiesenhof, Kahlwiesenstraße 1, +49 6188 3630 | Kahlwiesenhof, Kahlwiesenstraße 1, +49 6188 3630 |
-| wahrscheinlich doppelt | Pflegeheim | Tamm | Kleeblatt Pflegeheim, Im Länderrain 2, +49 7141 968200 | Kleeblatt Pflegeheim, Im Länderrain 2, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Trostberg | Kreisaltenheim Trostberg, Schedling 8, ohne Telefon | Kreisaltenheim Trostberg, Schedling 8, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Trostberg | Kreisaltenheim Trostberg, Schedling 8, ohne Telefon | Kreisaltenheim Trostberg, Schedling 8, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Trostberg | Kreisaltenheim Trostberg, Schedling 8, ohne Telefon | Kreisaltenheim Trostberg, Schedling 8, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Vilgertshofen | Kreisseniorenheim, Ulrichstraße 2, ohne Telefon | Kreisseniorenheim, Ulrichstraße 2, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Schönefeld | metropolitan pharmacy, Willy-Brandt-Platz 1, ohne Telefon | Metropolitan Pharmacy, Willy-Brandt-Platz 1, ohne Telefon |
-| wahrscheinlich doppelt | Pflegedienst | Seligenstadt | Mobiler Pflegedienst St Agnes, Im Mittelfeld 1, ohne Telefon | Mobiler Pflegedienst St. Agnes, Im Mittelfeld 1, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Bellheim | Sonnen Apotheke, ohne Straße, +49 727274488 | Sonnen Apotheke, Schulstraße 45, +49 7272 74488 |
-| wahrscheinlich doppelt | Pflegeheim | Butjadingen | Pflegeheim Haus Ruhwarden, Ruhwarder Straße 8, ohne Telefon | Pflegeheim Haus Ruhwarden, Ruhwarder Straße 8, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Bad Schmiedeberg | Pflegezentrum am Kurpark, Moschwiger Straße 12, ohne Telefon | Pflegezentrum am Kurpark, Moschwiger Straße 12, ohne Telefon |
-| wahrscheinlich doppelt | Physiotherapie | Löhne | Physio Praxis Marion Gräfe, Goethestraße 12, ohne Telefon | Physio Praxis Marion Gräfe, Goethestraße 12, ohne Telefon |
-| wahrscheinlich doppelt | Fußpflege | Aßlar | Podologische Praxis Kraus, Erwin-Debus-Straße 33, +49 6441 981330 | Podologische Praxis Kraus, Herborner Straße 25, +49 6441981330 |
-| wahrscheinlich doppelt | Hausarzt | Diepholz | Praxis Kirchberg & Blesken, Bahnhofstraße 7, +49 5441 3239 | Praxis Kirchberg & Blesken, Steinstraße 21, +49 5441 3239 |
 | Tippfehler, doppelt | Pflegeheim | Großhansdorf | Rosenhof Großhansdorf I, Hoisdorfer Landstraße, +49 8008802208 | Rosenhof Großhansdorf II, Hoisdorfer Landstraße 72, +49 8008802208 |
-| wahrscheinlich doppelt | Pflegeheim | Wagenfeld | Seniorenzentrum Wagenfeld, Marsstraße 6, +49 5444 982-0 | Seniorenzentrum Wagenfeld, Marsstraße 15, +49 5444 982-0 |
-| wahrscheinlich doppelt | Pflegeheim | Vreden | Seniorenheim St. Georg, Butenwall 3, ohne Telefon | Seniorenheim St. Georg, Butenwall 3, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Ellefeld | Seniorenpflegeheim Anne-Katrin Frank, Bahnhofstraße 6, +49 3745 70983 | Seniorenpflegeheim Anne-Katrin Frank, Bahnhofstraße 4, +49 3745 70983 |
-| wahrscheinlich doppelt | Pflegeheim | Höpfingen | Seniorenpflegeheim Höpfingen, Bruno-Störzer-Weg 1A, ohne Telefon | Seniorenpflegeheim Höpfingen, Bruno-Störzer-Weg 1A, +49 6283 940980 |
-| wahrscheinlich doppelt | Pflegeheim | Kemberg | Seniorenresidenz "Marie Juchacz", Markt 9, +49 34921 629411 | Seniorenresidenz "Marie Juchacz", Markt 9, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Burglengenfeld | Seniorenresidenz Naabtalpark, Im Naabtalpark, ohne Telefon | Seniorenresidenz Naabtalpark, Im Naabtalpark, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Nuthetal | Seniorenresidenz Saarmund, Alleestraße 14, ohne Telefon | Seniorenresidenz Saarmund, Alleestraße 14, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Stegen | Seniorenwohnanlage Pater Middendorf, Stockacker 5, +49 7661 982451 | Seniorenwohnanlage Pater Middendorf, Stockacker 3, +49 7661 982451 |
-| wahrscheinlich doppelt | Pflegeheim | Gransee | Seniorenwohnstätte Gransee, Oranienburger Straße 63A, ohne Telefon | Seniorenwohnstätte Gransee, Oranienburger Straße 63A, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Grafenau (Landkreis Böblingen) | Seniorenzentrum Adrienne von Bülow, Döffinger Straße 30, ohne Telefon | Seniorenzentrum Adrienne von Bülow, Döffinger Straße 30, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Probstzella | Seniorenzentrum Bocksberg, Bocksbergweg 3, ohne Telefon | Seniorenzentrum Bocksberg, Bocksbergweg 3, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Probstzella | Seniorenzentrum Bocksberg, Bocksbergweg 3, ohne Telefon | Seniorenzentrum Bocksberg, Bocksbergweg 3, ohne Telefon |
-| wahrscheinlich doppelt | Pflegeheim | Probstzella | Seniorenzentrum Bocksberg, Bocksbergweg 3, ohne Telefon | Seniorenzentrum Bocksberg, Bocksbergweg 3, ohne Telefon |
 | Tippfehler? | Pflegeheim | Gornau | Seniorenzentrum Gornau Haus 1, Dittersdorfer Straße 9, ohne Telefon | Seniorenzentrum Gornau Haus 2, Alte Festwiese 2, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Jessen (Elster) | Spitzweg-Apotheke, Lange Straße 1, ohne Telefon | Spitzweg-Apotheke, Lange Straße 1, ohne Telefon |
-| wahrscheinlich doppelt | Apotheke | Limbach | Stern Apotheke, Scheringer Straße 14a, ohne Telefon | Stern Apotheke, Scheringer Straße 14a, ohne Telefon |
 | Tippfehler? | Pflegeheim | Harsefeld | Wohnpark Königshof eG Haus 1, Buxtehuder Straße 22a, ohne Telefon | Wohnpark Königshof eG Haus 2, Buxtehuder Straße 22b, ohne Telefon |
 | Tippfehler? | Pflegeheim | Harsefeld | Wohnpark Königshof eG Haus 1, Buxtehuder Straße 22a, ohne Telefon | Wohnpark Königshof eG Haus 3, Buxtehuder Straße 22c, ohne Telefon |
 | Tippfehler? | Pflegeheim | Harsefeld | Wohnpark Königshof eG Haus 1, Buxtehuder Straße 22a, ohne Telefon | Wohnpark Königshof eG Haus 4, Buxtehuder Straße 22d, ohne Telefon |

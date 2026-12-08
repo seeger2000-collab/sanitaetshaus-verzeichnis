@@ -1,4 +1,5 @@
 // Führt OSM-Daten, Website-Auswertung und manuelle Ergänzungen zu src/data/*.json zusammen.
+import { normName, phoneDigits } from './namen.mjs';
 import { BEDARF, bedarfMask } from './bedarf.mjs';
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { FEATURES, KASSEN, FEATURES_BY_CAT } from './features.mjs';
@@ -111,6 +112,43 @@ for (const s of [...osm.shops, ...extra.filter((x) => x.cat === cat.key)]) {
 
 // Einträge ohne Straßenadresse und ohne Telefon sind für Suchende nicht erreichbar: weglassen (Wunsch JS, 2026-10-04)
 for (let i = all.length - 1; i >= 0; i--) if (!all[i].street && !all[i].phone && !all[i].featured) all.splice(i, 1);
+// Sichere Dubletten ausblenden (JS 8.12.2026, Qualitäts-Check Punkt 8): gleiche Kategorie, gleicher Ort, gleicher Name
+// (ohne GmbH, Umlaute usw.) und dazu gleiche Telefonnummer oder gleiche Straße. Meist steht der Betrieb in OpenStreetMap
+// doppelt (Punkt und Gebäude). Der vollständigere Eintrag bleibt, fehlende Angaben werden aus dem anderen ergänzt.
+// Top-Einträge und vom Betrieb bestätigte Einträge werden nie ausgeblendet. Unsichere Fälle meldet scripts/check-daten.mjs.
+{
+  const score = (s) => (s.featured ? 1000 : 0) + (s.confirmedAt ? 500 : 0) + s.features.length * 10 + ['phone', 'website', 'street', 'openingHours', 'email', 'postcode', 'booking'].filter((k) => s[k]).length;
+  const groups = new Map();
+  for (const s of all) {
+    const n = normName(s.name);
+    if (n.length < 5) continue;
+    const k = `${s.cat}|${s.cityArea.id}|${n}`;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(s);
+  }
+  const drop = new Set();
+  for (const list of groups.values()) {
+    if (list.length < 2) continue;
+    list.sort((a, b) => score(b) - score(a));
+    for (let i = 0; i < list.length; i++) {
+      const keep = list[i];
+      if (drop.has(keep)) continue;
+      for (let j = i + 1; j < list.length; j++) {
+        const d = list[j];
+        if (drop.has(d) || d.featured || d.confirmedAt) continue;
+        const pk = phoneDigits(keep.phone), pd = phoneDigits(d.phone);
+        const same = (pk.length >= 7 && pk === pd) || (keep.street && keep.street === d.street);
+        if (!same) continue;
+        for (const f of ['phone', 'website', 'email', 'street', 'postcode', 'openingHours', 'hoursSource', 'booking', 'wheelchair', 'image', 'websiteCheckedAt']) if (!keep[f] && d[f]) keep[f] = d[f];
+        if (!keep.lat && d.lat) { keep.lat = d.lat; keep.lon = d.lon; }
+        for (const f of d.features) if (!keep.features.includes(f)) { keep.features.push(f); if (d.evidence?.[f]) keep.evidence = { ...keep.evidence, [f]: d.evidence[f] }; }
+        drop.add(d);
+      }
+    }
+  }
+  for (let i = all.length - 1; i >= 0; i--) if (drop.has(all[i])) all.splice(i, 1);
+  console.log(`${drop.size} Dubletten ausgeblendet`);
+}
 // Städte: Name eindeutig machen (z. B. zwei "Brühl"), sonst Landkreis anhängen
 const cityById = new Map();
 for (const s of all) {
