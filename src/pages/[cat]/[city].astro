@@ -1,4 +1,5 @@
 ---
+import { NOINDEX_CATS } from '../../config';
 import { stripTags } from '../../lib/recht';
 import Base from '../../layouts/Base.astro';
 import ProviderList from '../../components/ProviderList.astro';
@@ -43,7 +44,7 @@ const nearCities = allCities.filter((c) => c.slug !== city.slug && c.counts[cat.
   title={fit([...(n >= 3 && titleFeats.length ? [3, 2, 1].map((k) => `${cat.label} ${city.label}: ${titleFeats.slice(0, k).join(', ')}`) : []), text.title(city.label, n), text.title2(city.label), `${cat.label} ${city.label}: Telefon und Adresse`, `${cat.label} ${city.label}`])}
   description={`${cat.label} in ${city.label}${nearby.length ? ' und Umgebung' : ''}: Adresse, Telefon, Öffnungszeiten${featTitle ? ', ' + localFeats.slice(0, 3).map((x) => x.f.label).join(', ') : ' und Leistungen'}. ${text.intro}`}
   jsonLd={featFaq.length ? [itemList, faqLd] : [itemList]}
-  noindex={n < 3}
+  noindex={n < 3 || NOINDEX_CATS.includes(cat.key)}
   crumbs={[{ href: `/${cat.slug}/`, label: cat.label }, { href: `/${cat.slug}/${city.slug}/`, label: city.label }]}>
   <h1>{text.h1(city.label)}</h1>
   <p class="lead">{n === 1 ? cat.one : cat.many} in {city.label}{city.district && city.district !== city.name ? ` (${city.district})` : ''}. {text.intro}</p>
