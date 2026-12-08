@@ -13,6 +13,7 @@
     "preview": "astro preview",
     "check": "node scripts/check-site.mjs",
     "check:online": "node scripts/check-site.mjs --online",
+    "check:daten": "node scripts/check-daten.mjs",
     "test:funktion": "node scripts/test-funktion.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "seo:onpage": "node scripts/seo/onpage.mjs scripts/seo/konkurrenz.txt > reports/onpage/konkurrenz.json",
