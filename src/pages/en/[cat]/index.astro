@@ -1,4 +1,5 @@
 ---
+import { NOINDEX_CATS } from '../../../config';
 // Englische Kategorieseiten (/en/<kategorie>/). Texte: src/i18n/en.ts. Ortsseiten bleiben deutsch.
 import Base from '../../../layouts/Base.astro';
 import Finder from '../../../components/Finder.astro';
@@ -11,7 +12,7 @@ export function getStaticPaths() {
 const { cat } = Astro.props;
 const C = L.cats[cat.key];
 ---
-<Base title={C.title!} description={C.intro!} crumbs={[{ href: lp(lang, `/${cat.slug}/`), label: C.label }]}>
+<Base noindex={NOINDEX_CATS.includes(cat.key)} title={C.title!} description={C.intro!} crumbs={[{ href: lp(lang, `/${cat.slug}/`), label: C.label }]}>
   <h1>{C.h1}</h1>
   <p class="lead">{C.intro}</p>
   <Finder lang={lang} preset={{ kind: 'cat', i: categories.findIndex((c) => c.key === cat.key), label: C.label, current: lp(lang, `/${cat.slug}/`) }} />

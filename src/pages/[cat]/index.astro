@@ -1,4 +1,5 @@
 ---
+import { NOINDEX_CATS } from '../../config';
 import Base from '../../layouts/Base.astro';
 import Finder from '../../components/Finder.astro';
 import OrteListe from '../../components/OrteListe.astro';
@@ -18,7 +19,7 @@ const guide = text.guide ? GUIDES.find((g) => `/ratgeber/${g.slug}/` === text.gu
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: text.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) } })) };
 const orte = allCities.filter((c) => c.counts[cat.key]).map((c) => ({ label: c.label, href: `/${cat.slug}/${c.slug}/`, state: c.state }));
 ---
-<Base title={fit([...((cat.features || []).length ? [3, 2].map((k) => `${cat.label} in der Nähe: ${[...cat.features].sort((a, b) => b.count - a.count).slice(0, k).map((f) => f.short).join(', ')}`) : []), `${cat.label} in der Nähe: mit Telefon, Route, Öffnungszeiten`])} description={`${cat.label} in Ihrer Nähe finden: Ort oder PLZ eingeben, mit Karte, Telefon und Route. ${text.intro}`} jsonLd={[faqLd]} crumbs={[{ href: `/${cat.slug}/`, label: cat.label }]}>
+<Base noindex={NOINDEX_CATS.includes(cat.key)} title={fit([...((cat.features || []).length ? [3, 2].map((k) => `${cat.label} in der Nähe: ${[...cat.features].sort((a, b) => b.count - a.count).slice(0, k).map((f) => f.short).join(', ')}`) : []), `${cat.label} in der Nähe: mit Telefon, Route, Öffnungszeiten`])} description={`${cat.label} in Ihrer Nähe finden: Ort oder PLZ eingeben, mit Karte, Telefon und Route. ${text.intro}`} jsonLd={[faqLd]} crumbs={[{ href: `/${cat.slug}/`, label: cat.label }]}>
   <h1>{cat.label} in Ihrer Nähe</h1>
   <p class="lead">{text.intro}</p>
   <Finder preset={{ kind: 'cat', i: categories.findIndex((c) => c.key === cat.key), label: cat.label, current: `/${cat.slug}/` }} />

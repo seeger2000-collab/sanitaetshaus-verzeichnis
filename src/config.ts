@@ -38,3 +38,8 @@ export const AFFILIATE = {
 export const ANALYTICS = {
   cloudflareToken: '79b87a5df0f848faab4d292fd94b42be',
 };
+
+// Kategorien, deren Seiten (Kategorie-, Orts- und übersetzte Seiten) vorerst nicht in den Google-Index sollen.
+// JS 8.12.2026 (Qualitäts-Check Punkt 6): Apotheken und Hausärzte liegen am weitesten vom Kern „Hilfsmittel und Pflege“
+// und treffen auf sehr starke Konkurrenz. Für Besucher bleiben die Seiten erreichbar. Nach der Erholung einzeln wieder freigeben.
+export const NOINDEX_CATS: string[] = ['apotheke', 'arzt'];
