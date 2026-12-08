@@ -5,7 +5,7 @@ import { GUIDES } from '../../lib/ratgeber';
 import { BEGRIFFE } from '../../lib/begriffe';
 const begriffe = Object.values(BEGRIFFE).sort((a, b) => a.term.localeCompare(b.term, 'de'));
 ---
-<Base title="Ratgeber: Hilfsmittel, Pflegegrad, Rezept und Krankenkasse" description="Antworten mit Gesetzesangabe auf die häufigsten Fragen: Pflegegrad beantragen, Pflegebett, Rollator auf Rezept, Kompressionsstrümpfe, Einlagen, Pflegebox, Krankenfahrten, Treppenlift und Badumbau." crumbs={[{ href: '/ratgeber/', label: 'Ratgeber' }]}>
+<Base title="Ratgeber: Hilfsmittel, Pflegegrad, Rezept und Krankenkasse" description="Antworten mit Gesetzesangabe auf die häufigsten Fragen: Pflegegrad beantragen, Pflegebett, Rollator auf Rezept, Kompressionsstrümpfe, Einlagen, Fußpflege und Podologie, Pflegebox, Krankenfahrten, Treppenlift und Badumbau." crumbs={[{ href: '/ratgeber/', label: 'Ratgeber' }]}>
   <h1>Ratgeber</h1>
   <p class="lead">Die Fragen, die Menschen am häufigsten zu Hilfsmitteln, Pflege und Kosten stellen. Jede Kostenaussage nennt die Vorschrift, aus der sie folgt.</p>
   <ul class="grid">{GUIDES.map((g) => <li><a class="tile" href={u(`/ratgeber/${g.slug}/`)}>{g.h1}</a></li>)}</ul>

@@ -1,5 +1,5 @@
 // Ratgeber-Seiten. Themen und Fragen stammen aus der Keyword-Recherche (reports/keywords/keywords.json).
-import { sgb5, sgb11, sgb9, ktRL, hmv, estg, bgb, sgg, hilfsmRL } from './recht';
+import { sgb5, sgb11, sgb9, ktRL, hmv, estg, bgb, sgg, hilfsmRL, heilmRL, heilmRLp, podg, chronRL } from './recht';
 // Häufige Suchanfrage (Keywords November 2026): „Rezept Gültigkeit“. Fassung der Richtlinie vom 20.02.2025, geprüft am 2.11.2026.
 const REZEPT_GUELTIG = { q: 'Wie lange ist das Rezept gültig?', a: `28 Kalendertage ab Ausstellung. Beginnt die Versorgung im Sanitätshaus nicht innerhalb dieser Zeit, verliert das Rezept seine Gültigkeit. Geht der Antrag in dieser Zeit bei der Krankenkasse ein, ist die Frist gewahrt (${hilfsmRL('§ 8 Abs. 2')}). Ein Rezept aus dem Krankenhaus bei der Entlassung gilt nur bis sieben Kalendertage nach der Entlassung (${hilfsmRL('§ 6a Abs. 2')}).` };
 const Z = 'mindestens 5 € und höchstens 10 €';
@@ -90,11 +90,18 @@ export const GUIDES: Guide[] = [
     h1: 'Kompressionsstrümpfe und Stützstrümpfe',
     description: 'Kompressionsstrümpfe auf Rezept: was die Krankenkasse zahlt, Zuzahlung, Kompressionsklasse 1 und 2, Unterschied zu Stützstrümpfen, Anmessen, Anziehhilfe, Waschen und Schwangerschaft.',
     lead: 'Stützstrümpfe gibt es frei zu kaufen. Medizinische Kompressionsstrümpfe werden im Sanitätshaus angemessen und von der Krankenkasse bezahlt, wenn der Arzt sie verordnet. Sie zahlen höchstens 10 € je Strumpf oder Paar zu.',
-    begriffe: ['kompressionsklasse', 'flachstrick', 'hilfsmittel', 'zuzahlung'],
+    begriffe: ['kompressionsklasse', 'flachstrick', 'hilfsmittel', 'zuzahlung', 'vertragspartner', 'genehmigungsfiktion', 'widerspruch'],
     sections: [
       { h: 'Stützstrumpf oder Kompressionsstrumpf?', p: [
         'Stützstrümpfe haben einen leichten Druck und eignen sich zum Beispiel für lange Flüge oder Tage im Stehen. Sie sind kein Hilfsmittel der Kasse und gibt es in Drogerie, Apotheke oder online.',
         'Medizinische Kompressionsstrümpfe haben einen festgelegten Druck, der vom Knöchel nach oben abnimmt. Er wird in Kompressionsklassen von 1 bis 4 angegeben. Verordnet werden sie zum Beispiel bei Krampfadern, nach einer Thrombose, bei offenen Beinen und bei Lymph- oder Lipödem. Bei Lymph- und Lipödem braucht man oft flachgestrickte Strümpfe nach Maß.',
+      ] },
+      { h: 'Schritt für Schritt zu Ihren Kompressionsstrümpfen', p: [], steps: [
+        'Termin beim Hausarzt, Gefäßarzt (Phlebologe) oder Hautarzt. Schildern Sie, wann die Beine schwer werden oder anschwellen und ob Sie schon eine Thrombose hatten.',
+        'Der Arzt verordnet die Strümpfe mit Diagnose, Kompressionsklasse, Art (zum Beispiel Wadenstrumpf, Schenkelstrumpf oder Strumpfhose) und Anzahl. Braucht es Maßanfertigung oder Flachstrick, sollte das mit Begründung auf dem Rezept stehen.',
+        `Gehen Sie innerhalb von 28 Kalendertagen zu einem Sanitätshaus, das Vertragspartner Ihrer Kasse ist (${hilfsmRL('§ 8 Abs. 2')}, ${sgb5('33', 'Abs. 6')}). Rufen Sie vorher an und fragen Sie nach einem Termin zum Anmessen am Vormittag.`,
+        'Das Sanitätshaus misst Ihre Beine, bestellt die Strümpfe oder lässt sie anfertigen und zeigt Ihnen beim Abholen, wie Sie sie anziehen. Ziehen Sie sie dort einmal zur Probe an.',
+        `Sie zahlen die Zuzahlung im Sanitätshaus (${sgb5('33', 'Abs. 8')}). Für die nächsten Strümpfe nach etwa sechs Monaten brauchen Sie in der Regel ein neues Rezept.`,
       ] },
       { h: 'Rezept und Kosten', p: [
         `Mit ärztlicher Verordnung zahlt die Krankenkasse die Strümpfe (${sgb5('33', 'Abs. 1')}). Auf dem Rezept stehen Diagnose, Kompressionsklasse, Art (z. B. Wadenstrumpf, Schenkelstrumpf, Strumpfhose) und ob Maßanfertigung nötig ist. Kompressionsstrümpfe stehen im ${hmv} in der Produktgruppe 17.`,
@@ -108,6 +115,14 @@ export const GUIDES: Guide[] = [
       { h: 'Anziehen, Waschen, Haltbarkeit', p: [
         `Kompressionsstrümpfe zieht man morgens an, am besten bevor man aufsteht. Gummihandschuhe helfen beim Greifen. Wer die Strümpfe allein nicht anziehen kann, kann eine An- und Ausziehhilfe verordnet bekommen; sie steht im ${hmv} (Produktgruppe 02, Adaptionshilfen). Kann auch das nicht helfen, kann der Arzt häusliche Krankenpflege für das An- und Ausziehen verordnen (${sgb5('37', 'Abs. 2')}).`,
         'Waschen Sie die Strümpfe möglichst täglich, handwarm mit Feinwaschmittel, ohne Weichspüler, und lassen Sie sie an der Luft trocknen. Das erhält den Druck. Bei täglichem Tragen lässt die Wirkung nach etwa sechs Monaten nach.',
+      ] },
+      { h: 'Bei Lymphödem und Lipödem', p: [
+        `Bei Lymph- und Lipödem gehören Kompression und Bewegung meist mit der manuellen Lymphdrainage zusammen. Die Lymphdrainage ist ein Heilmittel, das der Arzt verordnet und das Physiotherapie-Praxen erbringen (${sgb5('32', 'Abs. 1')}). Ab 18 Jahren zahlen Sie dafür 10 % der Kosten und 10 € je Verordnung zu (${sgb5('32', 'Abs. 2')}, ${sgb5('61')} Satz 3).`,
+        'Lassen Sie die flachgestrickten Strümpfe direkt nach der Lymphdrainage anmessen, wenn das Bein am wenigsten geschwollen ist. Stimmen Sie die Termine von Praxis und Sanitätshaus deshalb aufeinander ab. Flachstrick-Versorgungen bieten nicht alle Sanitätshäuser an; in unserer Suche sind Häuser mit Lymph- und Lipödem-Versorgung gekennzeichnet.',
+      ] },
+      { h: 'Wenn die Kasse ablehnt', p: [
+        `Muss die Kasse Ihre Strümpfe genehmigen, hat sie dafür drei Wochen Zeit, mit Gutachten des Medizinischen Dienstes fünf Wochen. Entscheidet sie ohne hinreichenden Grund nicht rechtzeitig, gilt der Antrag als genehmigt (${sgb5('13', 'Abs. 3a')} Satz 1, 5 und 6). Notieren Sie, wann das Sanitätshaus den Antrag eingereicht hat.`,
+        `Gegen eine Ablehnung, etwa von Flachstrick oder einer zweiten Versorgung, legen Sie innerhalb eines Monats Widerspruch ein (${sgg('84', 'Abs. 1')}). Ein kurzer Satz reicht, die Begründung können Sie nachreichen. Bitten Sie den Arzt um eine kurze Stellungnahme, warum Sie diese Versorgung brauchen.`,
       ] },
       { h: 'In der Schwangerschaft', p: [
         `Bei Schwangerschaftsbeschwerden, etwa Krampfadern oder schweren Beinen, kann der Arzt Kompressionsstrümpfe verordnen. Dann fällt keine Zuzahlung an (${sgb5('24e')} Satz 2, der ${sgb5('33', 'Abs. 8')} für diese Fälle ausschließt).`,
@@ -128,13 +143,15 @@ export const GUIDES: Guide[] = [
       { q: 'Wie viele Paar zahlt die Kasse?', a: `Üblich sind zwei Strümpfe oder Paare zum Wechseln und nach etwa sechs Monaten neue. Das regeln das ${hmv} und die Verträge Ihrer Kasse, nicht das Gesetz. Fragen Sie im Sanitätshaus nach den Regeln Ihrer Kasse.` },
       { q: 'Wie lange halten Kompressionsstrümpfe?', a: 'Bei täglichem Tragen etwa sechs Monate. Danach lässt der Druck nach.' },
       { q: 'Wo bekomme ich Flachstrick-Strümpfe?', a: 'In Sanitätshäusern mit Lymph- und Lipödem-Versorgung. Diese finden Sie in unserer Liste unten auf dieser Seite.' },
+      { q: 'Brauche ich für neue Kompressionsstrümpfe ein neues Rezept?', a: `In der Regel ja. Für die Folgeversorgung nach etwa sechs Monaten stellt der Arzt eine neue Verordnung aus. Auch dafür zahlen Sie die Zuzahlung (${sgb5('33', 'Abs. 8')}).` },
+      { q: 'Welcher Arzt verschreibt Kompressionsstrümpfe?', a: 'Jeder Arzt mit Kassenzulassung, meist der Hausarzt, der Gefäßarzt (Phlebologe) oder der Hautarzt. Bei Lymph- und Lipödem oft auch Lymphologen.' },
     ],
     buy: [
       { label: 'Stützstrümpfe für Reisen', amazon: 'stützstrümpfe reise' },
       { label: 'Anziehhilfe für Kompressionsstrümpfe', amazon: 'anziehhilfe kompressionsstrümpfe' },
     ],
     local: { feature: 'kompression', label: 'Sanitätshäuser mit Kompressionsstrümpfen', extra: { feature: 'lymph', label: 'Flachstrick bei Lymph- und Lipödem' } },
-    related: ['orthopaedische-einlagen-krankenkasse', 'rollator-auf-rezept'],
+    related: ['orthopaedische-einlagen-krankenkasse', 'fusspflege-podologie', 'rollator-auf-rezept'],
     finder: { href: '/leistung/kompressionsstruempfe/', label: 'Sanitätshaus für Kompressionsstrümpfe finden' },
   },
   {
@@ -161,7 +178,85 @@ export const GUIDES: Guide[] = [
       { label: 'Fertige Einlagen für Arbeitsschuhe', amazon: 'einlagen arbeitsschuhe' },
       { label: 'Einlagen bei Fersensporn', amazon: 'einlagen fersensporn' },
     ],
+    related: ['fusspflege-podologie', 'kompressionsstruempfe-stuetzstruempfe'],
     finder: { href: '/leistung/einlagen-fussanalyse/', label: 'Sanitätshaus mit Fußanalyse finden' },
+  },
+  {
+    slug: 'fusspflege-podologie',
+    title: 'Fußpflege und Podologie: Rezept bei Diabetes, Kosten, Hausbesuch',
+    h1: 'Fußpflege und Podologie: wann die Kasse zahlt',
+    description: 'Medizinische Fußpflege auf Rezept: Podologe oder Fußpflege, wann die Krankenkasse bei Diabetes zahlt, Zuzahlung, Nagelspange bei eingewachsenem Nagel, Hausbesuch und Fußpflege im Pflegeheim.',
+    lead: `Die Krankenkasse zahlt Fußpflege nur als podologische Behandlung auf ärztliche Verordnung, vor allem beim diabetischen Fußsyndrom und bei eingewachsenen Zehennägeln (${heilmRLp('§ 27')}, ${heilmRLp('§ 28')}). Kosmetische Fußpflege zahlen Sie selbst.`,
+    begriffe: ['podologe', 'heilmittel', 'diabetisches-fusssyndrom', 'zuzahlung-heilmittel', 'hausbesuch-heilmittel', 'nagelspange'],
+    sections: [
+      { h: 'Podologe oder Fußpflege: der Unterschied', p: [
+        `„Podologin“, „Podologe“ und „Medizinische Fußpflegerin“ oder „Medizinischer Fußpfleger“ darf sich nur nennen, wer dafür eine staatliche Erlaubnis hat (${podg('1')}). Dahinter steht eine zweijährige Ausbildung mit staatlicher Prüfung. „Fußpflege“, „kosmetische Fußpflege“ oder „Pediküre“ darf dagegen jeder anbieten.`,
+        `Für gesunde Füße, Hornhaut und Nägelschneiden reicht eine gute kosmetische Fußpflege. Haben Sie Diabetes, Durchblutungsstörungen, Gefühlsstörungen an den Füßen oder nehmen Sie Blutverdünner, gehen Sie besser zum Podologen. Auf Rezept behandeln darf ohnehin nur eine Praxis, die von den Krankenkassen zugelassen ist (${sgb5('124', 'Abs. 1')}).`,
+      ] },
+      { h: 'Wann zahlt die Krankenkasse?', p: [
+        `Die podologische Therapie ist ein Heilmittel (${sgb5('32', 'Abs. 1')}). Der Arzt darf sie in zwei Fällen verordnen, die in der ${heilmRL} abschließend geregelt sind:`,
+      ], list: [
+        `Diabetisches Fußsyndrom: krankhafte Schäden an Haut und Zehennägeln bei nachweisbaren Gefühlsstörungen der Füße infolge Diabetes, mit oder ohne Durchblutungsstörungen (${heilmRLp('§ 27 Abs. 1 Nr. 1')}). Dasselbe gilt für vergleichbare Schäden bei Nervenerkrankungen aus anderer Ursache oder nach einer Querschnittslähmung (${heilmRLp('§ 27 Abs. 1 Nr. 2')}).`,
+        `Eingewachsener Zehennagel: die Behandlung mit einer Nagelkorrekturspange in den Stadien 1 bis 3, unabhängig von Diabetes (${heilmRLp('§ 28 Abs. 1')}).`,
+      ], after: [
+        `Beim diabetischen Fuß muss außerdem ohne Behandlung ein bleibender Schaden drohen, etwa durch tiefe Hornhaut mit Rissen, ein früheres Geschwür, Fußfehlstellungen, zusätzliche Durchblutungsstörungen oder schlechte Wundheilung (${heilmRLp('§ 27 Abs. 2')}). Die Haut darf keine offene Wunde haben. Wunden und Entzündungen behandelt der Arzt (${heilmRLp('§ 27 Abs. 3')}).`,
+        'Diabetes allein reicht also nicht. Wer Diabetes hat, aber ein normales Gefühl in den Füßen, bekommt keine Podologie auf Rezept. Lassen Sie die Füße trotzdem mindestens einmal im Jahr beim Arzt untersuchen, damit eine beginnende Nervenschädigung früh auffällt.',
+      ] },
+      { h: 'So bekommen Sie Podologie auf Rezept', p: [], steps: [
+        `Der Hausarzt oder Diabetologe untersucht Ihre Füße. Vor dem ersten Rezept braucht er einen Hautbefund (verdickte Hornhaut oder krankhaftes Nagelwachstum) und einen Nervenbefund, zum Beispiel mit Stimmgabel oder Monofilament (${heilmRLp('§ 27b Abs. 1')}).`,
+        `Er stellt eine Heilmittelverordnung aus. Je Verordnung sind bis zu sechs Behandlungen möglich, empfohlen ist eine alle vier bis sechs Wochen (Heilmittelkatalog Podologie in der ${heilmRL}). Kreuzt er „Hausbesuch“ an, kommt die Praxis zu Ihnen (siehe unten).`,
+        `Beginnen Sie die Behandlung innerhalb von 28 Kalendertagen nach dem Ausstellungsdatum, sonst verliert das Rezept seine Gültigkeit (${heilmRLp('§ 15')}). Vereinbaren Sie den ersten Termin also gleich.`,
+        `Suchen Sie eine zugelassene Podologie-Praxis (${sgb5('124', 'Abs. 1')}). In unserer Suche sind Praxen gekennzeichnet, die auf ihrer Website Behandlung auf Rezept oder den diabetischen Fuß nennen. Fragen Sie am Telefon trotzdem nach der Kassenzulassung.`,
+        `Bei jedem Termin entfernt der Podologe krankhafte Hornhaut, kürzt und schleift verdickte Nägel und zeigt Ihnen, wie Sie Ihre Füße selbst pflegen. Er schaut sich auch Schuhe und Einlagen an und gibt dem Arzt Bescheid, wenn etwas nicht passt (${heilmRLp('§ 27a')}).`,
+        `Längere Pausen zwischen den Terminen schaden dem Rezept nicht. Anders als bei Physiotherapie wird eine Verordnung für Podologie durch eine Unterbrechung nicht ungültig (${heilmRLp('§ 16 Abs. 4')} Satz 5).`,
+      ] },
+      { h: 'Was Sie zuzahlen', p: [
+        `Ab 18 Jahren zahlen Sie 10 % der Behandlungskosten und zusätzlich 10 € je Verordnung zu (${sgb5('32', 'Abs. 2')}, ${sgb5('61')} Satz 3). Die Praxis kassiert den Betrag und rechnet den Rest mit Ihrer Kasse ab. Kinder und Jugendliche zahlen nichts zu.`,
+        `Wer im Jahr schon viel zugezahlt hat, prüft die Befreiung: Mehr als 2 % der Bruttoeinnahmen zum Lebensunterhalt müssen Sie nicht zuzahlen, chronisch Kranke in Dauerbehandlung 1 % (${sgb5('62', 'Abs. 1')}). Wer als chronisch krank gilt, legt die ${chronRL} fest. Fragen Sie Ihre Kasse nach dem Antrag.`,
+        'Ohne Rezept oder für kosmetische Fußpflege zahlen Sie den Preis, den die Praxis verlangt. Fragen Sie vorher nach dem Preis und nach einem Aufschlag für den Hausbesuch.',
+      ] },
+      { h: 'Eingewachsener Zehennagel: Nagelspange auf Rezept', p: [
+        `Ein eingewachsener Nagel muss nicht gleich operiert werden. Der Podologe kann eine Nagelkorrekturspange aus Metall oder Kunststoff anpassen, die den Nagel langsam aus der Haut hebt (${heilmRLp('§ 28b')}). Das zahlt die Kasse auf Verordnung, für jeden Nagel mit eigenem Rezept (${heilmRLp('§ 28 Abs. 1')} Satz 2 und 3).`,
+        `Nässt oder eitert der Zeh schon (Stadium 2 und 3), arbeitet der Podologe eng mit dem Arzt zusammen und dokumentiert den Verlauf mit Fotos. Die Wunde selbst behandelt der Arzt (${heilmRLp('§ 28a')}). Die Zuzahlung ist dieselbe wie oben.`,
+      ] },
+      { h: 'Fußpflege zu Hause und im Pflegeheim', p: [
+        `Viele Podologen und Fußpflegerinnen kommen nach Hause oder ins Pflegeheim. Auf Rezept gibt es den Hausbesuch aber nur, wenn der Arzt ihn verordnet, weil Sie die Praxis aus medizinischen Gründen nicht aufsuchen können. Dass jemand im Pflegeheim wohnt, reicht allein nicht (${heilmRLp('§ 11 Abs. 1')}).`,
+        'Für kosmetische Fußpflege zu Hause vereinbaren Sie den Preis direkt mit dem Betrieb. In vielen Pflegeheimen kommt eine Fußpflege regelmäßig ins Haus; fragen Sie die Pflegedienstleitung nach Terminen und Kosten.',
+      ] },
+      { h: 'Füße bei Diabetes selbst pflegen', p: [
+        'Was der Podologe Ihnen zeigt, ist die halbe Behandlung. Bewährt haben sich diese Regeln:',
+      ], list: [
+        'Schauen Sie Ihre Füße jeden Abend an, auch zwischen den Zehen und an der Sohle. Ein Handspiegel oder ein Angehöriger hilft.',
+        'Prüfen Sie das Badewasser mit dem Thermometer oder dem Ellbogen, nicht mit dem Fuß. Baden Sie die Füße nur kurz.',
+        'Feilen statt schneiden, keine Hornhauthobel, Rasierklingen oder Hühneraugenpflaster.',
+        'Cremen Sie trockene Haut ein, aber nicht zwischen den Zehen.',
+        'Tasten Sie Schuhe vor dem Anziehen innen ab und laufen Sie nie barfuß.',
+        'Gehen Sie bei einer Rötung, Blase oder Wunde am selben oder nächsten Tag zum Arzt, auch wenn sie nicht wehtut.',
+      ], after: [
+        `Passende Schuhe und Einlagen sind für den diabetischen Fuß genauso wichtig. Diabetesschutzschuhe und diabetesadaptierte Einlagen gibt es mit ärztlicher Verordnung im Sanitätshaus oder beim Orthopädieschuhmacher als Hilfsmittel der Kasse (${sgb5('33', 'Abs. 1')}).`,
+      ] },
+    ],
+    table: { caption: 'Podologie: die Kosten auf einen Blick (gesetzliche Krankenversicherung)', head: ['Frage', 'Antwort', 'Norm'], rows: [
+      ['Wer zahlt?', 'Krankenkasse, mit ärztlicher Verordnung', sgb5('32', 'Abs. 1')],
+      ['Bei welchen Beschwerden?', 'diabetisches Fußsyndrom und vergleichbare Nervenschäden ohne offene Wunde; eingewachsener Nagel (Nagelspange)', `${heilmRLp('§ 27')}, ${heilmRLp('§ 28')}`],
+      ['Wer behandelt?', 'nur zugelassene Podologie-Praxen', sgb5('124', 'Abs. 1')],
+      ['Zuzahlung', '10 % der Kosten plus 10 € je Verordnung', `${sgb5('32', 'Abs. 2')}, ${sgb5('61')} Satz 3`],
+      ['Rezept gültig', 'Beginn innerhalb von 28 Kalendertagen', heilmRLp('§ 15')],
+      ['Hausbesuch', 'nur wenn verordnet, aus medizinischen Gründen', heilmRLp('§ 11 Abs. 1')],
+      ['Kosmetische Fußpflege', 'selbst zahlen', sgb5('32', 'Abs. 1')],
+    ] },
+    faq: [
+      { q: 'Zahlt die Krankenkasse die Fußpflege bei Diabetes?', a: `Ja, wenn ein diabetisches Fußsyndrom vorliegt: Gefühlsstörungen an den Füßen mit krankhafter Hornhaut oder krankhaftem Nagelwachstum, und ohne Behandlung drohen bleibende Schäden (${heilmRLp('§ 27')}). Dann verordnet der Arzt Podologie. Diabetes allein reicht nicht.` },
+      { q: 'Wie oft bekomme ich Podologie auf Rezept?', a: `Je Verordnung bis zu sechs Behandlungen, empfohlen ist etwa alle vier bis sechs Wochen. Eine Gesamtmenge legt die Richtlinie für Podologie nicht fest; der Arzt verordnet nach Bedarf neu (Heilmittelkatalog in der ${heilmRL}).` },
+      { q: 'Was kostet mich die Podologie mit Rezept?', a: `Ab 18 Jahren 10 % der Kosten und 10 € je Verordnung (${sgb5('32', 'Abs. 2')}, ${sgb5('61')} Satz 3). Bei sechs Behandlungen auf einem Rezept fällt die 10 € also nur einmal an.` },
+      { q: 'Darf jede Fußpflege auf Rezept behandeln?', a: `Nein. Abrechnen darf nur eine Praxis mit Kassenzulassung (${sgb5('124', 'Abs. 1')}), und dort behandeln Podologinnen und Podologen mit staatlicher Erlaubnis (${podg('1')}).` },
+      { q: 'Kommt die Fußpflege nach Hause?', a: `Viele Betriebe machen Hausbesuche, auch im Pflegeheim. In unserer Suche sind sie gekennzeichnet. Auf Rezept nur, wenn der Arzt den Hausbesuch aus medizinischen Gründen verordnet (${heilmRLp('§ 11 Abs. 1')}).` },
+      { q: 'Zahlt die Kasse eine Nagelspange?', a: `Ja, bei einem eingewachsenen Zehennagel in den Stadien 1 bis 3, mit ärztlicher Verordnung je Nagel (${heilmRLp('§ 28 Abs. 1')}). Diabetes ist dafür keine Voraussetzung.` },
+      { q: 'Wie lange ist das Rezept für Podologie gültig?', a: `Die Behandlung muss innerhalb von 28 Kalendertagen nach dem Ausstellungsdatum beginnen, bei dringendem Bedarf innerhalb von 14 Tagen, wenn der Arzt das vermerkt (${heilmRLp('§ 15 Abs. 1')}). Pausen zwischen den Behandlungen machen das Rezept nicht ungültig (${heilmRLp('§ 16 Abs. 4')} Satz 5).` },
+    ],
+    local: { cat: 'fuss', label: 'Fußpflege und Podologie' },
+    related: ['orthopaedische-einlagen-krankenkasse', 'pflegegrad-beantragen'],
+    finder: { href: '/fusspflege/', label: 'Fußpflege und Podologen in der Nähe finden' },
   },
   {
     slug: 'pflegebett-beantragen-mieten',
