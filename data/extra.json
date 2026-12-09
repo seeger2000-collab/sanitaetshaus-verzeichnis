@@ -41439,5 +41439,189 @@
     "name": "Berlin"
    }
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-grafenau-grafenau",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-frg.de/hilfeberatung/senioren-pflege/sozialstationen-ambulante-pflege/sozialstationen-ambulante-pflege (2026-12-09)",
+  "tags": {
+   "name": "Caritas Sozialstation Grafenau",
+   "addr:street": "Spitalstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "94481",
+   "addr:city": "Grafenau",
+   "phone": "+49 8552 40888-12",
+   "website": "https://www.caritas-frg.de/hilfeberatung/senioren-pflege/sozialstationen-ambulante-pflege/sozialstationen-ambulante-pflege",
+   "email": "info@caritas-grafenau.de"
+  },
+  "location": {
+   "lat": 48.8522589,
+   "lon": 13.3944733
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/2083466",
+    "name": "Landkreis Freyung-Grafenau"
+   },
+   "8": {
+    "id": "relation/958974",
+    "name": "Grafenau"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-waldkirchen-caritas-sozialze-waldkirchen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-frg.de/hilfeberatung/senioren-pflege/sozialstationen-ambulante-pflege/sozialstationen-ambulante-pflege (2026-12-09)",
+  "tags": {
+   "name": "Caritas Sozialstation Waldkirchen (Caritas Sozialzentrum Waldkirchen)",
+   "addr:street": "Am Erlenhain",
+   "addr:housenumber": "6",
+   "addr:postcode": "94065",
+   "addr:city": "Waldkirchen",
+   "phone": "+49 8581 9882-109",
+   "website": "https://www.caritas-frg.de/hilfeberatung/senioren-pflege/sozialstationen-ambulante-pflege/sozialstationen-ambulante-pflege"
+  },
+  "location": {
+   "lat": 48.7228159,
+   "lon": 13.5949024
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/2083466",
+    "name": "Landkreis Freyung-Grafenau"
+   },
+   "8": {
+    "id": "relation/958971",
+    "name": "Waldkirchen"
+   }
+  }
+ },
+ {
+  "id": "extra/rosenium-ambulante-pflege-team-neureichenau-neureichenau",
+  "cat": "pflege",
+  "quelle": "https://www.rosenium.de/ambulante-pflege (Telefon) + https://www.rosenium.de/impressum (Anschrift) (2026-12-09)",
+  "tags": {
+   "name": "Rosenium Ambulante Pflege, Team Neureichenau",
+   "addr:street": "Klausenweg",
+   "addr:housenumber": "5",
+   "addr:postcode": "94089",
+   "addr:city": "Neureichenau",
+   "phone": "+49 8583 970-245",
+   "website": "https://www.rosenium.de/ambulante-pflege",
+   "email": "ambulantepflege-neureichenau@rosenium.de"
+  },
+  "location": {
+   "lat": 48.7488258,
+   "lon": 13.7504724
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/2083466",
+    "name": "Landkreis Freyung-Grafenau"
+   },
+   "8": {
+    "id": "relation/958963",
+    "name": "Neureichenau"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-der-lebenshilfe-freyung-gr-grafenau",
+  "cat": "pflege",
+  "quelle": "https://www.lebenshilfe-frg.de/de/kontakt.html (2026-12-09)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst der Lebenshilfe Freyung-Grafenau e.V.",
+   "addr:street": "Ortenburgerweg",
+   "addr:housenumber": "18",
+   "addr:postcode": "94481",
+   "addr:city": "Grafenau",
+   "phone": "+49 8552 974664-0",
+   "website": "https://www.lebenshilfe-frg.de/de/ambulanter-pflegedienst.html",
+   "email": "verwaltung@lebenshilfe-frg.de"
+  },
+  "location": {
+   "lat": 48.8605148,
+   "lon": 13.395107
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/2083466",
+    "name": "Landkreis Freyung-Grafenau"
+   },
+   "8": {
+    "id": "relation/958974",
+    "name": "Grafenau"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-provita-gmbh-freyung",
+  "cat": "pflege",
+  "quelle": "https://pflege-provita.de/ (2026-12-09)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst ProVITA GmbH",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "94078",
+   "addr:city": "Freyung",
+   "phone": "+49 8551 9128848",
+   "website": "https://pflege-provita.de/",
+   "email": "info@pflege-provita.de"
+  },
+  "location": {
+   "lat": 48.8056331,
+   "lon": 13.5473644
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/2083466",
+    "name": "Landkreis Freyung-Grafenau"
+   },
+   "8": {
+    "id": "relation/958977",
+    "name": "Freyung"
+   }
+  }
  }
 ]
