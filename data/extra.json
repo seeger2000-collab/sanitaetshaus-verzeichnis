@@ -41623,5 +41623,147 @@
     "name": "Freyung"
    }
   }
+ },
+ {
+  "id": "extra/turngemeinde-in-berlin-1848-e-v-tib-sportzentrum-r-berlin",
+  "cat": "reha",
+  "quelle": "https://tib1848ev.de/verein/sportzentrum/rehabilitationssport/ (2026-12-09)",
+  "tags": {
+   "name": "Turngemeinde in Berlin 1848 e.V. (TiB) – Sportzentrum, Rehabilitationssport",
+   "addr:street": "Columbiadamm",
+   "addr:housenumber": "111",
+   "addr:postcode": "10965",
+   "addr:city": "Berlin",
+   "phone": "+49 30 61101024",
+   "website": "https://tib1848ev.de/verein/sportzentrum/rehabilitationssport/",
+   "email": "reha@tib1848ev.de"
+  },
+  "location": {
+   "lat": 52.4825771,
+   "lon": 13.4080807
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/berliner-turnerschaft-korporation-turn-und-sportve-berlin",
+  "cat": "reha",
+  "quelle": "https://www.berlinerturnerschaft.de/kontakt.html (2026-12-09)",
+  "tags": {
+   "name": "Berliner Turnerschaft Korporation Turn- und Sportverein e.V. – Rehasport",
+   "addr:street": "Buschkrugallee",
+   "addr:housenumber": "163",
+   "addr:postcode": "12359",
+   "addr:city": "Berlin",
+   "phone": "+49 30 6651992",
+   "website": "https://www.berlinerturnerschaft.de/sportangebote/fitness/rehasport.html",
+   "email": "info@berlinerturnerschaft.de"
+  },
+  "location": {
+   "lat": 52.4494377,
+   "lon": 13.4538739
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-marienfelder-chaussee-66-72-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot (2026-12-09)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Ev. Kirchengemeinde Neu Buckow)",
+   "addr:street": "Marienfelder Chaussee",
+   "addr:housenumber": "66-72",
+   "addr:postcode": "12349",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.4182763,
+   "lon": 13.415952
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-bat-yam-platz-1-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot (2026-12-09)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Gemeinschaftshaus Gropiusstadt)",
+   "addr:street": "Bat-Yam-Platz",
+   "addr:housenumber": "1",
+   "addr:postcode": "12353",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.4254254,
+   "lon": 13.4618589
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-gym80-berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/neukoelln/ (2026-12-09)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport (Gym80)",
+   "addr:street": "Lahnstraße",
+   "addr:housenumber": "52",
+   "addr:postcode": "12055",
+   "addr:city": "Berlin",
+   "phone": "+49 30 68080636",
+   "website": "https://forum-bewegung.de/bezirke/neukoelln/"
+  },
+  "location": {
+   "lat": 52.468515,
+   "lon": 13.4475929
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
  }
 ]
