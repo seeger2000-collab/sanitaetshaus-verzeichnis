@@ -41765,5 +41765,301 @@
     "name": "Berlin"
    }
   }
+ },
+ {
+  "id": "extra/pflegedienst-miteinander-oid-wern-gbr-passau",
+  "cat": "pflege",
+  "quelle": "https://www.miteinander-oid-wern.de/kontakt (2026-12-10)",
+  "tags": {
+   "name": "Pflegedienst miteinander oid wern GbR",
+   "addr:street": "Alte Straße",
+   "addr:housenumber": "19a",
+   "addr:postcode": "94034",
+   "addr:city": "Passau",
+   "phone": "+49 851 9668042",
+   "website": "https://www.miteinander-oid-wern.de",
+   "email": "info@miteinander-oid-wern.de"
+  },
+  "location": {
+   "lat": 48.584547,
+   "lon": 13.481589
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/anima-pflege-manuel-geiger-e-k-passau",
+  "cat": "pflege",
+  "quelle": "https://www.animapflege.de/kontakt/ (2026-12-10)",
+  "tags": {
+   "name": "anima Pflege Manuel Geiger e.K.",
+   "addr:street": "Südtiroler Straße",
+   "addr:housenumber": "1a",
+   "addr:postcode": "94036",
+   "addr:city": "Passau",
+   "phone": "+49 851 85171735",
+   "website": "https://www.animapflege.de",
+   "email": "info@animapflege.de"
+  },
+  "location": {
+   "lat": 48.558744,
+   "lon": 13.423559
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-johanna-passau",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-johanna.de/kontakt (2026-12-10)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Johanna",
+   "addr:street": "Hermann-Mayrhofer-Straße",
+   "addr:housenumber": "29",
+   "addr:postcode": "94036",
+   "addr:city": "Passau",
+   "phone": "+49 851 8518777",
+   "website": "https://www.pflegedienst-johanna.de",
+   "email": "info@pflegedienst-johanna.de"
+  },
+  "location": {
+   "lat": 48.554547,
+   "lon": 13.404354
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-herz-und-verstand-gmbh-passau",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-passau.de/kontakt (2026-12-10)",
+  "tags": {
+   "name": "Pflegedienst Herz und Verstand GmbH",
+   "addr:street": "Thann",
+   "addr:housenumber": "10",
+   "addr:postcode": "94036",
+   "addr:city": "Passau",
+   "phone": "+49 851 37936710",
+   "website": "https://www.pflegedienst-passau.de"
+  },
+  "location": {
+   "lat": 48.579721,
+   "lon": 13.400568
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/diakonie-passau-ambulante-kranken-und-altenpflege-passau",
+  "cat": "pflege",
+  "quelle": "https://diakonie-passau.de/hier-koennen-wir-helfen/ambulante-kranken-und-altenpflege/ (2026-12-10)",
+  "tags": {
+   "name": "Diakonie Passau – Ambulante Kranken- und Altenpflege",
+   "addr:street": "Sailerwöhr",
+   "addr:housenumber": "16",
+   "addr:postcode": "94032",
+   "addr:city": "Passau",
+   "phone": "+49 851 5606133",
+   "website": "https://diakonie-passau.de/hier-koennen-wir-helfen/ambulante-kranken-und-altenpflege/",
+   "email": "ambulante@diakonie-passau.de"
+  },
+  "location": {
+   "lat": 48.570409,
+   "lon": 13.438838
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-passau-passau",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-10)",
+  "tags": {
+   "name": "BRK-Sozialstation Passau",
+   "addr:street": "Rotkreuzstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "94032",
+   "addr:city": "Passau",
+   "phone": "+49 851 9598999",
+   "website": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html",
+   "email": "kathrin.normann@brk.de"
+  },
+  "location": {
+   "lat": 48.565329,
+   "lon": 13.436306
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-st-jakob-passau",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pa-la.de/pflege-und-unterstuetzung/caritassozialstationen/st.-jakob-raum-passau-fuerstenzell/st.-jakob-raum-passau-fuerstenzell (2026-12-10)",
+  "tags": {
+   "name": "Caritas-Sozialstation St. Jakob",
+   "addr:street": "Neuburger Straße",
+   "addr:housenumber": "118",
+   "addr:postcode": "94036",
+   "addr:city": "Passau",
+   "phone": "+49 851 5018330",
+   "website": "https://www.caritas-pa-la.de/pflege-und-unterstuetzung/caritassozialstationen/st.-jakob-raum-passau-fuerstenzell/st.-jakob-raum-passau-fuerstenzell",
+   "email": "sozialstation-stjakob@caritas-pa-la.de"
+  },
+  "location": {
+   "lat": 48.560976,
+   "lon": 13.423365
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/malteser-ambulanter-pflegedienst-passau-passau",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/fileadmin/Files_sites/Standorte/B/Passau/Passau/Flyer__Dokumente__Plakate/Flyer_ambulante_Pflege_2024.pdf (2026-12-10)",
+  "tags": {
+   "name": "Malteser Ambulanter Pflegedienst Passau",
+   "addr:street": "Vilshofener Straße",
+   "addr:housenumber": "50",
+   "addr:postcode": "94034",
+   "addr:city": "Passau",
+   "phone": "+49 851 9566670",
+   "website": "https://www.malteser.de/standorte/passau",
+   "email": "ambulantedienste.passau@malteser.org"
+  },
+  "location": {
+   "lat": 48.576756,
+   "lon": 13.442006
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
+ },
+ {
+  "id": "extra/home-instead-seniorenbetreuung-von-nordheim-simon--passau",
+  "cat": "pflege",
+  "quelle": "https://homeinstead.de/passau/ (2026-12-10)",
+  "tags": {
+   "name": "Home Instead Seniorenbetreuung von Nordheim & Simon GmbH",
+   "addr:street": "Am Mollnhof",
+   "addr:housenumber": "6",
+   "addr:postcode": "94036",
+   "addr:city": "Passau",
+   "phone": "+49 851 9667920",
+   "website": "https://homeinstead.de/passau/",
+   "email": "passau@homeinstead.de"
+  },
+  "location": {
+   "lat": 48.565912,
+   "lon": 13.405997
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   }
+  }
  }
 ]
