@@ -42061,5 +42061,687 @@
     "name": "Passau"
    }
   }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-albert-einstein-strasse-4-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-treptow-koepenick (2026-12-10)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (ARZ Fitness und Wellness Adlershof)",
+   "addr:street": "Albert-Einstein-Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "12489",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.4314909,
+   "lon": 13.5369347
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/sg-treptow-93-e-v-ambulanter-herzsport-sporthalle--berlin",
+  "cat": "reha",
+  "quelle": "https://www.sgtreptow93.de/about/ (2026-12-10)",
+  "tags": {
+   "name": "SG Treptow 93 e.V. – Ambulanter Herzsport (Sporthalle Merlitzstraße)",
+   "addr:street": "Merlitzstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "12489",
+   "addr:city": "Berlin",
+   "phone": "+49 30 74695445",
+   "website": "https://www.sgtreptow93.de/sportangebote/gesundheitssport/ambulanter-herzsport/",
+   "email": "verein@sgtreptow93.de"
+  },
+  "location": {
+   "lat": 52.4335416,
+   "lon": 13.5338462
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/fap-physio-gmbh-berlin",
+  "cat": "reha",
+  "quelle": "https://www.fap-physio.de/ (2026-12-10)",
+  "tags": {
+   "name": "FaP-Physio GmbH",
+   "addr:street": "Elsenstraße",
+   "addr:housenumber": "113",
+   "addr:postcode": "12435",
+   "addr:city": "Berlin",
+   "phone": "+49 30 25207887",
+   "website": "https://www.fap-physio.de/",
+   "email": "rehasport@fap-physio.de"
+  },
+  "location": {
+   "lat": 52.4913483,
+   "lon": 13.4575706
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/pro-sport-berlin-24-e-v-prosportstudio-koepenick-berlin",
+  "cat": "reha",
+  "quelle": "https://pro-sport-berlin24.de/sportstudio/sportstudio-koepenick/kontakt/ (2026-12-10)",
+  "tags": {
+   "name": "Pro Sport Berlin 24 e.V. – Prosportstudio Köpenick",
+   "addr:street": "Grünauer Straße",
+   "addr:housenumber": "193",
+   "addr:postcode": "12557",
+   "addr:city": "Berlin",
+   "phone": "+49 30 65880709",
+   "website": "https://pro-sport-berlin24.de/sportstudio/sportstudio-koepenick/rehasport/",
+   "email": "studiokoepenick@pro-sport-berlin24.de"
+  },
+  "location": {
+   "lat": 52.4309175,
+   "lon": 13.5729746
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheitssport-berlin-brandenburg-e-v-rehasport--berlin",
+  "cat": "reha",
+  "quelle": "https://gsbb-ev.de/rehasport/ (2026-12-10)",
+  "tags": {
+   "name": "Gesundheitssport Berlin-Brandenburg e.V. – Rehasport im AirFitness by AVIVA",
+   "addr:street": "Pfarrer-Goosmann-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "12489",
+   "addr:city": "Berlin",
+   "phone": "+49 30 548078044",
+   "website": "https://airfitness.de/rehasport",
+   "email": "info@gsbb-ev.de"
+  },
+  "location": {
+   "lat": 52.4354592,
+   "lon": 13.5335054
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sv-empor-koepenick-e-v-koronarsport-und-lungenspor-berlin",
+  "cat": "reha",
+  "quelle": "https://svemporkoepenick.de/kontakt/ (2026-12-10)",
+  "tags": {
+   "name": "SV Empor Köpenick e.V. – Koronarsport und Lungensport",
+   "addr:street": "Kietz",
+   "addr:housenumber": "18",
+   "addr:postcode": "12557",
+   "addr:city": "Berlin",
+   "phone": "+49 30 6516460",
+   "website": "https://svemporkoepenick.de/gesundheitssport/sport-fuers-herz/",
+   "email": "svemporkoepenick@t-online.de"
+  },
+  "location": {
+   "lat": 52.4423032,
+   "lon": 13.5763499
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/blau-gelb-koepenick-e-v-koronarsport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.bgk.berlin/gesundheitssport (2026-12-10)",
+  "tags": {
+   "name": "Blau-Gelb Köpenick e.V. – Koronarsport",
+   "addr:street": "Salvador-Allende-Straße",
+   "addr:housenumber": "88-90",
+   "addr:postcode": "12555",
+   "addr:city": "Berlin",
+   "phone": "+49 30 65265854",
+   "website": "https://www.bgk.berlin/gesundheitssport",
+   "email": "info@bgk.berlin"
+  },
+  "location": {
+   "lat": 52.4511328,
+   "lon": 13.5939178
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/aktiv-gesundheitssportverein-berlin-e-v-standort-k-berlin",
+  "cat": "reha",
+  "quelle": "https://www.aktiv-berlin.de/kursplaene/berlin-koepenick/ (2026-12-10)",
+  "tags": {
+   "name": "Aktiv Gesundheitssportverein Berlin e.V. – Standort Köpenick (Physiotherapie in Köpenick)",
+   "addr:street": "Wendenschloßstraße",
+   "addr:housenumber": "39",
+   "addr:postcode": "12559",
+   "addr:city": "Berlin",
+   "phone": "+49 30 60033088",
+   "website": "https://www.aktiv-berlin.de/kursplaene/berlin-koepenick/",
+   "email": "info@aktiv-berlin.de"
+  },
+  "location": {
+   "lat": 52.4446835,
+   "lon": 13.5860811
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/synergie-physiotherapie-koepenick-berlin",
+  "cat": "reha",
+  "quelle": "https://www.synergie-physiotherapie.de/impressum (2026-12-10)",
+  "tags": {
+   "name": "Synergie Physiotherapie Köpenick",
+   "addr:street": "Kaulsdorfer Straße",
+   "addr:housenumber": "145A",
+   "addr:postcode": "12555",
+   "addr:city": "Berlin",
+   "phone": "+49 30 64388193",
+   "website": "https://www.synergie-physiotherapie.de/rehabilitation",
+   "email": "kontakt@synergie-physiotherapie.de"
+  },
+  "location": {
+   "lat": 52.4699566,
+   "lon": 13.5736418
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/maxyfit-fitness-und-gesundheitsstudio-johannisthal-berlin",
+  "cat": "reha",
+  "quelle": "https://maxyfit.de/impressum/ (2026-12-10)",
+  "tags": {
+   "name": "Maxyfit Fitness- und Gesundheitsstudio Johannisthal",
+   "addr:street": "Sterndamm",
+   "addr:housenumber": "35",
+   "addr:postcode": "12487",
+   "addr:city": "Berlin",
+   "phone": "+49 155 68874713",
+   "website": "https://maxyfit.de/start/rehasport/",
+   "email": "info@maxyfit.de"
+  },
+  "location": {
+   "lat": 52.4506568,
+   "lon": 13.5085656
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitssport-berlin-hirschgarten-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.xn--gsh-kpenick-vfb.de/kontakt (2026-12-10)",
+  "tags": {
+   "name": "Gesundheitssport Berlin Hirschgarten e.V.",
+   "addr:street": "Bölschestraße",
+   "addr:housenumber": "129",
+   "addr:postcode": "12587",
+   "addr:city": "Berlin",
+   "phone": "+49 30 92215584",
+   "website": "https://www.xn--gsh-kpenick-vfb.de/reha-sport",
+   "email": "Gesundheitssport-Berlin@web.de"
+  },
+  "location": {
+   "lat": 52.4482165,
+   "lon": 13.6241251
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "wasser",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/kfg-rehazentren-therapiezentrum-friedrichshagen-berlin",
+  "cat": "reha",
+  "quelle": "https://rehazentren-kfg.de/therapiezentrum-friedrichshagen/ (2026-12-10)",
+  "tags": {
+   "name": "KFG Rehazentren – Therapiezentrum Friedrichshagen",
+   "addr:street": "Bölschestraße",
+   "addr:housenumber": "35",
+   "addr:postcode": "12587",
+   "addr:city": "Berlin",
+   "phone": "+49 30 616742300",
+   "website": "https://rehazentren-kfg.de/therapiezentrum-friedrichshagen/",
+   "email": "friedrichshagen@rehazentren-kfg.de"
+  },
+  "location": {
+   "lat": 52.4514168,
+   "lon": 13.625058
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/jungbrunnen-e-v-reha-sport-in-rahnsdorf-berlin",
+  "cat": "reha",
+  "quelle": "http://www.jungbrunnenev.de/ (2026-12-10)",
+  "tags": {
+   "name": "Jungbrunnen e.V. – Reha-Sport in Rahnsdorf",
+   "addr:street": "Fürstenwalder Allee",
+   "addr:housenumber": "28",
+   "addr:postcode": "12589",
+   "addr:city": "Berlin",
+   "phone": "+49 163 7817878",
+   "website": "http://www.jungbrunnenev.de/",
+   "email": "mail@jungbrunnenev.de"
+  },
+  "location": {
+   "lat": 52.4409301,
+   "lon": 13.6883289
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/pro-physio-berlin-rehasport-berlin",
+  "cat": "reha",
+  "quelle": "https://prophysio-berlin.de/rehasport (2026-12-10)",
+  "tags": {
+   "name": "Pro Physio Berlin – Rehasport",
+   "addr:street": "Schnellerstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "12439",
+   "addr:city": "Berlin",
+   "phone": "+49 30 63223632",
+   "website": "https://prophysio-berlin.de/rehasport"
+  },
+  "location": {
+   "lat": 52.4570866,
+   "lon": 13.5079245
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheitssport-vital-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitssport-vital.de/ (2026-12-10)",
+  "tags": {
+   "name": "Gesundheitssport Vital e.V.",
+   "addr:street": "Wilhelminenhofstraße",
+   "addr:housenumber": "45a",
+   "addr:postcode": "12459",
+   "addr:city": "Berlin",
+   "phone": "+49 30 53014467",
+   "website": "https://www.gesundheitssport-vital.de/",
+   "email": "info@gesundheitssport-vital.de"
+  },
+  "location": {
+   "lat": 52.4601533,
+   "lon": 13.5230146
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/koepenicker-sc-e-v-reha-und-gesundheitssport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.koepenickersc.de/reha-sport (2026-12-10)",
+  "tags": {
+   "name": "Köpenicker SC e.V. – Reha- und Gesundheitssport",
+   "addr:street": "Wendenschloßstraße",
+   "addr:housenumber": "182",
+   "addr:postcode": "12557",
+   "addr:city": "Berlin",
+   "phone": "+49 30 64329664",
+   "website": "https://www.koepenickersc.de/reha-sport",
+   "email": "info@koepenickersc.de"
+  },
+  "location": {
+   "lat": 52.4354493,
+   "lon": 13.5809406
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/prk-physiotherapeutisches-rehabilitationszentrum-k-berlin",
+  "cat": "reha",
+  "quelle": "https://prk-reha-berlin.de/impressum/ (2026-12-10)",
+  "tags": {
+   "name": "PRK Physiotherapeutisches Rehabilitationszentrum Köpenick",
+   "addr:street": "Freiheit",
+   "addr:housenumber": "12",
+   "addr:postcode": "12555",
+   "addr:city": "Berlin",
+   "phone": "+49 30 65499313",
+   "website": "https://prk-reha-berlin.de/rehasport/",
+   "email": "info@prk-reha-berlin.de"
+  },
+  "location": {
+   "lat": 52.4478812,
+   "lon": 13.57847
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/psv-olympia-berlin-e-v-abteilung-gesundheits-und-r-berlin",
+  "cat": "reha",
+  "quelle": "https://gesu.psv-olympia.net/kontakt (2026-12-10)",
+  "tags": {
+   "name": "PSV Olympia Berlin e.V. – Abteilung Gesundheits- und Rehabilitationssport (GESU)",
+   "addr:street": "Groß-Berliner Damm",
+   "addr:housenumber": "80",
+   "addr:postcode": "12487",
+   "addr:city": "Berlin",
+   "phone": "+49 30 39509834",
+   "website": "https://gesu.psv-olympia.net/reha-sport",
+   "email": "gesu@psv-olympia.net"
+  },
+  "location": {
+   "lat": 52.4440109,
+   "lon": 13.5172587
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/bewegt-leben-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.bewegt-leben-ev.de/impressum/ (2026-12-10)",
+  "tags": {
+   "name": "Bewegt Leben e.V.",
+   "addr:street": "Grasehorstweg",
+   "addr:housenumber": "6",
+   "addr:postcode": "12589",
+   "addr:city": "Berlin",
+   "phone": "+49 172 3027367",
+   "website": "https://www.bewegt-leben-ev.de/erwachsenen-kurse/",
+   "email": "info@bewegt-leben-ev.de"
+  },
+  "location": {
+   "lat": 52.4448964,
+   "lon": 13.7044818
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/praxis-fuer-physiotherapie-pascal-wellmann-physio--berlin",
+  "cat": "reha",
+  "quelle": "https://www.physio-sterndamm.de/ (2026-12-10)",
+  "tags": {
+   "name": "Praxis für Physiotherapie Pascal Wellmann (Physio Sterndamm)",
+   "addr:street": "Sterndamm",
+   "addr:housenumber": "9",
+   "addr:postcode": "12487",
+   "addr:city": "Berlin",
+   "phone": "+49 30 6312822",
+   "website": "https://www.physio-sterndamm.de/",
+   "email": "info@physio-sterndamm.de"
+  },
+  "location": {
+   "lat": 52.4527226,
+   "lon": 13.5098
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/sport-am-sterndamm-mach-mit-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://sport-am-sterndamm.de/impressum (2026-12-10)",
+  "tags": {
+   "name": "Sport am Sterndamm – Mach mit e.V.",
+   "addr:street": "Sterndamm",
+   "addr:housenumber": "124",
+   "addr:postcode": "12487",
+   "addr:city": "Berlin",
+   "phone": "+49 30 21465811",
+   "website": "https://www.sport-am-sterndamm.de/",
+   "email": "kontakt@sport-am-sterndamm.de"
+  },
+  "location": {
+   "lat": 52.4409455,
+   "lon": 13.4991874
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheits-und-rehasportverein-an-den-drk-klinike-berlin",
+  "cat": "reha",
+  "quelle": "https://www.drk-kliniken-berlin.de/physiotherapie-koepenick/leistungen (2026-12-10)",
+  "tags": {
+   "name": "Gesundheits- und Rehasportverein an den DRK Kliniken Berlin e.V. – Sport nach Brustkrebs (DRK Kliniken Köpenick)",
+   "addr:street": "Salvador-Allende-Straße",
+   "addr:housenumber": "2-8",
+   "addr:postcode": "12559",
+   "addr:city": "Berlin",
+   "phone": "+49 30 30353501",
+   "website": "https://www.drk-kliniken-berlin.de/physiotherapie-koepenick/leistungen"
+  },
+  "location": {
+   "lat": 52.4405588,
+   "lon": 13.5939645
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/physiotherapie-medifit-claudia-maus-bolech-berlin",
+  "cat": "reha",
+  "quelle": "http://www.physio-medifit.de/Ueber-uns (2026-12-10)",
+  "tags": {
+   "name": "Physiotherapie & MediFit Claudia Maus-Bolech",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "41",
+   "addr:postcode": "12555",
+   "addr:city": "Berlin",
+   "phone": "+49 30 65487998",
+   "website": "https://www.physio-medifit.de/"
+  },
+  "location": {
+   "lat": 52.4569422,
+   "lon": 13.5776272
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/physiotherapie-mit-physio-fit-wendlandt-berlin",
+  "cat": "reha",
+  "quelle": "https://www.praxis-wendlandt.de/ (2026-12-10)",
+  "tags": {
+   "name": "Physiotherapie mit Physio-Fit Wendlandt",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "53",
+   "addr:postcode": "12555",
+   "addr:city": "Berlin",
+   "phone": "+49 30 6571171",
+   "website": "https://www.praxis-wendlandt.de/gesundheitskurse/"
+  },
+  "location": {
+   "lat": 52.4548081,
+   "lon": 13.5762005
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/arz-ambulantes-reha-zentrum-airfitness-arz-berlin",
+  "cat": "reha",
+  "quelle": "https://reha-adlershof.de/impressum/ (2026-12-10)",
+  "tags": {
+   "name": "ARZ Ambulantes Reha-Zentrum (AirFitness ARZ)",
+   "addr:street": "Albert-Einstein-Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "12489",
+   "addr:city": "Berlin",
+   "phone": "+49 30 67894030",
+   "website": "https://reha-adlershof.de/fitness-und-kurse/",
+   "email": "info@reha-adlershof.de"
+  },
+  "location": {
+   "lat": 52.4314909,
+   "lon": 13.5369347
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
  }
 ]
