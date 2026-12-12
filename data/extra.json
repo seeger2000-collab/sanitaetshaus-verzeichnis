@@ -43632,5 +43632,357 @@
     "name": "Kirchham"
    }
   }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-blumberger-damm-158-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-marzahn-hellersdorf (2026-12-12)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Aqua- und Reha-Zentrum Schultrich II)",
+   "addr:street": "Blumberger Damm",
+   "addr:housenumber": "158",
+   "addr:postcode": "12619",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.54542,
+   "lon": 13.5719026
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-warener-strasse-7-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-marzahn-hellersdorf (2026-12-12)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Unfallkrankenhaus Marzahn)",
+   "addr:street": "Warener Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "12683",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.5191728,
+   "lon": 13.5683225
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-stollberger-strasse-55-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-marzahn-hellersdorf (2026-12-12)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Frauenzentrum Mathilde)",
+   "addr:street": "Stollberger Straße",
+   "addr:housenumber": "55",
+   "addr:postcode": "12627",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.5321373,
+   "lon": 13.6044227
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/citi-sport-e-v-rehasport-hellersdorf-berlin",
+  "cat": "reha",
+  "quelle": "https://www.citi-sport.de/kontakt/ (2026-12-12)",
+  "tags": {
+   "name": "Citi-Sport e.V. – Rehasport Hellersdorf",
+   "addr:street": "Alte Hellersdorfer Straße",
+   "addr:housenumber": "119",
+   "addr:postcode": "12629",
+   "addr:city": "Berlin",
+   "phone": "+49 30 99400446",
+   "website": "https://www.citi-sport.de/reha-sport/",
+   "email": "kontakt@citi-sport.de"
+  },
+  "location": {
+   "lat": 52.5456449,
+   "lon": 13.5911094
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/bsv-freude-am-leben-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.bsv-freudeamleben.de/kontakt.html (2026-12-12)",
+  "tags": {
+   "name": "BSV Freude am Leben e.V.",
+   "addr:street": "Pritzhagener Weg",
+   "addr:housenumber": "21",
+   "addr:postcode": "12685",
+   "addr:city": "Berlin",
+   "phone": "+49 30 51657420",
+   "website": "https://www.bsv-freudeamleben.de/",
+   "email": "info@bsv-freudeamleben.de"
+  },
+  "location": {
+   "lat": 52.5427927,
+   "lon": 13.5719122
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/aufrecht-berlin-e-v-rehasport-bei-clever-fit-berlin",
+  "cat": "reha",
+  "quelle": "https://aufrecht-berlin-ev.de/rehasport-gruppe/ (2026-12-12)",
+  "tags": {
+   "name": "aufrecht|berlin e.V. – Rehasport (bei clever fit)",
+   "addr:street": "Helene-Weigel-Platz",
+   "addr:housenumber": "5",
+   "addr:postcode": "12681",
+   "addr:city": "Berlin",
+   "phone": "+49 176 30431107",
+   "website": "https://aufrecht-berlin-ev.de/rehasport-gruppe/"
+  },
+  "location": {
+   "lat": 52.52819,
+   "lon": 13.539032
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/aufrecht-berlin-e-v-rehasport-im-club-inform-berlin",
+  "cat": "reha",
+  "quelle": "https://aufrecht-berlin-ev.de/rehasport-gruppe/ (2026-12-12)",
+  "tags": {
+   "name": "aufrecht|berlin e.V. – Rehasport (im Club Inform)",
+   "addr:street": "Grohsteig",
+   "addr:housenumber": "3",
+   "addr:postcode": "12679",
+   "addr:city": "Berlin",
+   "phone": "+49 176 30431107",
+   "website": "https://aufrecht-berlin-ev.de/rehasport-gruppe/"
+  },
+  "location": {
+   "lat": 52.5481612,
+   "lon": 13.5670727
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/aufrecht-berlin-e-v-rehasport-in-der-volkssolidari-berlin",
+  "cat": "reha",
+  "quelle": "https://aufrecht-berlin-ev.de/rehasport-gruppe/ (2026-12-12)",
+  "tags": {
+   "name": "aufrecht|berlin e.V. – Rehasport (in der Volkssolidarität)",
+   "addr:street": "Marzahner Promenade",
+   "addr:housenumber": "38",
+   "addr:postcode": "12679",
+   "addr:city": "Berlin",
+   "phone": "+49 176 30431107",
+   "website": "https://aufrecht-berlin-ev.de/rehasport-gruppe/"
+  },
+  "location": {
+   "lat": 52.5450054,
+   "lon": 13.5514287
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/pyramide-fitness-world-rehasport-in-kooperation-mi-berlin",
+  "cat": "reha",
+  "quelle": "https://www.pyramide-fitness-world.de/rehasport (2026-12-12)",
+  "tags": {
+   "name": "Pyramide Fitness World – Rehasport in Kooperation mit dem rsnb e.V.",
+   "addr:street": "Alte Rhinstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "12681",
+   "addr:city": "Berlin",
+   "phone": "+49 30 54986401",
+   "website": "https://www.pyramide-fitness-world.de/rehasport",
+   "email": "info@pyramide-fitness-world.de"
+  },
+  "location": {
+   "lat": 52.5332417,
+   "lon": 13.5197408
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-reha-gmbh-berlin-rehasport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sport-reha-berlin.de/rehasport (2026-12-12)",
+  "tags": {
+   "name": "Sport-REHA GmbH Berlin – Rehasport",
+   "addr:street": "Alte Rhinstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "12681",
+   "addr:city": "Berlin",
+   "phone": "+49 30 54912095",
+   "website": "https://www.sport-reha-berlin.de/rehasport",
+   "email": "rehasport@sport-reha-berlin.de"
+  },
+  "location": {
+   "lat": 52.5332417,
+   "lon": 13.5197408
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/grazioes-berlin-mahlsdorf-rehasport-partner-von-au-berlin",
+  "cat": "reha",
+  "quelle": "https://aufrecht-berlin-ev.de/rehasport-gruppe/ (Partnerliste); Kontaktdaten: https://grazioes-sport.de/mahlsdorf/ (2026-12-12)",
+  "tags": {
+   "name": "GRAZIÖS Berlin-Mahlsdorf – Rehasport (Partner von aufrecht|berlin e.V.)",
+   "addr:street": "Hultschiner Damm",
+   "addr:housenumber": "185",
+   "addr:postcode": "12623",
+   "addr:city": "Berlin",
+   "phone": "+49 30 98289038",
+   "website": "https://grazioes-sport.de/mahlsdorf/",
+   "email": "mahlsdorf@grazioes-sport.de"
+  },
+  "location": {
+   "lat": 52.4914732,
+   "lon": 13.6077419
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/power-factory-berlin-rehasport-und-funktionstraini-berlin",
+  "cat": "reha",
+  "quelle": "https://www.powerfactory-berlin.de/ (2026-12-12)",
+  "tags": {
+   "name": "Power Factory Berlin – Rehasport und Funktionstraining",
+   "addr:street": "Tangermünder Straße",
+   "addr:housenumber": "129",
+   "addr:postcode": "12627",
+   "addr:city": "Berlin",
+   "phone": "+49 30 86317976",
+   "website": "https://www.powerfactory-berlin.de/rehasport/",
+   "email": "info@powerfactory-berlin.de"
+  },
+  "location": {
+   "lat": 52.5379086,
+   "lon": 13.609238
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/hellersdorfer-athletik-club-berlin-e-v-ac-berlin-h-berlin",
+  "cat": "reha",
+  "quelle": "https://www.a-c-berlin.de/seite/691165/reha-sport-orthop%C3%A4die.html (2026-12-12)",
+  "tags": {
+   "name": "Hellersdorfer Athletik-Club Berlin e.V. (AC Berlin) – Herzsport und Reha-Sport Orthopädie",
+   "addr:street": "Feldberger Ring",
+   "addr:housenumber": "17",
+   "addr:postcode": "12619",
+   "addr:city": "Berlin",
+   "phone": "+49 176 84599001",
+   "website": "https://www.a-c-berlin.de/seite/691134/herzsport.html",
+   "email": "info@athletik-club-berlin.de"
+  },
+  "location": {
+   "lat": 52.5278674,
+   "lon": 13.5870644
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
  }
 ]
