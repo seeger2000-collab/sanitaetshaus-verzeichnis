@@ -42743,5 +42743,894 @@
     "name": "Berlin"
    }
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-fuerstenstein-tittling",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pa-la.de/pflege-und-unterstuetzung/caritassozialstationen/fuerstenstein/fuerstenstein (2026-12-12)",
+  "tags": {
+   "name": "Caritas-Sozialstation Fürstenstein",
+   "addr:street": "Dreiburgenstraße",
+   "addr:housenumber": "39",
+   "addr:postcode": "94104",
+   "addr:city": "Tittling",
+   "phone": "+49 8504 954575100",
+   "website": "https://www.caritas-pa-la.de",
+   "email": "sozialstation-fuerstenstein@caritas-pa-la.de"
+  },
+  "location": {
+   "lat": 48.730426,
+   "lon": 13.373942
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "7": {
+    "id": "relation/2078633",
+    "name": "Tittling (VGem)"
+   },
+   "8": {
+    "id": "relation/958096",
+    "name": "Tittling"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-hauzenberg-hauzenberg",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pa-la.de/pflege-und-unterstuetzung/caritassozialstationen/hauzenberg/hauzenberg (2026-12-12)",
+  "tags": {
+   "name": "Caritas-Sozialstation Hauzenberg",
+   "addr:street": "Eckhofkeller",
+   "addr:housenumber": "6",
+   "addr:postcode": "94051",
+   "addr:city": "Hauzenberg",
+   "phone": "+49 8586 97603331",
+   "website": "https://www.caritas-pa-la.de",
+   "email": "sozialstation-hauzenberg@caritas-pa-la.de"
+  },
+  "location": {
+   "lat": 48.657741,
+   "lon": 13.628537
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958086",
+    "name": "Hauzenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-st-katharina-pocking",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pa-la.de/pflege-und-unterstuetzung/caritassozialstationen/st.-katharina-raum-pocking-griesbach/st.-katharina-raum-pocking-griesbach (2026-12-12)",
+  "tags": {
+   "name": "Caritas-Sozialstation St. Katharina",
+   "addr:street": "Wolfinger Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "94060",
+   "addr:city": "Pocking",
+   "phone": "+49 8531 3107070",
+   "website": "https://www.caritas-pa-la.de",
+   "email": "sozialstation-stkatharina@caritas-pa-la.de"
+  },
+  "location": {
+   "lat": 48.397311,
+   "lon": 13.325179
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958087",
+    "name": "Pocking"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-fuer-den-vilshofener-raum-aldersbach",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-pa-la.de/pflege-und-unterstuetzung/caritassozialstationen/vilshofener-raum-mit-tagespflege/vilshofener-raum (2026-12-12)",
+  "tags": {
+   "name": "Caritas-Sozialstation für den Vilshofener Raum",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "4",
+   "addr:postcode": "94501",
+   "addr:city": "Aldersbach",
+   "phone": "+49 8543 1280",
+   "website": "https://www.caritas-pa-la.de",
+   "email": "sozialstation-vilshofenerraum@caritas-pa-la.de"
+  },
+  "location": {
+   "lat": 48.59051,
+   "lon": 13.089733
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958104",
+    "name": "Aldersbach"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-untergriesbach-untergriesbach",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-12)",
+  "tags": {
+   "name": "BRK-Sozialstation Untergriesbach",
+   "addr:street": "Marktstraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "94107",
+   "addr:city": "Untergriesbach",
+   "phone": "+49 8593 9388856",
+   "website": "https://www.kvpassau.brk.de"
+  },
+  "location": {
+   "lat": 48.573253,
+   "lon": 13.673053
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958109",
+    "name": "Untergriesbach"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-hauzenberg-hauzenberg",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-12)",
+  "tags": {
+   "name": "BRK-Sozialstation Hauzenberg",
+   "addr:street": "Florianstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "94051",
+   "addr:city": "Hauzenberg",
+   "phone": "+49 8586 97093",
+   "website": "https://www.kvpassau.brk.de"
+  },
+  "location": {
+   "lat": 48.656649,
+   "lon": 13.630717
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958086",
+    "name": "Hauzenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-pocking-pocking",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-12)",
+  "tags": {
+   "name": "BRK-Sozialstation Pocking",
+   "addr:street": "Bajuwarenstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "94060",
+   "addr:city": "Pocking",
+   "phone": "+49 8531 510222",
+   "website": "https://www.kvpassau.brk.de"
+  },
+  "location": {
+   "lat": 48.404088,
+   "lon": 13.324097
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958087",
+    "name": "Pocking"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-vilshofen-vilshofen-an-der-donau",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-12)",
+  "tags": {
+   "name": "BRK-Sozialstation Vilshofen",
+   "addr:street": "Lautensackstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "94474",
+   "addr:city": "Vilshofen an der Donau",
+   "phone": "+49 8541 911128",
+   "website": "https://www.kvpassau.brk.de"
+  },
+  "location": {
+   "lat": 48.631993,
+   "lon": 13.192022
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958090",
+    "name": "Vilshofen an der Donau"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-ortenburg-ortenburg",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-12)",
+  "tags": {
+   "name": "BRK-Sozialstation Ortenburg",
+   "addr:street": "Griesbacher Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "94496",
+   "addr:city": "Ortenburg",
+   "phone": "+49 8542 919474",
+   "website": "https://www.kvpassau.brk.de"
+  },
+  "location": {
+   "lat": 48.542813,
+   "lon": 13.221611
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958094",
+    "name": "Ortenburg"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-kreisverband-passau-sued-e-v-pocking",
+  "cat": "pflege",
+  "quelle": "https://www.awo-passau-sued.de/kontakt.html (2026-12-12)",
+  "tags": {
+   "name": "AWO Kreisverband Passau-Süd e. V.",
+   "addr:street": "Indlinger Straße",
+   "addr:housenumber": "22",
+   "addr:postcode": "94060",
+   "addr:city": "Pocking",
+   "phone": "+49 8531 1357070",
+   "website": "https://www.awo-passau-sued.de"
+  },
+  "location": {
+   "lat": 48.40271,
+   "lon": 13.323187
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958087",
+    "name": "Pocking"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-haller-gmbh-hutthurm",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-haller.de/impressum (2026-12-12)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Haller GmbH",
+   "addr:street": "Marktstraße",
+   "addr:housenumber": "40",
+   "addr:postcode": "94116",
+   "addr:city": "Hutthurm",
+   "phone": "+49 8505 9158731",
+   "website": "https://www.pflegedienst-haller.de",
+   "email": "zentrale@pflegedienst-haller.de"
+  },
+  "location": {
+   "lat": 48.670601,
+   "lon": 13.469806
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958093",
+    "name": "Hutthurm"
+   }
+  }
+ },
+ {
+  "id": "extra/mobiler-pflegedienst-2000-ortenburg",
+  "cat": "pflege",
+  "quelle": "https://www.seniorenhilfe-ambulant.de/kontakt/ (2026-12-12)",
+  "tags": {
+   "name": "Mobiler Pflegedienst 2000",
+   "addr:street": "Griesbacher Straße",
+   "addr:housenumber": "51c",
+   "addr:postcode": "94496",
+   "addr:city": "Ortenburg",
+   "phone": "+49 8542 9197040",
+   "website": "https://www.seniorenhilfe-ambulant.de",
+   "email": "info@seniorenhilfe-ambulant.de"
+  },
+  "location": {
+   "lat": 48.543265,
+   "lon": 13.222028
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958094",
+    "name": "Ortenburg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-baederdreieck-pocking",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-baederdreieck.de/impressum/ (2026-12-12)",
+  "tags": {
+   "name": "Pflegedienst Bäderdreieck",
+   "addr:street": "Berger Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "94060",
+   "addr:city": "Pocking",
+   "phone": "+49 8531 41704",
+   "website": "https://pflegedienst-baederdreieck.de",
+   "email": "info@pflegedienst-baederdreieck.de"
+  },
+  "location": {
+   "lat": 48.400565,
+   "lon": 13.309602
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958087",
+    "name": "Pocking"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialstation-vilshofen-ggmbh-vilshofen-an-der-donau",
+  "cat": "pflege",
+  "quelle": "https://sozialstation-vilshofen.de/kontakt/ (2026-12-12)",
+  "tags": {
+   "name": "Sozialstation Vilshofen gGmbH",
+   "addr:street": "Alkofener Hauptstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "94474",
+   "addr:city": "Vilshofen an der Donau",
+   "phone": "+49 8549 910040",
+   "website": "https://sozialstation-vilshofen.de",
+   "email": "info@sozialstation-vilshofen.de"
+  },
+  "location": {
+   "lat": 48.632267,
+   "lon": 13.138412
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958090",
+    "name": "Vilshofen an der Donau"
+   }
+  }
+ },
+ {
+  "id": "extra/barbara-s-pflegedienst-tiefenbach",
+  "cat": "pflege",
+  "quelle": "https://www.barbaras-pflegedienst-tiefenbach.de/impressum (2026-12-12)",
+  "tags": {
+   "name": "Barbara's Pflegedienst",
+   "addr:street": "Nibelungenstraße",
+   "addr:housenumber": "20",
+   "addr:postcode": "94113",
+   "addr:city": "Tiefenbach",
+   "phone": "+49 8509 937563",
+   "website": "https://www.barbaras-pflegedienst-tiefenbach.de",
+   "email": "info@barbaras-pflegedienst-tiefenbach.de"
+  },
+  "location": {
+   "lat": 48.626105,
+   "lon": 13.39923
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958103",
+    "name": "Tiefenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-tissen-bad-fuessing",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-tissen.de/impressum/ (2026-12-12)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Tissen",
+   "addr:street": "Pockinger Straße",
+   "addr:housenumber": "17",
+   "addr:postcode": "94072",
+   "addr:city": "Bad Füssing",
+   "phone": "+49 8531 9141152",
+   "website": "https://pflegedienst-tissen.de",
+   "email": "info@pflegedienst-tissen.de"
+  },
+  "location": {
+   "lat": 48.361538,
+   "lon": 13.311125
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958089",
+    "name": "Bad Füssing"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-la-vita-tiefenbach",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-lavita.de/kontakt (2026-12-12)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst La Vita",
+   "addr:street": "Kafferdinger Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "94113",
+   "addr:city": "Tiefenbach",
+   "phone": "+49 8546 911824",
+   "website": "https://www.pflegedienst-lavita.de",
+   "email": "info@pflegedienst-lavita.de"
+  },
+  "location": {
+   "lat": 48.648122,
+   "lon": 13.330983
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958103",
+    "name": "Tiefenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegezentrum-moritz-mobiler-pflegedienst-salzweg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegezentrum-moritz.de/kontakt/ (2026-12-12)",
+  "tags": {
+   "name": "Pflegezentrum Moritz – Mobiler Pflegedienst",
+   "addr:street": "Georg-Knon-Straße",
+   "addr:housenumber": "17",
+   "addr:postcode": "94121",
+   "addr:city": "Salzweg",
+   "phone": "+49 851 7566466",
+   "website": "https://www.pflegezentrum-moritz.de",
+   "email": "info@pflegezentrum-moritz.de"
+  },
+  "location": {
+   "lat": 48.61348,
+   "lon": 13.482617
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958102",
+    "name": "Salzweg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-weiss-untergriesbach",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienstweiss.de/impressum (2026-12-12)",
+  "tags": {
+   "name": "Pflegedienst Weiss",
+   "addr:street": "Marktstraße",
+   "addr:housenumber": "25",
+   "addr:postcode": "94107",
+   "addr:city": "Untergriesbach",
+   "phone": "+49 8593 9396560",
+   "website": "https://www.pflegedienstweiss.de",
+   "email": "info@pflegedienstweiss.de"
+  },
+  "location": {
+   "lat": 48.573253,
+   "lon": 13.673053
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958109",
+    "name": "Untergriesbach"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialstation-rottal-pflege-pocking",
+  "cat": "pflege",
+  "quelle": "https://rottal-pflege.de/kontakt/ (2026-12-12)",
+  "tags": {
+   "name": "Sozialstation Rottal-Pflege",
+   "addr:street": "Passauer Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "94060",
+   "addr:city": "Pocking",
+   "phone": "+49 8531 510300",
+   "website": "https://rottal-pflege.de",
+   "email": "info@rottal-pflege.de"
+  },
+  "location": {
+   "lat": 48.408969,
+   "lon": 13.32604
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958087",
+    "name": "Pocking"
+   }
+  }
+ },
+ {
+  "id": "extra/care-pflegeteam-aidenbach",
+  "cat": "pflege",
+  "quelle": "https://care-pflegeteam.de/impressum/ (2026-12-12)",
+  "tags": {
+   "name": "CARE Pflegeteam",
+   "addr:street": "Karlstraße",
+   "addr:housenumber": "23",
+   "addr:postcode": "94501",
+   "addr:city": "Aidenbach",
+   "phone": "+49 8543 4896260",
+   "website": "https://care-pflegeteam.de",
+   "email": "info@care-pflegeteam.de"
+  },
+  "location": {
+   "lat": 48.568191,
+   "lon": 13.083386
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "7": {
+    "id": "relation/2984836",
+    "name": "Aidenbach"
+   },
+   "8": {
+    "id": "relation/958099",
+    "name": "Aidenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-eging-eging-a-see",
+  "cat": "pflege",
+  "quelle": "https://www.kvpassau.brk.de/angebote/alltagshilfen/ambulante-pflege-1.html (2026-12-12)",
+  "tags": {
+   "name": "BRK-Sozialstation Eging",
+   "addr:street": "Unterer Markt",
+   "addr:housenumber": "14",
+   "addr:postcode": "94535",
+   "addr:city": "Eging a.See",
+   "phone": "+49 8544 974227",
+   "website": "https://www.kvpassau.brk.de"
+  },
+  "location": {
+   "lat": 48.713909,
+   "lon": 13.275265
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958117",
+    "name": "Eging a.See"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-sonnengarten-ruhstorf-a-d-rott",
+  "cat": "pflege",
+  "quelle": "https://www.sonnengarten-ruhstorf.de/index.php/kontakt/ (2026-12-12)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Sonnengarten",
+   "addr:street": "Nikolausstraße",
+   "addr:housenumber": "2-6",
+   "addr:postcode": "94099",
+   "addr:city": "Ruhstorf a.d.Rott",
+   "phone": "+49 8531 93300",
+   "website": "https://www.sonnengarten-ruhstorf.de",
+   "email": "info@sonnengarten-ruhstorf.de"
+  },
+  "location": {
+   "lat": 48.435893,
+   "lon": 13.342241
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62541",
+    "name": "Landkreis Passau"
+   },
+   "8": {
+    "id": "relation/958120",
+    "name": "Ruhstorf a.d.Rott"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-kotlik-gmbh-kirchham",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-kotlik.de/kontakt (2026-12-12)",
+  "tags": {
+   "name": "Pflegedienst Kotlik GmbH",
+   "addr:street": "Bad Füssinger Straße",
+   "addr:housenumber": "8",
+   "addr:postcode": "94148",
+   "addr:city": "Kirchham",
+   "phone": "+49 8533 9193030",
+   "website": "https://www.pflegedienst-kotlik.de",
+   "email": "info@pflegedienst-kotlik.de"
+  },
+  "location": {
+   "lat": 48.347378,
+   "lon": 13.269853
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62629",
+    "name": "Passau"
+   },
+   "8": {
+    "id": "relation/958105",
+    "name": "Kirchham"
+   }
+  }
  }
 ]
