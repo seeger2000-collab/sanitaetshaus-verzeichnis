@@ -44864,5 +44864,429 @@
     "name": "Kirchdorf am Inn"
    }
   }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-schulze-boysen-strasse-38-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-lichtenberg (2026-12-13)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Kiezspinne FAS e.V.)",
+   "addr:street": "Schulze-Boysen-Straße",
+   "addr:housenumber": "38",
+   "addr:postcode": "10365",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.5082395,
+   "lon": 13.479132
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/sport-gesundheitspark-berlin-e-v-standort-hohensch-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sportgesundheitspark.de/verein/standorte/hohenschoenhausen-sportforum (2026-12-13)",
+  "tags": {
+   "name": "Sport-Gesundheitspark Berlin e.V. – Standort Hohenschönhausen (Sportforum)",
+   "addr:street": "Fritz-Lesch-Straße",
+   "addr:housenumber": "29",
+   "addr:postcode": "13053",
+   "addr:city": "Berlin",
+   "phone": "+49 30 726267219",
+   "website": "https://www.sportgesundheitspark.de/verein/standorte/hohenschoenhausen-sportforum"
+  },
+  "location": {
+   "lat": 52.5419597,
+   "lon": 13.4732796
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitssport-lichtenberg-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitssport-lichtenberg.de/kontakt-und-standort (2026-12-13)",
+  "tags": {
+   "name": "Gesundheitssport Lichtenberg e.V.",
+   "addr:street": "Seehausener Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "13057",
+   "addr:city": "Berlin",
+   "phone": "+49 170 6246376",
+   "website": "https://www.gesundheitssport-lichtenberg.de/",
+   "email": "mail-an-gsl@gmx.de"
+  },
+  "location": {
+   "lat": 52.5618753,
+   "lon": 13.5253679
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportclub-berlin-e-v-gesundheitssportzentrum-herz--berlin",
+  "cat": "reha",
+  "quelle": "https://www.sc-berlin.de/sportart/gesundheitssport/ (2026-12-13)",
+  "tags": {
+   "name": "Sportclub Berlin e.V. – Gesundheitssportzentrum (Herz- und Lungensport)",
+   "addr:street": "Manetstraße",
+   "addr:housenumber": "75",
+   "addr:postcode": "13053",
+   "addr:city": "Berlin",
+   "phone": "+49 30 98195399",
+   "website": "https://www.sc-berlin.de/sportart/gesundheitssport/",
+   "email": "gesundheitssport@sc-berlin.de"
+  },
+  "location": {
+   "lat": 52.5452501,
+   "lon": 13.4922923
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/synigia-vital-und-gesund-kietz-fuer-kids-freizeits-berlin",
+  "cat": "reha",
+  "quelle": "https://www.synigia.de/rehasport.html (2026-12-13)",
+  "tags": {
+   "name": "Synigia – vital und gesund (Kietz für Kids – Freizeitsport e.V.) – Rehasport im Pia Olymp",
+   "addr:street": "Am Berl",
+   "addr:housenumber": "25",
+   "addr:postcode": "13051",
+   "addr:city": "Berlin",
+   "phone": "+49 30 9201105",
+   "website": "https://www.synigia.de/rehasport.html",
+   "email": "info@synigia.de"
+  },
+  "location": {
+   "lat": 52.5728052,
+   "lon": 13.5026309
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/physiotherapie-physio-balance-berlin-berlin",
+  "cat": "reha",
+  "quelle": "https://physiobalance.berlin/ (2026-12-13)",
+  "tags": {
+   "name": "Physiotherapie physio balance Berlin",
+   "addr:street": "Franz-Jacob-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "10369",
+   "addr:city": "Berlin",
+   "phone": "+49 30 97606662",
+   "website": "https://physiobalance.berlin/reha-sport-berlin/",
+   "email": "termine@physiobalanceberlin.de"
+  },
+  "location": {
+   "lat": 52.5279438,
+   "lon": 13.4676777
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportreha-lichtenberg-e-v-rehasport-gruppe-des-bpr-berlin",
+  "cat": "reha",
+  "quelle": "https://www.bprsv-online.de/vereinsverzeichnis/index-berlin.php?pageId25827dde=2 (2026-12-13)",
+  "tags": {
+   "name": "Sportreha-Lichtenberg e.V. (Rehasport-Gruppe des BPRSV e.V.)",
+   "addr:street": "Alt-Friedrichsfelde",
+   "addr:housenumber": "113",
+   "addr:postcode": "10315",
+   "addr:city": "Berlin",
+   "phone": "+49 30 5251316",
+   "website": "https://www.bprsv-online.de/vereinsverzeichnis/index-berlin.php",
+   "email": "TorstenStoehr@online.de"
+  },
+  "location": {
+   "lat": 52.5107397,
+   "lon": 13.510533
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/sv-gesuender-leben-e-v-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sv-gesuenderleben.de/impressum/ (2026-12-13)",
+  "tags": {
+   "name": "SV Gesünder Leben e.V.",
+   "addr:street": "Küstriner Straße",
+   "addr:housenumber": "46",
+   "addr:postcode": "13055",
+   "addr:city": "Berlin",
+   "phone": "+49 151 70886974",
+   "website": "https://www.sv-gesuenderleben.de/angebote/rehasport/",
+   "email": "info@sv-gesuenderleben.de"
+  },
+  "location": {
+   "lat": 52.5384716,
+   "lon": 13.4878537
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/praxis-jana-lother-berlin",
+  "cat": "reha",
+  "quelle": "https://praxis-lother.de/ (2026-12-13)",
+  "tags": {
+   "name": "Praxis Jana Lother",
+   "addr:street": "Ehrenfelsstraße",
+   "addr:housenumber": "44",
+   "addr:postcode": "10318",
+   "addr:city": "Berlin",
+   "phone": "+49 30 5590878",
+   "website": "https://praxis-lother.de/",
+   "email": "info@praxis-lother.de"
+  },
+  "location": {
+   "lat": 52.4822012,
+   "lon": 13.5270056
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/fitnesscenter-vital-inn-rehasport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.fitnesscenter-vitalinn-berlin.de/index.php/willkommen.html (2026-12-13)",
+  "tags": {
+   "name": "Fitnesscenter Vital'Inn – Rehasport",
+   "addr:street": "Küstriner Straße",
+   "addr:housenumber": "46",
+   "addr:postcode": "13055",
+   "addr:city": "Berlin",
+   "phone": "+49 30 9704164",
+   "website": "https://www.fitnesscenter-vitalinn-berlin.de/reha-sport",
+   "email": "info@vitalinn-berlin.de"
+  },
+  "location": {
+   "lat": 52.5384716,
+   "lon": 13.4878537
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/ev-krankenhaus-koenigin-elisabeth-herzberge-keh-ge-berlin",
+  "cat": "reha",
+  "quelle": "https://www.keh-berlin.de/fileadmin/Dateien/Downloads/Medizin_und_Pflege/Flyer_Gef%C3%A4%C3%9Fsportgruppe_2023_final.pdf (2026-12-13)",
+  "tags": {
+   "name": "Ev. Krankenhaus Königin Elisabeth Herzberge (KEH) – Gefäßsportgruppe",
+   "addr:street": "Herzbergstraße",
+   "addr:housenumber": "79",
+   "addr:postcode": "10365",
+   "addr:city": "Berlin",
+   "phone": "+49 30 54722308",
+   "website": "https://www.keh-berlin.de/",
+   "email": "f.stolze@keh-berlin.de"
+  },
+  "location": {
+   "lat": 52.5279222,
+   "lon": 13.508992
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheits-sportverein-berlin-e-v-sv-gesu-berlin",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitssport-berlin.de/impressum (2026-12-13)",
+  "tags": {
+   "name": "Gesundheits-Sportverein Berlin e.V. „SV Gesu“",
+   "addr:street": "Fritz-Lesch-Straße",
+   "addr:housenumber": "29",
+   "addr:postcode": "13053",
+   "addr:city": "Berlin",
+   "phone": "+49 30 97998974",
+   "website": "https://www.gesundheitssport-berlin.de/rehabilitationssport",
+   "email": "kontakt@svgesu.de"
+  },
+  "location": {
+   "lat": 52.5419597,
+   "lon": 13.4732796
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/sv-tora-berlin-e-v-reha-sport-orthopaedie-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sv-tora.de/kontakt/ (2026-12-13)",
+  "tags": {
+   "name": "SV Tora Berlin e.V. – Reha-Sport (Orthopädie)",
+   "addr:street": "Wotanstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "10365",
+   "addr:city": "Berlin",
+   "phone": "+49 30 75520110",
+   "website": "https://www.sv-tora.de/angebote/angebot-reha/",
+   "email": "assistenz@sv-tora.de"
+  },
+  "location": {
+   "lat": 52.5180303,
+   "lon": 13.4974046
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-kantaera-sports-fraue-berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/lichtenberg/ (2026-12-13)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport (KANTAERA Sports Frauenfitness)",
+   "addr:street": "Josef-Orlopp-Straße",
+   "addr:housenumber": "45-49",
+   "addr:postcode": "10365",
+   "addr:city": "Berlin",
+   "phone": "+49 30 4212732",
+   "website": "https://forum-bewegung.de/bezirke/lichtenberg/"
+  },
+  "location": {
+   "lat": 52.5236819,
+   "lon": 13.4885479
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/vital-lichtenberg-e-v-rehasport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.vital-lichtenberg.de/impressum.html (2026-12-13)",
+  "tags": {
+   "name": "VITAL Lichtenberg e.V. – Rehasport",
+   "addr:street": "Wönnichstraße",
+   "addr:housenumber": "68-70",
+   "addr:postcode": "10317",
+   "addr:city": "Berlin",
+   "phone": "+49 30 51099535",
+   "website": "https://www.vital-lichtenberg.de/rehasport/",
+   "email": "fit@vital-lichtenberg.de"
+  },
+  "location": {
+   "lat": 52.5047476,
+   "lon": 13.4964519
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
  }
 ]
