@@ -43984,5 +43984,885 @@
     "herz"
    ]
   }
+ },
+ {
+  "id": "extra/parkwohnstift-arnstorf-zu-hause-gut-betreut-ambula-arnstorf",
+  "cat": "pflege",
+  "quelle": "https://www.parkwohnstift.com/impressum (2026-12-13)",
+  "tags": {
+   "name": "Parkwohnstift Arnstorf – Zu Hause gut betreut (ambulante Pflege)",
+   "addr:street": "Schönauer Straße",
+   "addr:housenumber": "19",
+   "addr:postcode": "94424",
+   "addr:city": "Arnstorf",
+   "phone": "+49 8723 3030",
+   "website": "https://www.parkwohnstift.com",
+   "email": "info@parkwohnstift.com"
+  },
+  "location": {
+   "lat": 48.556749,
+   "lon": 12.817926
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957058",
+    "name": "Arnstorf"
+   }
+  }
+ },
+ {
+  "id": "extra/medivital-sozialstation-bad-birnbach",
+  "cat": "pflege",
+  "quelle": "https://medivital-sozialstation.de/impressum.html (2026-12-13)",
+  "tags": {
+   "name": "MediVital Sozialstation",
+   "addr:street": "Aichner-Schmied-Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "84364",
+   "addr:city": "Bad Birnbach",
+   "phone": "+49 8563 975222",
+   "website": "https://medivital-sozialstation.de",
+   "email": "info@medivital-sozialstation.de"
+  },
+  "location": {
+   "lat": 48.442434,
+   "lon": 13.093121
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "7": {
+    "id": "relation/2984824",
+    "name": "Bad Birnbach (VGem)"
+   },
+   "8": {
+    "id": "relation/957047",
+    "name": "Bad Birnbach"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-eggenfelden-eggenfelden",
+  "cat": "pflege",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation Eggenfelden",
+   "addr:street": "Pfarrkirchener Straße",
+   "addr:housenumber": "53",
+   "addr:postcode": "84307",
+   "addr:city": "Eggenfelden",
+   "phone": "+49 8721 966015",
+   "website": "https://www.brk-rottal-inn.de"
+  },
+  "location": {
+   "lat": 48.405486,
+   "lon": 12.767069
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957062",
+    "name": "Eggenfelden"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-eggenfelden-eggenfelden",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation Eggenfelden",
+   "addr:street": "Pfarrkirchener Straße",
+   "addr:housenumber": "53",
+   "addr:postcode": "84307",
+   "addr:city": "Eggenfelden",
+   "phone": "+49 8721 966015",
+   "website": "https://www.brk-rottal-inn.de"
+  },
+  "location": {
+   "lat": 48.405486,
+   "lon": 12.767069
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957062",
+    "name": "Eggenfelden"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-pfarrkirchen-pfarrkirchen",
+  "cat": "pflege",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation Pfarrkirchen",
+   "addr:street": "Arno-Jacoby-Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "84347",
+   "addr:city": "Pfarrkirchen",
+   "phone": "+49 8561 233950",
+   "website": "https://www.brk-rottal-inn.de",
+   "email": "hauspflege.ri@brk.de"
+  },
+  "location": {
+   "lat": 48.420273,
+   "lon": 12.941712
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957053",
+    "name": "Pfarrkirchen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-pfarrkirchen-pfarrkirchen",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation Pfarrkirchen",
+   "addr:street": "Arno-Jacoby-Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "84347",
+   "addr:city": "Pfarrkirchen",
+   "phone": "+49 8561 233950",
+   "website": "https://www.brk-rottal-inn.de",
+   "email": "hauspflege.ri@brk.de"
+  },
+  "location": {
+   "lat": 48.420273,
+   "lon": 12.941712
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957053",
+    "name": "Pfarrkirchen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-stuetzpunkt-egglham-egglham",
+  "cat": "pflege",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation – Stützpunkt Egglham",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "49",
+   "addr:postcode": "84385",
+   "addr:city": "Egglham",
+   "phone": "+49 8561 233950",
+   "website": "https://www.brk-rottal-inn.de",
+   "email": "hauspflege.ri@brk.de"
+  },
+  "location": {
+   "lat": 48.527057,
+   "lon": 13.053453
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957069",
+    "name": "Egglham"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-stuetzpunkt-egglham-egglham",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation – Stützpunkt Egglham",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "49",
+   "addr:postcode": "84385",
+   "addr:city": "Egglham",
+   "phone": "+49 8561 233950",
+   "website": "https://www.brk-rottal-inn.de",
+   "email": "hauspflege.ri@brk.de"
+  },
+  "location": {
+   "lat": 48.527057,
+   "lon": 13.053453
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957069",
+    "name": "Egglham"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-stuetzpunkt-triftern-triftern",
+  "cat": "pflege",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation – Stützpunkt Triftern",
+   "addr:street": "Kößlarner Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "84371",
+   "addr:city": "Triftern",
+   "phone": "+49 8561 233950",
+   "website": "https://www.brk-rottal-inn.de",
+   "email": "hauspflege.ri@brk.de"
+  },
+  "location": {
+   "lat": 48.395082,
+   "lon": 13.011696
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957043",
+    "name": "Triftern"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-stuetzpunkt-triftern-triftern",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-rottal-inn.de/angebote/soziale-dienste/ambulante-pflege.html (2026-12-13)",
+  "tags": {
+   "name": "BRK Sozialstation – Stützpunkt Triftern",
+   "addr:street": "Kößlarner Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "84371",
+   "addr:city": "Triftern",
+   "phone": "+49 8561 233950",
+   "website": "https://www.brk-rottal-inn.de",
+   "email": "hauspflege.ri@brk.de"
+  },
+  "location": {
+   "lat": 48.395082,
+   "lon": 13.011696
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957043",
+    "name": "Triftern"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-eggenfelden-eggenfelden",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-dingolfing.de/pflege/sozialstationen/sozialstation-eggenfelden/sozialstation-eggenfelden (2026-12-13)",
+  "tags": {
+   "name": "Caritas Sozialstation Eggenfelden",
+   "addr:street": "Kirchenplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "84307",
+   "addr:city": "Eggenfelden",
+   "phone": "+49 8721 8586",
+   "website": "https://www.caritas-dingolfing.de",
+   "email": "sozialstation@caritas-eggenfelden.de"
+  },
+  "location": {
+   "lat": 48.404914,
+   "lon": 12.763393
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957062",
+    "name": "Eggenfelden"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-gangkofen-gangkofen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-dingolfing.de/pflege/sozialstationen/sozialstation-gangkofen/sozialstation-gangkofen (2026-12-13)",
+  "tags": {
+   "name": "Caritas Sozialstation Gangkofen",
+   "addr:street": "Deutsch-Haus",
+   "addr:housenumber": "4",
+   "addr:postcode": "84140",
+   "addr:city": "Gangkofen",
+   "phone": "+49 8722 910167",
+   "website": "https://www.caritas-dingolfing.de",
+   "email": "pflege-gangkofen@caritas-dingolfing.de"
+  },
+  "location": {
+   "lat": 48.437459,
+   "lon": 12.562171
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957059",
+    "name": "Gangkofen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-wiehler-wiehler-eggenfelden",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-wiehler.de/impressum/ (2026-12-13)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Wiehler & Wiehler",
+   "addr:street": "Zainach",
+   "addr:housenumber": "19",
+   "addr:postcode": "84307",
+   "addr:city": "Eggenfelden",
+   "phone": "+49 8721 12207",
+   "website": "https://pflegedienst-wiehler.de",
+   "email": "info@pflegedienst-wiehler.de"
+  },
+  "location": {
+   "lat": 48.392075,
+   "lon": 12.724527
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957062",
+    "name": "Eggenfelden"
+   }
+  }
+ },
+ {
+  "id": "extra/korbis-pflegeteam-postmuenster",
+  "cat": "pflege",
+  "quelle": "https://www.korbis-pflegeteam.de/impressum (2026-12-13)",
+  "tags": {
+   "name": "Korbis Pflegeteam",
+   "addr:street": "Rottauenweg",
+   "addr:housenumber": "9",
+   "addr:postcode": "84389",
+   "addr:city": "Postmünster",
+   "phone": "+49 8561 9835854",
+   "website": "https://www.korbis-pflegeteam.de",
+   "email": "info@korbis-pflegeteam.de"
+  },
+  "location": {
+   "lat": 48.423321,
+   "lon": 12.905721
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957051",
+    "name": "Postmünster"
+   }
+  }
+ },
+ {
+  "id": "extra/gepflegt-dahoam-arnstorf",
+  "cat": "pflege",
+  "quelle": "https://www.gepflegtdahoam.de/impressum (2026-12-13)",
+  "tags": {
+   "name": "Gepflegt Dahoam",
+   "addr:street": "Bürgermeister-Haberl-Straße",
+   "addr:housenumber": "2a",
+   "addr:postcode": "94424",
+   "addr:city": "Arnstorf",
+   "phone": "+49 8723 1252",
+   "website": "https://www.gepflegtdahoam.de",
+   "email": "info@gepflegtdahoam.de"
+  },
+  "location": {
+   "lat": 48.551895,
+   "lon": 12.807932
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957058",
+    "name": "Arnstorf"
+   }
+  }
+ },
+ {
+  "id": "extra/peka-die-pflege-ambulanter-dienst-eggenfelden",
+  "cat": "pflege",
+  "quelle": "https://www.peka-pflegedienst.de/Impressum.html (2026-12-13)",
+  "tags": {
+   "name": "PEKA – Die Pflege, Ambulanter Dienst",
+   "addr:street": "Karl-Rolle-Straße",
+   "addr:housenumber": "43",
+   "addr:postcode": "84307",
+   "addr:city": "Eggenfelden",
+   "phone": "+49 8721 508512",
+   "website": "https://www.peka-pflegedienst.de",
+   "email": "info@peka-pflegedienst.de"
+  },
+  "location": {
+   "lat": 48.406361,
+   "lon": 12.750846
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957062",
+    "name": "Eggenfelden"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-zebhauser-julbach",
+  "cat": "pflege",
+  "quelle": "https://www.zebhauser.com/impressum (2026-12-13)",
+  "tags": {
+   "name": "Pflege Zebhauser",
+   "addr:street": "Palmstraße",
+   "addr:housenumber": "19",
+   "addr:postcode": "84387",
+   "addr:city": "Julbach",
+   "phone": "+49 8571 4250",
+   "website": "https://www.zebhauser.com",
+   "email": "info@zebhauser.com"
+  },
+  "location": {
+   "lat": 48.253,
+   "lon": 12.947271
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957042",
+    "name": "Julbach"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-arnstorf-rossbach",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-rottal-inn.de/pflege/ambulant/sozialstationarnstorf/sozialstation-arnstorf (2026-12-13)",
+  "tags": {
+   "name": "Caritas-Sozialstation Arnstorf",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "94439",
+   "addr:city": "Roßbach",
+   "phone": "+49 8723 2573",
+   "website": "https://www.caritas-rottal-inn.de",
+   "email": "sst-arnstorf@caritas-rottal-inn.de"
+  },
+  "location": {
+   "lat": 48.588074,
+   "lon": 12.901105
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957068",
+    "name": "Roßbach"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-pfarrkirchen-pfarrkirchen",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-rottal-inn.de/pflege/ambulant/sozialstationpfarrkirchen/sozialstation-pfarrkirchen (2026-12-13)",
+  "tags": {
+   "name": "Caritas-Sozialstation Pfarrkirchen",
+   "addr:street": "Ringstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "84347",
+   "addr:city": "Pfarrkirchen",
+   "phone": "+49 8561 987826",
+   "website": "https://www.caritas-rottal-inn.de",
+   "email": "sst-pfarrkirchen@caritas-rottal-inn.de"
+  },
+  "location": {
+   "lat": 48.430271,
+   "lon": 12.93818
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957053",
+    "name": "Pfarrkirchen"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-simbach-am-inn-simbach-am-inn",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-rottal-inn.de/pflege/ambulant/sozialstationsimbach/sozialstation-simbach (2026-12-13)",
+  "tags": {
+   "name": "Caritas-Sozialstation Simbach am Inn",
+   "addr:street": "Adolf-Kolping-Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "84359",
+   "addr:city": "Simbach am Inn",
+   "phone": "+49 8571 1467",
+   "website": "https://www.caritas-rottal-inn.de",
+   "email": "sst-simbach@caritas-rottal-inn.de"
+  },
+  "location": {
+   "lat": 48.261902,
+   "lon": 13.01617
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957049",
+    "name": "Simbach am Inn"
+   }
+  }
+ },
+ {
+  "id": "extra/die-mobilen-schwestern-falkenberg",
+  "cat": "pflege",
+  "quelle": "https://www.mobile-schwestern.de/impressum (2026-12-13)",
+  "tags": {
+   "name": "Die mobilen Schwestern",
+   "addr:street": "Eggenfeldener Straße",
+   "addr:housenumber": "34",
+   "addr:postcode": "84326",
+   "addr:city": "Falkenberg",
+   "phone": "+49 8727 910191",
+   "website": "https://www.mobile-schwestern.de",
+   "email": "info@mobile-schwestern.de"
+  },
+  "location": {
+   "lat": 48.462349,
+   "lon": 12.730406
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957045",
+    "name": "Falkenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/intensivpflegedienst-klusch-kirchdorf-am-inn",
+  "cat": "pflege",
+  "quelle": "https://www.intensivpflegedienst-klusch.de/impressum (2026-12-13)",
+  "tags": {
+   "name": "Intensivpflegedienst Klusch",
+   "addr:street": "Robert-Bosch-Ring",
+   "addr:housenumber": "3",
+   "addr:postcode": "84375",
+   "addr:city": "Kirchdorf am Inn",
+   "phone": "+49 8571 9220096",
+   "website": "https://www.intensivpflegedienst-klusch.de",
+   "email": "info@intensivpflegedienst-klusch.de"
+  },
+  "location": {
+   "lat": 48.258994,
+   "lon": 13.001604
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17593",
+    "name": "Niederbayern"
+   },
+   "6": {
+    "id": "relation/62592",
+    "name": "Landkreis Rottal-Inn"
+   },
+   "8": {
+    "id": "relation/957067",
+    "name": "Kirchdorf am Inn"
+   }
+  }
  }
 ]
