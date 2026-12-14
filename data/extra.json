@@ -45873,5 +45873,405 @@
     "name": "Regensburg"
    }
   }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-an-der-muehle-2-9-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-reinickendorf (2026-12-14)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Medical Park Berlin Humboldtmühle)",
+   "addr:street": "An der Mühle",
+   "addr:housenumber": "2-9",
+   "addr:postcode": "13507",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.5938561,
+   "lon": 13.2804984
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-was-am-pfingstberg-32-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-reinickendorf (2026-12-14)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Wassergymnastik (Sauna am Pfingstberg)",
+   "addr:street": "Am Pfingstberg",
+   "addr:housenumber": "32",
+   "addr:postcode": "13465",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.6272675,
+   "lon": 13.3023149
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-berlin-funktionstraining-gel-am-dorfteich-26-berlin",
+  "cat": "reha",
+  "quelle": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/kursangebot/kurse-in-reinickendorf (2026-12-14)",
+  "tags": {
+   "name": "Rheuma-Liga Berlin – Funktionstraining Gelenk- und Wirbelsäulengymnastik (Diakoniezentrum Heiligensee, Gemeinschaftshaus)",
+   "addr:street": "Am Dorfteich",
+   "addr:housenumber": "26",
+   "addr:postcode": "13503",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32290290",
+   "website": "https://rheuma-liga-berlin.de/unser-angebot/kurse-und-seminare/funktionstraining"
+  },
+  "location": {
+   "lat": 52.6101575,
+   "lon": 13.2526741
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/fitnessclub-vitalis-rehasport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.fitnessclub-vitalis.de/impressum/ (2026-12-14)",
+  "tags": {
+   "name": "Fitnessclub Vitalis – Rehasport",
+   "addr:street": "Zerpenschleuser Ring",
+   "addr:housenumber": "37",
+   "addr:postcode": "13439",
+   "addr:city": "Berlin",
+   "phone": "+49 30 4153880",
+   "website": "https://www.fitnessclub-vitalis.de/kurse-reha/",
+   "email": "vitalis-fitness@t-online.de"
+  },
+  "location": {
+   "lat": 52.6048775,
+   "lon": 13.3673041
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/forum-bewegung-e-v-rehasport-im-wasser-holidayspa--berlin",
+  "cat": "reha",
+  "quelle": "https://forum-bewegung.de/bezirke/reinickendorf/ (2026-12-14)",
+  "tags": {
+   "name": "Forum Bewegung e.V. – Rehasport im Wasser (HoliDaySpa Reinickendorf)",
+   "addr:street": "Düsterhauptstraße",
+   "addr:housenumber": "15",
+   "addr:postcode": "13469",
+   "addr:city": "Berlin",
+   "phone": "+49 30 32663357",
+   "website": "https://forum-bewegung.de/bezirke/reinickendorf/"
+  },
+  "location": {
+   "lat": 52.610095,
+   "lon": 13.3183407
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/vfl-tegel-1891-e-v-koronar-herzsport-berlin",
+  "cat": "reha",
+  "quelle": "https://chipeier.wixsite.com/herzsport (2026-12-14)",
+  "tags": {
+   "name": "VfL Tegel 1891 e.V. – Koronar-Herzsport",
+   "addr:street": "Ziekowstraße",
+   "addr:housenumber": "80",
+   "addr:postcode": "13509",
+   "addr:city": "Berlin",
+   "phone": "+49 30 4344121",
+   "website": "https://www.vfl-tegel.de/koronar-herzsport/",
+   "email": "koronar@vfl-tegel.de"
+  },
+  "location": {
+   "lat": 52.5881948,
+   "lon": 13.2959153
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-berlin-wittenau-1896-e-v-reha-sport-abteilung--berlin",
+  "cat": "reha",
+  "quelle": "https://www.tsv-berlin-wittenau.de/reha-sport/ (2026-12-14)",
+  "tags": {
+   "name": "TSV Berlin-Wittenau 1896 e.V. – Reha-Sport (Abteilung Gesundheitssport)",
+   "addr:street": "Senftenberger Ring",
+   "addr:housenumber": "40a",
+   "addr:postcode": "13435",
+   "addr:city": "Berlin",
+   "phone": "+49 30 82717647",
+   "website": "https://www.tsv-berlin-wittenau.de/reha-sport/",
+   "email": "gesund@tsv-berlin-wittenau.de"
+  },
+  "location": {
+   "lat": 52.6053222,
+   "lon": 13.3616446
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "neuro",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/sc-tegeler-forst-e-v-reha-sport-herzsport-berlin",
+  "cat": "reha",
+  "quelle": "https://www.sc-tegeler-forst.de/verein/geschaeftsstelle ; https://www.sc-tegeler-forst.de/fileadmin/data/Sportangebot_Winter_2026_2027.pdf (2026-12-14)",
+  "tags": {
+   "name": "SC Tegeler Forst e.V. – Reha-Sport Herzsport",
+   "addr:street": "Hermsdorfer Damm",
+   "addr:housenumber": "199",
+   "addr:postcode": "13467",
+   "addr:city": "Berlin",
+   "phone": "+49 30 40586521",
+   "website": "https://www.sc-tegeler-forst.de",
+   "email": "info@sctf.de"
+  },
+  "location": {
+   "lat": 52.6216108,
+   "lon": 13.308128
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/rundum-gesund-rehasport-eichhorster-weg-berlin",
+  "cat": "reha",
+  "quelle": "http://www.rundumgesund-physio.de/standorte/rehasport-eichhorster-weg/ (2026-12-14)",
+  "tags": {
+   "name": "Rundum Gesund RehaSport (Eichhorster Weg)",
+   "addr:street": "Eichhorster Weg",
+   "addr:housenumber": "80",
+   "addr:postcode": "13435",
+   "addr:city": "Berlin",
+   "phone": "+49 30 88773788",
+   "website": "http://www.rundumgesund-physio.de/standorte/rehasport-eichhorster-weg/",
+   "email": "info@rundumgesund-physio.de"
+  },
+  "location": {
+   "lat": 52.6022885,
+   "lon": 13.3370879
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gst-beweggrund-e-v-koronarsport-herzsport-berlin",
+  "cat": "reha",
+  "quelle": "https://beweggrund.berlin/kontakt/ (2026-12-14)",
+  "tags": {
+   "name": "GST-Beweggrund e.V. – Koronarsport/Herzsport",
+   "addr:street": "Karolinenstraße",
+   "addr:housenumber": "21c",
+   "addr:postcode": "13507",
+   "addr:city": "Berlin",
+   "phone": "+49 30 4319364",
+   "website": "https://beweggrund.berlin/sportarten/koronar/"
+  },
+  "location": {
+   "lat": 52.5913942,
+   "lon": 13.280543
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/behinderten-sportverein-wedding-reinickendorf-e-v--berlin",
+  "cat": "reha",
+  "quelle": "https://vst.bsvwr.de/dienstag/ (2026-12-14)",
+  "tags": {
+   "name": "Behinderten-Sportverein Wedding-Reinickendorf e.V. – Herzsport und Krebsnachsorge (Toulouse-Lautrec-Schule)",
+   "addr:street": "Miraustraße",
+   "addr:housenumber": "120-126",
+   "addr:postcode": "13509",
+   "addr:city": "Berlin",
+   "phone": "+49 30 7211621",
+   "website": "https://vst.bsvwr.de/",
+   "email": "a.becker@bsvwr.de"
+  },
+  "location": {
+   "lat": 52.5838463,
+   "lon": 13.3096203
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/fuechse-berlin-reinickendorf-e-v-fitter-fuchs-reha-berlin",
+  "cat": "reha",
+  "quelle": "https://www.fuechse-berlin-reinickendorf.de/gesundheitssport/ (2026-12-14)",
+  "tags": {
+   "name": "Füchse Berlin Reinickendorf e.V. – Fitter Fuchs / Rehasport",
+   "addr:street": "Kopenhagener Straße",
+   "addr:housenumber": "33",
+   "addr:postcode": "13407",
+   "addr:city": "Berlin",
+   "phone": "+49 30 921080990",
+   "website": "https://www.fuechse-berlin-reinickendorf.de/gesundheitssport/",
+   "email": "fitterfuchs@fuechse-berlin-reinickendorf.de"
+  },
+  "location": {
+   "lat": 52.576539,
+   "lon": 13.3587286
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/vfb-hermsdorf-e-v-reha-sport-abteilung-turnen-und--berlin",
+  "cat": "reha",
+  "quelle": "https://tug.vfbhermsdorf.de/impressum.html (2026-12-14)",
+  "tags": {
+   "name": "VfB Hermsdorf e.V. – Reha-Sport (Abteilung Turnen und Gymnastik)",
+   "addr:street": "Am Ried",
+   "addr:housenumber": "1",
+   "addr:postcode": "13467",
+   "addr:city": "Berlin",
+   "phone": "+49 30 28853538",
+   "website": "https://tug.vfbhermsdorf.de/AE_Rehasport.html",
+   "email": "mail@vfbhermsdorf.de"
+  },
+  "location": {
+   "lat": 52.6158872,
+   "lon": 13.322403
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheit-und-vitalitaet-e-v-rehasport-bei-physio-berlin",
+  "cat": "reha",
+  "quelle": "https://www.physiotherapie-mit-uns.de/rehasport/ (2026-12-14)",
+  "tags": {
+   "name": "Gesundheit und Vitalität e.V. – Rehasport bei Physiotherapie Mit Uns",
+   "addr:street": "Aroser Allee",
+   "addr:housenumber": "68",
+   "addr:postcode": "13407",
+   "addr:city": "Berlin",
+   "phone": "+49 30 41745687",
+   "website": "https://www.physiotherapie-mit-uns.de/rehasport/"
+  },
+  "location": {
+   "lat": 52.5633385,
+   "lon": 13.3537601
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62422",
+    "name": "Berlin"
+   }
+  }
  }
 ]
