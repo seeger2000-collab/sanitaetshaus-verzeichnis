@@ -45288,5 +45288,590 @@
     "lunge"
    ]
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-herz-marien-regensburg",
+  "cat": "pflege",
+  "quelle": "https://caritassozialstationregensburg.de/herz-marien/ (2026-12-14)",
+  "tags": {
+   "name": "Caritas Sozialstation Herz Marien",
+   "addr:street": "Boessnerstraße",
+   "addr:housenumber": "5a",
+   "addr:postcode": "93049",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 8984813-0",
+   "website": "https://caritassozialstationregensburg.de/herz-marien/",
+   "email": "herz-marien@caritas-sozialstation-regensburg.de"
+  },
+  "location": {
+   "lat": 49.023015,
+   "lon": 12.064669
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-regensburg-west-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-14)",
+  "tags": {
+   "name": "BRK Sozialstation Regensburg West",
+   "addr:street": "Udetstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "93049",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 270818",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.019188,
+   "lon": 12.059378
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-regensburg-west-regensburg",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-14)",
+  "tags": {
+   "name": "BRK Sozialstation Regensburg West",
+   "addr:street": "Udetstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "93049",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 270818",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.019188,
+   "lon": 12.059378
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-regensburg-ost-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-14)",
+  "tags": {
+   "name": "BRK Sozialstation Regensburg Ost",
+   "addr:street": "Hildegard-von-Bingen-Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "93053",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 28088777",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.006021,
+   "lon": 12.120782
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-regensburg-ost-regensburg",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-14)",
+  "tags": {
+   "name": "BRK Sozialstation Regensburg Ost",
+   "addr:street": "Hildegard-von-Bingen-Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "93053",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 28088777",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.006021,
+   "lon": 12.120782
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/johanniter-pflege-team-regensburg-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.johanniter.de/juh/lv-bayern/rv-ostbayern/unsere-standorte-einrichtungen-in-ostbayern/einrichtungs-einzelansicht/johanniter-pflege-team-regensburg-1281/ (2026-12-14)",
+  "tags": {
+   "name": "Johanniter-Pflege-Team Regensburg",
+   "addr:street": "Wernberger Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "93057",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 46467143",
+   "website": "https://www.johanniter.de/juh/lv-bayern/rv-ostbayern/unsere-standorte-einrichtungen-in-ostbayern/einrichtungs-einzelansicht/johanniter-pflege-team-regensburg-1281/"
+  },
+  "location": {
+   "lat": 49.055772,
+   "lon": 12.129532
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanta-medicum-gmbh-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.ambulanta-medicum.de/#kontakt (2026-12-14)",
+  "tags": {
+   "name": "Ambulanta Medicum GmbH",
+   "addr:street": "Hemauerstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "93047",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 93087737",
+   "website": "https://www.ambulanta-medicum.de",
+   "email": "regensburg@ambulanta-medicum.de"
+  },
+  "location": {
+   "lat": 49.013241,
+   "lon": 12.102529
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-julia-joachimi-regensburg",
+  "cat": "pflege",
+  "quelle": "https://krankenpflege-joachimi.de/?page_id=20 (2026-12-14)",
+  "tags": {
+   "name": "Ambulante Krankenpflege Julia Joachimi",
+   "addr:street": "Dr.-Gessler-Straße",
+   "addr:housenumber": "18",
+   "addr:postcode": "93051",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 48980",
+   "website": "https://krankenpflege-joachimi.de",
+   "email": "info@krankenpflege-joachimi.de"
+  },
+  "location": {
+   "lat": 49.006675,
+   "lon": 12.063716
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/rad-care-mobil-gmbh-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.radcaremobil.de/kontakt (2026-12-14)",
+  "tags": {
+   "name": "RAD CARE mobil GmbH",
+   "addr:street": "Liebigstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "93055",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 208215-0",
+   "website": "https://www.radcaremobil.de",
+   "email": "info@radcaremobil.de"
+  },
+  "location": {
+   "lat": 49.011762,
+   "lon": 12.13374
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-zu-hause-kneip-gmbh-regensburg",
+  "cat": "pflege",
+  "quelle": "https://pflegekultur-kneip.de/kontakt (2026-12-14)",
+  "tags": {
+   "name": "Pflege zu Hause Kneip GmbH",
+   "addr:street": "Junkersstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "93055",
+   "addr:city": "Regensburg",
+   "phone": "+49 9401 5399-210",
+   "website": "https://pflegekultur-kneip.de",
+   "email": "info@pflegekultur-kneip.de"
+  },
+  "location": {
+   "lat": 48.993012,
+   "lon": 12.151687
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/aktives-leben-fuer-menschen-mit-behinderung-e-v-al-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.alb-regensburg.de/impressum.html (2026-12-14)",
+  "tags": {
+   "name": "Aktives Leben für Menschen mit Behinderung e.V. (ALB)",
+   "addr:street": "Adolf-Schmetzer-Straße",
+   "addr:housenumber": "11-13",
+   "addr:postcode": "93055",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 7844787-0",
+   "website": "https://www.alb-regensburg.de",
+   "email": "info@alb-regensburg.de"
+  },
+  "location": {
+   "lat": 49.01614,
+   "lon": 12.115627
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/phoenix-e-v-beratung-und-hilfen-fuer-behinderte-me-regensburg",
+  "cat": "pflege",
+  "quelle": "https://phoenix-regensburg.de/impressum/ (2026-12-14)",
+  "tags": {
+   "name": "PHÖNIX e.V. – Beratung und Hilfen für behinderte Menschen",
+   "addr:street": "Rote-Löwen-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "93047",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 560938",
+   "website": "https://phoenix-regensburg.de"
+  },
+  "location": {
+   "lat": 49.020728,
+   "lon": 12.08901
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/haus-maria-vom-karmel-ambulanter-pflegedienst-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.ordenswerke.de/altenhilfe/ambulante-dienste (2026-12-14)",
+  "tags": {
+   "name": "Haus Maria vom Karmel – Ambulanter Pflegedienst",
+   "addr:street": "Reichsstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "93055",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 79966-550",
+   "website": "https://www.altenheim-regensburg.de/pflegedienst"
+  },
+  "location": {
+   "lat": 49.015822,
+   "lon": 12.109833
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/diakonie-regensburg-individuelle-schwerstbehindert-regensburg",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-regensburg.de/beratungen-hilfe/assistenzdienste (2026-12-14)",
+  "tags": {
+   "name": "Diakonie Regensburg – Individuelle Schwerstbehindertenbetreuung (ISB)",
+   "addr:street": "Keltenring",
+   "addr:housenumber": "30",
+   "addr:postcode": "93055",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 60094-460",
+   "website": "https://www.diakonie-regensburg.de/beratungen-hilfe/assistenzdienste"
+  },
+  "location": {
+   "lat": 48.990954,
+   "lon": 12.12902
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/home-instead-regensburg-mathias-baier-seniorenbetr-regensburg",
+  "cat": "pflege",
+  "quelle": "https://homeinstead.de/regensburg/ (2026-12-14)",
+  "tags": {
+   "name": "Home Instead Regensburg (Mathias Baier Seniorenbetreuung und Familienhilfe GmbH)",
+   "addr:street": "Sudetendeutsche Straße",
+   "addr:housenumber": "1c",
+   "addr:postcode": "93057",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 46393730",
+   "website": "https://homeinstead.de/regensburg/",
+   "email": "regensburg@homeinstead.de"
+  },
+  "location": {
+   "lat": 49.034498,
+   "lon": 12.115959
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/regensburger-kindl-ambulante-kinderkrankenpflege-m-regensburg",
+  "cat": "pflege",
+  "quelle": "https://das-kindl.de/standorte/ (2026-12-14)",
+  "tags": {
+   "name": "Regensburger Kindl – Ambulante Kinderkrankenpflege (Mobile Ambulante Pflegepartner GmbH & Co. KG)",
+   "addr:street": "Ludwig-Eckert-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "93049",
+   "addr:city": "Regensburg",
+   "phone": "+49 941 4024488",
+   "website": "https://das-kindl.de/standorte/#regensburger-kindl",
+   "email": "info@das-kindl.de"
+  },
+  "location": {
+   "lat": 49.01703,
+   "lon": 12.081993
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
+ },
+ {
+  "id": "extra/sonnenschein-gbr-ambulanter-und-intensivpflegedien-regensburg",
+  "cat": "pflege",
+  "quelle": "https://sonnenschein-intensivpflege.de/contact/ (2026-12-14)",
+  "tags": {
+   "name": "Sonnenschein GbR – Ambulanter und Intensivpflegedienst",
+   "addr:street": "Franz-von-Taxis-Ring",
+   "addr:housenumber": "32",
+   "addr:postcode": "93049",
+   "addr:city": "Regensburg",
+   "phone": "+49 176 63257545",
+   "website": "https://sonnenschein-intensivpflege.de",
+   "email": "sonnenscheingbr1@gmail.com"
+  },
+  "location": {
+   "lat": 49.015403,
+   "lon": 12.052062
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   }
+  }
  }
 ]

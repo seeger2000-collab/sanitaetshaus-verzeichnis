@@ -262,5 +262,35 @@
  },
  "node/1168092343": {
   "_ausblenden": "ZGS e.V. nicht mehr am Mariendorfer Damm 429; Verein nennt Steinstr. 41 und Malteserstr. 170-172 (https://www.zgs-berlin.de/standortteam, 08.12.2026), neu als Extra-Einträge"
+ },
+ "node/3821623294": {
+  "_quelle": "https://caritassozialstationregensburg.de/st-konrad-schwabelweis/ (2026-12-14)",
+  "street": "Pommernstraße 1",
+  "postcode": "93057",
+  "phone": "+49 941 788364-0",
+  "website": "https://caritassozialstationregensburg.de/st-konrad-schwabelweis/",
+  "email": "konrad@caritas-sozialstation-regensburg.de"
+ },
+ "node/12235805495": {
+  "_quelle": "https://www.ipd-mueller.de/kontakt/ (2026-12-14)",
+  "street": "Sudetendeutsche Straße 1b",
+  "postcode": "93057",
+  "phone": "+49 941 2030120",
+  "website": "https://www.ipd-mueller.de",
+  "email": "ipd_mueller@outlook.de"
+ },
+ "node/13943760457": {
+  "_quelle": "https://www.sozialteam.de/standorte/regensburg (2026-12-14)",
+  "street": "Günzstraße 1",
+  "postcode": "93059",
+  "phone": "+49 941 788323-0",
+  "website": "https://www.sozialteam.de/standorte/regensburg",
+  "email": "pm.regensburg@sozialteam.de"
+ },
+ "way/89064582": {
+  "_ausblenden": "Klinikgebäude (Haus 29 Psychiatrie), kein ambulanter Pflegedienst (geprüft 14.12.2026)"
+ },
+ "node/1463870091": {
+  "_ausblenden": "Aktives Leben: eigene Website nennt Adolf-Schmetzer-Str. 11-13, neu als Extra-Eintrag 14.12.2026"
  }
 }
