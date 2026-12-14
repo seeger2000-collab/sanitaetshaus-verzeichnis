@@ -1,6 +1,6 @@
 {
  "node/11677973499": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.ihrpflegeteam.com/",
   "features": [
    "verhinderung",
@@ -16,7 +16,7 @@
   "status": "ok"
  },
  "node/12141233471": {
-  "checkedAt": "2026-11-09T07:37:39.312Z",
+  "checkedAt": "2026-12-14T07:22:43.868Z",
   "website": "https://pflegedienstgarmisch.de/",
   "features": [],
   "kassen": [],
@@ -25,7 +25,7 @@
   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
  },
  "node/12431988852": {
-  "checkedAt": "2026-11-09T07:37:40.466Z",
+  "checkedAt": "2026-12-14T07:22:44.867Z",
   "website": "https://www.stuttgarter-pflegedienst.de/",
   "features": [
    "intensiv",
@@ -44,7 +44,7 @@
   "status": "ok"
  },
  "node/11002539586": {
-  "checkedAt": "2026-11-09T07:37:39.310Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.pflegewerk-berlin.de/",
   "features": [],
   "kassen": [],
@@ -53,7 +53,7 @@
   "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR"
  },
  "node/10027963660": {
-  "checkedAt": "2026-11-09T07:37:39.308Z",
+  "checkedAt": "2026-12-14T07:22:41.597Z",
   "website": "http://humanuspflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -65,7 +65,7 @@
   "status": "ok"
  },
  "node/10862634432": {
-  "checkedAt": "2026-11-09T07:37:39.309Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.siegl-krankenpflege.de/podologie/",
   "features": [
    "tagespflege",
@@ -89,7 +89,7 @@
   "status": "ok"
  },
  "node/12269986069": {
-  "checkedAt": "2026-11-09T07:37:39.312Z",
+  "checkedAt": "2026-12-14T07:22:44.338Z",
   "website": "https://www.pflegeberatung-weissbach.de/",
   "features": [],
   "kassen": [],
@@ -100,29 +100,32 @@
   "status": "ok"
  },
  "node/11521899553": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.hamburg-pflegeteam.de/",
   "features": [
    "demenz",
+   "palliativ",
    "verhinderung",
-   "hauswirtschaft"
+   "hauswirtschaft",
+   "beratung"
   ],
   "kassen": [
    "alle"
   ],
   "evidence": {
-   "demenz": "https://www.hamburg-pflegeteam.de/",
-   "verhinderung": "https://www.hamburg-pflegeteam.de/",
-   "hauswirtschaft": "https://www.hamburg-pflegeteam.de/"
+   "demenz": "https://hamburg-pflegeteam.de/",
+   "palliativ": "https://hamburg-pflegeteam.de/",
+   "verhinderung": "https://hamburg-pflegeteam.de/",
+   "hauswirtschaft": "https://hamburg-pflegeteam.de/",
+   "beratung": "https://hamburg-pflegeteam.de/"
   },
-  "finalUrl": "https://www.hamburg-pflegeteam.de/",
-  "email": "info@hamburg-pflegeteam.de",
+  "finalUrl": "https://hamburg-pflegeteam.de/",
   "phone": "+494030936550",
-  "pagesChecked": 2,
+  "pagesChecked": 7,
   "status": "ok"
  },
  "node/1190099473": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:42.795Z",
   "website": "https://www.pflegemitherzmd.de/",
   "features": [
    "hauswirtschaft"
@@ -136,7 +139,7 @@
   "status": "ok"
  },
  "node/12444848224": {
-  "checkedAt": "2026-11-09T07:37:40.471Z",
+  "checkedAt": "2026-12-14T07:22:45.091Z",
   "website": "https://www.diealltagsbegleiter.de/unsere-standorte/reutlingen/",
   "features": [
    "beratung"
@@ -151,7 +154,7 @@
   "status": "ok"
  },
  "node/12384620118": {
-  "checkedAt": "2026-11-09T07:37:40.287Z",
+  "checkedAt": "2026-12-14T07:22:44.714Z",
   "website": "https://www.beatusdomi.de/",
   "features": [
    "palliativ",
@@ -170,7 +173,7 @@
   "status": "ok"
  },
  "node/11309837263": {
-  "checkedAt": "2026-11-09T07:37:39.310Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.pflegeteam-wittig.de/",
   "features": [
    "verhinderung",
@@ -187,7 +190,7 @@
   "status": "ok"
  },
  "node/11468960694": {
-  "checkedAt": "2026-11-09T07:37:39.310Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.pflegedienstpaul.de/",
   "features": [
    "hauswirtschaft",
@@ -209,7 +212,7 @@
   "status": "ok"
  },
  "node/12060001703": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:43.618Z",
   "website": "https://www.24stundenbetreut.com/24-stunden-betreuung-langenfeld/",
   "features": [
    "demenz",
@@ -237,26 +240,22 @@
   "status": "ok"
  },
  "node/10984488128": {
-  "checkedAt": "2026-11-09T07:37:39.310Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://pflegedienstmarija.de/",
   "features": [
-   "hauswirtschaft",
-   "verhinderung",
-   "beratung"
+   "hauswirtschaft"
   ],
   "kassen": [],
   "evidence": {
-   "hauswirtschaft": "https://pflegedienstmarija.de/",
-   "verhinderung": "https://pflegedienstmarija.de/leistungen/",
-   "beratung": "https://pflegedienstmarija.de/leistungen/"
+   "hauswirtschaft": "https://pflegedienstmarija.de/"
   },
   "finalUrl": "https://pflegedienstmarija.de/",
-  "phone": "09511609560",
+  "phone": "+499511609560",
   "pagesChecked": 3,
   "status": "ok"
  },
  "node/10743280494": {
-  "checkedAt": "2026-11-09T07:37:39.309Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://pflegedienst-dap.de/",
   "features": [
    "demenz",
@@ -278,7 +277,7 @@
   "status": "ok"
  },
  "node/12252459759": {
-  "checkedAt": "2026-11-09T07:37:39.312Z",
+  "checkedAt": "2026-12-14T07:22:44.138Z",
   "website": "https://www.pflegedienstmalu.de/",
   "features": [
    "hauswirtschaft"
@@ -292,7 +291,7 @@
   "status": "ok"
  },
  "node/12015522671": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:43.561Z",
   "website": "https://www.asb-hamburg.de/unsere-angebote/senioren-und-pflege/ambulante-pflege-sozialstationen/saselwalddoerfer/",
   "features": [
    "demenz",
@@ -306,13 +305,13 @@
    "alltag": "https://www.asb-hamburg.de/unsere-angebote/senioren-und-pflege/ambulante-pflege-sozialstationen/saselwalddoerfer/"
   },
   "finalUrl": "https://www.asb-hamburg.de/unsere-angebote/senioren-und-pflege/ambulante-pflege-sozialstationen/saselwalddoerfer/",
-  "phone": "+4940833980",
   "email": "info@asb-hamburg.de",
+  "phone": "+4940833980",
   "pagesChecked": 7,
   "status": "ok"
  },
  "node/11112881620": {
-  "checkedAt": "2026-11-09T07:37:39.310Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.dst-pfullingen-eningen.de/",
   "features": [
    "demenz",
@@ -332,7 +331,7 @@
   "status": "ok"
  },
  "node/12576881959": {
-  "checkedAt": "2026-11-09T07:37:40.878Z",
+  "checkedAt": "2026-12-14T07:22:45.188Z",
   "website": "https://www.sozialstation-lauterecken.de/",
   "features": [
    "palliativ",
@@ -349,7 +348,7 @@
   "status": "ok"
  },
  "node/13371659216": {
-  "checkedAt": "2026-11-09T07:37:42.063Z",
+  "checkedAt": "2026-12-14T07:22:49.038Z",
   "website": "https://www.samariterstiftung.de/standorte/altenpflege/boeblingen-leonberg/diakoniestation-samariter-mobil-weissach.html",
   "features": [
    "demenz",
@@ -372,7 +371,7 @@
   "status": "ok"
  },
  "node/10787233191": {
-  "checkedAt": "2026-11-09T07:37:39.309Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.diakonie-fuerth.de/pflegen-wohnen/ambulante-pflege/diakoniestation-fuerth/",
   "features": [],
   "kassen": [],
@@ -380,7 +379,7 @@
   "status": "http-404"
  },
  "node/13046588615": {
-  "checkedAt": "2026-11-09T07:37:41.495Z",
+  "checkedAt": "2026-12-14T07:22:46.981Z",
   "website": "https://www.diakonie-ilsfeld.de/",
   "features": [
    "demenz",
@@ -400,7 +399,7 @@
   "status": "ok"
  },
  "node/14159919701": {
-  "checkedAt": "2026-11-09T07:37:47.137Z",
+  "checkedAt": "2026-12-14T07:22:53.551Z",
   "website": "http://www.teamda1-pflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -409,7 +408,7 @@
   "error": "ENOTFOUND"
  },
  "node/1420308143": {
-  "checkedAt": "2026-11-09T07:37:47.168Z",
+  "checkedAt": "2026-12-14T07:22:53.676Z",
   "website": "http://www.pflegeteam-neumann.de/",
   "features": [],
   "kassen": [],
@@ -418,7 +417,7 @@
   "error": "ENOTFOUND"
  },
  "node/13429343005": {
-  "checkedAt": "2026-11-09T07:37:42.121Z",
+  "checkedAt": "2026-12-14T07:22:49.215Z",
   "website": "https://alltagsteam.de/",
   "features": [
    "hauswirtschaft",
@@ -436,7 +435,7 @@
   "status": "ok"
  },
  "node/12839360474": {
-  "checkedAt": "2026-11-09T07:37:41.037Z",
+  "checkedAt": "2026-12-14T07:22:45.555Z",
   "website": "https://www.heinrichs-gruppe.de/",
   "features": [
    "demenz",
@@ -456,7 +455,7 @@
   "status": "ok"
  },
  "node/1549120084": {
-  "checkedAt": "2026-11-09T07:37:47.242Z",
+  "checkedAt": "2026-12-14T07:22:53.705Z",
   "website": "https://www.kultursensiblepflege.info/",
   "features": [],
   "kassen": [],
@@ -465,7 +464,7 @@
   "error": "TypeError"
  },
  "node/13302468627": {
-  "checkedAt": "2026-11-09T07:37:41.895Z",
+  "checkedAt": "2026-12-14T07:22:47.124Z",
   "website": "https://blagovita.de/",
   "features": [
    "verhinderung",
@@ -483,7 +482,7 @@
   "status": "ok"
  },
  "node/12923900977": {
-  "checkedAt": "2026-11-09T07:37:41.390Z",
+  "checkedAt": "2026-12-14T07:22:46.178Z",
   "website": "https://dsth.de/",
   "features": [
    "palliativ",
@@ -507,7 +506,7 @@
   "status": "ok"
  },
  "node/1619323111": {
-  "checkedAt": "2026-11-09T07:37:47.473Z",
+  "checkedAt": "2026-12-14T07:22:54.501Z",
   "website": "http://www.utespflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -516,7 +515,7 @@
   "error": "ENOTFOUND"
  },
  "node/13672390198": {
-  "checkedAt": "2026-11-09T07:37:42.140Z",
+  "checkedAt": "2026-12-14T07:22:49.328Z",
   "website": "https://www.diakonie-halle.de/pflege-und-betreuung/ambulante-pflege/diakoniestationen/diakoniestation-halle/",
   "features": [
    "demenz",
@@ -541,7 +540,7 @@
   "status": "ok"
  },
  "node/1747371712": {
-  "checkedAt": "2026-11-09T07:37:47.669Z",
+  "checkedAt": "2026-12-14T07:22:54.713Z",
   "website": "http://www.oek-sozialstation.com/",
   "features": [],
   "kassen": [],
@@ -550,7 +549,7 @@
   "error": "ENOTFOUND"
  },
  "node/14030340584": {
-  "checkedAt": "2026-11-09T07:37:45.584Z",
+  "checkedAt": "2026-12-14T07:22:51.929Z",
   "website": "https://www.vs-jena.de/beitraege/soziale-dienste-unsere-standorte/",
   "features": [],
   "kassen": [],
@@ -560,7 +559,7 @@
   "status": "ok"
  },
  "node/1410076863": {
-  "checkedAt": "2026-11-09T07:37:46.732Z",
+  "checkedAt": "2026-12-14T07:22:52.556Z",
   "website": "https://www.diakonie-dippoldiswalde.de/leben-im-alter/sozialstation-ambulanter-pflegedienst",
   "features": [],
   "kassen": [],
@@ -568,7 +567,7 @@
   "status": "http-404"
  },
  "node/10743212921": {
-  "checkedAt": "2026-11-09T07:37:39.309Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://www.pflegedienst-sthildegard.de/",
   "features": [
    "demenz",
@@ -592,7 +591,7 @@
   "status": "ok"
  },
  "node/12607387131": {
-  "checkedAt": "2026-11-09T07:37:40.884Z",
+  "checkedAt": "2026-12-14T07:22:45.257Z",
   "website": "https://www.seniorenassistenz-milchereit.de/",
   "features": [
    "demenz",
@@ -611,7 +610,7 @@
   "status": "ok"
  },
  "node/13977859501": {
-  "checkedAt": "2026-11-09T07:37:44.501Z",
+  "checkedAt": "2026-12-14T07:22:51.451Z",
   "website": "https://inespuettcher-pflege.de/",
   "features": [
    "verhinderung",
@@ -627,7 +626,7 @@
   "status": "ok"
  },
  "node/2141296506": {
-  "checkedAt": "2026-11-09T07:37:48.444Z",
+  "checkedAt": "2026-12-14T07:22:55.868Z",
   "website": "http://www.diakoniepflege.de/index.php?id=74&tx_spdirectory_pi1[mode]=detail&tx_spdirectory_pi1[modifier]=abc&tx_spdirectory_pi1[value]=115&cHash=b846aa217527ef4339efe7b603b33c8a",
   "features": [],
   "kassen": [],
@@ -636,7 +635,7 @@
   "error": "ENOTFOUND"
  },
  "node/1850279614": {
-  "checkedAt": "2026-11-09T07:37:47.986Z",
+  "checkedAt": "2026-12-14T07:22:55.379Z",
   "website": "https://www.zap-bestwig.de/blogBestwig/",
   "features": [],
   "kassen": [],
@@ -645,7 +644,7 @@
   "error": "TypeError"
  },
  "node/1732254955": {
-  "checkedAt": "2026-11-09T07:37:47.640Z",
+  "checkedAt": "2026-12-14T07:22:54.701Z",
   "website": "https://pflegedienst-pohl.de/",
   "features": [],
   "kassen": [],
@@ -653,7 +652,7 @@
   "status": "robots-disallow"
  },
  "node/11636060025": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://eichsfeld-klinikum.de/",
   "features": [
    "palliativ",
@@ -675,7 +674,7 @@
   "status": "ok"
  },
  "node/12878010987": {
-  "checkedAt": "2026-11-09T07:37:41.283Z",
+  "checkedAt": "2026-12-14T07:22:46.103Z",
   "website": "https://wl-pflege.de/",
   "features": [],
   "kassen": [],
@@ -687,29 +686,15 @@
   "status": "ok"
  },
  "node/13759178956": {
-  "checkedAt": "2026-11-09T07:37:44.075Z",
+  "checkedAt": "2026-12-14T07:22:51.188Z",
   "website": "https://www.pflegedienst-himmelblau.de/",
-  "features": [
-   "hauswirtschaft",
-   "beratung",
-   "verhinderung"
-  ],
-  "kassen": [
-   "aok",
-   "barmer",
-   "knappschaft"
-  ],
-  "evidence": {
-   "hauswirtschaft": "https://www.pflegedienst-himmelblau.de/",
-   "beratung": "https://www.pflegedienst-himmelblau.de/",
-   "verhinderung": "https://www.pflegedienst-himmelblau.de/wo-pflegedienst-beantragen/"
-  },
-  "finalUrl": "https://www.pflegedienst-himmelblau.de/",
-  "pagesChecked": 7,
-  "status": "ok"
+  "features": [],
+  "kassen": [],
+  "evidence": {},
+  "status": "robots-disallow"
  },
  "node/14050159439": {
-  "checkedAt": "2026-11-09T07:37:46.381Z",
+  "checkedAt": "2026-12-14T07:22:52.375Z",
   "website": "https://ombros-pflege.com/",
   "features": [],
   "kassen": [],
@@ -719,13 +704,14 @@
   "status": "ok"
  },
  "node/1569604555": {
-  "checkedAt": "2026-11-09T07:37:47.286Z",
+  "checkedAt": "2026-12-14T07:22:54.060Z",
   "website": "https://www.brambor.com/",
   "features": [
    "demenz",
    "tagespflege",
    "alltag",
    "verhinderung",
+   "hauswirtschaft",
    "beratung"
   ],
   "kassen": [],
@@ -734,6 +720,7 @@
    "tagespflege": "https://www.brambor.com/",
    "alltag": "https://www.brambor.com/",
    "verhinderung": "https://www.brambor.com/haeusliche-pflege/",
+   "hauswirtschaft": "https://www.brambor.com/haeusliche-pflege/",
    "beratung": "https://www.brambor.com/haeusliche-pflege/"
   },
   "finalUrl": "https://www.brambor.com/",
@@ -743,7 +730,7 @@
   "status": "ok"
  },
  "node/13938306995": {
-  "checkedAt": "2026-11-09T07:37:44.182Z",
+  "checkedAt": "2026-12-14T07:22:51.316Z",
   "website": "https://www.tks-saarbruecken.de/dudweiler-quierschied.html",
   "features": [
    "palliativ",
@@ -766,7 +753,7 @@
   "status": "ok"
  },
  "node/14023949902": {
-  "checkedAt": "2026-11-09T07:37:44.912Z",
+  "checkedAt": "2026-12-14T07:22:51.824Z",
   "website": "https://pflege-katharina.de/",
   "features": [
    "demenz",
@@ -787,7 +774,7 @@
   "status": "ok"
  },
  "node/2202049460": {
-  "checkedAt": "2026-11-09T07:37:48.515Z",
+  "checkedAt": "2026-12-14T07:22:55.907Z",
   "website": "https://pflegedienst-orchidee.de/",
   "features": [],
   "kassen": [],
@@ -797,7 +784,7 @@
   "status": "ok"
  },
  "node/1398864208": {
-  "checkedAt": "2026-11-09T07:37:44.809Z",
+  "checkedAt": "2026-12-14T07:22:51.602Z",
   "website": "https://www.krankenpflege-dressen.de/",
   "features": [
    "tagespflege"
@@ -811,7 +798,7 @@
   "status": "ok"
  },
  "node/2716688994": {
-  "checkedAt": "2026-11-09T07:37:48.682Z",
+  "checkedAt": "2026-12-14T07:22:56.567Z",
   "website": "https://www.pflege-ludwigsburg.de/",
   "features": [],
   "kassen": [],
@@ -819,7 +806,7 @@
   "status": "http-200"
  },
  "node/2417415854": {
-  "checkedAt": "2026-11-09T07:37:48.596Z",
+  "checkedAt": "2026-12-14T07:22:56.051Z",
   "website": "https://www.pflegedienst-hartl.de/",
   "features": [
    "verhinderung",
@@ -837,7 +824,7 @@
   "status": "ok"
  },
  "node/2656495828": {
-  "checkedAt": "2026-11-09T07:37:48.606Z",
+  "checkedAt": "2026-12-14T07:22:56.123Z",
   "website": "https://www.deutsche-alltagshilfe.de/",
   "features": [
    "demenz",
@@ -855,13 +842,13 @@
    "beratung": "https://www.deutsche-alltagshilfe.de/leistungen/pflegeberatung"
   },
   "finalUrl": "https://www.deutsche-alltagshilfe.de/",
-  "email": "info@deutsche-alltagshilfe.de",
+  "email": "jk@deutsche-alltagshilfe.de",
   "phone": "+4923622804730",
   "pagesChecked": 7,
   "status": "ok"
  },
  "node/3470932116": {
-  "checkedAt": "2026-11-09T07:37:50.573Z",
+  "checkedAt": "2026-12-14T07:22:59.269Z",
   "website": "https://www.pflegedienst-fuerstenzell.de/",
   "features": [],
   "kassen": [],
@@ -870,16 +857,25 @@
   "error": "TypeError"
  },
  "node/1649356312": {
-  "checkedAt": "2026-11-09T07:37:47.507Z",
+  "checkedAt": "2026-12-14T07:22:54.550Z",
   "website": "https://www.hauskrankenpflege-christiana.de/",
-  "features": [],
+  "features": [
+   "hauswirtschaft",
+   "verhinderung"
+  ],
   "kassen": [],
-  "evidence": {},
-  "status": "error",
-  "error": "AbortError"
+  "evidence": {
+   "hauswirtschaft": "https://www.hauskrankenpflege-christiana.de/",
+   "verhinderung": "https://www.hauskrankenpflege-christiana.de/altenpflege"
+  },
+  "finalUrl": "https://www.hauskrankenpflege-christiana.de/",
+  "email": "info@hauskrankenpflege-christiana.de",
+  "phone": "03916099471",
+  "pagesChecked": 6,
+  "status": "ok"
  },
  "node/2809069900": {
-  "checkedAt": "2026-11-09T07:37:48.824Z",
+  "checkedAt": "2026-12-14T07:22:56.915Z",
   "website": "https://www.autopflege-potsdam.eu/",
   "features": [],
   "kassen": [],
@@ -889,7 +885,7 @@
   "status": "ok"
  },
  "node/13688776971": {
-  "checkedAt": "2026-11-09T07:37:43.961Z",
+  "checkedAt": "2026-12-14T07:22:49.760Z",
   "website": "https://www.laerz-weiss.de/pflegedienst-heiligenstadt/",
   "features": [
    "verhinderung",
@@ -913,7 +909,7 @@
   "status": "ok"
  },
  "node/1748297449": {
-  "checkedAt": "2026-11-09T07:37:47.710Z",
+  "checkedAt": "2026-12-14T07:22:54.730Z",
   "website": "https://www.pflegedienste-kern.de/",
   "features": [],
   "kassen": [],
@@ -923,7 +919,7 @@
   "status": "ok"
  },
  "node/3908774681": {
-  "checkedAt": "2026-11-09T07:37:50.970Z",
+  "checkedAt": "2026-12-14T07:23:00.605Z",
   "website": "http://www.ambulante-pflege-emden.de/",
   "features": [],
   "kassen": [],
@@ -932,7 +928,7 @@
   "error": "ENOTFOUND"
  },
  "node/2974142798": {
-  "checkedAt": "2026-11-09T07:37:48.918Z",
+  "checkedAt": "2026-12-14T07:22:57.463Z",
   "website": "https://www.pflegemobil-braunschweig.de/",
   "features": [],
   "kassen": [],
@@ -943,7 +939,7 @@
   "status": "ok"
  },
  "node/12878764918": {
-  "checkedAt": "2026-11-09T07:37:41.295Z",
+  "checkedAt": "2026-12-14T07:22:46.175Z",
   "website": "https://www.diakoniestation-taunus.de/",
   "features": [
    "demenz"
@@ -958,7 +954,7 @@
   "status": "ok"
  },
  "node/3779014158": {
-  "checkedAt": "2026-11-09T07:37:50.691Z",
+  "checkedAt": "2026-12-14T07:22:59.788Z",
   "website": "https://www.pflege-reinheim.de/",
   "features": [],
   "kassen": [],
@@ -968,15 +964,17 @@
   "status": "ok"
  },
  "node/1831877246": {
-  "checkedAt": "2026-11-09T07:37:47.849Z",
+  "checkedAt": "2026-12-14T07:22:55.049Z",
   "website": "https://pflegedienst-koerdel.de/",
   "features": [
    "hauswirtschaft",
+   "beratung",
    "alltag"
   ],
   "kassen": [],
   "evidence": {
    "hauswirtschaft": "https://pflegedienst-koerdel.de/",
+   "beratung": "https://pflegedienst-koerdel.de/ueber-uns/",
    "alltag": "https://pflegedienst-koerdel.de/hauswirtschaftliche-versorgung/"
   },
   "finalUrl": "https://pflegedienst-koerdel.de/",
@@ -985,7 +983,7 @@
   "status": "ok"
  },
  "node/13737499015": {
-  "checkedAt": "2026-11-09T07:37:43.978Z",
+  "checkedAt": "2026-12-14T07:22:50.800Z",
   "website": "https://www.awo-leipzig-stadt.de/",
   "features": [
    "demenz",
@@ -1008,7 +1006,7 @@
   "status": "ok"
  },
  "node/4022762327": {
-  "checkedAt": "2026-11-09T07:37:51.609Z",
+  "checkedAt": "2026-12-14T07:23:01.952Z",
   "website": "http://www.wb-pflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -1017,7 +1015,7 @@
   "error": "ENOTFOUND"
  },
  "node/3947780484": {
-  "checkedAt": "2026-11-09T07:37:51.235Z",
+  "checkedAt": "2026-12-14T07:23:00.687Z",
   "website": "https://www.pab-porta.de/",
   "features": [],
   "kassen": [],
@@ -1028,7 +1026,7 @@
   "status": "ok"
  },
  "node/3224298247": {
-  "checkedAt": "2026-11-09T07:37:49.775Z",
+  "checkedAt": "2026-12-14T07:22:58.018Z",
   "website": "https://www.pflegedienst-lebensbaum.de/",
   "features": [
    "tagespflege"
@@ -1044,7 +1042,7 @@
   "status": "ok"
  },
  "node/309419980": {
-  "checkedAt": "2026-11-09T07:37:49.311Z",
+  "checkedAt": "2026-12-14T07:22:57.582Z",
   "website": "https://www.bonum-care.de/",
   "features": [
    "intensiv",
@@ -1065,7 +1063,7 @@
   "status": "ok"
  },
  "node/3986835665": {
-  "checkedAt": "2026-11-09T07:37:51.487Z",
+  "checkedAt": "2026-12-14T07:23:00.906Z",
   "website": "http://www.jandaweb.de/",
   "features": [
    "tagespflege"
@@ -1079,7 +1077,7 @@
   "status": "ok"
  },
  "node/3039911522": {
-  "checkedAt": "2026-11-09T07:37:49.294Z",
+  "checkedAt": "2026-12-14T07:22:57.467Z",
   "website": "http://www.lebensnah.net/",
   "features": [
    "palliativ",
@@ -1101,7 +1099,7 @@
   "status": "ok"
  },
  "node/11710833752": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:41.599Z",
   "website": "https://www.humanitas.de/standorte/pflegedienst-gelsenkirchen/",
   "features": [
    "hauswirtschaft",
@@ -1121,7 +1119,7 @@
   "status": "ok"
  },
  "node/4100745417": {
-  "checkedAt": "2026-11-09T07:37:52.310Z",
+  "checkedAt": "2026-12-14T07:23:02.607Z",
   "website": "http://pflegedienst-adp.de/",
   "features": [],
   "kassen": [],
@@ -1129,7 +1127,7 @@
   "status": "http-500"
  },
  "node/12359981076": {
-  "checkedAt": "2026-11-09T07:37:40.187Z",
+  "checkedAt": "2026-12-14T07:22:44.444Z",
   "website": "https://pflegedienst-hauf.de/",
   "features": [
    "tagespflege",
@@ -1147,7 +1145,7 @@
   "status": "ok"
  },
  "node/1573822433": {
-  "checkedAt": "2026-11-09T07:37:47.435Z",
+  "checkedAt": "2026-12-14T07:22:54.484Z",
   "website": "https://spaetsommer.de/",
   "features": [
    "tagespflege",
@@ -1171,7 +1169,7 @@
   "status": "ok"
  },
  "node/11792689787": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:42.665Z",
   "website": "https://lembke-pflegedienst.de/",
   "features": [
    "intensiv",
@@ -1196,7 +1194,7 @@
   "status": "ok"
  },
  "node/4033016281": {
-  "checkedAt": "2026-11-09T07:37:51.641Z",
+  "checkedAt": "2026-12-14T07:23:02.054Z",
   "website": "https://www.pflegedienst-schwielochsee.de/",
   "features": [
    "verhinderung",
@@ -1217,7 +1215,7 @@
   "status": "ok"
  },
  "node/4143174680": {
-  "checkedAt": "2026-11-09T07:37:52.980Z",
+  "checkedAt": "2026-12-14T07:23:03.024Z",
   "website": "https://www.sentacura.de/",
   "features": [
    "intensiv",
@@ -1238,7 +1236,7 @@
   "status": "ok"
  },
  "node/4183313191": {
-  "checkedAt": "2026-11-09T07:37:53.018Z",
+  "checkedAt": "2026-12-14T07:23:03.281Z",
   "website": "https://www.pflegedienst-meiners.de/",
   "features": [
    "beratung",
@@ -1266,21 +1264,21 @@
   "status": "ok"
  },
  "node/4004837868": {
-  "checkedAt": "2026-11-09T07:37:51.508Z",
+  "checkedAt": "2026-12-14T07:23:01.464Z",
   "website": "http://www.diakonie.de/",
   "features": [
+   "tagespflege",
    "palliativ",
    "verhinderung",
    "beratung",
-   "tagespflege",
    "alltag"
   ],
   "kassen": [],
   "evidence": {
+   "tagespflege": "https://www.diakonie.de/",
    "palliativ": "https://www.diakonie.de/informieren/unsere-themen/gesundheit-pflege",
    "verhinderung": "https://www.diakonie.de/informieren/aktuelles/pflegereform-pflegeneuordnungsgesetz",
    "beratung": "https://www.diakonie.de/informieren/aktuelles/pflegereform-pflegeneuordnungsgesetz",
-   "tagespflege": "https://www.diakonie.de/informieren/aktuelles/pflegereform-pflegeneuordnungsgesetz",
    "alltag": "https://www.diakonie.de/informieren/aktuelles/pflegereform-pflegeneuordnungsgesetz"
   },
   "finalUrl": "https://www.diakonie.de/",
@@ -1288,7 +1286,7 @@
   "status": "ok"
  },
  "node/3911506258": {
-  "checkedAt": "2026-11-09T07:37:51.072Z",
+  "checkedAt": "2026-12-14T07:23:00.636Z",
   "website": "http://www.pflegedienst-mussmann.de/",
   "features": [],
   "kassen": [],
@@ -1298,7 +1296,7 @@
   "status": "ok"
  },
  "node/4720197215": {
-  "checkedAt": "2026-11-09T07:37:54.878Z",
+  "checkedAt": "2026-12-14T07:23:04.902Z",
   "website": "http://guenay-pflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -1307,27 +1305,15 @@
   "error": "ENOTFOUND"
  },
  "node/11055434080": {
-  "checkedAt": "2026-11-09T07:37:39.310Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://medivital-pflege.de/",
-  "features": [
-   "palliativ",
-   "hauswirtschaft",
-   "beratung",
-   "demenz"
-  ],
+  "features": [],
   "kassen": [],
-  "evidence": {
-   "palliativ": "https://www.medivital-pflege.de/",
-   "hauswirtschaft": "https://www.medivital-pflege.de/",
-   "beratung": "https://www.medivital-pflege.de/",
-   "demenz": "https://www.medivital-pflege.de/pflegekurse-und-pflegeschulungen-nach-%c2%a7-45-sgb-xi/"
-  },
-  "finalUrl": "https://www.medivital-pflege.de/",
-  "pagesChecked": 7,
-  "status": "ok"
+  "evidence": {},
+  "status": "http-500"
  },
  "node/4805593983": {
-  "checkedAt": "2026-11-09T07:37:55.051Z",
+  "checkedAt": "2026-12-14T07:23:05.724Z",
   "website": "https://pflegedienst-sander-goslar.de/",
   "features": [],
   "kassen": [],
@@ -1336,7 +1322,7 @@
   "error": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
  "node/4446880415": {
-  "checkedAt": "2026-11-09T07:37:53.981Z",
+  "checkedAt": "2026-12-14T07:23:03.887Z",
   "website": "https://www.michaelbethke.com/hauskrankenpflege/sozialstationen/berlin/kontakt.html",
   "features": [],
   "kassen": [],
@@ -1344,7 +1330,7 @@
   "status": "http-404"
  },
  "node/3398444824": {
-  "checkedAt": "2026-11-09T07:37:50.356Z",
+  "checkedAt": "2026-12-14T07:22:58.535Z",
   "website": "https://www.ig-ambulante-pflege.de/",
   "features": [
    "demenz",
@@ -1368,7 +1354,7 @@
   "status": "ok"
  },
  "node/13311980087": {
-  "checkedAt": "2026-11-09T07:37:42.029Z",
+  "checkedAt": "2026-12-14T07:22:48.995Z",
   "website": "https://pflegedienst-lamek.de/",
   "features": [
    "verhinderung",
@@ -1387,7 +1373,7 @@
   "status": "ok"
  },
  "node/12084578596": {
-  "checkedAt": "2026-11-09T07:37:39.311Z",
+  "checkedAt": "2026-12-14T07:22:43.717Z",
   "website": "https://www.diakonie-naumburg-zeitz.de/hilfe-finden/sozialstationen/sozialstation-region-unstrut-zweigstelle-eckartsberga/",
   "features": [
    "verhinderung",
@@ -1406,11 +1392,12 @@
   },
   "finalUrl": "https://www.diakonie-naumburg-zeitz.de/hilfe-finden/sozialstationen/sozialstation-region-unstrut-zweigstelle-eckartsberga/",
   "email": "eckartsberga@diakonie-naumburg-zeitz.de",
+  "phone": "+4934452337130",
   "pagesChecked": 7,
   "status": "ok"
  },
  "node/4938092353": {
-  "checkedAt": "2026-11-09T07:37:55.480Z",
+  "checkedAt": "2026-12-14T07:23:06.016Z",
   "website": "https://www.sst-rinteln.de/DesktopDefault.aspx?TabID=688",
   "features": [],
   "kassen": [],
@@ -1419,44 +1406,45 @@
   "error": "TypeError"
  },
  "node/4526417643": {
-  "checkedAt": "2026-11-09T07:37:54.479Z",
+  "checkedAt": "2026-12-14T07:23:04.069Z",
   "website": "https://www.sst-hochschwarzwald.de/",
   "features": [
    "demenz",
+   "verhinderung",
    "hauswirtschaft"
   ],
   "kassen": [],
   "evidence": {
-   "demenz": "https://www.sst-hochschwarzwald.de/de/",
-   "hauswirtschaft": "https://www.sst-hochschwarzwald.de/de/"
+   "demenz": "https://www.sst-hochschwarzwald.de/",
+   "verhinderung": "https://www.sst-hochschwarzwald.de/",
+   "hauswirtschaft": "https://www.sst-hochschwarzwald.de/"
   },
-  "finalUrl": "https://www.sst-hochschwarzwald.de/de/",
+  "finalUrl": "https://www.sst-hochschwarzwald.de/",
   "email": "info@sst-hochschwarzwald.de",
   "phone": "+4976511464",
-  "pagesChecked": 1,
+  "pagesChecked": 6,
   "status": "ok"
  },
  "node/3794095582": {
-  "checkedAt": "2026-11-09T07:37:50.761Z",
+  "checkedAt": "2026-12-14T07:22:59.901Z",
   "website": "http://car-top.de/#section_kontakt",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "finalUrl": "https://cartop.de/",
-  "pagesChecked": 1,
-  "status": "ok"
+  "status": "error",
+  "error": "UND_ERR_CONNECT_TIMEOUT"
  },
  "node/5534166754": {
-  "checkedAt": "2026-11-09T07:37:56.322Z",
+  "checkedAt": "2026-12-14T07:23:07.400Z",
   "website": "https://www.eden-pflege.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
   "status": "error",
-  "error": "TypeError"
+  "error": "ECONNRESET"
  },
  "node/5159007485": {
-  "checkedAt": "2026-11-09T07:37:55.993Z",
+  "checkedAt": "2026-12-14T07:23:07.297Z",
   "website": "https://www.pflegedienst-gessner.de/",
   "features": [
    "verhinderung",
@@ -1477,7 +1465,7 @@
   "status": "ok"
  },
  "node/4113714448": {
-  "checkedAt": "2026-11-09T07:37:52.475Z",
+  "checkedAt": "2026-12-14T07:23:02.687Z",
   "website": "https://www.akb-ambulanter-pflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -1487,7 +1475,7 @@
   "status": "ok"
  },
  "node/5538175359": {
-  "checkedAt": "2026-11-09T07:37:56.435Z",
+  "checkedAt": "2026-12-14T07:23:07.542Z",
   "website": "https://www.kosicare.de/kosicare-koln/",
   "features": [],
   "kassen": [],
@@ -1495,7 +1483,7 @@
   "status": "robots-disallow"
  },
  "node/4217635509": {
-  "checkedAt": "2026-11-09T07:37:53.212Z",
+  "checkedAt": "2026-12-14T07:23:03.462Z",
   "website": "https://www.curamed-pflegedienst.de/",
   "features": [
    "verhinderung",
@@ -1515,7 +1503,7 @@
   "status": "ok"
  },
  "node/3883219100": {
-  "checkedAt": "2026-11-09T07:37:50.922Z",
+  "checkedAt": "2026-12-14T07:23:00.106Z",
   "website": "http://www.pflegezentrum-rohmich.de/",
   "features": [
    "verhinderung",
@@ -1533,7 +1521,7 @@
   "status": "ok"
  },
  "node/14030439367": {
-  "checkedAt": "2026-11-09T07:37:45.855Z",
+  "checkedAt": "2026-12-14T07:22:52.163Z",
   "website": "https://www.pflegeteam-camburg.de/",
   "features": [
    "demenz",
@@ -1556,7 +1544,7 @@
   "status": "ok"
  },
  "node/6214458635": {
-  "checkedAt": "2026-11-09T07:37:56.840Z",
+  "checkedAt": "2026-12-14T07:23:09.427Z",
   "website": "https://www.agentur-fuer-haushaltshilfe.de/",
   "features": [
    "hauswirtschaft",
@@ -1572,7 +1560,7 @@
   "status": "ok"
  },
  "node/2339312340": {
-  "checkedAt": "2026-11-09T07:37:48.593Z",
+  "checkedAt": "2026-12-14T07:22:56.025Z",
   "website": "https://www.pflegedienst-akticom.de/",
   "features": [
    "hauswirtschaft",
@@ -1588,7 +1576,7 @@
   "status": "ok"
  },
  "node/4720197214": {
-  "checkedAt": "2026-11-09T07:37:54.710Z",
+  "checkedAt": "2026-12-14T07:23:04.326Z",
   "website": "http://www.diakoniestationen-kassel.de/",
   "features": [
    "hauswirtschaft",
@@ -1612,7 +1600,7 @@
   "status": "ok"
  },
  "node/2846625826": {
-  "checkedAt": "2026-11-09T07:37:48.885Z",
+  "checkedAt": "2026-12-14T07:22:57.274Z",
   "website": "https://www.diakoniestation-lauffen.de/",
   "features": [
    "demenz",
@@ -1634,19 +1622,30 @@
   "status": "ok"
  },
  "node/6249840991": {
-  "checkedAt": "2026-11-09T07:37:57.123Z",
+  "checkedAt": "2026-12-14T07:23:09.576Z",
   "website": "https://www.pflege-viktoria.de/",
-  "features": [],
-  "kassen": [],
-  "evidence": {},
+  "features": [
+   "intensiv",
+   "palliativ",
+   "alltag",
+   "verhinderung"
+  ],
+  "kassen": [
+   "alle"
+  ],
+  "evidence": {
+   "intensiv": "https://www.pflege-viktoria.de/",
+   "palliativ": "https://www.pflege-viktoria.de/",
+   "alltag": "https://www.pflege-viktoria.de/",
+   "verhinderung": "https://www.pflege-viktoria.de/unser-angebot"
+  },
   "finalUrl": "https://www.pflege-viktoria.de/",
-  "email": "info@pflege-viktoria.de",
   "phone": "071318992134",
-  "pagesChecked": 1,
+  "pagesChecked": 4,
   "status": "ok"
  },
  "node/7190657766": {
-  "checkedAt": "2026-11-09T07:37:58.750Z",
+  "checkedAt": "2026-12-14T07:23:12.806Z",
   "website": "http://pflegedienst-weggerle.de/",
   "features": [],
   "kassen": [],
@@ -1655,7 +1654,7 @@
   "error": "ENOTFOUND"
  },
  "node/590491016": {
-  "checkedAt": "2026-11-09T07:37:56.797Z",
+  "checkedAt": "2026-12-14T07:23:08.504Z",
   "website": "https://nachbarschaftsheim-jueterbog.com/",
   "features": [
    "demenz",
@@ -1673,7 +1672,7 @@
   "status": "ok"
  },
  "node/7013807598": {
-  "checkedAt": "2026-11-09T07:37:57.983Z",
+  "checkedAt": "2026-12-14T07:23:11.527Z",
   "website": "https://www.stiftungsverwaltung-freiburg.de/altenhilfe/pflege-und-betreuung/ambulanter-pflegedienst/",
   "features": [],
   "kassen": [],
@@ -1681,7 +1680,7 @@
   "status": "http-404"
  },
  "node/4017695138": {
-  "checkedAt": "2026-11-09T07:37:51.582Z",
+  "checkedAt": "2026-12-14T07:23:01.631Z",
   "website": "https://3d-pflegedienst.de/",
   "features": [
    "hauswirtschaft",
@@ -1704,7 +1703,7 @@
   "status": "ok"
  },
  "node/4475949821": {
-  "checkedAt": "2026-11-09T07:37:54.281Z",
+  "checkedAt": "2026-12-14T07:23:04.037Z",
   "website": "https://www.sdogmbh.de/",
   "features": [
    "palliativ",
@@ -1724,7 +1723,7 @@
   "status": "ok"
  },
  "node/4811371122": {
-  "checkedAt": "2026-11-09T07:37:55.378Z",
+  "checkedAt": "2026-12-14T07:23:05.751Z",
   "website": "https://www.procurand.de/",
   "features": [
    "tagespflege",
@@ -1743,7 +1742,7 @@
   "status": "ok"
  },
  "node/4759553714": {
-  "checkedAt": "2026-11-09T07:37:54.910Z",
+  "checkedAt": "2026-12-14T07:23:04.934Z",
   "website": "https://proair-24.de/",
   "features": [
    "intensiv",
@@ -1761,7 +1760,7 @@
   "status": "ok"
  },
  "node/7264937931": {
-  "checkedAt": "2026-11-09T07:37:58.840Z",
+  "checkedAt": "2026-12-14T07:23:12.838Z",
   "website": "https://www.vinzenz-von-paul.de/einrichtungen/region-allgaeu/sozialstation-carl-joseph-leutkirch/",
   "features": [],
   "kassen": [],
@@ -1769,7 +1768,7 @@
   "status": "http-404"
  },
  "node/7025481188": {
-  "checkedAt": "2026-11-09T07:37:58.398Z",
+  "checkedAt": "2026-12-14T07:23:12.507Z",
   "website": "https://www.pflegedienst-kirsch.com/",
   "features": [
    "verhinderung",
@@ -1795,27 +1794,31 @@
   "status": "ok"
  },
  "node/6163432799": {
-  "checkedAt": "2026-11-09T07:37:56.831Z",
+  "checkedAt": "2026-12-14T07:23:09.094Z",
   "website": "https://www.deboer-pflegedienst.de/",
   "features": [
    "intensiv",
    "verhinderung",
    "hauswirtschaft",
+   "beratung",
    "alltag"
   ],
   "kassen": [],
   "evidence": {
-   "intensiv": "https://deboer-pflegedienst.de/",
-   "verhinderung": "https://deboer-pflegedienst.de/",
-   "hauswirtschaft": "https://deboer-pflegedienst.de/",
-   "alltag": "https://deboer-pflegedienst.de/"
+   "intensiv": "https://www.deboer-pflegedienst.de/",
+   "verhinderung": "https://www.deboer-pflegedienst.de/",
+   "hauswirtschaft": "https://www.deboer-pflegedienst.de/",
+   "beratung": "https://www.deboer-pflegedienst.de/",
+   "alltag": "https://www.deboer-pflegedienst.de/"
   },
-  "finalUrl": "https://deboer-pflegedienst.de/",
-  "pagesChecked": 2,
+  "finalUrl": "https://www.deboer-pflegedienst.de/",
+  "email": "info@deboer-pflegedienst.de",
+  "phone": "+4955311273530",
+  "pagesChecked": 7,
   "status": "ok"
  },
  "node/5815240332": {
-  "checkedAt": "2026-11-09T07:37:56.575Z",
+  "checkedAt": "2026-12-14T07:23:08.436Z",
   "website": "https://www.pflegedienst-bergen.de/",
   "features": [
    "verhinderung",
@@ -1833,7 +1836,7 @@
   "status": "ok"
  },
  "node/7353664816": {
-  "checkedAt": "2026-11-09T07:37:58.874Z",
+  "checkedAt": "2026-12-14T07:23:13.597Z",
   "website": "https://curmundo.de/standorte/standorte-schlangenbad/",
   "features": [],
   "kassen": [],
@@ -1841,7 +1844,7 @@
   "status": "http-404"
  },
  "node/14030459035": {
-  "checkedAt": "2026-11-09T07:37:45.893Z",
+  "checkedAt": "2026-12-14T07:22:52.329Z",
   "website": "https://www.diakonie-naumburg-zeitz.de/hilfe-finden/sozialstationen/sozialstation-region-bad-koesen/",
   "features": [
    "verhinderung",
@@ -1860,11 +1863,12 @@
   },
   "finalUrl": "https://www.diakonie-naumburg-zeitz.de/hilfe-finden/sozialstationen/sozialstation-region-bad-koesen/",
   "email": "bad.koesen@diakonie-naumburg-zeitz.de",
+  "phone": "+4934452337130",
   "pagesChecked": 7,
   "status": "ok"
  },
  "node/563873648": {
-  "checkedAt": "2026-11-09T07:37:56.558Z",
+  "checkedAt": "2026-12-14T07:23:08.115Z",
   "website": "https://pflegediakonie.de/standorte/glueckstadt",
   "features": [
    "demenz",
@@ -1886,7 +1890,7 @@
   "status": "ok"
  },
  "node/6283071193": {
-  "checkedAt": "2026-11-09T07:37:57.291Z",
+  "checkedAt": "2026-12-14T07:23:10.421Z",
   "website": "https://www.promedicaplus.de/24-stunden-betreuung-pflege-leonberg-ditzingen/",
   "features": [
    "demenz",
@@ -1908,7 +1912,7 @@
   "status": "ok"
  },
  "node/7438953321": {
-  "checkedAt": "2026-11-09T07:37:58.875Z",
+  "checkedAt": "2026-12-14T07:23:13.822Z",
   "website": "https://advoco-pflegedienst.de/",
   "features": [
    "beratung",
@@ -1924,7 +1928,7 @@
   "status": "ok"
  },
  "node/7550649511": {
-  "checkedAt": "2026-11-09T07:37:59.510Z",
+  "checkedAt": "2026-12-14T07:23:14.614Z",
   "website": "https://www.schaumburger-engel.de/",
   "features": [
    "palliativ",
@@ -1946,7 +1950,7 @@
   "status": "ok"
  },
  "node/7656011675": {
-  "checkedAt": "2026-11-09T07:37:59.746Z",
+  "checkedAt": "2026-12-14T07:23:14.969Z",
   "website": "https://www.optimum-pflege.de/",
   "features": [],
   "kassen": [],
@@ -1958,7 +1962,7 @@
   "status": "ok"
  },
  "node/12944534717": {
-  "checkedAt": "2026-11-09T07:37:41.475Z",
+  "checkedAt": "2026-12-14T07:22:46.205Z",
   "website": "https://www.seniorenbetreuung-tiawa.de/",
   "features": [
    "demenz",
@@ -1976,7 +1980,7 @@
   "status": "ok"
  },
  "node/9426885990": {
-  "checkedAt": "2026-11-09T07:38:02.441Z",
+  "checkedAt": "2026-12-14T07:23:19.599Z",
   "website": "https://vica-pflege.de/",
   "features": [],
   "kassen": [],
@@ -1985,25 +1989,27 @@
   "error": "TypeError"
  },
  "node/8463200738": {
-  "checkedAt": "2026-11-09T07:37:59.864Z",
+  "checkedAt": "2026-12-14T07:23:15.315Z",
   "website": "https://www.pflegenetz.sachsen.de/pflegedatenbank/angebot/8947/ambulanter-pflegedienst-gluckskafer",
   "features": [],
   "kassen": [],
   "evidence": {},
   "status": "error",
-  "error": "ECONNRESET"
+  "error": "UND_ERR_CONNECT_TIMEOUT"
  },
  "node/6410495429": {
-  "checkedAt": "2026-11-09T07:37:57.588Z",
+  "checkedAt": "2026-12-14T07:23:10.937Z",
   "website": "http://sozialstation-burbach-malstatt.de/",
   "features": [
    "hauswirtschaft",
-   "palliativ"
+   "palliativ",
+   "demenz"
   ],
   "kassen": [],
   "evidence": {
    "hauswirtschaft": "https://www.oegap.de/pflegeteam-sb",
-   "palliativ": "https://www.oegap.de/pflegeteam-nk"
+   "palliativ": "https://www.oegap.de/pflegeteam-nk",
+   "demenz": "https://www.oegap.de/unsere-leistungen"
   },
   "finalUrl": "https://www.oegap.de/index.php?content_id=10023",
   "email": "info@oegap.de",
@@ -2011,7 +2017,7 @@
   "status": "ok"
  },
  "node/1827365183": {
-  "checkedAt": "2026-11-09T07:37:47.716Z",
+  "checkedAt": "2026-12-14T07:22:54.819Z",
   "website": "http://www.pflegedienst-ilmenau.de/",
   "features": [
    "hauswirtschaft",
@@ -2035,7 +2041,7 @@
   "status": "ok"
  },
  "node/9794259984": {
-  "checkedAt": "2026-11-09T07:38:03.167Z",
+  "checkedAt": "2026-12-14T07:23:21.483Z",
   "website": "https://www.mainpflegedienst.de/",
   "features": [
    "hauswirtschaft"
@@ -2050,7 +2056,7 @@
   "status": "ok"
  },
  "node/5619346731": {
-  "checkedAt": "2026-11-09T07:37:56.521Z",
+  "checkedAt": "2026-12-14T07:23:07.874Z",
   "website": "https://www.akd-karlsruhe.de/",
   "features": [
    "verhinderung",
@@ -2072,7 +2078,7 @@
   "status": "ok"
  },
  "node/8942628720": {
-  "checkedAt": "2026-11-09T07:38:00.228Z",
+  "checkedAt": "2026-12-14T07:23:16.464Z",
   "website": "https://www.dst-hannover-neustadt.de/DesktopDefault.aspx?TabID=896",
   "features": [],
   "kassen": [],
@@ -2080,7 +2086,7 @@
   "status": "http-404"
  },
  "way/108119611": {
-  "checkedAt": "2026-11-09T07:38:04.654Z",
+  "checkedAt": "2026-12-14T07:23:22.542Z",
   "website": "http://www.hauskrankenpflege-thyrolf.de/",
   "features": [],
   "kassen": [],
@@ -2088,7 +2094,7 @@
   "status": "robots-disallow"
  },
  "node/8510053484": {
-  "checkedAt": "2026-11-09T07:38:00.218Z",
+  "checkedAt": "2026-12-14T07:23:16.101Z",
   "website": "https://pflegedienst-homeycare.de/",
   "features": [
    "verhinderung",
@@ -2105,7 +2111,7 @@
   "status": "ok"
  },
  "node/9739400999": {
-  "checkedAt": "2026-11-09T07:38:02.800Z",
+  "checkedAt": "2026-12-14T07:23:20.262Z",
   "website": "https://www.pflegedienst-hessen-sued.de/",
   "features": [
    "intensiv",
@@ -2133,7 +2139,7 @@
   "status": "ok"
  },
  "node/8508648492": {
-  "checkedAt": "2026-11-09T07:37:59.924Z",
+  "checkedAt": "2026-12-14T07:23:15.856Z",
   "website": "https://www.philomena-pflege.de/",
   "features": [
    "verhinderung",
@@ -2150,7 +2156,7 @@
   "status": "ok"
  },
  "way/10672289": {
-  "checkedAt": "2026-11-09T07:38:04.130Z",
+  "checkedAt": "2026-12-14T07:23:22.334Z",
   "website": "https://www.michaelbethke.com/",
   "features": [
    "tagespflege",
@@ -2172,45 +2178,24 @@
   "status": "ok"
  },
  "node/9046039855": {
-  "checkedAt": "2026-11-09T07:38:01.098Z",
+  "checkedAt": "2026-12-14T07:23:16.581Z",
   "website": "https://www.bechert-pflegeservice.de/",
-  "features": [
-   "verhinderung",
-   "alltag"
-  ],
+  "features": [],
   "kassen": [],
-  "evidence": {
-   "verhinderung": "https://www.bechert-pflegeservice.de/",
-   "alltag": "https://www.bechert-pflegeservice.de/"
-  },
-  "finalUrl": "https://www.bechert-pflegeservice.de/",
-  "phone": "+499131991847",
-  "pagesChecked": 7,
-  "status": "ok"
+  "evidence": {},
+  "status": "http-502"
  },
  "node/9856345410": {
-  "checkedAt": "2026-11-09T07:38:03.655Z",
+  "checkedAt": "2026-12-14T07:23:21.792Z",
   "website": "https://www.afpp-eichsfeld.de/",
-  "features": [
-   "hauswirtschaft",
-   "tagespflege",
-   "alltag"
-  ],
-  "kassen": [
-   "alle"
-  ],
-  "evidence": {
-   "hauswirtschaft": "https://www.afpp-eichsfeld.de/",
-   "tagespflege": "https://www.afpp-eichsfeld.de/",
-   "alltag": "https://www.afpp-eichsfeld.de/"
-  },
-  "finalUrl": "https://www.afpp-eichsfeld.de/",
-  "phone": "055279983404",
-  "pagesChecked": 3,
-  "status": "ok"
+  "features": [],
+  "kassen": [],
+  "evidence": {},
+  "status": "error",
+  "error": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
  "way/125746570": {
-  "checkedAt": "2026-11-09T07:38:05.462Z",
+  "checkedAt": "2026-12-14T07:23:24.264Z",
   "website": "http://www.udfm.de/index.php/Diakoniestation-Muenster/156/0/",
   "features": [],
   "kassen": [],
@@ -2218,7 +2203,7 @@
   "status": "http-404"
  },
  "node/4058870318": {
-  "checkedAt": "2026-11-09T07:37:51.950Z",
+  "checkedAt": "2026-12-14T07:23:02.288Z",
   "website": "http://www.gh-pflege.com/",
   "features": [
    "demenz",
@@ -2242,7 +2227,7 @@
   "status": "ok"
  },
  "way/149868841": {
-  "checkedAt": "2026-11-09T07:38:06.572Z",
+  "checkedAt": "2026-12-14T07:23:25.778Z",
   "website": "https://pflegedienst-dieburg.de/",
   "features": [],
   "kassen": [],
@@ -2252,7 +2237,7 @@
   "status": "ok"
  },
  "node/9764037263": {
-  "checkedAt": "2026-11-09T07:38:02.877Z",
+  "checkedAt": "2026-12-14T07:23:20.641Z",
   "website": "https://www.elitepflegedienst.com/",
   "features": [
    "palliativ",
@@ -2270,7 +2255,7 @@
   "status": "ok"
  },
  "node/8437277106": {
-  "checkedAt": "2026-11-09T07:37:59.780Z",
+  "checkedAt": "2026-12-14T07:23:15.151Z",
   "website": "https://valmetaler-pflegedienst.de/",
   "features": [
    "palliativ",
@@ -2290,7 +2275,7 @@
   "status": "ok"
  },
  "node/6578323900": {
-  "checkedAt": "2026-11-09T07:37:57.932Z",
+  "checkedAt": "2026-12-14T07:23:11.454Z",
   "website": "https://pflegebande.de/",
   "features": [
    "intensiv",
@@ -2316,7 +2301,7 @@
   "status": "ok"
  },
  "node/4078728515": {
-  "checkedAt": "2026-11-09T07:37:52.189Z",
+  "checkedAt": "2026-12-14T07:23:02.506Z",
   "website": "https://www.krankenpflege-gera.de/",
   "features": [
    "hauswirtschaft",
@@ -2333,12 +2318,12 @@
   },
   "finalUrl": "https://www.krankenpflege-gera.de/",
   "email": "info@krankenpflege-gera.de",
-  "phone": "+4903657110921",
+  "phone": "+493657110921",
   "pagesChecked": 6,
   "status": "ok"
  },
  "node/712030198": {
-  "checkedAt": "2026-11-09T07:37:58.430Z",
+  "checkedAt": "2026-12-14T07:23:12.659Z",
   "website": "https://www.pflegedienst-eneh.de/",
   "features": [
    "hauswirtschaft",
@@ -2354,7 +2339,7 @@
   "status": "ok"
  },
  "node/10230356927": {
-  "checkedAt": "2026-11-09T07:37:39.309Z",
+  "checkedAt": "2026-12-14T07:22:41.598Z",
   "website": "https://auraintense24.de/",
   "features": [
    "intensiv",
@@ -2380,7 +2365,7 @@
   "status": "ok"
  },
  "way/108432033": {
-  "checkedAt": "2026-11-09T07:38:04.799Z",
+  "checkedAt": "2026-12-14T07:23:23.155Z",
   "website": "https://www.caritas-darmstadt.de/",
   "features": [
    "demenz",
@@ -2399,7 +2384,7 @@
   "status": "ok"
  },
  "way/210378248": {
-  "checkedAt": "2026-11-09T07:38:08.014Z",
+  "checkedAt": "2026-12-14T07:23:28.849Z",
   "website": "https://www.pflege-kleine.de/",
   "features": [
    "verhinderung",
@@ -2416,7 +2401,7 @@
   "status": "ok"
  },
  "way/127226939": {
-  "checkedAt": "2026-11-09T07:38:05.526Z",
+  "checkedAt": "2026-12-14T07:23:24.319Z",
   "website": "http://www.sozialstation-nord-ost.de/",
   "features": [
    "verhinderung",
@@ -2434,7 +2419,7 @@
   "status": "ok"
  },
  "way/187664295": {
-  "checkedAt": "2026-11-09T07:38:06.655Z",
+  "checkedAt": "2026-12-14T07:23:27.106Z",
   "website": "http://www.sozialstation-schorndorf.de/",
   "features": [],
   "kassen": [],
@@ -2442,7 +2427,7 @@
   "status": "http-200"
  },
  "node/7549433124": {
-  "checkedAt": "2026-11-09T07:37:59.461Z",
+  "checkedAt": "2026-12-14T07:23:14.288Z",
   "website": "https://www.ik-ambulante-pflege.de/",
   "features": [
    "intensiv",
@@ -2457,11 +2442,11 @@
   },
   "finalUrl": "https://www.ik-ambulante-pflege.de/",
   "email": "info@ik-ambulante-pflege.de",
-  "pagesChecked": 6,
+  "pagesChecked": 7,
   "status": "ok"
  },
  "way/121477535": {
-  "checkedAt": "2026-11-09T07:38:05.377Z",
+  "checkedAt": "2026-12-14T07:23:24.156Z",
   "website": "https://www.diakoniestation-waiblingen.de/",
   "features": [
    "tagespflege",
@@ -2484,7 +2469,7 @@
   "status": "ok"
  },
  "node/443013614": {
-  "checkedAt": "2026-11-09T07:37:53.884Z",
+  "checkedAt": "2026-12-14T07:23:03.754Z",
   "website": "https://www.medica-pflegedienst.de/",
   "features": [
    "verhinderung",
@@ -2508,7 +2493,7 @@
   "status": "ok"
  },
  "way/194461319": {
-  "checkedAt": "2026-11-09T07:38:06.908Z",
+  "checkedAt": "2026-12-14T07:23:27.125Z",
   "website": "https://www.diakonie-suedheide.de/diakoniestation-winsen",
   "features": [],
   "kassen": [],
@@ -2516,7 +2501,7 @@
   "status": "http-404"
  },
  "way/289038430": {
-  "checkedAt": "2026-11-09T07:38:10.531Z",
+  "checkedAt": "2026-12-14T07:23:34.151Z",
   "website": "https://www.apd-intensiv.de/",
   "features": [],
   "kassen": [],
@@ -2525,7 +2510,7 @@
   "error": "TypeError"
  },
  "way/211170240": {
-  "checkedAt": "2026-11-09T07:38:08.162Z",
+  "checkedAt": "2026-12-14T07:23:28.971Z",
   "website": "https://www.johannisstift.de/",
   "features": [
    "tagespflege"
@@ -2541,7 +2526,7 @@
   "status": "ok"
  },
  "way/285235549": {
-  "checkedAt": "2026-11-09T07:38:10.246Z",
+  "checkedAt": "2026-12-14T07:23:33.240Z",
   "website": "https://pflege-mildenberger.de/",
   "features": [],
   "kassen": [],
@@ -2551,7 +2536,7 @@
   "status": "ok"
  },
  "node/9789867009": {
-  "checkedAt": "2026-11-09T07:38:02.957Z",
+  "checkedAt": "2026-12-14T07:23:20.803Z",
   "website": "https://www.pflegedienst-schlutup.de/",
   "features": [
    "hauswirtschaft",
@@ -2569,7 +2554,7 @@
   "status": "ok"
  },
  "way/326371281": {
-  "checkedAt": "2026-11-09T07:38:11.296Z",
+  "checkedAt": "2026-12-14T07:23:34.663Z",
   "website": "https://www.dw-ol.de/pages/einrichtungen/microsites/diakonie-sozialstationen_im_oldenburger_land/index.html",
   "features": [],
   "kassen": [],
@@ -2577,23 +2562,27 @@
   "status": "http-404"
  },
  "way/120716406": {
-  "checkedAt": "2026-11-09T07:38:05.169Z",
+  "checkedAt": "2026-12-14T07:23:23.204Z",
   "website": "https://www.ipd-mv.de/standorte/wohngemeinschaft-stralsund-langendorfer-berg/",
   "features": [
-   "intensiv"
+   "intensiv",
+   "kinder",
+   "palliativ"
   ],
   "kassen": [],
   "evidence": {
-   "intensiv": "https://www.ipd-mv.de/standorte/wohngemeinschaft-stralsund-langendorfer-berg/"
+   "intensiv": "https://ipd-mv.de/standort/wg-stralsund-langendorfer-berg/",
+   "kinder": "https://ipd-mv.de/standort/wg-stralsund-langendorfer-berg/",
+   "palliativ": "https://ipd-mv.de/unsere-leistungen/"
   },
-  "finalUrl": "https://www.ipd-mv.de/standorte/wohngemeinschaft-stralsund-langendorfer-berg/",
-  "email": "martin.otto@ipd-mv.de",
-  "phone": "038312298484",
-  "pagesChecked": 7,
+  "finalUrl": "https://ipd-mv.de/standort/wg-stralsund-langendorfer-berg/",
+  "email": "pflegedienst@ipd-mv.de",
+  "phone": "08007243329",
+  "pagesChecked": 5,
   "status": "ok"
  },
  "node/5881016884": {
-  "checkedAt": "2026-11-09T07:37:56.635Z",
+  "checkedAt": "2026-12-14T07:23:08.474Z",
   "website": "https://proteam-gmbh.eu/",
   "features": [
    "hauswirtschaft"
@@ -2607,7 +2596,7 @@
   "status": "ok"
  },
  "way/274291463": {
-  "checkedAt": "2026-11-09T07:38:10.172Z",
+  "checkedAt": "2026-12-14T07:23:32.951Z",
   "website": "https://www.sozialstation-olbernhau.de/",
   "features": [
    "beratung",
@@ -2632,7 +2621,7 @@
   "status": "ok"
  },
  "way/314727962": {
-  "checkedAt": "2026-11-09T07:38:10.925Z",
+  "checkedAt": "2026-12-14T07:23:34.446Z",
   "website": "http://www.sozialstation-schoeffengrund.de/",
   "features": [
    "palliativ",
@@ -2652,7 +2641,7 @@
   "status": "ok"
  },
  "way/204662149": {
-  "checkedAt": "2026-11-09T07:38:07.850Z",
+  "checkedAt": "2026-12-14T07:23:28.202Z",
   "website": "https://www.caritas-main-taunus.de/beratung-und-dienste/krankheit-und-pflege/sozialstation-hofheim-eppstein/sozialstation-hofheim-eppstein",
   "features": [
    "palliativ",
@@ -2673,7 +2662,7 @@
   "status": "ok"
  },
  "node/3212587401": {
-  "checkedAt": "2026-11-09T07:37:49.313Z",
+  "checkedAt": "2026-12-14T07:22:57.943Z",
   "website": "https://advita.de/standorte/kreischa",
   "features": [
    "intensiv",
@@ -2692,14 +2681,14 @@
    "alltag": "https://www.advita.de/standorte/sachsen/advita-haus-am-muehlgraben",
    "hauswirtschaft": "https://www.advita.de/leistungen/ambulante-pflege",
    "beratung": "https://www.advita.de/leistungen/ambulante-pflege",
-   "demenz": "https://www.advita.de/leistungen/pflege-wohngemeinschaft"
+   "demenz": "https://www.advita.de/leistungen/tagespflege"
   },
   "finalUrl": "https://www.advita.de/standorte/sachsen/advita-haus-am-muehlgraben",
   "pagesChecked": 7,
   "status": "ok"
  },
  "way/215617219": {
-  "checkedAt": "2026-11-09T07:38:08.455Z",
+  "checkedAt": "2026-12-14T07:23:29.116Z",
   "website": "https://www.asb-neustadt-sachsen.de/Sozialstation-Sebnitz.php",
   "features": [
    "verhinderung",
@@ -2723,7 +2712,7 @@
   "status": "ok"
  },
  "way/242467037": {
-  "checkedAt": "2026-11-09T07:38:09.899Z",
+  "checkedAt": "2026-12-14T07:23:32.165Z",
   "website": "https://www.agaplesion-wup-holzminden.de/wohnen-pflegen/sozialstationen/agaplesion-diakonie-sozialstation-bevern/",
   "features": [
    "demenz",
@@ -2746,7 +2735,7 @@
   "status": "ok"
  },
  "node/1981624027": {
-  "checkedAt": "2026-11-09T07:37:48.198Z",
+  "checkedAt": "2026-12-14T07:22:55.697Z",
   "website": "http://www.pflegedienst-weitzel.de/",
   "features": [
    "hauswirtschaft"
@@ -2761,7 +2750,7 @@
   "status": "ok"
  },
  "way/194677828": {
-  "checkedAt": "2026-11-09T07:38:07.400Z",
+  "checkedAt": "2026-12-14T07:23:27.334Z",
   "website": "https://www.kuelkens.de/",
   "features": [
    "intensiv",
@@ -2782,25 +2771,38 @@
   "status": "ok"
  },
  "way/815817271": {
-  "checkedAt": "2026-11-09T07:38:15.865Z",
+  "checkedAt": "2026-12-14T07:23:39.921Z",
   "website": "https://www.goslar-pflegedienst.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
   "status": "error",
-  "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+  "error": "TypeError"
  },
  "node/5132338362": {
-  "checkedAt": "2026-11-09T07:37:55.834Z",
+  "checkedAt": "2026-12-14T07:23:06.694Z",
   "website": "https://www.promedicaplus.de/24-stunden-betreuung-pflege-hofheim/",
-  "features": [],
+  "features": [
+   "demenz",
+   "palliativ",
+   "hauswirtschaft",
+   "alltag"
+  ],
   "kassen": [],
-  "evidence": {},
-  "status": "error",
-  "error": "ECONNRESET"
+  "evidence": {
+   "demenz": "https://www.promedica24.de/24-stunden-betreuung-pflege-hochtaunus/",
+   "palliativ": "https://www.promedica24.de/24-stunden-betreuung-pflege-hochtaunus/",
+   "hauswirtschaft": "https://www.promedica24.de/24-stunden-betreuung-pflege-hochtaunus/",
+   "alltag": "https://www.promedica24.de/pflegeratgeber/24-h-pflege-und-betreuung/"
+  },
+  "finalUrl": "https://www.promedica24.de/24-stunden-betreuung-pflege-hochtaunus/",
+  "email": "hochtaunus@promedicaplus.de",
+  "phone": "06172596909",
+  "pagesChecked": 7,
+  "status": "ok"
  },
  "way/93928910": {
-  "checkedAt": "2026-11-09T07:38:16.175Z",
+  "checkedAt": "2026-12-14T07:23:40.629Z",
   "website": "https://www.nicoles-pflegedienst.de/",
   "features": [],
   "kassen": [],
@@ -2808,7 +2810,7 @@
   "status": "http-403"
  },
  "way/38620491": {
-  "checkedAt": "2026-11-09T07:38:12.724Z",
+  "checkedAt": "2026-12-14T07:23:35.765Z",
   "website": "http://www.apd.de/",
   "features": [
    "demenz",
@@ -2829,7 +2831,7 @@
   "status": "ok"
  },
  "way/438055055": {
-  "checkedAt": "2026-11-09T07:38:12.882Z",
+  "checkedAt": "2026-12-14T07:23:36.329Z",
   "website": "https://www.pflegesuche.de/pflegedienst/augenblick-in-memmingen_39266.html",
   "features": [
    "intensiv",
@@ -2847,7 +2849,7 @@
   "status": "ok"
  },
  "way/41182650": {
-  "checkedAt": "2026-11-09T07:38:12.771Z",
+  "checkedAt": "2026-12-14T07:23:36.270Z",
   "website": "https://www.pflegediakonie.de/standorte/hamburg-wilhelmsburg",
   "features": [
    "demenz",
@@ -2869,7 +2871,7 @@
   "status": "ok"
  },
  "way/615895431": {
-  "checkedAt": "2026-11-09T07:38:14.619Z",
+  "checkedAt": "2026-12-14T07:23:38.025Z",
   "website": "https://meissner-walter.de/#&panel1-1",
   "features": [
    "beratung",
@@ -2900,27 +2902,15 @@
   "status": "ok"
  },
  "way/69672783": {
-  "checkedAt": "2026-11-09T07:38:15.693Z",
+  "checkedAt": "2026-12-14T07:23:39.094Z",
   "website": "http://www.sozialstation-stutensee-weingarten.de/",
-  "features": [
-   "demenz",
-   "beratung",
-   "hauswirtschaft"
-  ],
+  "features": [],
   "kassen": [],
-  "evidence": {
-   "demenz": "https://www.sozialstation-stutensee-weingarten.de/",
-   "beratung": "https://www.sozialstation-stutensee-weingarten.de/",
-   "hauswirtschaft": "https://www.sozialstation-stutensee-weingarten.de/haeusliche-krankenpflege"
-  },
-  "finalUrl": "https://www.sozialstation-stutensee-weingarten.de/",
-  "phone": "49724494111",
-  "email": "info@sosta-sw.de",
-  "pagesChecked": 7,
-  "status": "ok"
+  "evidence": {},
+  "status": "http-403"
  },
  "way/650645992": {
-  "checkedAt": "2026-11-09T07:38:15.120Z",
+  "checkedAt": "2026-12-14T07:23:38.768Z",
   "website": "https://curadompflege.de/",
   "features": [
    "verhinderung",
@@ -2944,7 +2934,7 @@
   "status": "ok"
  },
  "way/217561182": {
-  "checkedAt": "2026-11-09T07:38:08.789Z",
+  "checkedAt": "2026-12-14T07:23:29.786Z",
   "website": "https://www.sozialstation-sebnitz.de/",
   "features": [
    "tagespflege"
@@ -2958,7 +2948,7 @@
   "status": "ok"
  },
  "node/13167562105": {
-  "checkedAt": "2026-11-09T07:37:41.802Z",
+  "checkedAt": "2026-12-14T07:22:47.030Z",
   "website": "https://s-balt.de/",
   "features": [
    "demenz",
@@ -2976,7 +2966,7 @@
   "status": "ok"
  },
  "way/463237523": {
-  "checkedAt": "2026-11-09T07:38:14.095Z",
+  "checkedAt": "2026-12-14T07:23:37.410Z",
   "website": "https://cathamed.de/",
   "features": [
    "intensiv",
@@ -2996,11 +2986,11 @@
   "finalUrl": "https://cathamed.de/",
   "email": "beratung@cathamed.de",
   "phone": "+49025525040260",
-  "pagesChecked": 6,
+  "pagesChecked": 7,
   "status": "ok"
  },
  "way/338103827": {
-  "checkedAt": "2026-11-09T07:38:12.055Z",
+  "checkedAt": "2026-12-14T07:23:35.387Z",
   "website": "https://diakonie-munster.de/",
   "features": [
    "palliativ",
@@ -3016,7 +3006,7 @@
   "status": "ok"
  },
  "way/127680788": {
-  "checkedAt": "2026-11-09T07:38:05.872Z",
+  "checkedAt": "2026-12-14T07:23:24.367Z",
   "website": "https://alltagsfuersorge.de/",
   "features": [
    "verhinderung",
@@ -3034,7 +3024,7 @@
   "status": "ok"
  },
  "way/198274545": {
-  "checkedAt": "2026-11-09T07:38:07.746Z",
+  "checkedAt": "2026-12-14T07:23:27.556Z",
   "website": "https://www.renningen.de/sozialstation",
   "features": [
    "hauswirtschaft",
@@ -3054,7 +3044,7 @@
   "status": "ok"
  },
  "node/4413088173": {
-  "checkedAt": "2026-11-09T07:37:53.638Z",
+  "checkedAt": "2026-12-14T07:23:03.464Z",
   "website": "http://www.pflegedienst-remmers.de/",
   "features": [
    "hauswirtschaft"
@@ -3069,7 +3059,7 @@
   "status": "ok"
  },
  "node/938884878": {
-  "checkedAt": "2026-11-09T07:38:02.062Z",
+  "checkedAt": "2026-12-14T07:23:19.483Z",
   "website": "https://wuelfeler-pflegedienst.de/",
   "features": [
    "hauswirtschaft",
@@ -3085,7 +3075,7 @@
   "status": "ok"
  },
  "way/227026978": {
-  "checkedAt": "2026-11-09T07:38:08.843Z",
+  "checkedAt": "2026-12-14T07:23:29.942Z",
   "website": "https://www.humanitas.de/",
   "features": [
    "hauswirtschaft",
@@ -3105,7 +3095,7 @@
   "status": "ok"
  },
  "node/3369443862": {
-  "checkedAt": "2026-11-09T07:37:49.847Z",
+  "checkedAt": "2026-12-14T07:22:58.039Z",
   "website": "https://www.kur-pflegedienst.de/",
   "features": [
    "hauswirtschaft",
@@ -3121,7 +3111,7 @@
   "status": "ok"
  },
  "way/368031176": {
-  "checkedAt": "2026-11-09T07:38:12.575Z",
+  "checkedAt": "2026-12-14T07:23:35.412Z",
   "website": "https://www.sozialstation-flinsbach.de/",
   "features": [
    "hauswirtschaft",
@@ -3141,7 +3131,7 @@
   "status": "ok"
  },
  "node/6316591589": {
-  "checkedAt": "2026-11-09T07:37:57.429Z",
+  "checkedAt": "2026-12-14T07:23:10.668Z",
   "website": "https://www.a-hi.de/",
   "features": [
    "hauswirtschaft",
@@ -3159,7 +3149,7 @@
   "status": "ok"
  },
  "way/91855051": {
-  "checkedAt": "2026-11-09T07:38:15.924Z",
+  "checkedAt": "2026-12-14T07:23:40.621Z",
   "website": "https://www.caritas-wuerzburg.org/pflege-betreuung/sozialstation#caritas-sozialstation-st-totnan",
   "features": [
    "demenz",
@@ -3180,7 +3170,7 @@
   "status": "ok"
  },
  "way/178732272": {
-  "checkedAt": "2026-11-09T07:38:06.586Z",
+  "checkedAt": "2026-12-14T07:23:25.983Z",
   "website": "https://www.twsd-wohnenplus.de/index.php?entry_id=200",
   "features": [
    "demenz",
@@ -3205,7 +3195,7 @@
   "status": "ok"
  },
  "node/9536856170": {
-  "checkedAt": "2026-11-09T07:38:02.790Z",
+  "checkedAt": "2026-12-14T07:23:19.735Z",
   "website": "https://www.sozialstation-fuessen.de/",
   "features": [
    "demenz",
@@ -3228,7 +3218,7 @@
   "status": "ok"
  },
  "way/230304730": {
-  "checkedAt": "2026-11-09T07:38:09.658Z",
+  "checkedAt": "2026-12-14T07:23:30.486Z",
   "website": "https://www.pflegedienst-reichenbach.de/",
   "features": [
    "hauswirtschaft",
@@ -3248,7 +3238,7 @@
   "status": "ok"
  },
  "way/879417127": {
-  "checkedAt": "2026-11-09T07:38:15.877Z",
+  "checkedAt": "2026-12-14T07:23:40.082Z",
   "website": "https://glueckstaedter-pflegedienst.de/",
   "features": [
    "verhinderung"
@@ -3262,7 +3252,7 @@
   "status": "ok"
  },
  "way/69992358": {
-  "checkedAt": "2026-11-09T07:38:15.793Z",
+  "checkedAt": "2026-12-14T07:23:39.285Z",
   "website": "https://www.heimggmbh.de/angebote-und-leistungen/sozialstationen/",
   "features": [
    "intensiv",
@@ -3288,7 +3278,7 @@
   "status": "ok"
  },
  "way/131687879": {
-  "checkedAt": "2026-11-09T07:38:05.907Z",
+  "checkedAt": "2026-12-14T07:23:25.545Z",
   "website": "https://www.sozialstation-ahz.de/",
   "features": [
    "hauswirtschaft"
@@ -3304,7 +3294,7 @@
   "status": "ok"
  },
  "node/752885519": {
-  "checkedAt": "2026-11-09T07:37:58.992Z",
+  "checkedAt": "2026-12-14T07:23:13.851Z",
   "website": "https://pflegedienst-emsa.de/",
   "features": [
    "hauswirtschaft",
@@ -3325,28 +3315,31 @@
   "status": "ok"
  },
  "node/9190447890": {
-  "checkedAt": "2026-11-09T07:38:01.743Z",
+  "checkedAt": "2026-12-14T07:23:17.541Z",
   "website": "https://www.sozialstation-kl.de/",
   "features": [
    "tagespflege",
    "verhinderung",
+   "beratung",
    "demenz",
    "alltag"
   ],
   "kassen": [],
   "evidence": {
-   "tagespflege": "https://www.prot-altenhilfe.de/",
-   "verhinderung": "https://www.prot-altenhilfe.de/pflege/kosten/",
-   "demenz": "https://www.prot-altenhilfe.de/pflege/pflegeplatzanfrage/",
-   "alltag": "https://www.prot-altenhilfe.de/standorte/gruene-oase-tagespflege/"
+   "tagespflege": "https://prot-altenhilfe.de/",
+   "verhinderung": "https://prot-altenhilfe.de/pflege/kosten/",
+   "beratung": "https://prot-altenhilfe.de/pflege/kosten/",
+   "demenz": "https://prot-altenhilfe.de/pflege/pflegeplatzanfrage/",
+   "alltag": "https://prot-altenhilfe.de/standorte/gruene-oase-tagespflege/"
   },
-  "finalUrl": "https://www.prot-altenhilfe.de/",
-  "email": "oesw-tp@prot-altenhilfe.de",
+  "finalUrl": "https://prot-altenhilfe.de/",
+  "email": "info@prot-altenhilfe.de",
+  "phone": "063039110",
   "pagesChecked": 7,
   "status": "ok"
  },
  "node/7581135297": {
-  "checkedAt": "2026-11-09T07:37:59.584Z",
+  "checkedAt": "2026-12-14T07:23:14.924Z",
   "website": "https://sempatikcare.de/",
   "features": [
    "intensiv",
@@ -3366,7 +3359,7 @@
   "status": "ok"
  },
  "way/106947261": {
-  "checkedAt": "2026-11-09T07:38:04.629Z",
+  "checkedAt": "2026-12-14T07:23:22.354Z",
   "website": "https://www.awo-freiberg.de/index.php/altenhilfe/sozialstation",
   "features": [
    "hauswirtschaft",
