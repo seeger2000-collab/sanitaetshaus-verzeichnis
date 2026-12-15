@@ -47227,5 +47227,1116 @@
     "name": "Zeitlarn"
    }
   }
+ },
+ {
+  "id": "extra/eimsbuetteler-turnverband-e-v-etv-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.etv-hamburg.de/de/sportangebot/Sportprogramme/rehasport/ (2026-12-15)",
+  "tags": {
+   "name": "Eimsbütteler Turnverband e.V. (ETV) – Rehasport",
+   "addr:street": "Bundesstraße",
+   "addr:housenumber": "96",
+   "addr:postcode": "20144",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 40176954",
+   "website": "https://www.etv-hamburg.de/de/sportangebot/Sportprogramme/rehasport/",
+   "email": "rehasport@etv-hamburg.de"
+  },
+  "location": {
+   "lat": 53.572761,
+   "lon": 9.9674945
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsg-bergedorf-von-1860-e-v-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.tsg-bergedorf.de/de/rechtliches/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "TSG Bergedorf von 1860 e.V. – Rehasport",
+   "addr:street": "Billwerder Billdeich",
+   "addr:housenumber": "607",
+   "addr:postcode": "21033",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 401136300",
+   "website": "https://www.tsg-bergedorf.de/de/sportangebot/reha---praeventionssport/",
+   "email": "info@tsg-bergedorf.de"
+  },
+  "location": {
+   "lat": 53.4971382,
+   "lon": 10.1835793
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "wasser",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/amtv-hamburg-e-v-altrahlstedter-mtv-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.amtv.de/impressum.html (2026-12-15)",
+  "tags": {
+   "name": "AMTV Hamburg e.V. (Altrahlstedter MTV) – Rehasport",
+   "addr:street": "Rahlstedter Straße",
+   "addr:housenumber": "159",
+   "addr:postcode": "22143",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6759506",
+   "website": "https://www.amtv.de/sportarten/rehasport.html"
+  },
+  "location": {
+   "lat": 53.6020461,
+   "lon": 10.1572442
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/vfl-93-hamburg-e-v-reha-sport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.vfl93.de/sportangebote/reha-sport/ (2026-12-15)",
+  "tags": {
+   "name": "VfL 93 Hamburg e.V. – Reha-Sport",
+   "addr:street": "Barmbeker Straße",
+   "addr:housenumber": "62",
+   "addr:postcode": "22303",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 2798377",
+   "website": "https://www.vfl93.de/sportangebote/reha-sport/",
+   "email": "info@vfl93.de"
+  },
+  "location": {
+   "lat": 53.5881668,
+   "lon": 10.0169408
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/niendorfer-tsv-von-1919-e-v-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.niendorfer-tsv.de/reha-sport/ (2026-12-15)",
+  "tags": {
+   "name": "Niendorfer TSV von 1919 e.V. – Rehasport",
+   "addr:street": "Sachsenweg",
+   "addr:housenumber": "78",
+   "addr:postcode": "22455",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 55421614",
+   "website": "https://www.niendorfer-tsv.de/reha-sport/",
+   "email": "info@niendorfer-tsv.de"
+  },
+  "location": {
+   "lat": 53.6435073,
+   "lon": 9.9614048
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-sasel-von-1925-e-v-herzsport-hamburg",
+  "cat": "reha",
+  "quelle": "https://tsv-sasel.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "TSV Sasel von 1925 e.V. – Herzsport",
+   "addr:street": "Saseler Parkweg",
+   "addr:housenumber": "14",
+   "addr:postcode": "22393",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6011617",
+   "website": "https://tsv-sasel.de/herzsport/",
+   "email": "info@tsv-sasel.de"
+  },
+  "location": {
+   "lat": 53.6549203,
+   "lon": 10.1114312
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/hamburger-turnerschaft-von-1816-r-v-ht16-rehabilit-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.ht16.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Hamburger Turnerschaft von 1816 r.V. (HT16) – Rehabilitationssport",
+   "addr:street": "Sievekingdamm",
+   "addr:housenumber": "1",
+   "addr:postcode": "20535",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 25174920",
+   "website": "https://www.ht16.de/reha/",
+   "email": "reha@ht16.de"
+  },
+  "location": {
+   "lat": 53.556456,
+   "lon": 10.0422426
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-hohenhorst-von-1963-e-v-gesundheits-und-rehasp-hamburg",
+  "cat": "reha",
+  "quelle": "https://tsv-hohenhorst.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "TSV Hohenhorst von 1963 e.V. – Gesundheits- und Rehasport",
+   "addr:street": "Kielkoppelstraße",
+   "addr:housenumber": "9a",
+   "addr:postcode": "22149",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 98234326",
+   "website": "https://tsv-hohenhorst.de/gesundheits-und-rehasport"
+  },
+  "location": {
+   "lat": 53.5904539,
+   "lon": 10.1661538
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/sportspass-e-v-rehasport-center-holsteinischer-kam-hamburg",
+  "cat": "reha",
+  "quelle": "https://sportspass.de/rehasport (2026-12-15)",
+  "tags": {
+   "name": "sportspaß e.V. – Rehasport (Center Holsteinischer Kamp)",
+   "addr:street": "Holsteinischer Kamp",
+   "addr:housenumber": "87",
+   "addr:postcode": "22081",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 5550166630",
+   "website": "https://sportspass.de/rehasport",
+   "email": "gesundheit@sportspass.de"
+  },
+  "location": {
+   "lat": 53.5754629,
+   "lon": 10.0455372
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/sc-vier-und-marschlande-von-1899-e-v-scvm-herzspor-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.scvm.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "SC Vier- und Marschlande von 1899 e.V. (SCVM) – Herzsport",
+   "addr:street": "Auf dem Sülzbrack",
+   "addr:housenumber": "2",
+   "addr:postcode": "21037",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 7239929",
+   "website": "https://www.scvm.de/gesundheit",
+   "email": "info@scvm.de"
+  },
+  "location": {
+   "lat": 53.4011135,
+   "lon": 10.1755276
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-stellingen-von-1888-e-v-rehasport-orthopaedie--hamburg",
+  "cat": "reha",
+  "quelle": "https://www.tsv-stellingen.de/ (2026-12-15)",
+  "tags": {
+   "name": "TSV Stellingen von 1888 e.V. – Rehasport Orthopädie / Wasser",
+   "addr:street": "Sportplatzring",
+   "addr:housenumber": "47",
+   "addr:postcode": "22527",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 544860",
+   "website": "https://www.tsv-stellingen.de/?page_id=7455",
+   "email": "geschaeftsstelle@tsv-stellingen.de"
+  },
+  "location": {
+   "lat": 53.5925503,
+   "lon": 9.9296291
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-landesverband-hamburg-e-v-fun-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-hamburg.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Landesverband Hamburg e.V. – Funktionstraining",
+   "addr:street": "Dehnhaide",
+   "addr:housenumber": "120",
+   "addr:postcode": "22081",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 66907650",
+   "website": "https://www.rheuma-liga-hamburg.de/funktionstraining",
+   "email": "info@rheuma-liga-hamburg.de"
+  },
+  "location": {
+   "lat": 53.577895,
+   "lon": 10.0529663
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/sv-eidelstedt-gesundaktiv-zentrum-furtweg-rehaspor-hamburg",
+  "cat": "reha",
+  "quelle": "https://furtweg.gesundaktiv.hamburg/kontakt/ (2026-12-15)",
+  "tags": {
+   "name": "SV Eidelstedt – GesundAktiv Zentrum Furtweg (Rehasport)",
+   "addr:street": "Furtweg",
+   "addr:housenumber": "51",
+   "addr:postcode": "22523",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 57000740",
+   "website": "https://furtweg.gesundaktiv.hamburg/rehasport/",
+   "email": "gesundaktiv@sve-hamburg.de"
+  },
+  "location": {
+   "lat": 53.6037772,
+   "lon": 9.9003527
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/sv-lurup-hamburg-von-1923-e-v-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://svlurup.de/impressum.html (2026-12-15)",
+  "tags": {
+   "name": "SV Lurup-Hamburg von 1923 e.V. – Rehasport",
+   "addr:street": "Flurstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "22549",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 98670300",
+   "website": "https://svlurup.de/sportarten/rehasport/ihr-weg-zum-rehasport.html",
+   "email": "info@svlurup.de"
+  },
+  "location": {
+   "lat": 53.5906636,
+   "lon": 9.8697398
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/duvenstedter-sportverein-von-1969-e-v-orthopaedie--hamburg",
+  "cat": "reha",
+  "quelle": "https://www.duvenstedtersv.de/de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Duvenstedter Sportverein von 1969 e.V. – Orthopädie-Rehasport und Lungensport",
+   "addr:street": "Puckaffer Weg",
+   "addr:housenumber": "15",
+   "addr:postcode": "22397",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6071969",
+   "website": "https://www.duvenstedtersv.de/de/sportangebote/gesundheit/orthopädie-rehasport",
+   "email": "service@duvenstedtersv.de"
+  },
+  "location": {
+   "lat": 53.7096988,
+   "lon": 10.1016794
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/rissener-sportverein-von-1949-e-v-rehasport-herzsp-hamburg",
+  "cat": "reha",
+  "quelle": "https://rissenersv.de/sportangebote/rehasport/ (2026-12-15)",
+  "tags": {
+   "name": "Rissener Sportverein von 1949 e.V. – Rehasport, Herzsport, Lungensport",
+   "addr:street": "Marschweg",
+   "addr:housenumber": "85",
+   "addr:postcode": "22559",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 812746",
+   "website": "https://rissenersv.de/sportangebote/rehasport/",
+   "email": "rehasport@rissenersv.de"
+  },
+  "location": {
+   "lat": 53.5846788,
+   "lon": 9.7682907
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/bahrenfelder-turnverein-von-1898-e-v-reha-sport-un-hamburg",
+  "cat": "reha",
+  "quelle": "https://btv-hamburg.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Bahrenfelder Turnverein von 1898 e.V. – Reha Sport und Herzsport",
+   "addr:street": "Bahrenfelder Chaussee",
+   "addr:housenumber": "166a",
+   "addr:postcode": "22761",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 8903761",
+   "website": "https://btv-hamburg.de/reha-sport/"
+  },
+  "location": {
+   "lat": 53.5715359,
+   "lon": 9.8996586
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sc-poppenbuettel-von-1930-e-v-herzsport-und-lungen-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.scpoppenbuettel.de/de/kontakt/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "SC Poppenbüttel von 1930 e.V. – Herzsport und Lungensport",
+   "addr:street": "Bültenkoppel",
+   "addr:housenumber": "1",
+   "addr:postcode": "22399",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6061414",
+   "website": "https://www.scpoppenbuettel.de/de/leistungen/reha--und-gesundheitssport/",
+   "email": "geschaeftsstelle@scpoppenbuettel.de"
+  },
+  "location": {
+   "lat": 53.6631728,
+   "lon": 10.0744635
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-germania-schnelsen-von-1921-e-v-reha-sport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.tusgs.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "TuS Germania Schnelsen von 1921 e.V. – Reha-Sport",
+   "addr:street": "Königskinderweg",
+   "addr:housenumber": "67a",
+   "addr:postcode": "22457",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 5503184",
+   "website": "https://www.tusgs.de/abteilungen/reha-sport/",
+   "email": "info@tusgs.de"
+  },
+  "location": {
+   "lat": 53.6451412,
+   "lon": 9.920934
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/hvs-integrativsport-hamburg-e-v-reha-sport-hamburg",
+  "cat": "reha",
+  "quelle": "https://hvs-integrativsport.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "HVS Integrativsport Hamburg e.V. – Reha-Sport",
+   "addr:street": "Breite Straße",
+   "addr:housenumber": "122",
+   "addr:postcode": "22767",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 857588",
+   "website": "https://hvs-integrativsport.de/rehasport/",
+   "email": "kontakt@hvs-integrativsport.de"
+  },
+  "location": {
+   "lat": 53.5463544,
+   "lon": 9.9464668
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/harburger-turnerbund-von-1865-e-v-htb-reha-sport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.harburger-turnerbund.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Harburger Turnerbund von 1865 e.V. (HTB) – Reha-Sport",
+   "addr:street": "Vahrenwinkelweg",
+   "addr:housenumber": "28",
+   "addr:postcode": "21075",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 79143323",
+   "website": "https://www.harburger-turnerbund.de/2026/11/rehasportkurs-neurologie/",
+   "email": "info@htb65.de"
+  },
+  "location": {
+   "lat": 53.4574254,
+   "lon": 9.9353381
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/hamburger-sport-verein-e-v-hsv-gesundheitssport-re-hamburg",
+  "cat": "reha",
+  "quelle": "https://gesundheitssport.hsv.de/kontakt (2026-12-15)",
+  "tags": {
+   "name": "Hamburger Sport-Verein e.V. (HSV) – Gesundheitssport: Reha-Herzsport und Reha-Lungensport",
+   "addr:street": "Uwe-Seeler-Allee",
+   "addr:housenumber": "9",
+   "addr:postcode": "22525",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 41551600",
+   "website": "https://gesundheitssport.hsv.de/",
+   "email": "sport@hsv.de"
+  },
+  "location": {
+   "lat": 53.5871535,
+   "lon": 9.8987056
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/rzh-reha-zentrum-im-hammonia-bad-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.hammonia-bad.de/praxen/reha-zentrum-im-hammonia-bad (Praxisseite im Medizinzentrum Hammonia Bad; Adresse aus dessen Impressum) (2026-12-15)",
+  "tags": {
+   "name": "RZH Reha-Zentrum im Hammonia Bad – Rehasport",
+   "addr:street": "Lerchenfeld",
+   "addr:housenumber": "14",
+   "addr:postcode": "22081",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 28410280",
+   "website": "https://www.reha-hammonia-bad.de",
+   "email": "rezeption@reha-hammonia-bad.de"
+  },
+  "location": {
+   "lat": 53.5694504,
+   "lon": 10.0288753
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/meiendorfer-sv-von-1949-e-v-reha-sport-und-herzspo-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.meiendorfersv.de/kontakt/ (2026-12-15)",
+  "tags": {
+   "name": "Meiendorfer SV von 1949 e.V. – REHA-Sport und Herzsport",
+   "addr:street": "Deepenhorn",
+   "addr:housenumber": "5",
+   "addr:postcode": "22145",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6788082",
+   "website": "https://www.meiendorfersv.de/sparten/reha-sport/"
+  },
+  "location": {
+   "lat": 53.6293398,
+   "lon": 10.1629612
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sc-urania-von-1931-e-v-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.scurania.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "SC Urania von 1931 e.V. – Rehasport",
+   "addr:street": "Habichtstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "22305",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6915069",
+   "website": "https://www.scurania.de/rehasport/",
+   "email": "reha@scurania.de"
+  },
+  "location": {
+   "lat": 53.589355,
+   "lon": 10.0612123
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/atem-sport-hamburg-e-v-lungensport-im-turbo-ochsen-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.atem-sport.de/ (2026-12-15)",
+  "tags": {
+   "name": "Atem-Sport-Hamburg e.V. – Lungensport (im TuRBO Ochsenzoll)",
+   "addr:street": "Langenhorner Chaussee",
+   "addr:housenumber": "623",
+   "addr:postcode": "22419",
+   "addr:city": "Hamburg",
+   "phone": "+49 176 83022214",
+   "website": "https://www.atem-sport.de/",
+   "email": "info@atem-sport.de"
+  },
+  "location": {
+   "lat": 53.6764017,
+   "lon": 10.0007678
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/mo-san-sport-und-freizeit-center-e-v-reha-sport-sc-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.mosan.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Mo San Sport- und Freizeit-Center e.V. – Reha-Sport Schnelsen",
+   "addr:street": "Oldesloer Straße",
+   "addr:housenumber": "64",
+   "addr:postcode": "22457",
+   "addr:city": "Hamburg",
+   "phone": "+49 172 7462215",
+   "website": "https://www.mosan.de/reha-sport-hamburg",
+   "email": "info@mosan.de"
+  },
+  "location": {
+   "lat": 53.6356418,
+   "lon": 9.9170556
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/reha-fit-e-v-rehaplusfit-rehasport-hamburg",
+  "cat": "reha",
+  "quelle": "http://www.rehaplusfit.de/kontakt-anfahrt/ (2026-12-15)",
+  "tags": {
+   "name": "Reha+fit e.V. (RehaPlusFit) – Rehasport",
+   "addr:street": "Frohmestraße",
+   "addr:housenumber": "11h",
+   "addr:postcode": "22457",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 57204010",
+   "website": "http://www.rehaplusfit.de/rehasport/",
+   "email": "info@rehaplusfit.de"
+  },
+  "location": {
+   "lat": 53.632009,
+   "lon": 9.9217017
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/tsv-duwo-08-e-v-herzsport-lungensport-orthopaedie--hamburg",
+  "cat": "reha",
+  "quelle": "https://www.duwo08.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "TSV DUWO 08 e.V. – Herzsport, Lungensport, Orthopädie-Reha-Sport",
+   "addr:street": "Sthamerstraße",
+   "addr:housenumber": "30",
+   "addr:postcode": "22397",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6055312",
+   "website": "https://www.duwo08.de/sportangebote/herzsport/",
+   "email": "info@duwo08.de"
+  },
+  "location": {
+   "lat": 53.691107,
+   "lon": 10.1380289
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/hausbruch-neugrabener-turnerschaft-von-1911-e-v-hn-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.hntonline.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Hausbruch-Neugrabener Turnerschaft von 1911 e.V. (HNT) – Rehasport und Herzsport",
+   "addr:street": "Cuxhavener Straße",
+   "addr:housenumber": "253",
+   "addr:postcode": "21149",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 72961388",
+   "website": "https://www.hntonline.de/rehasport/"
+  },
+  "location": {
+   "lat": 53.4715027,
+   "lon": 9.8727304
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/walddoerfer-sv-von-1924-e-v-herzsport-lungensport--hamburg",
+  "cat": "reha",
+  "quelle": "https://www.walddoerfer-sv.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Walddörfer SV von 1924 e.V. – Herzsport, Lungensport, Orthopädie",
+   "addr:street": "Halenreie",
+   "addr:housenumber": "32",
+   "addr:postcode": "22359",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 6450620",
+   "website": "https://walddoerfer-sv.de/sportangebot/lungensport/",
+   "email": "rehasport@walddoerfer-sv.de"
+  },
+  "location": {
+   "lat": 53.6528428,
+   "lon": 10.1613145
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/gymnastik-und-turnverein-1972-e-v-gtv72-orthopaedi-hamburg",
+  "cat": "reha",
+  "quelle": "http://gtv72.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Gymnastik- und Turnverein 1972 e.V. (GTV72) – Orthopädischer Rehasport und Herzsport",
+   "addr:street": "Karl-Strutz-Weg",
+   "addr:housenumber": "39",
+   "addr:postcode": "22119",
+   "addr:city": "Hamburg",
+   "phone": "+49 176 77282667",
+   "website": "https://gtv72.de/orthopaedischer_rehasport/",
+   "email": "info@gtv72.de"
+  },
+  "location": {
+   "lat": 53.5469547,
+   "lon": 10.1140718
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/vitalife-sve-gesundheitszentrum-sv-eidelstedt-reha-hamburg",
+  "cat": "reha",
+  "quelle": "https://vitalife.hamburg/kontakt/ (2026-12-15)",
+  "tags": {
+   "name": "VITALIFE – SVE Gesundheitszentrum (SV Eidelstedt) – Rehasport",
+   "addr:street": "Steinwiesenweg",
+   "addr:housenumber": "30",
+   "addr:postcode": "22527",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 57000715",
+   "website": "https://vitalife.hamburg/angebot/rehasport/",
+   "email": "infoservice@sve-hamburg.de"
+  },
+  "location": {
+   "lat": 53.6081182,
+   "lon": 9.914512
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/form-fit-reha-sport-hamburg",
+  "cat": "reha",
+  "quelle": "https://www.form-fit.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Form Fit – Reha-Sport",
+   "addr:street": "Cuxhavener Straße",
+   "addr:housenumber": "293b",
+   "addr:postcode": "21149",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 7013798",
+   "website": "https://www.form-fit.de/reha-sport",
+   "email": "info@form-fit.de"
+  },
+  "location": {
+   "lat": 53.471226,
+   "lon": 9.8619624
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
+ },
+ {
+  "id": "extra/medalife-gross-borstel-gesundheitszentrum-reha-spo-hamburg",
+  "cat": "reha",
+  "quelle": "https://medalife.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "MEDALIFE Groß Borstel – Gesundheitszentrum (Reha-Sport)",
+   "addr:street": "Borsteler Bogen",
+   "addr:housenumber": "27f",
+   "addr:postcode": "22453",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 5537822",
+   "website": "https://medalife.de/kursbeschreibung/",
+   "email": "info@medalife.de"
+  },
+  "location": {
+   "lat": 53.6116139,
+   "lon": 9.971186
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-lokstedt-von-1892-e-v-tvl-herzsport-und-hamburg",
+  "cat": "reha",
+  "quelle": "https://tv-lokstedt.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Turnverein Lokstedt von 1892 e.V. (TVL) – Herzsport und REHA-Sport Orthopädie",
+   "addr:street": "Döhrntwiete",
+   "addr:housenumber": "20",
+   "addr:postcode": "22529",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 564870",
+   "website": "https://tv-lokstedt.de/herzsport-unter-aerztlicher-aufsicht/",
+   "email": "info@tv-lokstedt.de"
+  },
+  "location": {
+   "lat": 53.5960411,
+   "lon": 9.9528178
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportverein-nettelnburg-allermoehe-e-v-svna-herzsp-hamburg",
+  "cat": "reha",
+  "quelle": "https://svna.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Sportverein Nettelnburg/Allermöhe e.V. (SVNA) – Herzsport und Lungensport",
+   "addr:street": "Katendeich",
+   "addr:housenumber": "14",
+   "addr:postcode": "21035",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 7353200",
+   "website": "https://svna.de/sportangebot/reha-sport/",
+   "email": "info@svna.de"
+  },
+  "location": {
+   "lat": 53.4788933,
+   "lon": 10.1946085
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/therapie-und-rehabilitationszentrum-baumgarten-reh-hamburg",
+  "cat": "reha",
+  "quelle": "https://turbo10.de/leistungen/reha-sport/ (2026-12-15)",
+  "tags": {
+   "name": "Therapie- und Rehabilitationszentrum Baumgarten – Reha-Sport",
+   "addr:street": "Langenhorner Chaussee",
+   "addr:housenumber": "623",
+   "addr:postcode": "22419",
+   "addr:city": "Hamburg",
+   "phone": "+49 40 5217732",
+   "website": "https://turbo10.de/leistungen/reha-sport/",
+   "email": "info@turbo10.de"
+  },
+  "location": {
+   "lat": 53.6764017,
+   "lon": 10.0007678
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62782",
+    "name": "Hamburg"
+   }
+  }
  }
 ]
