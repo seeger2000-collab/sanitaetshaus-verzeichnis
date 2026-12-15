@@ -46273,5 +46273,959 @@
     "name": "Berlin"
    }
   }
+ },
+ {
+  "id": "extra/brk-sozialstation-regenstauf-regenstauf",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Regenstauf",
+   "addr:street": "Regensburger Straße",
+   "addr:housenumber": "31",
+   "addr:postcode": "93128",
+   "addr:city": "Regenstauf",
+   "phone": "+49 9402 9479416",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.rgst.210@brk.de"
+  },
+  "location": {
+   "lat": 49.118612,
+   "lon": 12.126557
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965012",
+    "name": "Regenstauf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-regenstauf-regenstauf",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Regenstauf",
+   "addr:street": "Regensburger Straße",
+   "addr:housenumber": "31",
+   "addr:postcode": "93128",
+   "addr:city": "Regenstauf",
+   "phone": "+49 9402 9479416",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.rgst.210@brk.de"
+  },
+  "location": {
+   "lat": 49.118612,
+   "lon": 12.126557
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965012",
+    "name": "Regenstauf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-hemau-hemau",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Hemau",
+   "addr:street": "Riedenburger Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "93155",
+   "addr:city": "Hemau",
+   "phone": "+49 9491 3141",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.h.210@brk.de"
+  },
+  "location": {
+   "lat": 49.050214,
+   "lon": 11.781299
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965020",
+    "name": "Hemau"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-hemau-hemau",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Hemau",
+   "addr:street": "Riedenburger Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "93155",
+   "addr:city": "Hemau",
+   "phone": "+49 9491 3141",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.h.210@brk.de"
+  },
+  "location": {
+   "lat": 49.050214,
+   "lon": 11.781299
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965020",
+    "name": "Hemau"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-nittendorf-nittendorf",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Nittendorf",
+   "addr:street": "Brunnenstraße",
+   "addr:housenumber": "3a",
+   "addr:postcode": "93152",
+   "addr:city": "Nittendorf",
+   "phone": "+49 9404 9690416",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.nittendorf.210@brk.de"
+  },
+  "location": {
+   "lat": 49.02422,
+   "lon": 11.956073
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965017",
+    "name": "Nittendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-nittendorf-nittendorf",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Nittendorf",
+   "addr:street": "Brunnenstraße",
+   "addr:housenumber": "3a",
+   "addr:postcode": "93152",
+   "addr:city": "Nittendorf",
+   "phone": "+49 9404 9690416",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.nittendorf.210@brk.de"
+  },
+  "location": {
+   "lat": 49.02422,
+   "lon": 11.956073
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965017",
+    "name": "Nittendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-schierling-schierling",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Schierling",
+   "addr:street": "Rathausplatz",
+   "addr:housenumber": "18",
+   "addr:postcode": "84069",
+   "addr:city": "Schierling",
+   "phone": "+49 9451 942222",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.s.210@brk.de"
+  },
+  "location": {
+   "lat": 48.837507,
+   "lon": 12.138742
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/966623",
+    "name": "Schierling"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-schierling-schierling",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Schierling",
+   "addr:street": "Rathausplatz",
+   "addr:housenumber": "18",
+   "addr:postcode": "84069",
+   "addr:city": "Schierling",
+   "phone": "+49 9451 942222",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.s.210@brk.de"
+  },
+  "location": {
+   "lat": 48.837507,
+   "lon": 12.138742
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/966623",
+    "name": "Schierling"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-wiesent-wiesent",
+  "cat": "pflege",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Wiesent",
+   "addr:street": "Schloßplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "93109",
+   "addr:city": "Wiesent",
+   "phone": "+49 9482 9097932",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.w.210@brk.de"
+  },
+  "location": {
+   "lat": 49.007622,
+   "lon": 12.379564
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/966629",
+    "name": "Wiesent"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-wiesent-wiesent",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/unsere-stationen.html (2026-12-15)",
+  "tags": {
+   "name": "BRK Sozialstation Wiesent",
+   "addr:street": "Schloßplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "93109",
+   "addr:city": "Wiesent",
+   "phone": "+49 9482 9097932",
+   "website": "https://www.brk-regensburg.de/leistungen/ambulante-dienste/ambulante-pflege.html",
+   "email": "hkp.w.210@brk.de"
+  },
+  "location": {
+   "lat": 49.007622,
+   "lon": 12.379564
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/966629",
+    "name": "Wiesent"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflegestation-lappersdorf-e-v-lappersdorf",
+  "cat": "pflege",
+  "quelle": "https://www.krankenpflege-lappersdorf.de/kontakt (2026-12-15)",
+  "tags": {
+   "name": "Ambulante Krankenpflegestation Lappersdorf e. V.",
+   "addr:street": "Industriestraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "93138",
+   "addr:city": "Lappersdorf",
+   "phone": "+49 941 80471",
+   "website": "https://www.krankenpflege-lappersdorf.de",
+   "email": "verwaltung@krankenpflege-lappersdorf.de"
+  },
+  "location": {
+   "lat": 49.054599,
+   "lon": 12.089724
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965014",
+    "name": "Lappersdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-alten-und-krankenpflegestation-regenstau-regenstauf",
+  "cat": "pflege",
+  "quelle": "https://www.ambulante-regenstauf.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Ambulante Alten- und Krankenpflegestation Regenstauf",
+   "addr:street": "Kirchplatz",
+   "addr:housenumber": "7",
+   "addr:postcode": "93128",
+   "addr:city": "Regenstauf",
+   "phone": "+49 9402 9185",
+   "website": "https://www.ambulante-regenstauf.de",
+   "email": "krankenpflege@ambulante-regenstauf.de"
+  },
+  "location": {
+   "lat": 49.123166,
+   "lon": 12.127757
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965012",
+    "name": "Regenstauf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-kranken-und-altenpflegestation-der-pfarr-sinzing",
+  "cat": "pflege",
+  "quelle": "https://www.pfarrei-sinzing.de/einrichtungen (2026-12-15)",
+  "tags": {
+   "name": "Ambulante Kranken- und Altenpflegestation der Pfarreien Sinzing, Eilsbrunn, Viehhausen",
+   "addr:street": "Kirchweg",
+   "addr:housenumber": "5",
+   "addr:postcode": "93161",
+   "addr:city": "Sinzing",
+   "phone": "+49 941 32566",
+   "website": "https://www.pfarrei-sinzing.de/einrichtungen",
+   "email": "pflegeteam@ambulante-sinzing.de"
+  },
+  "location": {
+   "lat": 48.990027,
+   "lon": 12.035464
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/964622",
+    "name": "Sinzing"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-st-michael-neutraubling",
+  "cat": "pflege",
+  "quelle": "http://krankenpflege-st-michael.de/kontakt.html (2026-12-15)",
+  "tags": {
+   "name": "Ambulante Krankenpflege St. Michael",
+   "addr:street": "St.-Michael-Platz",
+   "addr:housenumber": "4",
+   "addr:postcode": "93073",
+   "addr:city": "Neutraubling",
+   "phone": "+49 9401 524592",
+   "website": "http://krankenpflege-st-michael.de",
+   "email": "info@krankenpflege-st-michael.de"
+  },
+  "location": {
+   "lat": 48.989549,
+   "lon": 12.191712
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/964620",
+    "name": "Neutraubling"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeteam-beer-ambulante-kranken-und-altenpflege-alteglofsheim",
+  "cat": "pflege",
+  "quelle": "https://pflegeteam-beer.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Pflegeteam Beer – Ambulante Kranken- und Altenpflege",
+   "addr:street": "Am Ziegelfeld",
+   "addr:housenumber": "D12",
+   "addr:postcode": "93087",
+   "addr:city": "Alteglofsheim",
+   "phone": "+49 9453 9999760",
+   "website": "https://pflegeteam-beer.de",
+   "email": "info@pflegeteam-beer.de"
+  },
+  "location": {
+   "lat": 48.924903,
+   "lon": 12.210647
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "7": {
+    "id": "relation/2983788",
+    "name": "Alteglofsheim (VGem)"
+   },
+   "8": {
+    "id": "relation/964628",
+    "name": "Alteglofsheim"
+   }
+  }
+ },
+ {
+  "id": "extra/mobilcare-mintraching-mintraching",
+  "cat": "pflege",
+  "quelle": "https://www.mobilcare-mintraching.de (2026-12-15)",
+  "tags": {
+   "name": "MobilCare Mintraching",
+   "addr:street": "Friedenstraße",
+   "addr:housenumber": "6a",
+   "addr:postcode": "93098",
+   "addr:city": "Mintraching",
+   "phone": "+49 172 4136663",
+   "website": "https://www.mobilcare-mintraching.de",
+   "email": "info@mobilcare-mintraching.de"
+  },
+  "location": {
+   "lat": 48.951423,
+   "lon": 12.240163
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/964614",
+    "name": "Mintraching"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/mobilcare-mintraching-mintraching",
+  "cat": "fahrt",
+  "quelle": "https://www.mobilcare-mintraching.de (2026-12-15)",
+  "tags": {
+   "name": "MobilCare Mintraching",
+   "addr:street": "Friedenstraße",
+   "addr:housenumber": "6a",
+   "addr:postcode": "93098",
+   "addr:city": "Mintraching",
+   "phone": "+49 172 4136663",
+   "website": "https://www.mobilcare-mintraching.de",
+   "email": "info@mobilcare-mintraching.de"
+  },
+  "location": {
+   "lat": 48.951423,
+   "lon": 12.240163
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/964614",
+    "name": "Mintraching"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/avicena-gmbh-ambulanter-kranken-und-altenpflegedie-tegernheim",
+  "cat": "pflege",
+  "quelle": "https://avicena-regensburg.de/impressum/ (2026-12-15)",
+  "tags": {
+   "name": "Avicena GmbH Ambulanter Kranken- und Altenpflegedienst",
+   "addr:street": "Weinbergstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "93105",
+   "addr:city": "Tegernheim",
+   "phone": "+49 9403 9674570",
+   "website": "https://avicena-regensburg.de",
+   "email": "info@avicena-regensburg.de"
+  },
+  "location": {
+   "lat": 49.025727,
+   "lon": 12.177678
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/964615",
+    "name": "Tegernheim"
+   }
+  }
+ },
+ {
+  "id": "extra/mobilamed-haeusliche-krankenpflege-standort-suench-suenching",
+  "cat": "pflege",
+  "quelle": "https://www.mobilamed.de (2026-12-15)",
+  "tags": {
+   "name": "MobilaMed häusliche Krankenpflege (Standort Sünching)",
+   "addr:street": "Schulstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "93104",
+   "addr:city": "Sünching",
+   "phone": "+49 9426 7632353",
+   "website": "https://www.mobilamed.de",
+   "email": "info@mobilamed.de"
+  },
+  "location": {
+   "lat": 48.881649,
+   "lon": 12.356432
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "7": {
+    "id": "relation/2983793",
+    "name": "Sünching (VGem)"
+   },
+   "8": {
+    "id": "relation/966628",
+    "name": "Sünching"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-dahoam-standfest-nittendorf",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeteam-standfest.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Pflege „Dahoam“ Standfest",
+   "addr:street": "Rosenstraße",
+   "addr:housenumber": "8",
+   "addr:postcode": "93152",
+   "addr:city": "Nittendorf",
+   "phone": "+49 9404 961347",
+   "website": "https://www.pflegeteam-standfest.de"
+  },
+  "location": {
+   "lat": 49.022495,
+   "lon": 11.957914
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/965017",
+    "name": "Nittendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/cura-intensiv-pflege-gmbh-wenzenbach",
+  "cat": "pflege",
+  "quelle": "https://www.cura-intensiv.de/impressum (2026-12-15)",
+  "tags": {
+   "name": "Cura Intensiv Pflege GmbH",
+   "addr:street": "Regensburger Straße",
+   "addr:housenumber": "8",
+   "addr:postcode": "93173",
+   "addr:city": "Wenzenbach",
+   "phone": "+49 9407 6364630",
+   "website": "https://www.cura-intensiv.de",
+   "email": "info@cura-intensiv.de"
+  },
+  "location": {
+   "lat": 49.070969,
+   "lon": 12.184053
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/964618",
+    "name": "Wenzenbach"
+   }
+  }
+ },
+ {
+  "id": "extra/buergerhilfe-deuerling-e-v-nachbarschaftshilfe-deuerling",
+  "cat": "pflege",
+  "quelle": "https://www.buergerhilfe-deuerling.de/impressum/index.html (2026-12-15)",
+  "tags": {
+   "name": "Bürgerhilfe Deuerling e.V. (Nachbarschaftshilfe)",
+   "addr:street": "Undorfer Straße",
+   "addr:housenumber": "14",
+   "addr:postcode": "93180",
+   "addr:city": "Deuerling",
+   "phone": "+49 9498 9079197",
+   "website": "https://www.buergerhilfe-deuerling.de",
+   "email": "team@buergerhilfe-deuerling.de"
+  },
+  "location": {
+   "lat": 49.035182,
+   "lon": 11.909899
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62411",
+    "name": "Regensburg"
+   },
+   "8": {
+    "id": "relation/965022",
+    "name": "Deuerling"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-hanff-zeitlarn",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-hanff.de/impressumhtml (2026-12-15)",
+  "tags": {
+   "name": "Pflegedienst Hanff",
+   "addr:street": "Pentlhofstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "93197",
+   "addr:city": "Zeitlarn",
+   "phone": "+49 941 4639170",
+   "website": "https://www.pflegedienst-hanff.de",
+   "email": "info@pflege-hanff.de"
+  },
+  "location": {
+   "lat": 49.07722,
+   "lon": 12.111559
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62565",
+    "name": "Landkreis Regensburg"
+   },
+   "8": {
+    "id": "relation/966595",
+    "name": "Zeitlarn"
+   }
+  }
  }
 ]
