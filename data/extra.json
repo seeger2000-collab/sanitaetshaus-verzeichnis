@@ -48338,5 +48338,776 @@
     "name": "Hamburg"
    }
   }
+ },
+ {
+  "id": "extra/brk-kreisverband-cham-cham",
+  "cat": "pflege",
+  "quelle": "https://www.kvcham.brk.de/brk-kv-cham/wer-wir-sind/kontakt.html (2026-12-16)",
+  "tags": {
+   "name": "BRK Kreisverband Cham",
+   "addr:street": "Further Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "93413",
+   "addr:city": "Cham",
+   "phone": "+49 9971 85008540",
+   "website": "https://www.kvcham.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "info.202@brk.de"
+  },
+  "location": {
+   "lat": 49.223314,
+   "lon": 12.67088
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960533",
+    "name": "Cham"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-cham-roding-roding",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-cham.de/ambulanter-pflegedienst/ (2026-12-16)",
+  "tags": {
+   "name": "Caritas-Sozialstation Cham/Roding",
+   "addr:street": "Bürgermeister-Brantl-Straße",
+   "addr:housenumber": "9",
+   "addr:postcode": "93426",
+   "addr:city": "Roding",
+   "phone": "+49 9461 9130509",
+   "website": "https://www.caritas-cham.de/ambulanter-pflegedienst/",
+   "email": "sozialstation@caritas-cham.de"
+  },
+  "location": {
+   "lat": 49.188096,
+   "lon": 12.521243
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960527",
+    "name": "Roding"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-arberland-gmbh-bad-koetzting",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-arberland.de/impressum.html (2026-12-16)",
+  "tags": {
+   "name": "Pflegedienst Arberland GmbH",
+   "addr:street": "Lamer Straße",
+   "addr:housenumber": "14",
+   "addr:postcode": "93444",
+   "addr:city": "Bad Kötzting",
+   "phone": "+49 9941 4014480",
+   "website": "https://www.pflegedienst-arberland.de",
+   "email": "info@pflege-arberland.de"
+  },
+  "location": {
+   "lat": 49.176412,
+   "lon": 12.867723
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/959885",
+    "name": "Bad Kötzting"
+   }
+  }
+ },
+ {
+  "id": "extra/caritasverein-roetz-e-v-ambulanter-pflegedienst-roetz",
+  "cat": "pflege",
+  "quelle": "https://caritas-roetz.de/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "Caritasverein Rötz e.V. – Ambulanter Pflegedienst",
+   "addr:street": "Winklarner Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "92444",
+   "addr:city": "Rötz",
+   "phone": "+49 9976 2296",
+   "website": "https://caritas-roetz.de",
+   "email": "info@caritas-roetz.de"
+  },
+  "location": {
+   "lat": 49.344698,
+   "lon": 12.530301
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960508",
+    "name": "Rötz"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-marienheim-eschlkam-st-vinzentius-eschlkam",
+  "cat": "pflege",
+  "quelle": "https://www.vinzentius-verein.de/de/kontakt (2026-12-16)",
+  "tags": {
+   "name": "Ambulante Pflege Marienheim Eschlkam (St. Vinzentius-Verein)",
+   "addr:street": "Schulstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "93458",
+   "addr:city": "Eschlkam",
+   "phone": "+49 9948 903000",
+   "website": "https://www.vinzentius-verein.de",
+   "email": "marienheim@vinzentius-verein.de"
+  },
+  "location": {
+   "lat": 49.297541,
+   "lon": 12.916511
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/959883",
+    "name": "Eschlkam"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-st-vinzentius-verein-furth-furth-im-wald",
+  "cat": "pflege",
+  "quelle": "https://www.vinzentius-verein.de/de/kontakt (2026-12-16)",
+  "tags": {
+   "name": "Ambulante Krankenpflege St. Vinzentius-Verein Furth im Wald e.V.",
+   "addr:street": "Kreuzkirchstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "93437",
+   "addr:city": "Furth im Wald",
+   "phone": "+49 9973 802978",
+   "website": "https://www.vinzentius-verein.de",
+   "email": "info@vinzentius-verein.de"
+  },
+  "location": {
+   "lat": 49.310612,
+   "lon": 12.843864
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/959921",
+    "name": "Furth im Wald"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-daheim-bleim-waldmuenchen",
+  "cat": "pflege",
+  "quelle": "https://www.daheim-bleim.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Pflegedienst Daheim Bleim",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "8",
+   "addr:postcode": "93449",
+   "addr:city": "Waldmünchen",
+   "phone": "+49 9972 3005959",
+   "website": "https://www.daheim-bleim.de",
+   "email": "info@daheim-bleim.de"
+  },
+  "location": {
+   "lat": 49.377986,
+   "lon": 12.704057
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960511",
+    "name": "Waldmünchen"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-daheim-annemarie-windmaisser-neukirchen-b-hl-blut",
+  "cat": "pflege",
+  "quelle": "https://www.pflege-windmaisser.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Pflege Daheim (Annemarie Windmaißer)",
+   "addr:street": "Kaltenbachstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "93453",
+   "addr:city": "Neukirchen b.Hl.Blut",
+   "phone": "+49 9947 9040190",
+   "website": "https://www.pflege-windmaisser.de"
+  },
+  "location": {
+   "lat": 49.235152,
+   "lon": 12.985548
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "7": {
+    "id": "relation/2986596",
+    "name": "Tiefenbach (VGem)"
+   },
+   "8": {
+    "id": "relation/959920",
+    "name": "Neukirchen b.Hl.Blut"
+   }
+  }
+ },
+ {
+  "id": "extra/haeuslicher-krankenpflegedienst-martina-benner-fur-furth-im-wald",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-benner.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Häuslicher Krankenpflegedienst Martina Benner – Furth im Wald",
+   "addr:street": "Bayplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "93437",
+   "addr:city": "Furth im Wald",
+   "phone": "+49 9973 5005240",
+   "website": "https://www.pflegedienst-benner.de"
+  },
+  "location": {
+   "lat": 49.30621,
+   "lon": 12.845228
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/959921",
+    "name": "Furth im Wald"
+   }
+  }
+ },
+ {
+  "id": "extra/haeuslicher-krankenpflegedienst-martina-benner-neu-neukirchen-b-",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-benner.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Häuslicher Krankenpflegedienst Martina Benner – Neukirchen b.Hl.Blut",
+   "addr:street": "Marktstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "93453",
+   "addr:city": "Neukirchen b.Hl.Blut",
+   "phone": "+49 9947 2647",
+   "website": "https://www.pflegedienst-benner.de"
+  },
+  "location": {
+   "lat": 49.259715,
+   "lon": 12.970431
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "7": {
+    "id": "relation/2986596",
+    "name": "Tiefenbach (VGem)"
+   },
+   "8": {
+    "id": "relation/959920",
+    "name": "Neukirchen b.Hl.Blut"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-grassl-gmbh-miltach",
+  "cat": "pflege",
+  "quelle": "https://www.grassl-pflege.de/impressum.html (2026-12-16)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Grassl GmbH",
+   "addr:street": "Am Hofacker",
+   "addr:housenumber": "23b",
+   "addr:postcode": "93468",
+   "addr:city": "Miltach",
+   "phone": "+49 9944 305016",
+   "website": "https://www.grassl-pflege.de",
+   "email": "info@grassl-pflege.de"
+  },
+  "location": {
+   "lat": 49.15401,
+   "lon": 12.76873
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/961932",
+    "name": "Miltach"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-gschwendner-gmbh-roding",
+  "cat": "pflege",
+  "quelle": "https://www.seniorenheim-roding.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Gschwendner GmbH",
+   "addr:street": "Gschwendnerweg",
+   "addr:housenumber": "1",
+   "addr:postcode": "93426",
+   "addr:city": "Roding",
+   "phone": "+49 9461 94560",
+   "website": "https://www.seniorenheim-roding.de/pflegeangebote/details/ambulanter-pflegedienst-in-roding",
+   "email": "info@seniorenheim-roding.de"
+  },
+  "location": {
+   "lat": 49.196575,
+   "lon": 12.523369
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960527",
+    "name": "Roding"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-roeger-gmbh-falkenstein",
+  "cat": "pflege",
+  "quelle": "https://www.roeger-pflegedienst.de/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Röger GmbH",
+   "addr:street": "Dr.-Götz-Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "93167",
+   "addr:city": "Falkenstein",
+   "phone": "+49 9462 942540",
+   "website": "https://www.roeger-pflegedienst.de",
+   "email": "info@roeger-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.097433,
+   "lon": 12.487362
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "7": {
+    "id": "relation/2980126",
+    "name": "Falkenstein (VGem)"
+   },
+   "8": {
+    "id": "relation/961329",
+    "name": "Falkenstein"
+   }
+  }
+ },
+ {
+  "id": "extra/seniorenresidenz-koetzting-bad-koetzting",
+  "cat": "pflege",
+  "quelle": "https://auvictum.de/einrichtungen/seniorenresidenz-kotzting/impressum (2026-12-16)",
+  "tags": {
+   "name": "Seniorenresidenz Kötzting",
+   "addr:street": "Lamer Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "93444",
+   "addr:city": "Bad Kötzting",
+   "phone": "+49 9941 9540",
+   "website": "https://auvictum.de/einrichtungen/seniorenresidenz-kotzting/leistungen/ambulante-pflege",
+   "email": "info@seniorenresidenz-koetzting.de"
+  },
+  "location": {
+   "lat": 49.175718,
+   "lon": 12.860479
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/959885",
+    "name": "Bad Kötzting"
+   }
+  }
+ },
+ {
+  "id": "extra/haeuslicher-pflegedienst-sperlich-waffenbrunn",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-cham.de/impressum.html (2026-12-16)",
+  "tags": {
+   "name": "Häuslicher Pflegedienst Sperlich",
+   "addr:street": "Eichenstraße",
+   "addr:housenumber": "11",
+   "addr:postcode": "93494",
+   "addr:city": "Waffenbrunn",
+   "phone": "+49 9971 843733",
+   "website": "https://www.pflegedienst-cham.de",
+   "email": "pflegedienstsperlich@t-online.de"
+  },
+  "location": {
+   "lat": 49.255756,
+   "lon": 12.65309
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "7": {
+    "id": "relation/2986596",
+    "name": "Tiefenbach (VGem)"
+   },
+   "8": {
+    "id": "relation/960532",
+    "name": "Waffenbrunn"
+   }
+  }
+ },
+ {
+  "id": "extra/iwo-ambulanter-pflegedienst-cham",
+  "cat": "pflege",
+  "quelle": "https://www.iwo-ambulanter-pflegedienst.de/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "IWO Ambulanter Pflegedienst",
+   "addr:street": "Further Straße",
+   "addr:housenumber": "18a",
+   "addr:postcode": "93413",
+   "addr:city": "Cham",
+   "phone": "+49 9971 9953775",
+   "website": "https://www.iwo-ambulanter-pflegedienst.de",
+   "email": "info@iwo-ambulanter-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.224538,
+   "lon": 12.674828
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960533",
+    "name": "Cham"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-christina-fischer-gmbh-waldmuenchen",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-fischer.com/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "Pflegedienst Christina Fischer GmbH",
+   "addr:street": "Am Keller",
+   "addr:housenumber": "6",
+   "addr:postcode": "93449",
+   "addr:city": "Waldmünchen",
+   "phone": "+49 9975 904700",
+   "website": "https://pflegedienst-fischer.com",
+   "email": "info@pflegedienst-fischer.com"
+  },
+  "location": {
+   "lat": 49.326607,
+   "lon": 12.682908
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960511",
+    "name": "Waldmünchen"
+   }
+  }
+ },
+ {
+  "id": "extra/malteser-cham-haushaltsnahe-dienstleistungen-cham",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/standorte/cham.html (2026-12-16)",
+  "tags": {
+   "name": "Malteser Cham – Haushaltsnahe Dienstleistungen",
+   "addr:street": "Altenstadter Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "93413",
+   "addr:city": "Cham",
+   "phone": "+49 9971 8974051",
+   "website": "https://www.malteser.de/standorte/cham/dienstleistungen.html"
+  },
+  "location": {
+   "lat": 49.217819,
+   "lon": 12.666383
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960533",
+    "name": "Cham"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/malteser-cham-haushaltsnahe-dienstleistungen-cham",
+  "cat": "fahrt",
+  "quelle": "https://www.malteser.de/standorte/cham.html (2026-12-16)",
+  "tags": {
+   "name": "Malteser Cham – Haushaltsnahe Dienstleistungen",
+   "addr:street": "Altenstadter Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "93413",
+   "addr:city": "Cham",
+   "phone": "+49 9971 8974051",
+   "website": "https://www.malteser.de/standorte/cham/dienstleistungen.html"
+  },
+  "location": {
+   "lat": 49.217819,
+   "lon": 12.666383
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "8": {
+    "id": "relation/960533",
+    "name": "Cham"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/haeusliche-pflege-heike-windmaisser-schoenthal",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-windmaisser.de/de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Häusliche Pflege Heike Windmaißer",
+   "addr:street": "Am Birkenstein",
+   "addr:housenumber": "1a",
+   "addr:postcode": "93488",
+   "addr:city": "Schönthal",
+   "phone": "+49 9978 801737",
+   "website": "https://www.pflegedienst-windmaisser.de",
+   "email": "info@pflegedienst-windmaisser.de"
+  },
+  "location": {
+   "lat": 49.350558,
+   "lon": 12.606944
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62548",
+    "name": "Landkreis Cham"
+   },
+   "7": {
+    "id": "relation/2986596",
+    "name": "Tiefenbach (VGem)"
+   },
+   "8": {
+    "id": "relation/960512",
+    "name": "Schönthal"
+   }
+  }
  }
 ]

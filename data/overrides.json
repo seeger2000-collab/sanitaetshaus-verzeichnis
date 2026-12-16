@@ -292,5 +292,20 @@
  },
  "node/1463870091": {
   "_ausblenden": "Aktives Leben: eigene Website nennt Adolf-Schmetzer-Str. 11-13, neu als Extra-Eintrag 14.12.2026"
+ },
+ "node/13110196171": {
+  "_quelle": "https://www.pflegedienst-cham.de/impressum.html (2026-12-16)",
+  "street": "Hauptstraße 10",
+  "postcode": "93497",
+  "phone": "+49 9971 7665757",
+  "website": "https://www.pflegedienst-cham.de",
+  "email": "pflegedienstsperlich@t-online.de",
+  "name": "Pflegedienst Sperlich – Büro Willmering"
+ },
+ "node/9458873526": {
+  "_ausblenden": "Pflege Daheim sitzt laut eigener Website in Neukirchen b.Hl.Blut, Kaltenbachstr. 3, jetzt als eigener Eintrag (geprüft 16.12.2026)"
+ },
+ "way/25220932": {
+  "_ausblenden": "AOK-Geschäftsstelle, kein ambulanter Pflegedienst (geprüft 16.12.2026)"
  }
 }
