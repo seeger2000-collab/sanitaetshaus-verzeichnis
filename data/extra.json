@@ -49109,5 +49109,601 @@
     "name": "Schönthal"
    }
   }
+ },
+ {
+  "id": "extra/rehasport-praevention-koeln-e-v-koeln",
+  "cat": "reha",
+  "quelle": "https://rehasportkoeln.de/ (2026-12-16)",
+  "tags": {
+   "name": "Rehasport & Prävention Köln e.V.",
+   "addr:street": "Hohenzollernring",
+   "addr:housenumber": "95-97",
+   "addr:postcode": "50672",
+   "addr:city": "Köln",
+   "phone": "+49 221 518325",
+   "website": "https://rehasportkoeln.de/",
+   "email": "info@rehasportkoeln.de"
+  },
+  "location": {
+   "lat": 50.9367954,
+   "lon": 6.9389703
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  }
+ },
+ {
+  "id": "extra/vgs-koeln-e-v-rehasport-koeln",
+  "cat": "reha",
+  "quelle": "https://www.vgs-koeln.de/gesundheitssport/rehasport/ (2026-12-16)",
+  "tags": {
+   "name": "VGS Köln e.V. – Rehasport",
+   "addr:street": "Am Wassermann",
+   "addr:housenumber": "9",
+   "addr:postcode": "50829",
+   "addr:city": "Köln",
+   "phone": "+49 221 8882530",
+   "website": "https://www.vgs-koeln.de/gesundheitssport/rehasport/",
+   "email": "info@vgs-koeln.de"
+  },
+  "location": {
+   "lat": 50.9494598,
+   "lon": 6.8752353
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-dellbrueck-1895-e-v-rehasport-koeln",
+  "cat": "reha",
+  "quelle": "https://tv-dellbrueck.de/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "Turnverein Dellbrück 1895 e.V. – Rehasport",
+   "addr:street": "Mielenforster Straße",
+   "addr:housenumber": "40",
+   "addr:postcode": "51069",
+   "addr:city": "Köln",
+   "phone": "+49 221 682022",
+   "website": "https://tv-dellbrueck.de/rehasport/",
+   "email": "rehasport@tv-dellbrueck.de"
+  },
+  "location": {
+   "lat": 50.9709726,
+   "lon": 7.0729059
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "neuro",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/dshs-herzgruppen-e-v-koeln",
+  "cat": "reha",
+  "quelle": "https://www.dshs-herzgruppen.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "DSHS-Herzgruppen e.V.",
+   "addr:street": "Am Sportpark Müngersdorf",
+   "addr:housenumber": "6",
+   "addr:postcode": "50933",
+   "addr:city": "Köln",
+   "phone": "+49 176 20779453",
+   "website": "https://www.dshs-herzgruppen.de/",
+   "email": "dshs-herzgruppen@gmx.de"
+  },
+  "location": {
+   "lat": 50.9336459,
+   "lon": 6.8698299
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/healthengineers-rehasport-koeln-koeln",
+  "cat": "reha",
+  "quelle": "https://www.reha-sport-koeln.de/ (2026-12-16)",
+  "tags": {
+   "name": "Healthengineers – Rehasport Köln",
+   "addr:street": "Hollweghstraße",
+   "addr:housenumber": "8-12",
+   "addr:postcode": "51103",
+   "addr:city": "Köln",
+   "phone": "+49 221 42326750",
+   "website": "https://www.reha-sport-koeln.de/",
+   "email": "info@reha-sport-koeln.de"
+  },
+  "location": {
+   "lat": 50.9376967,
+   "lon": 7.0064336
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  }
+ },
+ {
+  "id": "extra/movemus-physiotherapie-und-rehasport-koeln",
+  "cat": "reha",
+  "quelle": "https://movemus.de/kontakt/impressum.html (2026-12-16)",
+  "tags": {
+   "name": "movemus – Physiotherapie und Rehasport",
+   "addr:street": "Theodor-Heuss-Straße",
+   "addr:housenumber": "43-45",
+   "addr:postcode": "51149",
+   "addr:city": "Köln",
+   "phone": "+49 2203 574320",
+   "website": "https://movemus.de/rehasport.html",
+   "email": "info@movemus.de"
+  },
+  "location": {
+   "lat": 50.897665,
+   "lon": 7.0678244
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/duennwalder-turnverein-1905-e-v-rehasport-koeln",
+  "cat": "reha",
+  "quelle": "https://www.duennwalder-tv.de/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "Dünnwalder Turnverein 1905 e.V. – Rehasport",
+   "addr:street": "Zeisbuschweg",
+   "addr:housenumber": "50",
+   "addr:postcode": "51061",
+   "addr:city": "Köln",
+   "phone": "+49 221 638566",
+   "website": "https://www.duennwalder-tv.de/health-fitness/rehasport/",
+   "email": "geschaeftsstelle@duennwalder-tv.de"
+  },
+  "location": {
+   "lat": 50.9919517,
+   "lon": 7.0447837
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/tpsk-1925-e-v-reha-und-behindertensport-koeln",
+  "cat": "reha",
+  "quelle": "https://www.tpsk.koeln/gesundheitssport/ (2026-12-16)",
+  "tags": {
+   "name": "TPSK 1925 e.V. – Reha- und Behindertensport",
+   "addr:street": "Freimersdorfer Weg",
+   "addr:housenumber": "4",
+   "addr:postcode": "50829",
+   "addr:city": "Köln",
+   "phone": "+49 221 7390677",
+   "website": "https://www.tpsk.koeln/gesundheitssport/",
+   "email": "info@tpsk.koeln"
+  },
+  "location": {
+   "lat": 50.9712887,
+   "lon": 6.8596224
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/turn-verein-suerth-05-e-v-rehasport-koeln",
+  "cat": "reha",
+  "quelle": "https://tvsuerth.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Turn-Verein Sürth 05 e.V. – Rehasport",
+   "addr:street": "Fronhofstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "50999",
+   "addr:city": "Köln",
+   "phone": "+49 2236 65218",
+   "website": "https://tvsuerth.de/kurse/rehagymnastik",
+   "email": "rehasport@tvsuerth.koeln"
+  },
+  "location": {
+   "lat": 50.8619634,
+   "lon": 7.0083338
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/mtv-koeln-1850-rehasport-koeln",
+  "cat": "reha",
+  "quelle": "https://www.mtv-koeln.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "MTV Köln 1850 – Rehasport",
+   "addr:street": "Herler Ring",
+   "addr:housenumber": "176",
+   "addr:postcode": "51067",
+   "addr:city": "Köln",
+   "phone": "+49 221 9697046",
+   "website": "https://www.mtv-koeln.de/sportangebot-von-a-z/wassergymnastik-reha",
+   "email": null
+  },
+  "location": {
+   "lat": 50.9641478,
+   "lon": 7.0294326
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/vitalis-therapie-und-gesundheitssport-e-v-vtg-koel-koeln",
+  "cat": "reha",
+  "quelle": "https://vitalis-fitness.de/impressum (2026-12-16)",
+  "tags": {
+   "name": "Vitalis Therapie- und Gesundheitssport e.V. (VTG Köln)",
+   "addr:street": "Bergisch Gladbacher Straße",
+   "addr:housenumber": "634",
+   "addr:postcode": "51067",
+   "addr:city": "Köln",
+   "phone": "+49 221 9636126",
+   "website": "https://vitalis-fitness.de/",
+   "email": "info@vitalis-gesundheitssport.de"
+  },
+  "location": {
+   "lat": 50.971058,
+   "lon": 7.0504274
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  }
+ },
+ {
+  "id": "extra/herzsportverein-krankenhaus-porz-e-v-koeln",
+  "cat": "reha",
+  "quelle": "https://herzsport-porz.de/kontakt/ (2026-12-16)",
+  "tags": {
+   "name": "Herzsportverein Krankenhaus Porz e.V.",
+   "addr:street": "Urbacher Weg",
+   "addr:housenumber": "25",
+   "addr:postcode": "51149",
+   "addr:city": "Köln",
+   "phone": "+49 2203 1865020",
+   "website": "https://herzsport-porz.de/",
+   "email": "post@herzsport-porz.de"
+  },
+  "location": {
+   "lat": 50.8927087,
+   "lon": 7.0487554
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/vsg-verein-fuer-sport-und-gesundheit-porz-am-rhein-koeln",
+  "cat": "reha",
+  "quelle": "https://vsg-porz.de/der-verein/ (2026-12-16)",
+  "tags": {
+   "name": "VSG Verein für Sport und Gesundheit Porz am Rhein e.V.",
+   "addr:street": "Jakobstraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "51145",
+   "addr:city": "Köln",
+   "phone": "+49 2203 977615",
+   "website": "https://vsg-porz.de/",
+   "email": "info@vsg-porz.de"
+  },
+  "location": {
+   "lat": 50.8896836,
+   "lon": 7.0633839
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/tv-jahn-wahn-reha-sport-koeln",
+  "cat": "reha",
+  "quelle": "https://www.tv-wahn.de/impressum/ (2026-12-16)",
+  "tags": {
+   "name": "TV Jahn Wahn – Reha-Sport",
+   "addr:street": "Sportplatzstraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "51147",
+   "addr:city": "Köln",
+   "phone": "+49 2203 9034128",
+   "website": "https://www.tv-wahn.de/gesund-und-fit/herzsport/",
+   "email": "info@tv-jahn-wahn.de"
+  },
+  "location": {
+   "lat": 50.8601843,
+   "lon": 7.1019599
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-e-v-arbeitsgemeinschaft-k-koeln",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/koeln/ (2026-12-16)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW e.V. – Arbeitsgemeinschaft Köln",
+   "addr:street": "Custodisstraße",
+   "addr:housenumber": "3-17",
+   "addr:postcode": "50679",
+   "addr:city": "Köln",
+   "phone": "+49 201 82797709",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/koeln/",
+   "email": "ag-koeln@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 50.9325433,
+   "lon": 6.9809927
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/lebenswerk-physiotherapie-koeln-dellbrueck-koeln",
+  "cat": "reha",
+  "quelle": "https://www.lebenswerk-physiotherapie.de/ (2026-12-16)",
+  "tags": {
+   "name": "Lebenswerk – Physiotherapie (Köln-Dellbrück)",
+   "addr:street": "Dellbrücker Hauptstraße",
+   "addr:housenumber": "118",
+   "addr:postcode": "51069",
+   "addr:city": "Köln",
+   "phone": "+49 221 29770710",
+   "website": "https://www.lebenswerk-physiotherapie.de/",
+   "email": "praxis@lebenswerk-physiotherapie.de"
+  },
+  "location": {
+   "lat": 50.9777833,
+   "lon": 7.0715287
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62578",
+    "name": "Köln"
+   }
+  }
  }
 ]
