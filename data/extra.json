@@ -17097,7 +17097,7 @@
    "addr:city": "Tyrlaching",
    "phone": "+49 8623 985616",
    "website": "https://www.tyrlaching.de/",
-   "email": "bettina.kolbeck@tyrlaching.de"
+   "email": null
   },
   "location": {
    "lat": 48.060167,
@@ -49703,6 +49703,919 @@
    "6": {
     "id": "relation/62578",
     "name": "Köln"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-schwandorf-schwandorf",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-schwandorf.de/pflege-und-mehr/sozialstation/schwandorf/schwandorf (2026-12-17)",
+  "tags": {
+   "name": "Caritas-Sozialstation Schwandorf",
+   "addr:street": "Ettmannsdorfer Straße",
+   "addr:housenumber": "19-21",
+   "addr:postcode": "92421",
+   "addr:city": "Schwandorf",
+   "phone": "+49 9431 1571",
+   "website": "https://www.caritas-schwandorf.de/pflege-und-mehr/sozialstation/schwandorf/schwandorf",
+   "email": "sozialstation@caritas-schwandorf.de"
+  },
+  "location": {
+   "lat": 49.329101,
+   "lon": 12.10276
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962181",
+    "name": "Schwandorf"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-schwandorf-aussenstelle-nitt-nittenau",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-schwandorf.de/pflege-und-mehr/sozialstation/css-nittenau/sozialstation-nittenau (2026-12-17)",
+  "tags": {
+   "name": "Caritas-Sozialstation Schwandorf – Außenstelle Nittenau",
+   "addr:street": "St.-Wolfgang-Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "93149",
+   "addr:city": "Nittenau",
+   "phone": "+49 9436 300930",
+   "website": "https://www.caritas-schwandorf.de/pflege-und-mehr/sozialstation/css-nittenau/sozialstation-nittenau",
+   "email": "pflege.nittenau@caritas-schwandorf.de"
+  },
+  "location": {
+   "lat": 49.197547,
+   "lon": 12.270754
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962123",
+    "name": "Nittenau"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-ambulanter-pflegedienst-im-staedtedreieck--teublitz",
+  "cat": "pflege",
+  "quelle": "https://caritas-pflege.org/sozialstation-im-stadtedreieck/ (2026-12-17)",
+  "tags": {
+   "name": "Caritas – Ambulanter Pflegedienst im Städtedreieck mit Kallmünz e.V.",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "93158",
+   "addr:city": "Teublitz",
+   "phone": "+49 9471 8366",
+   "website": "https://caritas-pflege.org/sozialstation-im-stadtedreieck/",
+   "email": "maxhuette@sad-caritas.de"
+  },
+  "location": {
+   "lat": 49.219066,
+   "lon": 12.081113
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962125",
+    "name": "Teublitz"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-ambulanter-pflegedienst-neunburg-v-wald-e--neunburg-vorm",
+  "cat": "pflege",
+  "quelle": "https://caritas-pflege.org/sozialstation-neunburg-v-wald/ (2026-12-17)",
+  "tags": {
+   "name": "Caritas – Ambulanter Pflegedienst Neunburg v. Wald e.V.",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "92431",
+   "addr:city": "Neunburg vorm Wald",
+   "phone": "+49 9672 91199",
+   "website": "https://caritas-pflege.org/sozialstation-neunburg-v-wald/",
+   "email": "nen@sad-caritas.de"
+  },
+  "location": {
+   "lat": 49.346331,
+   "lon": 12.379072
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962087",
+    "name": "Neunburg vorm Wald"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-oberviechtach-e-v-oberviechtach",
+  "cat": "pflege",
+  "quelle": "https://caritas-ovi.de/ (2026-12-17)",
+  "tags": {
+   "name": "Caritas-Sozialstation Oberviechtach e.V.",
+   "addr:street": "Nunzenrieder Straße",
+   "addr:housenumber": "14",
+   "addr:postcode": "92526",
+   "addr:city": "Oberviechtach",
+   "phone": "+49 9671 91199",
+   "website": "https://www.caritas-ovi.de",
+   "email": "ovi@caritas-ovi.de"
+  },
+  "location": {
+   "lat": 49.45718,
+   "lon": 12.420542
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/961853",
+    "name": "Oberviechtach"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-schwandorf-schwandorf",
+  "cat": "pflege",
+  "quelle": "https://www.kvschwandorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-17)",
+  "tags": {
+   "name": "BRK Sozialstation Schwandorf",
+   "addr:street": "Ettmannsdorfer Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "92421",
+   "addr:city": "Schwandorf",
+   "phone": "+49 9431 510097",
+   "website": "https://www.kvschwandorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "sozsad.sad@brk.de"
+  },
+  "location": {
+   "lat": 49.329623,
+   "lon": 12.104353
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962181",
+    "name": "Schwandorf"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-nabburg-nabburg",
+  "cat": "pflege",
+  "quelle": "https://www.kvschwandorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-17)",
+  "tags": {
+   "name": "BRK Sozialstation Nabburg",
+   "addr:street": "Krankenhausstraße",
+   "addr:housenumber": "25",
+   "addr:postcode": "92507",
+   "addr:city": "Nabburg",
+   "phone": "+49 9433 20439111",
+   "website": "https://www.kvschwandorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "soznab.sad@brk.de"
+  },
+  "location": {
+   "lat": 49.448439,
+   "lon": 12.17159
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980169",
+    "name": "Nabburg (VGem)"
+   },
+   "8": {
+    "id": "relation/962202",
+    "name": "Nabburg"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-staedtedreieck-burglengenfeld",
+  "cat": "pflege",
+  "quelle": "https://www.kvschwandorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-17)",
+  "tags": {
+   "name": "BRK Sozialstation Städtedreieck",
+   "addr:street": "Dr.-Kurt-Schumacher-Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "93133",
+   "addr:city": "Burglengenfeld",
+   "phone": "+49 9471 8093135",
+   "website": "https://www.kvschwandorf.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "sozstaedtedreieck.sad@brk.de"
+  },
+  "location": {
+   "lat": 49.201906,
+   "lon": 12.045822
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962186",
+    "name": "Burglengenfeld"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-nabburg-e-v-nabburg",
+  "cat": "pflege",
+  "quelle": "https://www.caritas.de/adressen/caritas-sozialstation-nabburg/92507-nabburg/91186 (2026-12-17)",
+  "tags": {
+   "name": "Caritas-Sozialstation Nabburg e.V.",
+   "addr:street": "Regensburger Straße",
+   "addr:housenumber": "39",
+   "addr:postcode": "92507",
+   "addr:city": "Nabburg",
+   "phone": "+49 9433 1388",
+   "website": "https://www.caritas-nabburg.de",
+   "email": "sozialstation@caritas-nabburg.de"
+  },
+  "location": {
+   "lat": 49.448196,
+   "lon": 12.176321
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980169",
+    "name": "Nabburg (VGem)"
+   },
+   "8": {
+    "id": "relation/962202",
+    "name": "Nabburg"
+   }
+  }
+ },
+ {
+  "id": "extra/die-ambulanten-home-care-gmbh-pfreimd",
+  "cat": "pflege",
+  "quelle": "https://die-ambulanten.de/index.php/impressum/ (2026-12-17)",
+  "tags": {
+   "name": "DIE AMBULANTEN – Home Care GmbH",
+   "addr:street": "Landgrafenstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "92536",
+   "addr:city": "Pfreimd",
+   "phone": "+49 9606 92220",
+   "website": "https://die-ambulanten.de/",
+   "email": "info@die-ambulanten.de"
+  },
+  "location": {
+   "lat": 49.492998,
+   "lon": 12.178365
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980172",
+    "name": "Pfreimd (VGem)"
+   },
+   "8": {
+    "id": "relation/962203",
+    "name": "Pfreimd"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-harmonia-burglengenfeld",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-harmonia.com/kontakt (2026-12-17)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Harmonia",
+   "addr:street": "Regensburger Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "93133",
+   "addr:city": "Burglengenfeld",
+   "phone": "+49 9471 3075780",
+   "website": "https://pflegedienst-harmonia.com/",
+   "email": "info@pflegedienst-harmonia.de"
+  },
+  "location": {
+   "lat": 49.206175,
+   "lon": 12.041224
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962186",
+    "name": "Burglengenfeld"
+   }
+  }
+ },
+ {
+  "id": "extra/das-pflegeteam-ehmann-stahl-gbr-pfreimd",
+  "cat": "pflege",
+  "quelle": "https://www.daspflege-team.de/impressum (2026-12-17)",
+  "tags": {
+   "name": "DAS Pflegeteam Ehmann & Stahl GbR",
+   "addr:street": "Freyung",
+   "addr:housenumber": "2",
+   "addr:postcode": "92536",
+   "addr:city": "Pfreimd",
+   "phone": "+49 9606 6794140",
+   "website": "https://www.daspflege-team.de/"
+  },
+  "location": {
+   "lat": 49.493918,
+   "lon": 12.182306
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980172",
+    "name": "Pfreimd (VGem)"
+   },
+   "8": {
+    "id": "relation/962203",
+    "name": "Pfreimd"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialteam-pflegemobil-burglengenfeld-burglengenfeld",
+  "cat": "pflege",
+  "quelle": "https://www.sozialteam.de/standorte/burglengenfeld (2026-12-17)",
+  "tags": {
+   "name": "Sozialteam PflegeMobil Burglengenfeld",
+   "addr:street": "Dr.-Kurt-Schumacher-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "93133",
+   "addr:city": "Burglengenfeld",
+   "phone": "+49 9471 326220",
+   "website": "https://www.sozialteam.de/standorte/burglengenfeld",
+   "email": "ssh.burglengenfeld@sozialteam.de"
+  },
+  "location": {
+   "lat": 49.203073,
+   "lon": 12.045996
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962186",
+    "name": "Burglengenfeld"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialteam-pflegemobil-teublitz-teublitz",
+  "cat": "pflege",
+  "quelle": "https://www.sozialteam.de/standorte/teublitz (2026-12-17)",
+  "tags": {
+   "name": "Sozialteam PflegeMobil Teublitz",
+   "addr:street": "Dr.-Friedrich-Flick-Straße",
+   "addr:housenumber": "23A",
+   "addr:postcode": "93158",
+   "addr:city": "Teublitz",
+   "phone": "+49 9471 3262270",
+   "website": "https://www.sozialteam.de/standorte/teublitz",
+   "email": "ssh.teublitz@sozialteam.de"
+  },
+  "location": {
+   "lat": 49.222078,
+   "lon": 12.080374
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962125",
+    "name": "Teublitz"
+   }
+  }
+ },
+ {
+  "id": "extra/sequvita-fersch-ambulanter-pflegedienst-sozialstat-neunburg-vorm",
+  "cat": "pflege",
+  "quelle": "https://sequvita.de/ambulante-pflege/ (2026-12-17)",
+  "tags": {
+   "name": "SequVita Fersch – Ambulanter Pflegedienst (Sozialstation Fersch)",
+   "addr:street": "Krankenhausstraße",
+   "addr:housenumber": "3a",
+   "addr:postcode": "92431",
+   "addr:city": "Neunburg vorm Wald",
+   "phone": "+49 9672 504300",
+   "website": "https://sequvita.de/ambulante-pflege/",
+   "email": "info@sequvita.de"
+  },
+  "location": {
+   "lat": 49.346045,
+   "lon": 12.381394
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962087",
+    "name": "Neunburg vorm Wald"
+   }
+  }
+ },
+ {
+  "id": "extra/johanniter-pflege-team-schwarzenfeld-schwarzenfeld",
+  "cat": "pflege",
+  "quelle": "https://www.johanniter.de/dienste-leistungen/angebote-fuer-privatpersonen/lokale-angebote/dienstleistung/haeusliche-pflege-schwarzenfeld-15764/ (2026-12-17)",
+  "tags": {
+   "name": "Johanniter-Pflege-Team Schwarzenfeld",
+   "addr:street": "Am Gleis",
+   "addr:housenumber": "3",
+   "addr:postcode": "92521",
+   "addr:city": "Schwarzenfeld",
+   "phone": "+49 9435 3013061",
+   "website": "https://www.johanniter.de/dienste-leistungen/angebote-fuer-privatpersonen/lokale-angebote/dienstleistung/haeusliche-pflege-schwarzenfeld-15764/"
+  },
+  "location": {
+   "lat": 49.389851,
+   "lon": 12.126688
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980173",
+    "name": "Schwarzenfeld (VGem)"
+   },
+   "8": {
+    "id": "relation/962184",
+    "name": "Schwarzenfeld"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-dahoam-gmbh-schoensee",
+  "cat": "pflege",
+  "quelle": "https://www.pflege-dahoam.com/kontakt (2026-12-17)",
+  "tags": {
+   "name": "Pflege Dahoam GmbH",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "33",
+   "addr:postcode": "92539",
+   "addr:city": "Schönsee",
+   "phone": "+49 9674 9249100",
+   "website": "https://www.pflege-dahoam.com/",
+   "email": "info@pflege-dahoam.com"
+  },
+  "location": {
+   "lat": 49.509734,
+   "lon": 12.546396
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980174",
+    "name": "Schönsee (VGem)"
+   },
+   "8": {
+    "id": "relation/961856",
+    "name": "Schönsee"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-mehr-inh-ulrich-pidrmann-e-k-schwandorf",
+  "cat": "pflege",
+  "quelle": "https://pflege-und-mehr.eu/impressum.html (2026-12-17)",
+  "tags": {
+   "name": "Pflege & Mehr (Inh. Ulrich Pidrmann e.K.)",
+   "addr:street": "Bellstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "92421",
+   "addr:city": "Schwandorf",
+   "phone": "+49 9431 7995959",
+   "website": "https://pflege-und-mehr.eu/"
+  },
+  "location": {
+   "lat": 49.303806,
+   "lon": 12.107046
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962181",
+    "name": "Schwandorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflegeexperten-wernberg-koeblitz-katja-b-wernberg-koeb",
+  "cat": "pflege",
+  "quelle": "https://ambulante-pflegeexperten-wernberg.de/impressum (2026-12-17)",
+  "tags": {
+   "name": "Ambulante Pflegeexperten Wernberg-Köblitz (Katja Böhnstedt)",
+   "addr:street": "Nürnberger Straße",
+   "addr:housenumber": "6",
+   "addr:postcode": "92533",
+   "addr:city": "Wernberg-Köblitz",
+   "phone": "+49 9604 4919347",
+   "website": "https://ambulante-pflegeexperten-wernberg.de/",
+   "email": "info@ambulante-pflegeexperten-wernberg.de"
+  },
+  "location": {
+   "lat": 49.538926,
+   "lon": 12.158914
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962204",
+    "name": "Wernberg-Köblitz"
+   }
+  }
+ },
+ {
+  "id": "extra/die-mobile-private-krankenpflege-e-k-nabburg",
+  "cat": "pflege",
+  "quelle": "http://www.d-m-krankenpflege.de/html/kontakt.html (2026-12-17)",
+  "tags": {
+   "name": "„die mobile“ private Krankenpflege e.K.",
+   "addr:street": "Angerweiher",
+   "addr:housenumber": "1",
+   "addr:postcode": "92507",
+   "addr:city": "Nabburg",
+   "phone": "+49 9433 201183",
+   "website": "http://www.d-m-krankenpflege.de/",
+   "email": "info@d-m-krankenpflege.de"
+  },
+  "location": {
+   "lat": 49.452685,
+   "lon": 12.190528
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "7": {
+    "id": "relation/2980169",
+    "name": "Nabburg (VGem)"
+   },
+   "8": {
+    "id": "relation/962202",
+    "name": "Nabburg"
+   }
+  }
+ },
+ {
+  "id": "extra/mobile-lebenshilfe-st-lambert-ambulante-alten-und--nittenau",
+  "cat": "pflege",
+  "quelle": "https://www.mobile-lebenshilfe-stlambert.de/impressum (2026-12-17)",
+  "tags": {
+   "name": "Mobile Lebenshilfe – St. Lambert Ambulante Alten- und Krankenpflege",
+   "addr:street": "Bodensteiner Straße",
+   "addr:housenumber": "21",
+   "addr:postcode": "93149",
+   "addr:city": "Nittenau",
+   "phone": "+49 9436 3009634",
+   "website": "https://www.mobile-lebenshilfe-stlambert.de/",
+   "email": "mobile-lebenshilfe@online.de"
+  },
+  "location": {
+   "lat": 49.195394,
+   "lon": 12.276768
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962123",
+    "name": "Nittenau"
+   }
+  }
+ },
+ {
+  "id": "extra/seniorcare-schwandorf-alltagsbegleitung-haushaltsh-schwandorf",
+  "cat": "pflege",
+  "quelle": "https://www.seniorcare-gmbh.de/standorte/schwandorf/ (2026-12-17)",
+  "tags": {
+   "name": "Seniorcare Schwandorf (Alltagsbegleitung & Haushaltshilfe)",
+   "addr:street": "Margaretenweg",
+   "addr:housenumber": "3",
+   "addr:postcode": "92421",
+   "addr:city": "Schwandorf",
+   "phone": "+49 9431 6372090",
+   "website": "https://www.seniorcare-gmbh.de/standorte/schwandorf/",
+   "email": "schwandorf@seniorcare-gmbh.de"
+  },
+  "location": {
+   "lat": 49.315283,
+   "lon": 12.086615
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962181",
+    "name": "Schwandorf"
+   }
+  }
+ },
+ {
+  "id": "extra/die-pflegeschmide-inh-michaela-schmid-maxhuette-haidhof",
+  "cat": "pflege",
+  "quelle": "https://pflegeschmide.de/impressum (2026-12-17)",
+  "tags": {
+   "name": "Die PflegeSchmide (Inh. Michaela Schmid)",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "93142",
+   "addr:city": "Maxhütte-Haidhof",
+   "phone": "+49 175 8840410",
+   "website": "https://pflegeschmide.de/",
+   "email": "info@pflegeschmide.de"
+  },
+  "location": {
+   "lat": 49.202098,
+   "lon": 12.094151
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962126",
+    "name": "Maxhütte-Haidhof"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-mit-herz-natalia-watke-hagemann-schwandorf",
+  "cat": "pflege",
+  "quelle": "https://pflege-mit-herz-sad.de/impressum/ (2026-12-17)",
+  "tags": {
+   "name": "Ambulante „Pflege mit Herz“ (Natalia Watke-Hagemann)",
+   "addr:street": "Hoher-Bogen-Straße",
+   "addr:housenumber": "20",
+   "addr:postcode": "92421",
+   "addr:city": "Schwandorf",
+   "phone": "+49 9431 798798",
+   "website": "https://pflege-mit-herz-sad.de/",
+   "email": "info@pflege-mit-herz-sad.de"
+  },
+  "location": {
+   "lat": 49.314058,
+   "lon": 12.124224
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62686",
+    "name": "Landkreis Schwandorf"
+   },
+   "8": {
+    "id": "relation/962181",
+    "name": "Schwandorf"
    }
   }
  }
