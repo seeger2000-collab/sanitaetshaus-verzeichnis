@@ -50618,5 +50618,419 @@
     "name": "Schwandorf"
    }
   }
+ },
+ {
+  "id": "extra/triamedis-gesundheitszentrum-rehasport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://www.triamedis.de/kontakt (2026-12-17)",
+  "tags": {
+   "name": "TRIAMEDIS Gesundheitszentrum – Rehasport",
+   "addr:street": "Steinbacher Hohl",
+   "addr:housenumber": "4",
+   "addr:postcode": "60488",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 76018000",
+   "website": "https://www.triamedis.de/sport-und-gesundheitstraining/rehasport",
+   "email": "info@triamedis.de"
+  },
+  "location": {
+   "lat": 50.1503726,
+   "lon": 8.6166226
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tg-schwanheim-1893-e-v-rehasport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://www.tg-schwanheim.de/service-downloads/kontakt/ (2026-12-17)",
+  "tags": {
+   "name": "TG Schwanheim 1893 e.V. – Rehasport",
+   "addr:street": "Alt Schwanheim",
+   "addr:housenumber": "28-30",
+   "addr:postcode": "60529",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 359964",
+   "website": "https://www.tg-schwanheim.de/abteilungen/rehasport/",
+   "email": "info@tg-schwanheim.de"
+  },
+  "location": {
+   "lat": 50.0849707,
+   "lon": 8.5811397
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs",
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-1882-harheim-e-v-gesundheitssport-rehas-frankfurt-am-",
+  "cat": "reha",
+  "quelle": "https://www.tv-harheim.de/impressum/index.php (2026-12-17)",
+  "tags": {
+   "name": "Turnverein 1882 Harheim e.V. – Gesundheitssport/Rehasport",
+   "addr:street": "Riedhalsstraße",
+   "addr:housenumber": "26",
+   "addr:postcode": "60437",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 6101 4992030",
+   "website": "https://www.tv-harheim.de/galerie/57917/gesundheitssport-rehasport.html",
+   "email": "sportbetrieb@tv-harheim.de"
+  },
+  "location": {
+   "lat": 50.1832733,
+   "lon": 8.6999759
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/ptz-hoechst-rehasport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://ptz-hoechst.de/kontakt/ (2026-12-17)",
+  "tags": {
+   "name": "PTZ-Höchst – RehaSport",
+   "addr:street": "Königsteiner Straße",
+   "addr:housenumber": "80",
+   "addr:postcode": "65929",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 313767",
+   "website": "https://ptz-hoechst.de/rehasport/",
+   "email": "info@ptz-hoechst.de"
+  },
+  "location": {
+   "lat": 50.1079069,
+   "lon": 8.5418876
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  }
+ },
+ {
+  "id": "extra/turnverein-1875-sindlingen-e-v-rehabilitationsspor-frankfurt-am-",
+  "cat": "reha",
+  "quelle": "https://tv-sindlingen.de/kontakt/ (2026-12-17)",
+  "tags": {
+   "name": "Turnverein 1875 Sindlingen e.V. – Rehabilitationssport",
+   "addr:street": "Mockstädter Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "65931",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 45090192",
+   "website": "https://tv-sindlingen.de/sportangebot/rehabilitationssport/",
+   "email": "info@tv-sindlingen.de"
+  },
+  "location": {
+   "lat": 50.0746498,
+   "lon": 8.5166321
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/ccb-herzwerk-herzsport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://www.ccb-herzwerk.de/fitness/herzsport (2026-12-17)",
+  "tags": {
+   "name": "CCB HERZWERK – Herzsport",
+   "addr:street": "Friedberger Landstraße",
+   "addr:housenumber": "406",
+   "addr:postcode": "60389",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 95425930",
+   "website": "https://www.ccb-herzwerk.de/fitness/herzsport",
+   "email": "info@ccb-herzwerk.de"
+  },
+  "location": {
+   "lat": 50.1394684,
+   "lon": 8.6990285
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/vfl-goldstein-1953-e-v-herzsport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://www.vfl-goldstein.de/de/rechtliches/impressum/ (2026-12-17)",
+  "tags": {
+   "name": "VfL Goldstein 1953 e.V. – Herzsport",
+   "addr:street": "Zur Waldau",
+   "addr:housenumber": "12",
+   "addr:postcode": "60529",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 66113934",
+   "website": "https://www.vfl-goldstein.de/de/sportangebot/sportangebote-und-abteilungen/herzsport/",
+   "email": "infos@vfl-goldstein.de"
+  },
+  "location": {
+   "lat": 50.0796945,
+   "lon": 8.611042
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/turngemeinde-bornheim-1860-e-v-rehasport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://cms.tgbornheim.de/spezial-seiten/impressum/ (2026-12-17)",
+  "tags": {
+   "name": "Turngemeinde Bornheim 1860 e.V. – Rehasport",
+   "addr:street": "Berger Straße",
+   "addr:housenumber": "294",
+   "addr:postcode": "60385",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 4600040",
+   "website": "https://www.tgbornheim.de/",
+   "email": "rehasport@tgbornheim.de"
+  },
+  "location": {
+   "lat": 50.1295567,
+   "lon": 8.7134015
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "krebs",
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/tgs-vorwaerts-frankfurt-1874-e-v-herzsportgruppe-frankfurt-am-ma",
+  "cat": "reha",
+  "quelle": "https://cms.vorwaerts-frankfurt.de/der-verein/kontakt/ (2026-12-17)",
+  "tags": {
+   "name": "TGS Vorwärts Frankfurt 1874 e.V. – Herzsportgruppe",
+   "addr:street": "Rebstöcker Weg",
+   "addr:housenumber": "17",
+   "addr:postcode": "60489",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 785527",
+   "website": "https://cms.vorwaerts-frankfurt.de/herzsportgruppe/",
+   "email": "tgs@vorwaerts-frankfurt.de"
+  },
+  "location": {
+   "lat": 50.1180815,
+   "lon": 8.6135134
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tv-eschersheim-1895-e-v-rehasport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://turnverein-eschersheim.de/abteilungen/rehasport/ (2026-12-17)",
+  "tags": {
+   "name": "TV Eschersheim 1895 e.V. – Rehasport",
+   "addr:street": "Maybachstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "60433",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 521214",
+   "website": "https://turnverein-eschersheim.de/abteilungen/rehasport/",
+   "email": "rehasport@turnverein-eschersheim.de"
+  },
+  "location": {
+   "lat": 50.1587224,
+   "lon": 8.6550572
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/zar-frankfurt-rehasport-frankfurt-am-main",
+  "cat": "reha",
+  "quelle": "https://www.zar.de/frankfurt/ (2026-12-17)",
+  "tags": {
+   "name": "ZAR Frankfurt – Rehasport",
+   "addr:street": "Westerbachstraße",
+   "addr:housenumber": "110",
+   "addr:postcode": "65936",
+   "addr:city": "Frankfurt am Main",
+   "phone": "+49 69 389865923",
+   "website": "https://www.zar.de/frankfurt/rehasport",
+   "email": "rehasport@zar-frankfurt.de"
+  },
+  "location": {
+   "lat": 50.1236684,
+   "lon": 8.5907841
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62650",
+    "name": "Hessen"
+   },
+   "5": {
+    "id": "relation/286590",
+    "name": "Regierungsbezirk Darmstadt"
+   },
+   "6": {
+    "id": "relation/62400",
+    "name": "Frankfurt am Main"
+   }
+  }
  }
 ]
