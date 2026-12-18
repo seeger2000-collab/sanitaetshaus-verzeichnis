@@ -51360,5 +51360,748 @@
     "name": "Amberg"
    }
   }
+ },
+ {
+  "id": "extra/luftbad-verein-stuttgart-e-v-herz-und-lungensport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://luftbad-verein.de/impressum/ (2026-12-18)",
+  "tags": {
+   "name": "Luftbad-Verein Stuttgart e.V. – Herz- und Lungensport",
+   "addr:street": "Georgiiweg",
+   "addr:housenumber": "17",
+   "addr:postcode": "70597",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 7654427",
+   "website": "https://luftbad-verein.de/herzsport/",
+   "email": "luftbad@magenta.de"
+  },
+  "location": {
+   "lat": 48.7504528,
+   "lon": 9.1859488
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/mtv-stuttgart-1843-e-v-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.mtv-stuttgart.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "MTV Stuttgart 1843 e.V. – Rehasport",
+   "addr:street": "Am Kräherwald",
+   "addr:housenumber": "190A",
+   "addr:postcode": "70193",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 631887",
+   "website": "https://www.mtv-stuttgart.de/rehasport",
+   "email": "service@mtv-stuttgart.de"
+  },
+  "location": {
+   "lat": 48.7850301,
+   "lon": 9.1435784
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/adam-barner-prosports-reha-sport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.adam-barner.de/kontakt/ (2026-12-18)",
+  "tags": {
+   "name": "Adam Barner ProSports – Reha Sport",
+   "addr:street": "Vaihinger Straße",
+   "addr:housenumber": "149A",
+   "addr:postcode": "70567",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 50871790",
+   "website": "https://www.adam-barner.de/"
+  },
+  "location": {
+   "lat": 48.7271955,
+   "lon": 9.1353223
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  }
+ },
+ {
+  "id": "extra/ssv-zuffenhausen-e-v-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.ssv-zuffenhausen.de/impressum/ (2026-12-18)",
+  "tags": {
+   "name": "SSV Zuffenhausen e.V. – Rehasport",
+   "addr:street": "Hirschsprungallee",
+   "addr:housenumber": "12",
+   "addr:postcode": "70435",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 3804638",
+   "website": "https://www.ssv-zuffenhausen.de/sport/rehasport/",
+   "email": "rehasport@ssv-zuffenhausen.de"
+  },
+  "location": {
+   "lat": 48.827339,
+   "lon": 9.1517692
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  }
+ },
+ {
+  "id": "extra/schwimmverein-cannstatt-e-v-reha-gymnastik-im-wass-stuttgart",
+  "cat": "reha",
+  "quelle": "https://sv-cannstatt.de/impressum/ (2026-12-18)",
+  "tags": {
+   "name": "Schwimmverein Cannstatt e.V. – Reha-Gymnastik im Wasser",
+   "addr:street": "Krefelder Straße",
+   "addr:housenumber": "24",
+   "addr:postcode": "70376",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 545005",
+   "website": "https://sv-cannstatt.de/freizeitsport-kursprogramm/",
+   "email": "infoline@sv-cannstatt.de"
+  },
+  "location": {
+   "lat": 48.8113496,
+   "lon": 9.2142821
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/skg-gablenberg-1884-e-v-reha-sport-innere-medizin--stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.skg-gablenberg.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "SKG Gablenberg 1884 e.V. – Reha-Sport Innere Medizin / Herzsport",
+   "addr:street": "Albert-Schäffle-Straße",
+   "addr:housenumber": "6",
+   "addr:postcode": "70186",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 4687823",
+   "website": "https://www.skg-gablenberg.de/sport/gymnastik/item/96-reha-sport-innere-medizin"
+  },
+  "location": {
+   "lat": 48.7717231,
+   "lon": 9.2031486
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportkultur-stuttgart-e-v-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.sportkultur-stuttgart.de/impressum.html (2026-12-18)",
+  "tags": {
+   "name": "SportKultur Stuttgart e.V. – Rehasport",
+   "addr:street": "Kesselstraße",
+   "addr:housenumber": "30",
+   "addr:postcode": "70327",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 422481",
+   "website": "https://www.sportkultur-stuttgart.de/rehasport.html",
+   "email": "info@sportkultur-stuttgart.de"
+  },
+  "location": {
+   "lat": 48.7651358,
+   "lon": 9.2515181
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sv-sillenbuch-1892-e-v-reha-sport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://sv-sillenbuch.de/kontakt/ (2026-12-18)",
+  "tags": {
+   "name": "SV Sillenbuch 1892 e.V. – Reha-Sport",
+   "addr:street": "Spitalwald",
+   "addr:housenumber": "1",
+   "addr:postcode": "70619",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 471268",
+   "website": "https://sv-sillenbuch.de/reha-sport/",
+   "email": "geschaeftsstelle@sv-sillenbuch.de"
+  },
+  "location": {
+   "lat": 48.7466658,
+   "lon": 9.2036508
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportvg-feuerbach-1883-e-v-vitadrom-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://vitadrom.sportvg-feuerbach.de/rehasport/indikationen (2026-12-18)",
+  "tags": {
+   "name": "Sportvg Feuerbach 1883 e.V. – VITADROM Rehasport",
+   "addr:street": "Triebweg",
+   "addr:housenumber": "85",
+   "addr:postcode": "70469",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 890890",
+   "website": "https://vitadrom.sportvg-feuerbach.de/rehasport/indikationen",
+   "email": "vitadrom@sportvg-feuerbach.de"
+  },
+  "location": {
+   "lat": 48.8078704,
+   "lon": 9.141881
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-heumaden-1893-e-v-rehabilitationssport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.tsv-heumaden.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "TSV Heumaden 1893 e.V. – Rehabilitationssport",
+   "addr:street": "Kemnater Straße",
+   "addr:housenumber": "50",
+   "addr:postcode": "70619",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 445778",
+   "website": "https://www.tsv-heumaden.de/sportangebote/fitness-praevention-gesundheit/rehabilitations-sport",
+   "email": "info@tsv-heumaden.de"
+  },
+  "location": {
+   "lat": 48.7361345,
+   "lon": 9.2222324
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-stuttgart-1867-e-v-reha-und-gesundheitssport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.tus-stuttgart.de/reha-kontakt.html (2026-12-18)",
+  "tags": {
+   "name": "tus Stuttgart 1867 e.V. – Reha- und Gesundheitssport",
+   "addr:street": "Königsträßle",
+   "addr:housenumber": "37",
+   "addr:postcode": "70597",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 9766132",
+   "website": "https://www.tus-stuttgart.de/herzsport.html",
+   "email": "gesundheitssport@tus-stuttgart.de"
+  },
+  "location": {
+   "lat": 48.7518177,
+   "lon": 9.1841244
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsvgg-stuttgart-muenster-1875-99-e-v-herzsport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.tsv-muenster.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "TSVgg Stuttgart-Münster 1875/99 e.V. – Herzsport",
+   "addr:street": "Neckartalstraße",
+   "addr:housenumber": "261",
+   "addr:postcode": "70376",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 593372",
+   "website": "https://www.tsv-muenster.de/unsere-sportangebote/gesundheitssport/herzsport",
+   "email": "gesamtverein@tsv-muenster.de"
+  },
+  "location": {
+   "lat": 48.8173161,
+   "lon": 9.2226261
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnerbund-bad-cannstatt-1892-e-v-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://tbcannstatt.de/impressum/ (2026-12-18)",
+  "tags": {
+   "name": "Turnerbund Bad Cannstatt 1892 e.V. – Rehasport",
+   "addr:street": "Emil-Kiemlen-Weg",
+   "addr:housenumber": "51",
+   "addr:postcode": "70376",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 5490178",
+   "website": "https://tbcannstatt.de/abteilungen/rehasport/",
+   "email": "info@tbcannstatt.de"
+  },
+  "location": {
+   "lat": 48.8151493,
+   "lon": 9.2019883
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/tv-cannstatt-bewegungszentrum-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://bz.tvcannstatt.de/service-1/kontakt (2026-12-18)",
+  "tags": {
+   "name": "TV Cannstatt – Bewegungszentrum Rehasport",
+   "addr:street": "Am Schnarrenberg",
+   "addr:housenumber": "10",
+   "addr:postcode": "70376",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 52089470",
+   "website": "https://bz.tvcannstatt.de/bz-rehasport",
+   "email": "dasbz@tvcannstatt.de"
+  },
+  "location": {
+   "lat": 48.8254734,
+   "lon": 9.1979481
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  }
+ },
+ {
+  "id": "extra/tv-stammheim-1895-e-v-rehasport-im-aktiv-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.tv-stammheim.de/abteilungen/fit-gesund/rehasport (2026-12-18)",
+  "tags": {
+   "name": "TV Stammheim 1895 e.V. – Rehasport im akTiV",
+   "addr:street": "Kornwestheimer Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "70439",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 804589",
+   "website": "https://www.tv-stammheim.de/abteilungen/fit-gesund/rehasport",
+   "email": "rehasport@tv-stammheim.de"
+  },
+  "location": {
+   "lat": 48.8492568,
+   "lon": 9.1567454
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  }
+ },
+ {
+  "id": "extra/tsv-birkach-e-v-herz-und-lungensport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.tsv-birkach.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "TSV Birkach e.V. – Herz- und Lungensport",
+   "addr:street": "Taldorfer Straße",
+   "addr:housenumber": "59",
+   "addr:postcode": "70599",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 4599270",
+   "website": "https://www.tsv-birkach.de/abteilungen-von-a-bis-z/gesundheitssport",
+   "email": "geschaeftsstelle@tsv-birkach.de"
+  },
+  "location": {
+   "lat": 48.7298244,
+   "lon": 9.1970714
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/vitacampus-physiotherapie-fitness-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.vitacampus.care/impressum (2026-12-18)",
+  "tags": {
+   "name": "VITACAMPUS Physiotherapie & Fitness – Rehasport",
+   "addr:street": "Nöllenstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "70195",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 698212",
+   "website": "https://www.vitacampus.care/",
+   "email": "kontakt@vitacampus.care"
+  },
+  "location": {
+   "lat": 48.7771371,
+   "lon": 9.1251088
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-baden-wuerttemberg-arge-stutt-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-bw.de/angebot-hilfe/selbsthilfe-vor-ort/arge/stuttgart/kontakt-infos/ (2026-12-18)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Baden-Württemberg – ARGE Stuttgart, Funktionstraining",
+   "addr:street": "Am Leuzebad",
+   "addr:housenumber": "2",
+   "addr:postcode": "70190",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 26207249",
+   "website": "https://www.rheuma-liga-bw.de/angebot-hilfe/selbsthilfe-vor-ort/arge/stuttgart/therapiegruppen/"
+  },
+  "location": {
+   "lat": 48.7985934,
+   "lon": 9.2109108
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/zar-stuttgart-rehasport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.zar.de/stuttgart/rehasport (2026-12-18)",
+  "tags": {
+   "name": "ZAR Stuttgart – Rehasport",
+   "addr:street": "Wilhelmsplatz",
+   "addr:housenumber": "11",
+   "addr:postcode": "70182",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 2394323",
+   "website": "https://www.zar.de/stuttgart/rehasport",
+   "email": "nachsorge@zar-stuttgart.de"
+  },
+  "location": {
+   "lat": 48.7709649,
+   "lon": 9.1779067
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  }
+ },
+ {
+  "id": "extra/move-factory-stuttgart-ost-reha-sport-stuttgart",
+  "cat": "reha",
+  "quelle": "https://www.move-factory.de/impressum/ (2026-12-18)",
+  "tags": {
+   "name": "Move Factory Stuttgart Ost – Reha-Sport",
+   "addr:street": "Landhausstraße",
+   "addr:housenumber": "192",
+   "addr:postcode": "70188",
+   "addr:city": "Stuttgart",
+   "phone": "+49 711 2868080",
+   "website": "https://www.move-factory.de/reha-sport-2/",
+   "email": "info@move-factory.de"
+  },
+  "location": {
+   "lat": 48.7844333,
+   "lon": 9.2105758
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22041",
+    "name": "Regierungsbezirk Stuttgart"
+   },
+   "6": {
+    "id": "relation/62375",
+    "name": "Stuttgart"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
  }
 ]
