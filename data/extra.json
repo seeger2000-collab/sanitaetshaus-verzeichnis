@@ -51032,5 +51032,333 @@
     "name": "Frankfurt am Main"
    }
   }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-skandera-amberg",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-skandera.com/Impressum/ (2026-12-18)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Skandera",
+   "addr:street": "Schiffgasse",
+   "addr:housenumber": "11",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 600335",
+   "website": "https://pflegedienst-skandera.com/",
+   "email": "info@pflegedienst-skandera.com"
+  },
+  "location": {
+   "lat": 49.444146,
+   "lon": 11.857775
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-sabine-koeditz-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.ambulante-pflege-amberg.de/kontakt-1/ (2026-12-18)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Sabine Köditz",
+   "addr:street": "Schlachthausstraße",
+   "addr:housenumber": "20",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 86495",
+   "website": "https://www.ambulante-pflege-amberg.de/",
+   "email": "info@ambulante-pflege-amberg.de"
+  },
+  "location": {
+   "lat": 49.441399,
+   "lon": 11.867404
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-diakoniestation-amberg-amberg",
+  "cat": "pflege",
+  "quelle": "https://diakonie-oberpfalz.de/ambulante-diakoniestation-amberg/ (2026-12-18)",
+  "tags": {
+   "name": "Ambulante Diakoniestation Amberg",
+   "addr:street": "Fuggerstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 15324",
+   "website": "https://diakonie-oberpfalz.de/ambulante-diakoniestation-amberg/",
+   "email": "ds-amberg@diakonie-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.443224,
+   "lon": 11.833867
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialstation-der-schwesternschaft-wallmenich-haus-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.wallmenichhaus.de/service/kontakt/ (2026-12-18)",
+  "tags": {
+   "name": "Sozialstation der Schwesternschaft Wallmenich-Haus vom BRK e.V.",
+   "addr:street": "Brentanostraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 499613",
+   "website": "https://www.wallmenichhaus.de/einrichtung/sozialstation/",
+   "email": "sozialstation@wallmenichhaus.de"
+  },
+  "location": {
+   "lat": 49.436854,
+   "lon": 11.84668
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeambulanz-der-gemeinnuetzigen-buergerspital-g-amberg",
+  "cat": "pflege",
+  "quelle": "https://buergerspital.amberg.de/kontakt (2026-12-18)",
+  "tags": {
+   "name": "PflegeAmbulanz der gemeinnützigen Bürgerspital-GmbH",
+   "addr:street": "Vimystraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 600925",
+   "website": "https://buergerspital.amberg.de/ueber-uns/die-pflege-ambulanz"
+  },
+  "location": {
+   "lat": 49.445341,
+   "lon": 11.845959
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialteam-pflegemobil-amberg-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.sozialteam.de/standorte/amberg (2026-12-18)",
+  "tags": {
+   "name": "Sozialteam PflegeMobil Amberg",
+   "addr:street": "Breslauer Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 162210",
+   "website": "https://www.sozialteam.de/standorte/amberg",
+   "email": "ssh.amberg@sozialteam.de"
+  },
+  "location": {
+   "lat": 49.428514,
+   "lon": 11.882926
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/private-ambulante-pflege-moeller-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.ambulante-pflege-moeller.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "Private ambulante Pflege Möller",
+   "addr:street": "Selgradstraße",
+   "addr:housenumber": "20",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 64605",
+   "website": "https://www.ambulante-pflege-moeller.de/",
+   "email": "info@ambulante-pflege-moeller.de"
+  },
+  "location": {
+   "lat": 49.465985,
+   "lon": 11.831342
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/alltagshilfe-dahoam-gmbh-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.alltagshilfe-dahoam.de/impressum (2026-12-18)",
+  "tags": {
+   "name": "Alltagshilfe Dahoam GmbH",
+   "addr:street": "Mildred-Scheel-Straße",
+   "addr:housenumber": "11a",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 9735660",
+   "website": "https://www.alltagshilfe-dahoam.de/",
+   "email": "info@alltagshilfe-dahoam.de"
+  },
+  "location": {
+   "lat": 49.42817,
+   "lon": 11.857641
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/maschinenring-amberg-sulzbach-familienservice-allt-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.mr-amberg-sulzbach.de/kontakt (2026-12-18)",
+  "tags": {
+   "name": "Maschinenring Amberg-Sulzbach – Familienservice (Alltagsbegleitung, Haushaltshilfe)",
+   "addr:street": "Welser Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 48780",
+   "website": "https://www.mr-amberg-sulzbach.de/familienservice"
+  },
+  "location": {
+   "lat": 49.445184,
+   "lon": 11.834437
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
+ },
+ {
+  "id": "extra/malteser-hilfsdienst-amberg-haushaltsnahe-dienstle-amberg",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/standorte/amberg.html (2026-12-18)",
+  "tags": {
+   "name": "Malteser Hilfsdienst Amberg – Haushaltsnahe Dienstleistungen und Besuchsdienst",
+   "addr:street": "Sulzbacher Straße",
+   "addr:housenumber": "15a",
+   "addr:postcode": "92224",
+   "addr:city": "Amberg",
+   "phone": "+49 9621 49330",
+   "website": "https://www.malteser.de/standorte/amberg/dienstleistungen.html",
+   "email": "sekretariat.amberg@malteser.org"
+  },
+  "location": {
+   "lat": 49.450061,
+   "lon": 11.852116
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62772",
+    "name": "Amberg"
+   }
+  }
  }
 ]
