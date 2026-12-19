@@ -1,6 +1,6 @@
 // Begriffe für die Kästen „Begriff erklärt“ in den Ratgebern und die Liste auf /ratgeber/.
 // Jede Definition nennt ihre Quelle (Norm mit Link aus recht.ts). Normen am 27.11.2026 auf gesetze-im-internet.de geprüft.
-import { sgb5, sgb11, sgg, bgb, hmv, podg, heilmRLp } from './recht';
+import { sgb5, sgb11, sgg, bgb, hmv, podg, heilmRLp, stvg, bsg } from './recht';
 // Begriffe zur Fußpflege/Podologie: Heilmittel-Richtlinie (Fassung 15.05.2025) und PodG am 8.12.2026 geprüft.
 
 export type Begriff = { term: string; def: string; quelle: string };
@@ -85,6 +85,16 @@ export const BEGRIFFE: Record<string, Begriff> = {
     term: 'Freiheitsentziehende Maßnahme',
     def: 'Werden Bettgitter, Gurte oder Medikamente bei einem Menschen mit Betreuer oder Vorsorgebevollmächtigtem in Krankenhaus, Heim oder einer sonstigen Einrichtung über längere Zeit oder regelmäßig eingesetzt, um ihn am Aufstehen zu hindern, braucht das die Genehmigung des Betreuungsgerichts.',
     quelle: `${bgb('1831', 'Abs. 2, 4 und 5')}`,
+  },
+  pedelec: {
+    term: 'Pedelec',
+    def: 'Ein Fahrzeug, das mit Muskelkraft fortbewegt wird und einen Elektromotor von höchstens 0,25 kW hat, der nur beim Treten hilft und bei 25 km/h abschaltet. Eine Schiebehilfe bis 6 km/h ist erlaubt. Ein Pedelec gilt nicht als Kraftfahrzeug; es gelten die Regeln für Fahrräder. Das gilt auch für Dreiräder und Vierräder.',
+    quelle: `${stvg('1', 'Abs. 3')}`,
+  },
+  nahbereich: {
+    term: 'Nahbereich der Wohnung',
+    def: 'Die Wege, die man im Alltag zur Versorgung und Gesundheit zurücklegt, etwa zum Einkaufen, zum Arzt, zur Apotheke und an die frische Luft. Die Krankenkasse muss ein Hilfsmittel zahlen, mit dem ein behinderter Mensch diesen Bereich zumutbar erreichen kann. Maßgeblich sind die örtlichen Wege, auch wenn sie weiter sind, als man üblicherweise zu Fuß geht.',
+    quelle: `${bsg('2024_04_18_B_03_KR_07_23_R', 'BSG, Urteil vom 18.04.2024, B 3 KR 7/23 R')}; ${sgb5('33', 'Abs. 1')} Satz 1`
   },
   heilmittel: {
     term: 'Heilmittel',
