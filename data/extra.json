@@ -52103,5 +52103,305 @@
     "wasser"
    ]
   }
+ },
+ {
+  "id": "extra/oekumenische-sozialstation-sulzbach-rosenberg-ggmb-sulzbach-rose",
+  "cat": "pflege",
+  "quelle": "https://www.sozialstation-sulzbach.de/impressum.html (2026-12-19)",
+  "tags": {
+   "name": "Ökumenische Sozialstation Sulzbach-Rosenberg gGmbH",
+   "addr:street": "Hofgartenstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "92237",
+   "addr:city": "Sulzbach-Rosenberg",
+   "phone": "+49 9661 876000",
+   "website": "https://www.sozialstation-sulzbach.de/",
+   "email": "info@sozialstation-sulzbach.de"
+  },
+  "location": {
+   "lat": 49.499906,
+   "lon": 11.74513
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028552",
+    "name": "Sulzbach-Rosenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-ensdorf-e-v-ensdorf",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-amberg.de/alter-pflege/sozialstation-ensdorf (2026-12-19)",
+  "tags": {
+   "name": "Caritas-Sozialstation Ensdorf e.V.",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "92266",
+   "addr:city": "Ensdorf",
+   "phone": "+49 9624 922210",
+   "website": "https://www.caritas-amberg.de/alter-pflege/sozialstation-ensdorf",
+   "email": "info@sozialstation-ensdorf.de"
+  },
+  "location": {
+   "lat": 49.340969,
+   "lon": 11.935619
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028544",
+    "name": "Ensdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-hirschau-hirschau",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-amberg.de/alter-pflege/sozialstation-hirschau/sozialstation-hirschau (2026-12-19)",
+  "tags": {
+   "name": "Caritas-Sozialstation Hirschau",
+   "addr:street": "Marienstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "92242",
+   "addr:city": "Hirschau",
+   "phone": "+49 9622 2245",
+   "website": "https://www.caritas-amberg.de/alter-pflege/sozialstation-hirschau/sozialstation-hirschau",
+   "email": "info@sozialstationhirschau.de"
+  },
+  "location": {
+   "lat": 49.548506,
+   "lon": 11.940086
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028538",
+    "name": "Hirschau"
+   }
+  }
+ },
+ {
+  "id": "extra/der-stern-ambulanter-pflegedienst-ursensollen",
+  "cat": "pflege",
+  "quelle": "https://stern-pflegedienst.de/impressum.html (2026-12-19)",
+  "tags": {
+   "name": "Der Stern – Ambulanter Pflegedienst",
+   "addr:street": "Rathausstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "92289",
+   "addr:city": "Ursensollen",
+   "phone": "+49 9628 923463",
+   "website": "https://stern-pflegedienst.de/",
+   "email": "stern-pflegedienst@online.de"
+  },
+  "location": {
+   "lat": 49.398397,
+   "lon": 11.756913
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028537",
+    "name": "Ursensollen"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-intensivpflege-ape-gmbh-sulzbach-rosenberg",
+  "cat": "pflege",
+  "quelle": "https://www.intensivpflege-ape.de/impressum/ (2026-12-19)",
+  "tags": {
+   "name": "Ambulante Intensivpflege ape GmbH",
+   "addr:street": "Rosenberger Straße",
+   "addr:housenumber": "40",
+   "addr:postcode": "92237",
+   "addr:city": "Sulzbach-Rosenberg",
+   "phone": "+49 9661 8778900",
+   "website": "https://www.intensivpflege-ape.de/",
+   "email": "info@intensivpflege-ape.de"
+  },
+  "location": {
+   "lat": 49.503672,
+   "lon": 11.744998
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028552",
+    "name": "Sulzbach-Rosenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/aove-gmbh-koordinationsstelle-alt-werden-zu-hause--hahnbach",
+  "cat": "pflege",
+  "quelle": "https://www.aove.de/ansprechpartner/ und https://www.aove.de/impressum/ (2026-12-19)",
+  "tags": {
+   "name": "AOVE GmbH – Koordinationsstelle „Alt werden zu Hause“ (haushaltsnahe Dienstleistungen)",
+   "addr:street": "Umgehungsstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "92256",
+   "addr:city": "Hahnbach",
+   "phone": "+49 9664 9539719",
+   "website": "https://www.aove.de/",
+   "email": "info@aove.de"
+  },
+  "location": {
+   "lat": 49.532747,
+   "lon": 11.806724
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "7": {
+    "id": "relation/2986614",
+    "name": "Hahnbach (VGem)"
+   },
+   "8": {
+    "id": "relation/1028557",
+    "name": "Hahnbach"
+   }
+  }
+ },
+ {
+  "id": "extra/seniorenmosaik-im-naturpark-hirschwald-e-v-kuemmersbruck",
+  "cat": "pflege",
+  "quelle": "https://www.seniorenmosaik.de/seite/328690/seniorenmosaik.html (2026-12-19)",
+  "tags": {
+   "name": "Seniorenmosaik im Naturpark Hirschwald e.V.",
+   "addr:street": "Schulstraße",
+   "addr:housenumber": "37",
+   "addr:postcode": "92245",
+   "addr:city": "Kümmersbruck",
+   "phone": "+49 9621 70843",
+   "website": "https://www.seniorenmosaik.de/",
+   "email": "info@seniorenmosaik.de"
+  },
+  "location": {
+   "lat": 49.418651,
+   "lon": 11.887854
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028540",
+    "name": "Kümmersbruck"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-ambulanter-dienst-antonius-kuemmersbruck",
+  "cat": "pflege",
+  "quelle": "https://awo-ndb-opf.de/senioren-und-pflege/awo-ambulanter-dienst-antonius/ (2026-12-19)",
+  "tags": {
+   "name": "AWO Ambulanter Dienst Antonius",
+   "addr:street": "Zeilenstraße",
+   "addr:housenumber": "26",
+   "addr:postcode": "92245",
+   "addr:city": "Kümmersbruck",
+   "phone": "+49 9621 767717",
+   "website": "https://awo-ndb-opf.de/senioren-und-pflege/awo-ambulanter-dienst-antonius/",
+   "email": "info@awo-seniorenzentrum-antonius.de"
+  },
+  "location": {
+   "lat": 49.419402,
+   "lon": 11.886223
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62765",
+    "name": "Landkreis Amberg-Sulzbach"
+   },
+   "8": {
+    "id": "relation/1028540",
+    "name": "Kümmersbruck"
+   }
+  }
  }
 ]
