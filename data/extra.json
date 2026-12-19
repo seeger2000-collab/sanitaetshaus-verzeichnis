@@ -52403,5 +52403,363 @@
     "name": "Kümmersbruck"
    }
   }
+ },
+ {
+  "id": "extra/ssv-duesseldorf-knittkuhl-1972-e-v-rehasport-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://www.ssv-knittkuhl.de/impressum/ (2026-12-19)",
+  "tags": {
+   "name": "SSV Düsseldorf-Knittkuhl 1972 e.V. – Rehasport",
+   "addr:street": "Am Püttkamp",
+   "addr:housenumber": "9",
+   "addr:postcode": "40629",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 282923",
+   "website": "https://www.ssv-knittkuhl.de/rehasport-2/",
+   "email": "buero@ssv-knittkuhl.de"
+  },
+  "location": {
+   "lat": 51.268556,
+   "lon": 6.8733029
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehavital-duesseldorf-e-v-standort-derendorf-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://rehavital-duesseldorf.de/standorte/derendorf-pempelfort/ (2026-12-19)",
+  "tags": {
+   "name": "RehaVital Düsseldorf e.V. – Standort Derendorf",
+   "addr:street": "Jülicher Straße",
+   "addr:housenumber": "64",
+   "addr:postcode": "40477",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 1712171",
+   "website": "https://rehavital-duesseldorf.de/standorte/derendorf-pempelfort/",
+   "email": "info@rehavital-duesseldorf.de"
+  },
+  "location": {
+   "lat": 51.243285,
+   "lon": 6.7885677
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  }
+ },
+ {
+  "id": "extra/rehavital-duesseldorf-e-v-standort-gerresheim-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://rehavital-duesseldorf.de/standorte/gerresheim/ (2026-12-19)",
+  "tags": {
+   "name": "RehaVital Düsseldorf e.V. – Standort Gerresheim",
+   "addr:street": "Heyestraße",
+   "addr:housenumber": "145",
+   "addr:postcode": "40625",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 74951515",
+   "website": "https://rehavital-duesseldorf.de/standorte/gerresheim/",
+   "email": "info@rehavital-duesseldorf.de"
+  },
+  "location": {
+   "lat": 51.2235155,
+   "lon": 6.8647194
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  }
+ },
+ {
+  "id": "extra/sfd-75-verein-fuer-sport-und-freizeit-duesseldorf--duesseldorf",
+  "cat": "reha",
+  "quelle": "https://www.sfd.de/impressum/ (2026-12-19)",
+  "tags": {
+   "name": "SFD '75 Verein für Sport und Freizeit Düsseldorf-Süd e.V. – Rehabilitationssport",
+   "addr:street": "Paul-Thomas-Straße",
+   "addr:housenumber": "35",
+   "addr:postcode": "40589",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 7405450",
+   "website": "https://www.sfd.de/vereinssport/rehabilitationssport/",
+   "email": "info@sfd.de"
+  },
+  "location": {
+   "lat": 51.1692053,
+   "lon": 6.8510538
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/verein-fuer-gesundheitssport-und-sporttherapie-due-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://www.vgs-d.de/rehabilitation/ (2026-12-19)",
+  "tags": {
+   "name": "Verein für Gesundheitssport und Sporttherapie Düsseldorf-Ratingen e.V. (VGS)",
+   "addr:street": "Amalienstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "40472",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 2207777",
+   "website": "https://www.vgs-d.de/rehabilitation/"
+  },
+  "location": {
+   "lat": 51.2664943,
+   "lon": 6.8254429
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/freie-schwimmer-duesseldorf-1910-e-v-reha-sport-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://www.freie-schwimmer.de/gymnastik/trainingszeiten/ (2026-12-19)",
+  "tags": {
+   "name": "Freie Schwimmer Düsseldorf 1910 e.V. – Reha-Sport",
+   "addr:street": "Flinger Broich",
+   "addr:housenumber": "101",
+   "addr:postcode": "40235",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 231910",
+   "website": "https://www.freie-schwimmer.de/gymnastik/trainingszeiten/",
+   "email": "info@freie-schwimmer.de"
+  },
+  "location": {
+   "lat": 51.2253259,
+   "lon": 6.8352099
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/hassels-fit-rehasport-orthopaedie-mit-vfrg-e-v-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://hassels-fit.de/impressum/ (2026-12-19)",
+  "tags": {
+   "name": "Hassels Fit – Rehasport Orthopädie (mit VfRG e.V.)",
+   "addr:street": "Am Wald",
+   "addr:housenumber": "132a",
+   "addr:postcode": "40599",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 91738590",
+   "website": "https://hassels-fit.de/rehabilitationskurse-orthopaedie/",
+   "email": "mail@hasselsfit.info"
+  },
+  "location": {
+   "lat": 51.1749615,
+   "lon": 6.8815096
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  }
+ },
+ {
+  "id": "extra/median-agz-duesseldorf-rehasport-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://www.median-kliniken.de/de/agz-duesseldorf/vor-ort/nach-der-reha/nachsorge/ (2026-12-19)",
+  "tags": {
+   "name": "MEDIAN AGZ Düsseldorf – Rehasport",
+   "addr:street": "Fährstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "40221",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 93432220",
+   "website": "https://www.median-kliniken.de/de/agz-duesseldorf/vor-ort/nach-der-reha/nachsorge/",
+   "email": "duesseldorf-rehasport@median-kliniken.de"
+  },
+  "location": {
+   "lat": 51.2078406,
+   "lon": 6.759143
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/physio-heitbrink-praxis-duesseldorf-moersenbroich--duesseldorf",
+  "cat": "reha",
+  "quelle": "https://www.physio-ratingen.de/standorte/ (2026-12-19)",
+  "tags": {
+   "name": "Physio Heitbrink – Praxis Düsseldorf-Mörsenbroich (Physio-Reha Ratingen e.V.)",
+   "addr:street": "Zur alten Kaserne",
+   "addr:housenumber": "4b",
+   "addr:postcode": "40470",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 59815097",
+   "website": "https://www.physio-ratingen.de/kurse/",
+   "email": "info@physio-heitbrink.de"
+  },
+  "location": {
+   "lat": 51.2470573,
+   "lon": 6.8191633
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  }
+ },
+ {
+  "id": "extra/emeis-ambulantes-rehazentrum-duesseldorf-rehasport-duesseldorf",
+  "cat": "reha",
+  "quelle": "https://salvea.de/standorte/ambulantes-rehazentrum-duesseldorf (2026-12-19)",
+  "tags": {
+   "name": "emeis Ambulantes Rehazentrum Düsseldorf – Rehasport",
+   "addr:street": "Helmholtzstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "40215",
+   "addr:city": "Düsseldorf",
+   "phone": "+49 211 52096100",
+   "website": "https://salvea.de/standorte/ambulantes-rehazentrum-duesseldorf",
+   "email": "welcome.duesseldorf@salvea.de"
+  },
+  "location": {
+   "lat": 51.2165701,
+   "lon": 6.7891169
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62539",
+    "name": "Düsseldorf"
+   }
+  }
  }
 ]
