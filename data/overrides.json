@@ -307,5 +307,19 @@
  },
  "way/25220932": {
   "_ausblenden": "AOK-Geschäftsstelle, kein ambulanter Pflegedienst (geprüft 16.12.2026)"
+ },
+ "node/9032090181": {
+  "_ausblenden": "BRK Pflegeteam Parsberg sitzt laut eigener Website in der Robert-Koch-Straße 2, jetzt als eigener Eintrag (geprüft 20.12.2026)"
+ },
+ "node/9913339876": {
+  "_quelle": "https://harmonica-pflegedienst.de/impressum/ (2026-12-20)",
+  "street": "Kapuzinerstraße 6",
+  "postcode": "92318",
+  "phone": "+49 9181 5231097",
+  "website": "https://harmonica-pflegedienst.de/",
+  "email": "info@harmonica-pflegedienst.de"
+ },
+ "node/13878409026": {
+  "_ausblenden": "Caritas-Sozialstation Neumarkt ohne Adresse in OSM, jetzt als eigener Eintrag Friedenstraße 23 (geprüft 20.12.2026)"
  }
 }

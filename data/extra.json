@@ -52761,5 +52761,802 @@
     "name": "Düsseldorf"
    }
   }
+ },
+ {
+  "id": "extra/brk-pflegeteam-neumarkt-brk-kreisverband-neumarkt-neumarkt-in-de",
+  "cat": "pflege",
+  "quelle": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/neumarktpostbauer-heng.html (Telefon) + https://kvneumarkt.brk.de/das-brk/kontakt/kontaktformular.html (Anschrift Kreisverband) (2026-12-20)",
+  "tags": {
+   "name": "BRK Pflegeteam Neumarkt (BRK-Kreisverband Neumarkt)",
+   "addr:street": "Klägerweg",
+   "addr:housenumber": "9",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 483360",
+   "website": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/neumarktpostbauer-heng.html"
+  },
+  "location": {
+   "lat": 49.286847,
+   "lon": 11.4503604
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-pflegeteam-neumarkt-brk-kreisverband-neumarkt-neumarkt-in-de",
+  "cat": "fahrt",
+  "quelle": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/neumarktpostbauer-heng.html (Telefon) + https://kvneumarkt.brk.de/das-brk/kontakt/kontaktformular.html (Anschrift Kreisverband) (2026-12-20)",
+  "tags": {
+   "name": "BRK Pflegeteam Neumarkt (BRK-Kreisverband Neumarkt)",
+   "addr:street": "Klägerweg",
+   "addr:housenumber": "9",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 483360",
+   "website": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/neumarktpostbauer-heng.html"
+  },
+  "location": {
+   "lat": 49.286847,
+   "lon": 11.4503604
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-pflegeteam-parsberg-parsberg",
+  "cat": "pflege",
+  "quelle": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/seubersdorfbreitenbrunn.html (2026-12-20)",
+  "tags": {
+   "name": "BRK Pflegeteam Parsberg",
+   "addr:street": "Robert-Koch-Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "92331",
+   "addr:city": "Parsberg",
+   "phone": "+49 9181 483351",
+   "website": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/seubersdorfbreitenbrunn.html"
+  },
+  "location": {
+   "lat": 49.1559803,
+   "lon": 11.7227189
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028808",
+    "name": "Parsberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-pflegeteam-parsberg-parsberg",
+  "cat": "fahrt",
+  "quelle": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/seubersdorfbreitenbrunn.html (2026-12-20)",
+  "tags": {
+   "name": "BRK Pflegeteam Parsberg",
+   "addr:street": "Robert-Koch-Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "92331",
+   "addr:city": "Parsberg",
+   "phone": "+49 9181 483351",
+   "website": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/seubersdorfbreitenbrunn.html"
+  },
+  "location": {
+   "lat": 49.1559803,
+   "lon": 11.7227189
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028808",
+    "name": "Parsberg"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-neumarkt-e-v-neumarkt-in-der-oberpfalz",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/neumarkt/neumarkt (2026-12-20)",
+  "tags": {
+   "name": "Caritas-Sozialstation Neumarkt e.V.",
+   "addr:street": "Friedenstraße",
+   "addr:housenumber": "23",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 47650",
+   "website": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/neumarkt/",
+   "email": "sozialstation@caritas-neumarkt.de"
+  },
+  "location": {
+   "lat": 49.2754162,
+   "lon": 11.4689768
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-neumarkt-diakonie-nah-e-v-neumarkt-in-der-oberpf",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-nah.de/fuer-sie-da/pflegebedarf-und-demenz/haeusliche-pflege (2026-12-20)",
+  "tags": {
+   "name": "Diakoniestation Neumarkt (Diakonie NAH e.V.)",
+   "addr:street": "Seelstraße",
+   "addr:housenumber": "15",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 4058113",
+   "website": "https://www.diakonie-nah.de/fuer-sie-da/pflegebedarf-und-demenz/haeusliche-pflege",
+   "email": "dsst@diakonie-nah.de"
+  },
+  "location": {
+   "lat": 49.2807549,
+   "lon": 11.4647528
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/vita-pflegedienst-dorotheas-viriditas-neumarkt-in-der-oberpfalz",
+  "cat": "pflege",
+  "quelle": "http://vita-pflegedienst.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Vita Pflegedienst – Dorotheas Viriditas",
+   "addr:street": "Kriemhildstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 463222",
+   "website": "http://vita-pflegedienst.de/",
+   "email": "info@vita-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.2890794,
+   "lon": 11.4292914
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegealltag-gmbh-ambulanter-pflegedienst-willenho-parsberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegealltag-barth.de/impressum.html (2026-12-20)",
+  "tags": {
+   "name": "Pflegealltag GmbH Ambulanter Pflegedienst (Willenhofen)",
+   "addr:street": "Bundesstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "92331",
+   "addr:city": "Parsberg",
+   "phone": "+49 9492 600072",
+   "website": "https://www.pflegealltag-barth.de/",
+   "email": "info@pflegealltag-barth.de"
+  },
+  "location": {
+   "lat": 49.1159465,
+   "lon": 11.7313595
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028808",
+    "name": "Parsberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-haus-mariacron-haus-mariacron-gmb-velburg",
+  "cat": "pflege",
+  "quelle": "https://www.haus-mariacron.de/ (Fußzeile) + https://www.haus-mariacron.de/ambulante-pflege/ (2026-12-20)",
+  "tags": {
+   "name": "Ambulante Pflege Haus Mariacron (Haus Mariacron GmbH)",
+   "addr:street": "Hinterer Markt",
+   "addr:housenumber": "4",
+   "addr:postcode": "92355",
+   "addr:city": "Velburg",
+   "phone": "+49 9182 1622",
+   "website": "https://www.haus-mariacron.de/ambulante-pflege/",
+   "email": "amb.dienst@haus-mariacron.de"
+  },
+  "location": {
+   "lat": 49.2315844,
+   "lon": 11.6734441
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028815",
+    "name": "Velburg"
+   }
+  }
+ },
+ {
+  "id": "extra/senara-ambulanter-pflegedienst-senara-gmbh-neumarkt-in-der-oberp",
+  "cat": "pflege",
+  "quelle": "https://www.senara-care.com/kontakt (2026-12-20)",
+  "tags": {
+   "name": "Senara ambulanter Pflegedienst (Senara GmbH)",
+   "addr:street": "Ingolstädter Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 5120170",
+   "website": "https://www.senara-care.com/",
+   "email": "info@senara-care.com"
+  },
+  "location": {
+   "lat": 49.2588388,
+   "lon": 11.4589048
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/ihr-pflegeservice-alltags-und-pflegebegleitung-neumarkt-in-der-o",
+  "cat": "pflege",
+  "quelle": "https://ihr-pflegeservice.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "IhR Pflegeservice – Alltags- und Pflegebegleitung",
+   "addr:street": "Woffenbacher Straße",
+   "addr:housenumber": "53",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 5118116",
+   "website": "https://ihr-pflegeservice.de/",
+   "email": "info@ihr-pflegeservice.de"
+  },
+  "location": {
+   "lat": 49.2832745,
+   "lon": 11.4502454
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/hauswirtschaftlicher-fachservice-neumarkt-e-v-hwf--berching",
+  "cat": "pflege",
+  "quelle": "https://hwf-neumarkt.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Hauswirtschaftlicher Fachservice Neumarkt e.V. (HWF Neumarkt)",
+   "addr:street": "Reichenauplatz",
+   "addr:housenumber": "19",
+   "addr:postcode": "92334",
+   "addr:city": "Berching",
+   "phone": "+49 9181 2763083",
+   "website": "https://hwf-neumarkt.de/",
+   "email": "kontakt@hwf-neumarkt.de"
+  },
+  "location": {
+   "lat": 49.1067299,
+   "lon": 11.439232
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028801",
+    "name": "Berching"
+   }
+  }
+ },
+ {
+  "id": "extra/foerderverein-lebensraum-fuer-eine-gemeinsame-zuku-velburg",
+  "cat": "pflege",
+  "quelle": "https://www.lebensraum-fuer-eine-gemeinsame-zukunft.de/kontakt (2026-12-20)",
+  "tags": {
+   "name": "Förderverein Lebensraum für eine gemeinsame Zukunft e.V. – Alltags-, Haushalts- und Familienhilfe",
+   "addr:street": "Oberweickenhof",
+   "addr:housenumber": "34",
+   "addr:postcode": "92355",
+   "addr:city": "Velburg",
+   "phone": "+49 163 9640868",
+   "website": "https://www.lebensraum-fuer-eine-gemeinsame-zukunft.de/alltagshilfe-und-haushaltshilfe",
+   "email": "info@lebensraum-fuer-eine-gemeinsame-zukunft.de"
+  },
+  "location": {
+   "lat": 49.2809504,
+   "lon": 11.6198444
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028815",
+    "name": "Velburg"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-pflegeteam-berching-berching",
+  "cat": "pflege",
+  "quelle": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/berchingmuehlhausen.html (Telefon, „Rot Kreuz Haus in Berching“) + https://kvneumarkt.brk.de/angebot/bevoelkerungsschutz-und-rettung/rettungsdienst/rw-berching.html (Anschrift Rot-Kreuz-Haus/Rettungswache) + https://www.berching.de/infrastruktur/brk_pflegeteam_berching-45441/ (2026-12-20)",
+  "tags": {
+   "name": "BRK Pflegeteam Berching",
+   "addr:street": "Neumarkter Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "92334",
+   "addr:city": "Berching",
+   "phone": "+49 9181 483331",
+   "website": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/berchingmuehlhausen.html"
+  },
+  "location": {
+   "lat": 49.107387,
+   "lon": 11.4461559
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028801",
+    "name": "Berching"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-pflegeteam-berching-berching",
+  "cat": "fahrt",
+  "quelle": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/berchingmuehlhausen.html (Telefon, „Rot Kreuz Haus in Berching“) + https://kvneumarkt.brk.de/angebot/bevoelkerungsschutz-und-rettung/rettungsdienst/rw-berching.html (Anschrift Rot-Kreuz-Haus/Rettungswache) + https://www.berching.de/infrastruktur/brk_pflegeteam_berching-45441/ (2026-12-20)",
+  "tags": {
+   "name": "BRK Pflegeteam Berching",
+   "addr:street": "Neumarkter Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "92334",
+   "addr:city": "Berching",
+   "phone": "+49 9181 483331",
+   "website": "https://kvneumarkt.brk.de/angebot/alltagshilfen/ambulante-pflege/berchingmuehlhausen.html"
+  },
+  "location": {
+   "lat": 49.107387,
+   "lon": 11.4461559
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028801",
+    "name": "Berching"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-freystadt-stadt-freystadt-freystadt",
+  "cat": "pflege",
+  "quelle": "https://www.freystadt.de/freystadt/bildung-soziales/senioren/nachbarschaftshilfe/ (2026-12-20)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Freystadt (Stadt Freystadt)",
+   "addr:street": "Marktplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "92342",
+   "addr:city": "Freystadt",
+   "phone": "+49 9179 9490132",
+   "website": "https://www.freystadt.de/freystadt/bildung-soziales/senioren/nachbarschaftshilfe/",
+   "email": "nachbarschaftshilfe@freystadt.de"
+  },
+  "location": {
+   "lat": 49.199033,
+   "lon": 11.3284197
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028819",
+    "name": "Freystadt"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-freystadt-stadt-freystadt-freystadt",
+  "cat": "fahrt",
+  "quelle": "https://www.freystadt.de/freystadt/bildung-soziales/senioren/nachbarschaftshilfe/ (2026-12-20)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Freystadt (Stadt Freystadt)",
+   "addr:street": "Marktplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "92342",
+   "addr:city": "Freystadt",
+   "phone": "+49 9179 9490132",
+   "website": "https://www.freystadt.de/freystadt/bildung-soziales/senioren/nachbarschaftshilfe/",
+   "email": "nachbarschaftshilfe@freystadt.de"
+  },
+  "location": {
+   "lat": 49.199033,
+   "lon": 11.3284197
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028819",
+    "name": "Freystadt"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/home-instead-nuernberger-land-betreuungsdienste-mu-neumarkt-in-d",
+  "cat": "pflege",
+  "quelle": "https://homeinstead.de/nuernberger-land/ (2026-12-20)",
+  "tags": {
+   "name": "Home Instead Nürnberger Land – Betreuungsdienste Müller",
+   "addr:street": "Untere Marktstraße",
+   "addr:housenumber": "23",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 5229022",
+   "website": "https://homeinstead.de/nuernberger-land/",
+   "email": "Nuernberger-Land@homeinstead.de"
+  },
+  "location": {
+   "lat": 49.2809954,
+   "lon": 11.4575674
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/prosenio-alltagshilfe-der-gfi-ggmbh-standort-neuma-neumarkt-in-d",
+  "cat": "pflege",
+  "quelle": "https://www.die-gfi.de/regensburg (Anschrift gfi Neumarkt) + https://www.die-gfi.de/regensburg/angebote-fuer-seniorinnen/prosenio (Telefon Koordination Neumarkt) (2026-12-20)",
+  "tags": {
+   "name": "proSenio – Alltagshilfe der gfi gGmbH, Standort Neumarkt",
+   "addr:street": "Regensburger Straße",
+   "addr:housenumber": "127",
+   "addr:postcode": "92318",
+   "addr:city": "Neumarkt in der Oberpfalz",
+   "phone": "+49 9181 268112",
+   "website": "https://www.die-gfi.de/regensburg/angebote-fuer-seniorinnen/prosenio"
+  },
+  "location": {
+   "lat": 49.2720883,
+   "lon": 11.466595
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028812",
+    "name": "Neumarkt in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/aha-pflegedienst-berg-b-neumarkt-i-d-opf",
+  "cat": "pflege",
+  "quelle": "https://www.aha-pflegedienst.de/kontakt (2026-12-20)",
+  "tags": {
+   "name": "aha! Pflegedienst",
+   "addr:street": "Winkelstraße",
+   "addr:housenumber": "20",
+   "addr:postcode": "92348",
+   "addr:city": "Berg b.Neumarkt i.d.OPf.",
+   "phone": "+49 9189 4146455",
+   "website": "https://www.aha-pflegedienst.de/",
+   "email": "info@aha-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.3336321,
+   "lon": 11.4363585
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62620",
+    "name": "Landkreis Neumarkt in der Oberpfalz"
+   },
+   "8": {
+    "id": "relation/1028810",
+    "name": "Berg b.Neumarkt i.d.OPf."
+   }
+  }
  }
 ]
