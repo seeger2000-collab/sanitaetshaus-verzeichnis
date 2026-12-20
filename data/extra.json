@@ -53558,5 +53558,1012 @@
     "name": "Berg b.Neumarkt i.d.OPf."
    }
   }
+ },
+ {
+  "id": "extra/gesundheitssportverein-leipzig-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitssportverein.de/impressum.html (2026-12-20)",
+  "tags": {
+   "name": "Gesundheitssportverein Leipzig e.V.",
+   "addr:street": "Lessingstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "04109",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4969050",
+   "website": "https://www.gesundheitssportverein.de/rehasport.html",
+   "email": "info@gesundheitssportverein.de"
+  },
+  "location": {
+   "lat": 51.3420835,
+   "lon": 12.3677542
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/leipziger-behinderten-und-reha-sportverein-e-v-lbr-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.lbrs-ev.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Leipziger Behinderten- und Reha-Sportverein e.V. (LBRS)",
+   "addr:street": "Jahnallee",
+   "addr:housenumber": "59",
+   "addr:postcode": "04109",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 30854587",
+   "website": "https://www.lbrs-ev.de/wie/rehasport/",
+   "email": "info@lbrs-ev.de"
+  },
+  "location": {
+   "lat": 51.3398505,
+   "lon": 12.3504433
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/treffpunkt-sport-leipzig-treffpunkt-gesundheit-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://treffpunkt-sport.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Treffpunkt Sport Leipzig (Treffpunkt Gesundheit e.V.)",
+   "addr:street": "Rosa-Luxemburg-Straße",
+   "addr:housenumber": "20-30",
+   "addr:postcode": "04103",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 99857020",
+   "website": "https://treffpunkt-sport.de/rehasport/",
+   "email": "info@treffpunkt-sport.de"
+  },
+  "location": {
+   "lat": 51.345099,
+   "lon": 12.3914671
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/sgb-impuls-e-v-standort-gruenau-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.sgbimpuls.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "SGB Impuls e.V. – Standort Grünau",
+   "addr:street": "Stuttgarter Allee",
+   "addr:housenumber": "20",
+   "addr:postcode": "04209",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4224547",
+   "website": "https://www.sgbimpuls.de/rehasport/",
+   "email": "info@sgbimpuls.de"
+  },
+  "location": {
+   "lat": 51.317034,
+   "lon": 12.2924482
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sgb-impuls-e-v-standort-mockau-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.sgbimpuls.de/rehasport/ (2026-12-20)",
+  "tags": {
+   "name": "SGB Impuls e.V. – Standort Mockau",
+   "addr:street": "Kieler Straße",
+   "addr:housenumber": "65",
+   "addr:postcode": "04357",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4224547",
+   "website": "https://www.sgbimpuls.de/rehasport/",
+   "email": "info@sgbimpuls.de"
+  },
+  "location": {
+   "lat": 51.375117,
+   "lon": 12.4157943
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehabilitations-gesundheitssportverein-mitte-sued--leipzig",
+  "cat": "reha",
+  "quelle": "https://leipzig-gesundheitssport.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Rehabilitations- & Gesundheitssportverein Mitte Süd e.V.",
+   "addr:street": "Riemannstraße",
+   "addr:housenumber": "29b",
+   "addr:postcode": "04107",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 2617785",
+   "website": "https://leipzig-gesundheitssport.de/rehasport-in-leipzig/",
+   "email": "info@leipzig-gesundheitssport.de"
+  },
+  "location": {
+   "lat": 51.3311013,
+   "lon": 12.3733268
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/medandsports-leipzig-physio-vital-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.medandsports.de/impressum.html (2026-12-20)",
+  "tags": {
+   "name": "MEDANDSPORTS Leipzig / Physio Vital e.V.",
+   "addr:street": "Delitzscher Landstraße",
+   "addr:housenumber": "75",
+   "addr:postcode": "04158",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 5214235",
+   "website": "https://www.medandsports.de/rehasport.html",
+   "email": "kontakt@medandsports.de"
+  },
+  "location": {
+   "lat": 51.3952886,
+   "lon": 12.3715018
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/bewegungs-und-gesundheitssportverein-plagwitz-e-v--leipzig",
+  "cat": "reha",
+  "quelle": "https://www.bgsv-plagwitz.de/impressum (2026-12-20)",
+  "tags": {
+   "name": "Bewegungs- und Gesundheitssportverein Plagwitz e.V. (BGSV)",
+   "addr:street": "Wachsmuthstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "04229",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 2419655",
+   "website": "https://www.bgsv-plagwitz.de/kursbeschreibungen",
+   "email": "info@bgsv-plagwitz.de"
+  },
+  "location": {
+   "lat": 51.3236753,
+   "lon": 12.3300489
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-und-gesundheitszentrum-angerbruecke-e-v-sgza-leipzig",
+  "cat": "reha",
+  "quelle": "https://xn--sport-gesundheit-angerbrcke-53c.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Sport- und Gesundheitszentrum Angerbrücke e.V. (SGZA)",
+   "addr:street": "Hinrichsenstraße",
+   "addr:housenumber": "40",
+   "addr:postcode": "04105",
+   "addr:city": "Leipzig",
+   "phone": "+49 178 1040268",
+   "website": "https://sport-gesundheit-angerbrücke.de/",
+   "email": "info@sgza.de"
+  },
+  "location": {
+   "lat": 51.3440259,
+   "lon": 12.3569945
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/sbz-leipzig-sporttherapeutisches-bewegungszentrum--leipzig",
+  "cat": "reha",
+  "quelle": "http://www.sbz-leipzig.de/sbz_leipzig/sbz-leipzig-impressum.html (2026-12-20)",
+  "tags": {
+   "name": "SBZ Leipzig – Sporttherapeutisches Bewegungszentrum / Verein für Sport und Gesundheit Leipzig e.V.",
+   "addr:street": "Bornaische Straße",
+   "addr:housenumber": "18",
+   "addr:postcode": "04277",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 3082296",
+   "website": "http://www.sbz-leipzig.de/sbz_leipzig/sbz-leipzig-rehabilitation.html",
+   "email": "info@sbz-leipzig.de"
+  },
+  "location": {
+   "lat": 51.3088353,
+   "lon": 12.3754884
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitssport-st-georg-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitssport-stgeorg.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Gesundheitssport St. Georg e.V.",
+   "addr:street": "Georg-Schumann-Straße",
+   "addr:housenumber": "416",
+   "addr:postcode": "04159",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4620744",
+   "website": "https://www.gesundheitssport-stgeorg.de/reha-sport/",
+   "email": "rehakurs@gesundheitssport-stgeorg.de"
+  },
+  "location": {
+   "lat": 51.3780919,
+   "lon": 12.3083995
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-rueckenzentrum-leipzig-e-v-srz-hauptstelle-g-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.srz-leipzig.de/gesundheit/rehasport-leipzig/ (2026-12-20)",
+  "tags": {
+   "name": "Sport+Rückenzentrum Leipzig e.V. (SRZ) – Hauptstelle Grünau",
+   "addr:street": "Selliner Straße",
+   "addr:housenumber": "1b",
+   "addr:postcode": "04207",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 9446210",
+   "website": "https://www.srz-leipzig.de/gesundheit/rehasport-leipzig/",
+   "email": "info@srz-leipzig.de"
+  },
+  "location": {
+   "lat": 51.3139799,
+   "lon": 12.2640417
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sport-rueckenzentrum-leipzig-e-v-srz-standort-gohl-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.srz-leipzig.de/gesundheit/rehasport-leipzig/ (2026-12-20)",
+  "tags": {
+   "name": "Sport+Rückenzentrum Leipzig e.V. (SRZ) – Standort Gohlis",
+   "addr:street": "Franz-Mehring-Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "04157",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 33208777",
+   "website": "https://www.srz-leipzig.de/gesundheit/rehasport-leipzig/",
+   "email": "info@srz-leipzig.de"
+  },
+  "location": {
+   "lat": 51.368648,
+   "lon": 12.3671629
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sport-rueckenzentrum-leipzig-e-v-srz-standort-perm-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.srz-leipzig.de/gesundheit/rehasport-leipzig/ (2026-12-20)",
+  "tags": {
+   "name": "Sport+Rückenzentrum Leipzig e.V. (SRZ) – Standort Permoserstraße",
+   "addr:street": "Permoserstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "04347",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 23460272",
+   "website": "https://www.srz-leipzig.de/gesundheit/rehasport-leipzig/",
+   "email": "info@srz-leipzig.de"
+  },
+  "location": {
+   "lat": 51.352444,
+   "lon": 12.422801
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-leipzig-76-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://tsvleipzig76.de/gesundheits-und-rehabilitationssport/lungensport (2026-12-20)",
+  "tags": {
+   "name": "TSV Leipzig 76 e.V.",
+   "addr:street": "Stuttgarter Allee",
+   "addr:housenumber": "22",
+   "addr:postcode": "04209",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4217874",
+   "website": "https://tsvleipzig76.de/gesundheits-und-rehabilitationssport/lungensport",
+   "email": "info@tsvleipzig76.de"
+  },
+  "location": {
+   "lat": 51.3169796,
+   "lon": 12.2916064
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesund-in-leipzig-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.gesundinleipzig.com/definition-rehasport (2026-12-20)",
+  "tags": {
+   "name": "Gesund in Leipzig e.V.",
+   "addr:street": "Föpplstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "04347",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 60465769",
+   "website": "https://www.gesundinleipzig.com/definition-rehasport",
+   "email": "info@gesundinleipzig.com"
+  },
+  "location": {
+   "lat": 51.3669644,
+   "lon": 12.4373904
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheitssportverein-fit4life-leipzig-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.mediplus-gesundheitssport.de/kontakt/ (2026-12-20)",
+  "tags": {
+   "name": "Gesundheitssportverein Fit4Life Leipzig e.V.",
+   "addr:street": "Eisenbahnstraße",
+   "addr:housenumber": "1-3",
+   "addr:postcode": "04315",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 69916516",
+   "website": "https://www.mediplus-gesundheitssport.de/",
+   "email": "fit4life@mediplus-gesundheitssport.de"
+  },
+  "location": {
+   "lat": 51.3451182,
+   "lon": 12.4137367
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehabilitations-und-gesundheitssportverein-aktiv-e-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.rehasportverein-leipzig.de/impressum (2026-12-20)",
+  "tags": {
+   "name": "Rehabilitations- und Gesundheitssportverein Aktiv e.V.",
+   "addr:street": "Dieskaustraße",
+   "addr:housenumber": "146a",
+   "addr:postcode": "04249",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4899496",
+   "website": "https://www.rehasportverein-leipzig.de/rehasport",
+   "email": "info@rehasportverein-leipzig.de"
+  },
+  "location": {
+   "lat": 51.305623,
+   "lon": 12.3268486
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitssportverein-bewegung-ist-leben-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.reha-sport-leipzig.de/Impressum (2026-12-20)",
+  "tags": {
+   "name": "Gesundheitssportverein \"Bewegung ist Leben\" e.V.",
+   "addr:street": "Meusdorfer Straße",
+   "addr:housenumber": "61",
+   "addr:postcode": "04277",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 2257635",
+   "website": "https://www.reha-sport-leipzig.de/",
+   "email": "info@reha-sport-leipzig.de"
+  },
+  "location": {
+   "lat": 51.306545,
+   "lon": 12.3803363
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/zentrum-fuer-reha-und-kindersport-leipzig-markklee-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.rehasport-leipzig.de/impressum.php (2026-12-20)",
+  "tags": {
+   "name": "Zentrum für Reha- und Kindersport Leipzig/Markkleeberg e.V.",
+   "addr:street": "Arthur-Hoffmann-Straße",
+   "addr:housenumber": "175",
+   "addr:postcode": "04277",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 2604070",
+   "website": "https://www.rehasport-leipzig.de/",
+   "email": "info@rehasport-leipzig.de"
+  },
+  "location": {
+   "lat": 51.3114803,
+   "lon": 12.3795469
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/l-e-sport-e-v-sportzentrum-hoeltystrasse-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.le-sport.de/impressum.htm (2026-12-20)",
+  "tags": {
+   "name": "L.E. Sport e.V. – Sportzentrum Höltystraße",
+   "addr:street": "Höltystraße",
+   "addr:housenumber": "51",
+   "addr:postcode": "04289",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 2535043",
+   "website": "https://www.le-sport.de/reha_praeventiona.htm",
+   "email": "info@le-sport.de"
+  },
+  "location": {
+   "lat": 51.2942517,
+   "lon": 12.4301447
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "krebs",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sc-dhfk-leipzig-e-v-fitness-und-gesundheitszentrum-leipzig",
+  "cat": "reha",
+  "quelle": "https://scdhfk-sportfamilie.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "SC DHfK Leipzig e.V. – Fitness- und Gesundheitszentrum",
+   "addr:street": "Am Sportforum",
+   "addr:housenumber": "10",
+   "addr:postcode": "04105",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 9821124",
+   "website": "https://scdhfk-sportfamilie.de/fitness-und-gesundheit/reha/",
+   "email": "fgz@scdhfk.de"
+  },
+  "location": {
+   "lat": 51.3514888,
+   "lon": 12.3462779
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitssportverein-koerperkapital-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.xn--krperkapital-4ib.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Gesundheitssportverein Körperkapital e.V.",
+   "addr:street": "Pestalozzistraße",
+   "addr:housenumber": "66",
+   "addr:postcode": "04178",
+   "addr:city": "Leipzig",
+   "phone": "+49 1577 3127865",
+   "website": "https://www.körperkapital.de/home/für-rehasportler/",
+   "email": "info@körperkapital.de"
+  },
+  "location": {
+   "lat": 51.3591154,
+   "lon": 12.2867365
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/bsv-aok-leipzig-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "https://bsv-aok.de/impressum (2026-12-20)",
+  "tags": {
+   "name": "BSV AOK Leipzig e.V.",
+   "addr:street": "Anton-Bruckner-Allee",
+   "addr:housenumber": "1",
+   "addr:postcode": "04229",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4926000",
+   "website": "https://www.bsv-aok.de/rehasport",
+   "email": "info@bsv-aok.de"
+  },
+  "location": {
+   "lat": 51.3285967,
+   "lon": 12.3522893
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/sg-motor-gohlis-nord-leipzig-e-v-abteilung-reha-un-leipzig",
+  "cat": "reha",
+  "quelle": "https://mogono-leipzig.de/verein/geschaeftsstelle/ (2026-12-20)",
+  "tags": {
+   "name": "SG Motor Gohlis-Nord Leipzig e.V. – Abteilung Reha- und Gesundheitssport",
+   "addr:street": "Max-Liebermann-Straße",
+   "addr:housenumber": "83",
+   "addr:postcode": "04157",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 9022903",
+   "website": "https://mogono-leipzig.de/abteilungen/gesundheitssport/",
+   "email": "info@mogono-leipzig.de"
+  },
+  "location": {
+   "lat": 51.3782621,
+   "lon": 12.3728583
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/aktive-senioren-leipzig-e-v-leipzig",
+  "cat": "reha",
+  "quelle": "http://www.aktive-senioren-leipzig.de/seite/418823/kontakt.html (2026-12-20)",
+  "tags": {
+   "name": "Aktive Senioren Leipzig e.V.",
+   "addr:street": "Döllingstraße",
+   "addr:housenumber": "31",
+   "addr:postcode": "04328",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 2521451",
+   "website": "http://www.aktive-senioren-leipzig.de/seite/418763/reha-sport.html",
+   "email": "info@aktive-senioren-leipzig.de"
+  },
+  "location": {
+   "lat": 51.3477227,
+   "lon": 12.4517724
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/hsg-dhfk-leipzig-e-v-abteilung-reha-sport-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.hsgdhfk.de/kontakte/geschaeftsstelle/ (2026-12-20)",
+  "tags": {
+   "name": "HSG DHfK Leipzig e.V. – Abteilung Reha-Sport",
+   "addr:street": "Lauchstädter Straße",
+   "addr:housenumber": "6-8",
+   "addr:postcode": "04229",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 24803675",
+   "website": "https://www.hsgdhfk.de/abteilungen/reha-sport/"
+  },
+  "location": {
+   "lat": 51.328456,
+   "lon": 12.3379622
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/physiotherapie-aktivomed-gmbh-rehasport-aktivomed--leipzig",
+  "cat": "reha",
+  "quelle": "https://www.aktivomed-lueth.de/impressum/ (2026-12-20)",
+  "tags": {
+   "name": "Physiotherapie AktivoMed GmbH / Rehasport-Aktivomed e.V.",
+   "addr:street": "Nonnenstraße",
+   "addr:housenumber": "11d",
+   "addr:postcode": "04229",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 4785970",
+   "website": "https://www.aktivomed-lueth.de/",
+   "email": "info@aktivomed-lueth.de"
+  },
+  "location": {
+   "lat": 51.3289183,
+   "lon": 12.3450544
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-sachsen-e-v-ag-leipzig-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.rheumaliga-sachsen.de/gruppe/ag-leipzig (2026-12-20)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Sachsen e.V. – AG Leipzig",
+   "addr:street": "Liebigstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "04103",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 9724945",
+   "website": "https://www.rheumaliga-sachsen.de/gruppe/ag-leipzig",
+   "email": "agleipzig@rheumaliga-sachsen.de"
+  },
+  "location": {
+   "lat": 51.3306573,
+   "lon": 12.3901011
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/aktivzentrum-leipzig-e-v-rueckenzentrum-leipzig-leipzig",
+  "cat": "reha",
+  "quelle": "https://www.rueckenzentrum-leipzig.de/Seiten/Kontakt.htm (2026-12-20)",
+  "tags": {
+   "name": "Aktivzentrum Leipzig e.V. / Rückenzentrum Leipzig",
+   "addr:street": "Talstraße",
+   "addr:housenumber": "30",
+   "addr:postcode": "04103",
+   "addr:city": "Leipzig",
+   "phone": "+49 341 14990290",
+   "website": "https://www.rueckenzentrum-leipzig.de/",
+   "email": "rueckenzentrum-leipzig@hotmail.de"
+  },
+  "location": {
+   "lat": 51.3331697,
+   "lon": 12.3851825
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/62649",
+    "name": "Leipzig"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "krebs"
+   ]
+  }
  }
 ]

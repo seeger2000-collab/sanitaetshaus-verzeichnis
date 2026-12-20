@@ -321,5 +321,9 @@
  },
  "node/13878409026": {
   "_ausblenden": "Caritas-Sozialstation Neumarkt ohne Adresse in OSM, jetzt als eigener Eintrag Friedenstraße 23 (geprüft 20.12.2026)"
+ },
+ "node/13015061799": {
+  "postcode": "04105",
+  "_quelle": "https://physiotherapie-elisabethgerlach.de/rehasport-in-leipzig-physiotherapie-elisabeth-gerlach/ (2026-12-20)"
  }
 }
