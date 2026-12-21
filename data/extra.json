@@ -54859,5 +54859,745 @@
     "name": "Weiden in der Oberpfalz"
    }
   }
+ },
+ {
+  "id": "extra/tv-1890-mengede-e-v-dortmund",
+  "cat": "reha",
+  "quelle": "https://tv-mengede.de/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "TV 1890 Mengede e.V.",
+   "addr:street": "Strünkedestraße",
+   "addr:housenumber": "26",
+   "addr:postcode": "44359",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 338306",
+   "website": "https://tv-mengede.de/rehasport/",
+   "email": "geschaeftsstelle@tv-mengede.de"
+  },
+  "location": {
+   "lat": 51.5720052,
+   "lon": 7.3783417
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehafit-e-v-praxis-hermann-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.rehafit-hermann.de/ (2026-12-21)",
+  "tags": {
+   "name": "RehaFit e.V. (Praxis Hermann)",
+   "addr:street": "Harkortstraße",
+   "addr:housenumber": "64",
+   "addr:postcode": "44225",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 779967",
+   "website": "https://www.rehafit-hermann.de/",
+   "email": "info@rehafit-hermann.de"
+  },
+  "location": {
+   "lat": 51.4753474,
+   "lon": 7.4390624
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/bewemed-herzsportgruppen-kondition-dortmund-e-v-dortmund",
+  "cat": "reha",
+  "quelle": "https://bewemed.de/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "beweMED – Herzsportgruppen (Kondition Dortmund e.V.)",
+   "addr:street": "Märkische Straße",
+   "addr:housenumber": "23-33",
+   "addr:postcode": "44141",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 9818057",
+   "website": "https://bewemed.de/sportgruppen-herzsport/",
+   "email": "info@bewemed.de"
+  },
+  "location": {
+   "lat": 51.507449,
+   "lon": 7.4711974
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/lexamed-gesundheitsstudio-rehasportverein-lexamed--dortmund",
+  "cat": "reha",
+  "quelle": "https://lexamed.de/fitness-impressum (2026-12-21)",
+  "tags": {
+   "name": "LEXAMED Gesundheitsstudio (Rehasportverein Lexamed e.V.)",
+   "addr:street": "Droote",
+   "addr:housenumber": "22",
+   "addr:postcode": "44328",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 5895000",
+   "website": "https://lexamed.de/",
+   "email": "info@lexamed.de"
+  },
+  "location": {
+   "lat": 51.557323,
+   "lon": 7.5404932
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/medio-vital-physiotherapie-reha-sport-medio-vital--dortmund",
+  "cat": "reha",
+  "quelle": "https://www.medio-vital.de/reha-sport (2026-12-21)",
+  "tags": {
+   "name": "Medio-Vital Physiotherapie & Reha-Sport (Medio-Vital e.V.)",
+   "addr:street": "Lindemannstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "44137",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 9508868",
+   "website": "https://www.medio-vital.de/reha-sport",
+   "email": "info@medio-vital.de"
+  },
+  "location": {
+   "lat": 51.5063703,
+   "lon": 7.4507119
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/tus-dortmund-wellinghofen-1905-e-v-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.tus-wellinghofen.de/allgemeines/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "TuS Dortmund-Wellinghofen 1905 e.V.",
+   "addr:street": "Rispenstraße",
+   "addr:housenumber": "44",
+   "addr:postcode": "44265",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 468181",
+   "website": "https://www.tus-wellinghofen.de/category/rehasport/",
+   "email": "office@tus-wellinghofen.de"
+  },
+  "location": {
+   "lat": 51.4660314,
+   "lon": 7.4926056
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsc-eintracht-dortmund-von-1848-95-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.tsc-eintracht-dortmund.de/de/verein/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "TSC Eintracht Dortmund von 1848/95",
+   "addr:street": "Victor-Toyka-Straße",
+   "addr:housenumber": "6",
+   "addr:postcode": "44139",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 9123150",
+   "website": "https://www.tsc-eintracht-dortmund.de/de/sportangebote/gesundheit/rehasport/",
+   "email": "info@tsc-eintracht-dortmund.de"
+  },
+  "location": {
+   "lat": 51.4931856,
+   "lon": 7.4641925
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/schwimmverein-derne-1949-dortmund-e-v-bsg-dortmund-dortmund",
+  "cat": "reha",
+  "quelle": "https://sv-derne.de/impressum (2026-12-21)",
+  "tags": {
+   "name": "Schwimmverein Derne 1949 Dortmund e.V. – BSG Dortmund-Nordost",
+   "addr:street": "Gleiwitzstraße",
+   "addr:housenumber": "279a",
+   "addr:postcode": "44328",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 99332330",
+   "website": "https://sv-derne.de/abteilungen/bsg",
+   "email": "bsg@sv-derne.de"
+  },
+  "location": {
+   "lat": 51.5517641,
+   "lon": 7.5442235
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-gut-heil-1865-e-v-dortmund-aplerbeck-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.tvgutheil.de/de/kontakt/ (2026-12-21)",
+  "tags": {
+   "name": "Turnverein Gut-Heil 1865 e.V. Dortmund-Aplerbeck",
+   "addr:street": "Weiße-Ewald-Straße",
+   "addr:housenumber": "32a",
+   "addr:postcode": "44287",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 4441865",
+   "website": "https://www.tvgutheil.de/de/sportangebot/schwimmen/rehasport/",
+   "email": "info@tvgutheil.de"
+  },
+  "location": {
+   "lat": 51.5014156,
+   "lon": 7.5559716
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-eintracht-husen-kurl-1893-e-v-dortmund",
+  "cat": "reha",
+  "quelle": "https://tve-husen-kurl.de/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "Turnverein Eintracht Husen-Kurl 1893 e.V.",
+   "addr:street": "Osterymweg",
+   "addr:housenumber": "1",
+   "addr:postcode": "44319",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 283675",
+   "website": "https://tve-husen-kurl.de/abteilungen/gesundheitssport/herzsport/"
+  },
+  "location": {
+   "lat": 51.5491284,
+   "lon": 7.5842973
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/reha-und-behindertensport-gemeinschaft-dortmund-51-dortmund",
+  "cat": "reha",
+  "quelle": "https://rbg-dortmund51.de/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "Reha- und Behindertensport-Gemeinschaft Dortmund 51 e.V. (RBG Dortmund 51)",
+   "addr:street": "Chemnitzer Straße",
+   "addr:housenumber": "49",
+   "addr:postcode": "44139",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 102632",
+   "website": "https://rbg-dortmund51.de/faqs/",
+   "email": "info@rbg-dortmund51.de"
+  },
+  "location": {
+   "lat": 51.5059703,
+   "lon": 7.4636526
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/tus-wichlinghofen-77-e-v-reha-sport-orthopaedie-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.tus-wichlinghofen.de/sportstaetten (Ort); https://www.tus-wichlinghofen.de/impressum (Telefon) (2026-12-21)",
+  "tags": {
+   "name": "TuS Wichlinghofen '77 e.V. – Reha-Sport-Orthopädie",
+   "addr:street": "Weingartenstraße",
+   "addr:housenumber": "49",
+   "addr:postcode": "44263",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 4191154",
+   "website": "https://www.tus-wichlinghofen.de/abteilungen/praevention-reha",
+   "email": "info@tus-wichlinghofen.de"
+  },
+  "location": {
+   "lat": 51.4934949,
+   "lon": 7.5069155
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-arbeitsgemeinschaft-dortm-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/dortmund/ (2026-12-21)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW – Arbeitsgemeinschaft Dortmund",
+   "addr:street": "Huckarder Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "44147",
+   "addr:city": "Dortmund",
+   "phone": "+49 201 82797722",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/dortmund/",
+   "email": "ag-dortmund@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 51.5134764,
+   "lon": 7.4372532
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitszentrum-revierpark-wischlingen-dortmund",
+  "cat": "reha",
+  "quelle": "https://wischlingen.de/gesundheitszentrum/ (2026-12-21)",
+  "tags": {
+   "name": "Gesundheitszentrum Revierpark Wischlingen",
+   "addr:street": "Höfkerstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "44149",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 91707146",
+   "website": "https://wischlingen.de/gesundheitszentrum/reha-sport/",
+   "email": "gz@wischlingen.de"
+  },
+  "location": {
+   "lat": 51.5190846,
+   "lon": 7.4064591
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/djk-hansa-1920-dortmund-e-v-rehasport-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.djk-hansa-dortmund.de/rehasport/ (2026-12-21)",
+  "tags": {
+   "name": "DJK Hansa 1920 Dortmund e.V. – Rehasport",
+   "addr:street": "Auf der Linnert",
+   "addr:housenumber": "16",
+   "addr:postcode": "44149",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 774679",
+   "website": "https://www.djk-hansa-dortmund.de/rehasport/",
+   "email": "rehasport@djk-hansa-dortmund.de"
+  },
+  "location": {
+   "lat": 51.4871137,
+   "lon": 7.3844846
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/turnhalle-vital-dortmund",
+  "cat": "reha",
+  "quelle": "https://turnhalle-vital.de/impressum.html (2026-12-21)",
+  "tags": {
+   "name": "Turnhalle Vital",
+   "addr:street": "Breisenbachstraße",
+   "addr:housenumber": "80",
+   "addr:postcode": "44357",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 93699909",
+   "website": "https://turnhalle-vital.de/reha-sport.html",
+   "email": "rehasport@turnhalle-vital.de"
+  },
+  "location": {
+   "lat": 51.5603663,
+   "lon": 7.369331
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheitspraxis-danielzyk-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitspraxis-danielzyk.de/impressum (2026-12-21)",
+  "tags": {
+   "name": "Gesundheitspraxis Danielzyk",
+   "addr:street": "Köln-Berliner-Straße",
+   "addr:housenumber": "39",
+   "addr:postcode": "44287",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 60018688",
+   "website": "https://www.gesundheitspraxis-danielzyk.de/rehasport",
+   "email": "info@gesundheitspraxis-danielzyk.de"
+  },
+  "location": {
+   "lat": 51.493874,
+   "lon": 7.5588986
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/dannyfit-am-westfalenpark-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.dannyfit.de/impressum/dannyfit (2026-12-21)",
+  "tags": {
+   "name": "DannyFit am Westfalenpark",
+   "addr:street": "Florianstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "44139",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 58989232",
+   "website": "https://www.dannyfit.de/",
+   "email": "info@dannyfit.de"
+  },
+  "location": {
+   "lat": 51.497869,
+   "lon": 7.4760935
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/praxis-wachholz-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.praxis-wachholz.de/ (2026-12-21)",
+  "tags": {
+   "name": "Praxis Wachholz",
+   "addr:street": "Hamburger Straße",
+   "addr:housenumber": "69",
+   "addr:postcode": "44135",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 5865551",
+   "website": "https://www.praxis-wachholz.de/",
+   "email": "info@praxis-wachholz.de"
+  },
+  "location": {
+   "lat": 51.5138217,
+   "lon": 7.4824307
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/kabra-training-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.kabra-training.de/ (2026-12-21)",
+  "tags": {
+   "name": "KABRA Training",
+   "addr:street": "Rheinische Straße",
+   "addr:housenumber": "41",
+   "addr:postcode": "44137",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 1858358",
+   "website": "https://www.kabra-training.de/rehasport",
+   "email": "info@kabra-training.de"
+  },
+  "location": {
+   "lat": 51.513567,
+   "lon": 7.4500753
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
+ },
+ {
+  "id": "extra/rehamed-im-unioncarr-dortmund",
+  "cat": "reha",
+  "quelle": "https://www.physiotherapie-dortmund.de/impressum/ (2026-12-21)",
+  "tags": {
+   "name": "rehaMED im Unioncarré",
+   "addr:street": "Lange Straße",
+   "addr:housenumber": "39",
+   "addr:postcode": "44137",
+   "addr:city": "Dortmund",
+   "phone": "+49 231 86023730",
+   "website": "https://www.physiotherapie-dortmund.de/"
+  },
+  "location": {
+   "lat": 51.5126169,
+   "lon": 7.4498397
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/1829065",
+    "name": "Dortmund"
+   }
+  }
  }
 ]
