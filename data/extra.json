@@ -54565,5 +54565,299 @@
     "krebs"
    ]
   }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-weiden-und-neustadt-wn-weiden-in-der-oberpf",
+  "cat": "pflege",
+  "quelle": "https://www.kvweiden.brk.de/start/angebote/hauskrankenpflege/wir-ueber-uns.html (2026-12-21)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Weiden und Neustadt/WN",
+   "addr:street": "Ulrich-Schönberger-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 3900228",
+   "website": "https://www.kvweiden.brk.de/start/angebote/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.6840729,
+   "lon": 12.166508
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-weiden-und-neustadt-wn-weiden-in-der-oberpf",
+  "cat": "fahrt",
+  "quelle": "https://www.kvweiden.brk.de/start/angebote/hauskrankenpflege/wir-ueber-uns.html (2026-12-21)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Weiden und Neustadt/WN",
+   "addr:street": "Ulrich-Schönberger-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 3900228",
+   "website": "https://www.kvweiden.brk.de/start/angebote/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.6840729,
+   "lon": 12.166508
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakonie-sozialstation-ambulante-pflege-weiden-weiden-in-der-obe",
+  "cat": "pflege",
+  "quelle": "https://diakonie-oberpfalz.de/sozialstation-ambulante-pflege/ (2026-12-21)",
+  "tags": {
+   "name": "Diakonie Sozialstation – Ambulante Pflege Weiden",
+   "addr:street": "Friedrich-Ebert-Straße",
+   "addr:housenumber": "37",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 76229521",
+   "website": "https://diakonie-oberpfalz.de/sozialstation-ambulante-pflege/",
+   "email": "sozialstation@diakonie-weiden.de"
+  },
+  "location": {
+   "lat": 49.6779974,
+   "lon": 12.1757116
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/malteser-ambulante-pflege-weiden-weiden-in-der-oberpfalz",
+  "cat": "pflege",
+  "quelle": "https://www.malteser.de/standorte/weiden/dienstleistungen.html (2026-12-21)",
+  "tags": {
+   "name": "Malteser Ambulante Pflege Weiden",
+   "addr:street": "Zur Centralwerkstätte",
+   "addr:housenumber": "11a",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 3898730",
+   "website": "https://www.malteser.de/standorte/weiden.html",
+   "email": "malteser.weiden@malteser.org"
+  },
+  "location": {
+   "lat": 49.6824211,
+   "lon": 12.1594423
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/arv-pflegedienst-weiden-weiden-in-der-oberpfalz",
+  "cat": "pflege",
+  "quelle": "https://www.arv-opf.de/pflege/pflegedienste (2026-12-21)",
+  "tags": {
+   "name": "ARV Pflegedienst Weiden",
+   "addr:street": "Parksteiner Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 200110",
+   "website": "https://www.arv-opf.de/pflege/pflegedienste",
+   "email": "pflegedienst-wen@arv-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.6918923,
+   "lon": 12.1432462
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/arv-pflegedienst-weiden-weiden-in-der-oberpfalz",
+  "cat": "fahrt",
+  "quelle": "https://www.arv-opf.de/pflege/pflegedienste (2026-12-21)",
+  "tags": {
+   "name": "ARV Pflegedienst Weiden",
+   "addr:street": "Parksteiner Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 200110",
+   "website": "https://www.arv-opf.de/pflege/pflegedienste",
+   "email": "pflegedienst-wen@arv-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.6918923,
+   "lon": 12.1432462
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/lynn-s-best-kranken-und-intensivpflege-weiden-weiden-in-der-ober",
+  "cat": "pflege",
+  "quelle": "https://lynns-best.de/kontakt-weiden/ (2026-12-21)",
+  "tags": {
+   "name": "Lynn's Best Kranken- und Intensivpflege Weiden",
+   "addr:street": "Leimberger Straße",
+   "addr:housenumber": "48",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 40187684",
+   "website": "https://lynns-best.de/kontakt-weiden/",
+   "email": "weiden@lynnsbest.de"
+  },
+  "location": {
+   "lat": 49.666414,
+   "lon": 12.147791
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  }
+ },
+ {
+  "id": "extra/maschinenring-familienservice-gmbh-neustadt-weiden-weiden-in-der",
+  "cat": "pflege",
+  "quelle": "https://www.mr-neustadt.de/impressum (2026-12-21)",
+  "tags": {
+   "name": "Maschinenring Familienservice GmbH (Neustadt & Weiden)",
+   "addr:street": "Conrad-Röntgen-Straße",
+   "addr:housenumber": "35",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 4825020",
+   "website": "https://www.mr-neustadt.de/privathaushalte",
+   "email": "familienservice@mr-neustadt.de"
+  },
+  "location": {
+   "lat": 49.6953744,
+   "lon": 12.1550665
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  }
  }
 ]
