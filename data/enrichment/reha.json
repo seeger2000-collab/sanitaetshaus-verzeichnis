@@ -1,6 +1,6 @@
 {
  "node/10107214688": {
-  "checkedAt": "2026-11-18T18:26:36.706Z",
+  "checkedAt": "2026-12-21T07:25:08.814Z",
   "website": "https://www.bsn-ev.de/anbieter/vereinsliste/reha-sportverein-lningen-e-v/",
   "features": [],
   "kassen": [],
@@ -8,7 +8,7 @@
   "status": "http-404"
  },
  "node/10018733786": {
-  "checkedAt": "2026-11-18T18:26:36.664Z",
+  "checkedAt": "2026-12-21T07:25:08.813Z",
   "website": "https://www.rehasport-paderborn.de/",
   "features": [
    "wasser"
@@ -22,25 +22,24 @@
   "status": "ok"
  },
  "node/12642566663": {
-  "checkedAt": "2026-11-18T18:26:36.718Z",
+  "checkedAt": "2026-12-21T07:25:08.817Z",
   "website": "https://www.susannewolf-gpt.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "status": "http-404"
+  "status": "error",
+  "error": "TypeError"
  },
  "node/12044173127": {
-  "checkedAt": "2026-11-18T18:26:36.716Z",
+  "checkedAt": "2026-12-21T07:25:08.816Z",
   "website": "https://rehasport-singen.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "finalUrl": "https://rehasport-singen.de/",
-  "pagesChecked": 1,
-  "status": "ok"
+  "status": "robots-disallow"
  },
  "node/12699393408": {
-  "checkedAt": "2026-11-18T18:26:36.719Z",
+  "checkedAt": "2026-12-21T07:25:08.817Z",
   "website": "https://westendsport.de/",
   "features": [],
   "kassen": [],
@@ -52,7 +51,7 @@
   "status": "ok"
  },
  "node/12691980351": {
-  "checkedAt": "2026-11-18T18:26:36.718Z",
+  "checkedAt": "2026-12-21T07:25:08.817Z",
   "website": "https://www.rehasport-suhl.de/",
   "features": [
    "funktionstraining"
@@ -67,7 +66,7 @@
   "status": "ok"
  },
  "node/12637232303": {
-  "checkedAt": "2026-11-18T18:26:36.717Z",
+  "checkedAt": "2026-12-21T07:25:08.816Z",
   "website": "https://www.balance-frauenfit.de/",
   "features": [],
   "kassen": [],
@@ -77,15 +76,16 @@
   "status": "ok"
  },
  "node/11913858205": {
-  "checkedAt": "2026-11-18T18:26:36.714Z",
+  "checkedAt": "2026-12-21T07:25:08.816Z",
   "website": "https://www.djk-augsburg-hochzoll.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "status": "http-503"
+  "status": "error",
+  "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
  },
  "node/11144653032": {
-  "checkedAt": "2026-11-18T18:26:36.711Z",
+  "checkedAt": "2026-12-21T07:25:08.815Z",
   "website": "https://www.th-eilbeck.de/",
   "features": [],
   "kassen": [],
@@ -96,7 +96,7 @@
   "status": "ok"
  },
  "node/13294109338": {
-  "checkedAt": "2026-11-18T18:26:38.704Z",
+  "checkedAt": "2026-12-21T07:25:09.905Z",
   "website": "https://www.rehasportverein-ostsachsen.de/",
   "features": [],
   "kassen": [],
@@ -106,7 +106,7 @@
   "status": "ok"
  },
  "node/13250634048": {
-  "checkedAt": "2026-11-18T18:26:38.080Z",
+  "checkedAt": "2026-12-21T07:25:09.775Z",
   "website": "https://www.petra-schwenter.de/",
   "features": [
    "funktionstraining",
@@ -123,7 +123,7 @@
   "status": "ok"
  },
  "node/12716935932": {
-  "checkedAt": "2026-11-18T18:26:37.532Z",
+  "checkedAt": "2026-12-21T07:25:09.464Z",
   "website": "https://www.verein-leichter-leben.de/",
   "features": [
    "wasser"
@@ -137,7 +137,7 @@
   "status": "ok"
  },
  "node/6066383016": {
-  "checkedAt": "2026-11-18T18:26:39.986Z",
+  "checkedAt": "2026-12-21T07:25:11.149Z",
   "website": "http://www.riwi-bochum.de/",
   "features": [],
   "kassen": [],
@@ -146,7 +146,7 @@
   "error": "ENOTFOUND"
  },
  "node/12348479956": {
-  "checkedAt": "2026-11-18T18:26:36.717Z",
+  "checkedAt": "2026-12-21T07:25:08.816Z",
   "website": "https://physio-gogrefe.de/",
   "features": [
    "neuro"
@@ -162,7 +162,7 @@
   "status": "ok"
  },
  "node/11781618910": {
-  "checkedAt": "2026-11-18T18:26:36.713Z",
+  "checkedAt": "2026-12-21T07:25:08.816Z",
   "website": "https://www.reha-sv.de/",
   "features": [
    "funktionstraining",
@@ -179,7 +179,7 @@
   "status": "ok"
  },
  "node/5782077479": {
-  "checkedAt": "2026-11-18T18:26:39.783Z",
+  "checkedAt": "2026-12-21T07:25:11.036Z",
   "website": "http://www.rehasport-deuben.de/",
   "features": [],
   "kassen": [],
@@ -189,7 +189,7 @@
   "status": "ok"
  },
  "node/6338673012": {
-  "checkedAt": "2026-11-18T18:26:40.149Z",
+  "checkedAt": "2026-12-21T07:25:11.470Z",
   "website": "http://www.physiotherapie-groitzsch.de/",
   "features": [],
   "kassen": [],
@@ -199,15 +199,29 @@
   "status": "ok"
  },
  "node/6679615542": {
-  "checkedAt": "2026-11-18T18:26:40.366Z",
+  "checkedAt": "2026-12-21T07:25:11.792Z",
   "website": "https://www.vfb-bonn.de/",
-  "features": [],
+  "features": [
+   "wasser",
+   "herz",
+   "lunge",
+   "neuro"
+  ],
   "kassen": [],
-  "evidence": {},
-  "status": "http-404"
+  "evidence": {
+   "wasser": "https://vfb-bewegt.de/rehasport",
+   "herz": "https://vfb-bewegt.de/rehasport",
+   "lunge": "https://vfb-bewegt.de/rehasport",
+   "neuro": "https://vfb-bewegt.de/rehasport"
+  },
+  "finalUrl": "https://vfb-bewegt.de/",
+  "email": "info@vfb-bonn.de",
+  "phone": "0228403670",
+  "pagesChecked": 6,
+  "status": "ok"
  },
  "node/1365822613": {
-  "checkedAt": "2026-11-18T18:26:39.142Z",
+  "checkedAt": "2026-12-21T07:25:10.055Z",
   "website": "https://www.schwabinger-reha-sport.de/",
   "features": [],
   "kassen": [
@@ -221,7 +235,7 @@
   "status": "ok"
  },
  "node/4466365095": {
-  "checkedAt": "2026-11-18T18:26:39.614Z",
+  "checkedAt": "2026-12-21T07:25:10.741Z",
   "website": "https://www.rehasportverein-hausach.de/",
   "features": [
    "funktionstraining",
@@ -245,7 +259,7 @@
   "status": "ok"
  },
  "node/7769507080": {
-  "checkedAt": "2026-11-18T18:26:40.966Z",
+  "checkedAt": "2026-12-21T07:25:12.320Z",
   "website": "http://web.rehasport-koethen.de/",
   "features": [],
   "kassen": [],
@@ -254,7 +268,7 @@
   "error": "ENOTFOUND"
  },
  "node/2000455783": {
-  "checkedAt": "2026-11-18T18:26:39.353Z",
+  "checkedAt": "2026-12-21T07:25:10.321Z",
   "website": "https://www.reha-wildeshausen.de/",
   "features": [],
   "kassen": [],
@@ -264,7 +278,7 @@
   "status": "ok"
  },
  "node/11615114066": {
-  "checkedAt": "2026-11-18T18:26:36.711Z",
+  "checkedAt": "2026-12-21T07:25:08.815Z",
   "website": "http://www.sportschule-mustang.de/Gruenau/",
   "features": [
    "herz"
@@ -280,7 +294,7 @@
   "status": "ok"
  },
  "node/8000142436": {
-  "checkedAt": "2026-11-18T18:26:41.082Z",
+  "checkedAt": "2026-12-21T07:25:12.553Z",
   "website": "https://rbbsg-moers.webnode.com/",
   "features": [],
   "kassen": [],
@@ -288,7 +302,7 @@
   "status": "http-404"
  },
  "node/10990182926": {
-  "checkedAt": "2026-11-18T18:26:36.709Z",
+  "checkedAt": "2026-12-21T07:25:08.814Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-adolph-diesterweg-schule-foerderschule",
   "features": [],
   "kassen": [],
@@ -301,17 +315,15 @@
   "status": "ok"
  },
  "node/9741001180": {
-  "checkedAt": "2026-11-18T18:26:41.975Z",
+  "checkedAt": "2026-12-21T07:25:13.881Z",
   "website": "https://www.koerper-imlot.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "finalUrl": "https://thingsreview.com/generic/korper-im-lot/",
-  "pagesChecked": 1,
-  "status": "ok"
+  "status": "http-403"
  },
  "node/13463882582": {
-  "checkedAt": "2026-11-18T18:26:38.767Z",
+  "checkedAt": "2026-12-21T07:25:10.030Z",
   "website": "https://wesel.fit/",
   "features": [],
   "kassen": [],
@@ -322,7 +334,7 @@
   "status": "ok"
  },
  "node/6900921604": {
-  "checkedAt": "2026-11-18T18:26:40.858Z",
+  "checkedAt": "2026-12-21T07:25:12.002Z",
   "website": "https://www.st-physio.de/",
   "features": [
    "neuro",
@@ -339,7 +351,7 @@
   "status": "ok"
  },
  "node/6329026573": {
-  "checkedAt": "2026-11-18T18:26:40.020Z",
+  "checkedAt": "2026-12-21T07:25:11.267Z",
   "website": "https://www.rehazentrum-helmbrechts.de/",
   "features": [
    "wasser"
@@ -353,15 +365,16 @@
   "status": "ok"
  },
  "node/8897406150": {
-  "checkedAt": "2026-11-18T18:26:41.744Z",
+  "checkedAt": "2026-12-21T07:25:13.200Z",
   "website": "https://jh-athletics.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "status": "http-503"
+  "status": "error",
+  "error": "CERT_HAS_EXPIRED"
  },
  "node/4231250105": {
-  "checkedAt": "2026-11-18T18:26:39.442Z",
+  "checkedAt": "2026-12-21T07:25:10.419Z",
   "website": "https://sportzentrum-ma.de/",
   "features": [],
   "kassen": [],
@@ -373,7 +386,7 @@
   "status": "ok"
  },
  "node/13059369048": {
-  "checkedAt": "2026-11-18T18:26:37.563Z",
+  "checkedAt": "2026-12-21T07:25:09.771Z",
   "website": "https://maxmove-fitness.de/",
   "features": [],
   "kassen": [],
@@ -383,7 +396,7 @@
   "status": "ok"
  },
  "node/7363141430": {
-  "checkedAt": "2026-11-18T18:26:40.950Z",
+  "checkedAt": "2026-12-21T07:25:12.268Z",
   "website": "https://therapie-und-trainingszentrum.de/",
   "features": [
    "neuro"
@@ -401,16 +414,16 @@
   "status": "ok"
  },
  "way/197355127": {
-  "checkedAt": "2026-11-18T18:26:43.621Z",
+  "checkedAt": "2026-12-21T07:25:15.691Z",
   "website": "https://www.praxis-sport-reha.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
   "status": "error",
-  "error": "ENOTFOUND"
+  "error": "TypeError"
  },
  "node/10738944940": {
-  "checkedAt": "2026-11-18T18:26:36.708Z",
+  "checkedAt": "2026-12-21T07:25:08.814Z",
   "website": "https://gus-hd.de/",
   "features": [
    "wasser",
@@ -428,7 +441,7 @@
   "status": "ok"
  },
  "way/148799209": {
-  "checkedAt": "2026-11-18T18:26:43.543Z",
+  "checkedAt": "2026-12-21T07:25:15.498Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/segment/zweifeldsporthalle-5?t3bookingplan%5Bbuilding%5D=56&cHash=e7d81e0acb744fa1ff59d5050a7535ef",
   "features": [],
   "kassen": [],
@@ -436,7 +449,7 @@
   "status": "http-404"
  },
  "node/8176906768": {
-  "checkedAt": "2026-11-18T18:26:41.202Z",
+  "checkedAt": "2026-12-21T07:25:12.633Z",
   "website": "https://mir-zuliebe.nrw/",
   "features": [
    "neuro"
@@ -455,7 +468,7 @@
   "status": "ok"
  },
  "node/5752481840": {
-  "checkedAt": "2026-11-18T18:26:39.742Z",
+  "checkedAt": "2026-12-21T07:25:10.886Z",
   "website": "https://www.mka-medizentrum.de/",
   "features": [
    "neuro"
@@ -470,7 +483,7 @@
   "status": "ok"
  },
  "node/6897791677": {
-  "checkedAt": "2026-11-18T18:26:40.668Z",
+  "checkedAt": "2026-12-21T07:25:11.869Z",
   "website": "https://www.praxis-wielobinski.de/",
   "features": [
    "neuro"
@@ -489,7 +502,7 @@
   "status": "ok"
  },
  "node/964921378": {
-  "checkedAt": "2026-11-18T18:26:41.971Z",
+  "checkedAt": "2026-12-21T07:25:13.560Z",
   "website": "https://www.bsg-luedinghausen.de/",
   "features": [
    "wasser",
@@ -511,7 +524,7 @@
   "status": "ok"
  },
  "node/10989907858": {
-  "checkedAt": "2026-11-18T18:26:36.708Z",
+  "checkedAt": "2026-12-21T07:25:08.814Z",
   "website": "https://atv-volkmarsdorf.de/",
   "features": [],
   "kassen": [],
@@ -522,7 +535,7 @@
   "status": "ok"
  },
  "way/1286664415": {
-  "checkedAt": "2026-11-18T18:26:42.925Z",
+  "checkedAt": "2026-12-21T07:25:14.875Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-schule-portitz-grundschule",
   "features": [],
   "kassen": [],
@@ -535,7 +548,7 @@
   "status": "ok"
  },
  "way/121182741": {
-  "checkedAt": "2026-11-18T18:26:42.885Z",
+  "checkedAt": "2026-12-21T07:25:14.864Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-humboldtschule-gymnasium",
   "features": [],
   "kassen": [],
@@ -548,7 +561,7 @@
   "status": "ok"
  },
  "relation/20776440": {
-  "checkedAt": "2026-11-18T18:26:42.497Z",
+  "checkedAt": "2026-12-21T07:25:14.561Z",
   "website": "https://ssv-hoechstaedt.de/",
   "features": [
    "wasser"
@@ -563,7 +576,7 @@
   "status": "ok"
  },
  "way/35608419": {
-  "checkedAt": "2026-11-18T18:26:45.206Z",
+  "checkedAt": "2026-12-21T07:25:18.411Z",
   "website": "https://www.th-eilbeck.de/",
   "features": [],
   "kassen": [],
@@ -574,7 +587,7 @@
   "status": "ok"
  },
  "way/136386955": {
-  "checkedAt": "2026-11-18T18:26:43.463Z",
+  "checkedAt": "2026-12-21T07:25:15.338Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/sporthalle-heinrichstrasse",
   "features": [],
   "kassen": [],
@@ -587,7 +600,7 @@
   "status": "ok"
  },
  "node/11683067292": {
-  "checkedAt": "2026-11-18T18:26:36.712Z",
+  "checkedAt": "2026-12-21T07:25:08.815Z",
   "website": "https://www.rehasport-potsdam.de/",
   "features": [
    "herz"
@@ -601,7 +614,7 @@
   "status": "ok"
  },
  "way/105783434": {
-  "checkedAt": "2026-11-18T18:26:42.606Z",
+  "checkedAt": "2026-12-21T07:25:14.607Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-franz-mehring-schule-grundschule",
   "features": [],
   "kassen": [],
@@ -614,7 +627,7 @@
   "status": "ok"
  },
  "way/241020491": {
-  "checkedAt": "2026-11-18T18:26:43.690Z",
+  "checkedAt": "2026-12-21T07:25:16.030Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-schule-paunsdorf-oberschule",
   "features": [],
   "kassen": [],
@@ -627,19 +640,16 @@
   "status": "ok"
  },
  "node/9775370097": {
-  "checkedAt": "2026-11-18T18:26:42.362Z",
+  "checkedAt": "2026-12-21T07:25:14.541Z",
   "website": "https://www.casana-mannheim.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "finalUrl": "https://www.casana.de/mannheim/",
-  "email": "info@casana.de",
-  "phone": "+4961089744500",
-  "pagesChecked": 1,
-  "status": "ok"
+  "status": "error",
+  "error": "AbortError"
  },
  "way/31134121": {
-  "checkedAt": "2026-11-18T18:26:44.273Z",
+  "checkedAt": "2026-12-21T07:25:16.084Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-74-schule-grundschule",
   "features": [],
   "kassen": [],
@@ -652,7 +662,7 @@
   "status": "ok"
  },
  "way/31134237": {
-  "checkedAt": "2026-11-18T18:26:44.294Z",
+  "checkedAt": "2026-12-21T07:25:16.741Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-kaethe-kollwitz-schule-foerderschule",
   "features": [],
   "kassen": [],
@@ -665,7 +675,7 @@
   "status": "ok"
  },
  "way/33689073": {
-  "checkedAt": "2026-11-18T18:26:45.196Z",
+  "checkedAt": "2026-12-21T07:25:17.661Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-brueder-grimm-schule-grundschule",
   "features": [],
   "kassen": [],
@@ -678,7 +688,7 @@
   "status": "ok"
  },
  "way/239286192": {
-  "checkedAt": "2026-11-18T18:26:43.649Z",
+  "checkedAt": "2026-12-21T07:25:15.795Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-kurt-biedermann-schule-foerderzentrum",
   "features": [],
   "kassen": [],
@@ -691,7 +701,7 @@
   "status": "ok"
  },
  "way/33608159": {
-  "checkedAt": "2026-11-18T18:26:44.556Z",
+  "checkedAt": "2026-12-21T07:25:17.108Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-joachim-ringelnatz-schule-grundschule",
   "features": [],
   "kassen": [],
@@ -704,7 +714,7 @@
   "status": "ok"
  },
  "way/54054229": {
-  "checkedAt": "2026-11-18T18:26:46.547Z",
+  "checkedAt": "2026-12-21T07:25:19.071Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/sporthalle-mannheimer-strasse",
   "features": [],
   "kassen": [],
@@ -717,7 +727,7 @@
   "status": "ok"
  },
  "way/82042023": {
-  "checkedAt": "2026-11-18T18:26:47.232Z",
+  "checkedAt": "2026-12-21T07:25:19.701Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-hans-kroch-schule-grundschule",
   "features": [],
   "kassen": [],
@@ -730,7 +740,7 @@
   "status": "ok"
  },
  "way/401495520": {
-  "checkedAt": "2026-11-18T18:26:45.404Z",
+  "checkedAt": "2026-12-21T07:25:18.508Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-lene-voigt-schule-oberschule",
   "features": [],
   "kassen": [],
@@ -743,7 +753,7 @@
   "status": "ok"
  },
  "way/54054228": {
-  "checkedAt": "2026-11-18T18:26:45.551Z",
+  "checkedAt": "2026-12-21T07:25:18.738Z",
   "website": "https://www.leipzig.de/freizeit-kultur-und-tourismus/sport/sportstaettenbelegung/detailseite/detailseite/schulsporthalle-friedrich-froebel-schule-grundschule",
   "features": [],
   "kassen": [],
