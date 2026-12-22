@@ -56136,5 +56136,545 @@
     "name": "Kirchendemenreuth"
    }
   }
+ },
+ {
+  "id": "extra/gesundheits-rehasport-essen-e-v-essen",
+  "cat": "reha",
+  "quelle": "https://rehasport-in-essen.de/ (2026-12-22)",
+  "tags": {
+   "name": "Gesundheits-Rehasport-Essen e.V.",
+   "addr:street": "Frohnhauser Straße",
+   "addr:housenumber": "287",
+   "addr:postcode": "45144",
+   "addr:city": "Essen",
+   "phone": "+49 201 81597716",
+   "website": "https://rehasport-in-essen.de/",
+   "email": "info@rehasport-in-essen.de"
+  },
+  "location": {
+   "lat": 51.4491923,
+   "lon": 6.9714402
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/maerkische-turngemeinde-horst-1881-e-v-mtg-horst-essen",
+  "cat": "reha",
+  "quelle": "https://mtg-horst.de/herzsport/kontakt (2026-12-22)",
+  "tags": {
+   "name": "Märkische Turngemeinde Horst 1881 e.V. (MTG Horst)",
+   "addr:street": "Schultenweg",
+   "addr:housenumber": "44",
+   "addr:postcode": "45279",
+   "addr:city": "Essen",
+   "phone": "+49 201 45354450",
+   "website": "https://mtg-horst.de/fitness-gesundheit-reha",
+   "email": "herzsport@mtg-horst.de"
+  },
+  "location": {
+   "lat": 51.4433091,
+   "lon": 7.1059857
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportgemeinschaft-essen-schoenebeck-19-68-e-v-essen",
+  "cat": "reha",
+  "quelle": "https://www.sg-schoenebeck.de/impressum.html (2026-12-22)",
+  "tags": {
+   "name": "Sportgemeinschaft Essen-Schönebeck 19/68 e.V.",
+   "addr:street": "Ardelhütte",
+   "addr:housenumber": "166b",
+   "addr:postcode": "45359",
+   "addr:city": "Essen",
+   "phone": "+49 201 675959",
+   "website": "https://www.sg-schoenebeck.de/abteilungen/rehasport.html",
+   "email": "mail@sg-schoenebeck.de"
+  },
+  "location": {
+   "lat": 51.4585933,
+   "lon": 6.9305811
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/polizei-sportverein-essen-1922-e-v-reha-sport-essen",
+  "cat": "reha",
+  "quelle": "https://www.psv-essen.de/der-sport/reha-sport/ (2026-12-22)",
+  "tags": {
+   "name": "Polizei-Sportverein Essen 1922 e.V. – Reha-Sport",
+   "addr:street": "Hufelandstraße",
+   "addr:housenumber": "55",
+   "addr:postcode": "45147",
+   "addr:city": "Essen",
+   "phone": "+49 1520 2719640",
+   "website": "https://www.psv-essen.de/der-sport/reha-sport/",
+   "email": "reha@psv-essen.de"
+  },
+  "location": {
+   "lat": 51.4348831,
+   "lon": 6.9902203
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/verein-fuer-gesundheitssport-und-sporttherapie-an--essen",
+  "cat": "reha",
+  "quelle": "https://vgsu.de/ (2026-12-22)",
+  "tags": {
+   "name": "Verein für Gesundheitssport und Sporttherapie an der Universität Duisburg-Essen e.V. (VGSU)",
+   "addr:street": "Henri-Dunant-Straße",
+   "addr:housenumber": "65",
+   "addr:postcode": "45131",
+   "addr:city": "Essen",
+   "phone": "+49 201 64959820",
+   "website": "https://vgsu.de/erwachsene-rehabilitation/"
+  },
+  "location": {
+   "lat": 51.4340242,
+   "lon": 7.0207236
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "herz",
+    "lunge",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/djk-heisingen-1920-e-v-essen",
+  "cat": "reha",
+  "quelle": "https://www.djk-heisingen.de/de/rechtliches/impressum/ (2026-12-22)",
+  "tags": {
+   "name": "DJK Heisingen 1920 e.V.",
+   "addr:street": "Heisinger Straße",
+   "addr:housenumber": "393",
+   "addr:postcode": "45259",
+   "addr:city": "Essen",
+   "phone": "+49 201 461070",
+   "website": "https://www.djk-heisingen.de/de/fitness-und-gesundheit/rehabilitationssport/",
+   "email": "info@djk-heisingen.de"
+  },
+  "location": {
+   "lat": 51.4085517,
+   "lon": 7.0602575
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/essener-seniorengemeinschaft-fuer-sport-und-freize-essen",
+  "cat": "reha",
+  "quelle": "https://www.esg-online.org/kontakt-und-impressum/ (2026-12-22)",
+  "tags": {
+   "name": "Essener Seniorengemeinschaft für Sport und Freizeit e.V. (esg)",
+   "addr:street": "Planckstraße",
+   "addr:housenumber": "42",
+   "addr:postcode": "45147",
+   "addr:city": "Essen",
+   "phone": "+49 201 2480333",
+   "website": "https://www.esg-online.org/angebote/",
+   "email": "info@esg-online.org"
+  },
+  "location": {
+   "lat": 51.4449383,
+   "lon": 6.9971448
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/interessengemeinschaft-bahnhof-kettwig-e-v-alter-b-essen",
+  "cat": "reha",
+  "quelle": "https://www.bahnhof-kettwig.de/impressum/ (2026-12-22)",
+  "tags": {
+   "name": "Interessengemeinschaft Bahnhof Kettwig e.V. (Alter Bahnhof Kettwig)",
+   "addr:street": "Ruhrtalstraße",
+   "addr:housenumber": "345",
+   "addr:postcode": "45219",
+   "addr:city": "Essen",
+   "phone": "+49 2054 939339",
+   "website": "https://www.bahnhof-kettwig.de/sport/",
+   "email": "kontakt@bahnhof-kettwig.de"
+  },
+  "location": {
+   "lat": 51.363538,
+   "lon": 6.953636
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/djk-franz-sales-haus-e-v-essen",
+  "cat": "reha",
+  "quelle": "https://www.franz-sales-haus.de/angebote/bei-uns-sport-treiben (2026-12-22)",
+  "tags": {
+   "name": "DJK Franz Sales Haus e.V.",
+   "addr:street": "Steeler Straße",
+   "addr:housenumber": "261",
+   "addr:postcode": "45138",
+   "addr:city": "Essen",
+   "phone": "+49 201 2769952",
+   "website": "https://www.franz-sales-haus.de/angebote/bei-uns-sport-treiben",
+   "email": "djk@franz-sales-haus.de"
+  },
+  "location": {
+   "lat": 51.4480044,
+   "lon": 7.0418303
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/turnverein-einigkeit-1901-e-v-essen-burgaltendorf--essen",
+  "cat": "reha",
+  "quelle": "https://www.tve-burgaltendorf.de/de/kontakt/impressum/ (2026-12-22)",
+  "tags": {
+   "name": "Turnverein Einigkeit 1901 e.V. Essen-Burgaltendorf (TVE)",
+   "addr:street": "Holteyer Straße",
+   "addr:housenumber": "29",
+   "addr:postcode": "45289",
+   "addr:city": "Essen",
+   "phone": "+49 201 570397",
+   "website": "https://www.tve-burgaltendorf.de/de/sportangebot/dauersportgruppen-fuer-mitglieder/",
+   "email": "sport@tve-burgaltendorf.de"
+  },
+  "location": {
+   "lat": 51.4181403,
+   "lon": 7.1194554
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tusem-essen-turn-und-sportverein-essen-margarethen-essen",
+  "cat": "reha",
+  "quelle": "https://tusem.de/impressum/ (2026-12-22)",
+  "tags": {
+   "name": "TUSEM Essen – Turn- und Sportverein Essen-Margarethenhöhe e.V. 1926",
+   "addr:street": "Fibelweg",
+   "addr:housenumber": "7",
+   "addr:postcode": "45149",
+   "addr:city": "Essen",
+   "phone": "+49 201 714532",
+   "website": "https://tusem.de/sgz/",
+   "email": "geschaeftsstelle@tusem.de"
+  },
+  "location": {
+   "lat": 51.428658,
+   "lon": 6.9770309
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tv-bredeney-1895-e-v-essen",
+  "cat": "reha",
+  "quelle": "https://www.tvbredeney.de/impressum.html (2026-12-22)",
+  "tags": {
+   "name": "TV Bredeney 1895 e.V.",
+   "addr:street": "Meisenburgstraße",
+   "addr:housenumber": "30",
+   "addr:postcode": "45133",
+   "addr:city": "Essen",
+   "phone": "+49 201 1775140",
+   "website": "https://www.tvbredeney.de/reha.html",
+   "email": "info@tvbredeney.de"
+  },
+  "location": {
+   "lat": 51.412777,
+   "lon": 6.9890943
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-arbeitsgemeinschaft-essen-essen",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/essen/ (2026-12-22)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW – Arbeitsgemeinschaft Essen",
+   "addr:street": "Erste Weberstraße",
+   "addr:housenumber": "28",
+   "addr:postcode": "45127",
+   "addr:city": "Essen",
+   "phone": "+49 201 82797707",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/essen/",
+   "email": "ag-essen@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 51.4599759,
+   "lon": 7.0110036
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/verein-fuer-bewegung-rehasport-und-praevention-e-v-essen",
+  "cat": "reha",
+  "quelle": "https://www.rehasport-praevention.de/uebungsstaetten/standort-essen/ (2026-12-22)",
+  "tags": {
+   "name": "Verein für Bewegung, Rehasport und Prävention e.V. – Standort Essen (Gesundheitszentrum am Markt)",
+   "addr:street": "Huestraße",
+   "addr:housenumber": "109",
+   "addr:postcode": "45309",
+   "addr:city": "Essen",
+   "phone": "+49 201 4786674",
+   "website": "https://www.rehasport-praevention.de/uebungsstaetten/standort-essen/",
+   "email": "info@tzah.de"
+  },
+  "location": {
+   "lat": 51.4848473,
+   "lon": 7.0633883
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
+ },
+ {
+  "id": "extra/rasen-und-wassersport-1925-essen-dellwig-e-v-ruwa--essen",
+  "cat": "reha",
+  "quelle": "https://www.ruwa-dellwig.de/de/sport-und-kursangebot/sgz/rehasport/ (2026-12-22)",
+  "tags": {
+   "name": "Rasen- und Wassersport 1925 Essen-Dellwig e.V. (RuWa) – RehaSport im SGZ",
+   "addr:street": "Scheppmannskamp",
+   "addr:housenumber": "6",
+   "addr:postcode": "45357",
+   "addr:city": "Essen",
+   "phone": "+49 201 31655920",
+   "website": "https://www.ruwa-dellwig.de/de/sport-und-kursangebot/sgz/rehasport/",
+   "email": "1925@ruwa-dellwig.de"
+  },
+  "location": {
+   "lat": 51.4970046,
+   "lon": 6.9332585
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62713",
+    "name": "Essen"
+   }
+  }
  }
 ]
