@@ -55599,5 +55599,542 @@
     "name": "Dortmund"
    }
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-grafenwoehr-grafenwoehr",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-weiden.de/pflege/sozialstation-grafenwoehr/sozialstation-grafenwoehr (2026-12-22)",
+  "tags": {
+   "name": "Caritas-Sozialstation Grafenwöhr",
+   "addr:street": "Am Alten Weg",
+   "addr:housenumber": "3",
+   "addr:postcode": "92655",
+   "addr:city": "Grafenwöhr",
+   "phone": "+49 9641 91126",
+   "website": "https://www.caritas-weiden.de/pflege/sozialstation-grafenwoehr/sozialstation-grafenwoehr",
+   "email": "sozialstation@caritas-grafenwoehr.de"
+  },
+  "location": {
+   "lat": 49.7169148,
+   "lon": 11.9085929
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059432",
+    "name": "Grafenwöhr"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-vohenstrauss-vohenstrauss",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-weiden.de/pflege/sozialstation-vohenstrauss/sozialstation-vohenstrauss (2026-12-22)",
+  "tags": {
+   "name": "Caritas-Sozialstation Vohenstrauß",
+   "addr:street": "Altenstadter Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "92648",
+   "addr:city": "Vohenstrauß",
+   "phone": "+49 9651 91403",
+   "website": "https://www.caritas-weiden.de/pflege/sozialstation-vohenstrauss/sozialstation-vohenstrauss",
+   "email": "sozialstation@caritas-vohenstrauss.de"
+  },
+  "location": {
+   "lat": 49.6288397,
+   "lon": 12.3368786
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059462",
+    "name": "Vohenstrauß"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-vohenstrauss-aussenstelle-fl-floss",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-weiden.de/pflege/sozialstation-vohenstrauss/sozialstation-vohenstrauss (2026-12-22)",
+  "tags": {
+   "name": "Caritas-Sozialstation Vohenstrauß – Außenstelle Floß/Flossenbürg",
+   "addr:street": "Freiherr-v.-Lichtenstern-Straße",
+   "addr:housenumber": "54",
+   "addr:postcode": "92685",
+   "addr:city": "Floß",
+   "phone": "+49 9603 91220",
+   "website": "https://www.caritas-weiden.de/pflege/sozialstation-vohenstrauss/sozialstation-vohenstrauss"
+  },
+  "location": {
+   "lat": 49.7231864,
+   "lon": 12.2781788
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059461",
+    "name": "Floß"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-herbstsonne-voelkl-und-gil-pleystein",
+  "cat": "pflege",
+  "quelle": "http://www.pflegedienst-herbstsonne.de/impressum.html (2026-12-22)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Herbstsonne (Völkl und Gilch-Wick GmbH)",
+   "addr:street": "Anton-Wurzer-Straße",
+   "addr:housenumber": "26",
+   "addr:postcode": "92714",
+   "addr:city": "Pleystein",
+   "phone": "+49 9654 1401",
+   "website": "http://www.pflegedienst-herbstsonne.de/",
+   "email": "kontakt@pflegedienst-herbstsonne.de"
+  },
+  "location": {
+   "lat": 49.649324,
+   "lon": 12.4044988
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "7": {
+    "id": "relation/2986213",
+    "name": "Pleystein (VGem)"
+   },
+   "8": {
+    "id": "relation/1059436",
+    "name": "Pleystein"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-eslarn-e-v-eslarn",
+  "cat": "pflege",
+  "quelle": "https://www.awo-eslarn.de/impressum (2026-12-22)",
+  "tags": {
+   "name": "AWO Eslarn e.V.",
+   "addr:street": "Tillyplatz",
+   "addr:housenumber": "5",
+   "addr:postcode": "92693",
+   "addr:city": "Eslarn",
+   "phone": "+49 9653 1363",
+   "website": "https://www.awo-eslarn.de/",
+   "email": "awo-eslarn@awo-eslarn.de"
+  },
+  "location": {
+   "lat": 49.5817363,
+   "lon": 12.5224916
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059453",
+    "name": "Eslarn"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/awo-eslarn-e-v-eslarn",
+  "cat": "fahrt",
+  "quelle": "https://www.awo-eslarn.de/impressum (2026-12-22)",
+  "tags": {
+   "name": "AWO Eslarn e.V.",
+   "addr:street": "Tillyplatz",
+   "addr:housenumber": "5",
+   "addr:postcode": "92693",
+   "addr:city": "Eslarn",
+   "phone": "+49 9653 1363",
+   "website": "https://www.awo-eslarn.de/",
+   "email": "awo-eslarn@awo-eslarn.de"
+  },
+  "location": {
+   "lat": 49.5817363,
+   "lon": 12.5224916
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059453",
+    "name": "Eslarn"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegeverbund-in-der-noerdl-opf-gmbh-waidhaus",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeverbund-opf.de/kontakt (2026-12-22)",
+  "tags": {
+   "name": "Ambulanter Pflegeverbund in der nördl. Opf. GmbH",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "92726",
+   "addr:city": "Waidhaus",
+   "phone": "+49 9652 82220",
+   "website": "https://www.pflegeverbund-opf.de/",
+   "email": "info@pflegeverbund-opf.de"
+  },
+  "location": {
+   "lat": 49.6411655,
+   "lon": 12.4937673
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059443",
+    "name": "Waidhaus"
+   }
+  }
+ },
+ {
+  "id": "extra/gratus-manus-ambulante-krankenpflege-waldthurn",
+  "cat": "pflege",
+  "quelle": "https://www.gratus-manus.de/kontakt (2026-12-22)",
+  "tags": {
+   "name": "gratus manus Ambulante Krankenpflege",
+   "addr:street": "Am Badeweiher",
+   "addr:housenumber": "31",
+   "addr:postcode": "92727",
+   "addr:city": "Waldthurn",
+   "phone": "+49 9657 1492",
+   "website": "https://www.gratus-manus.de/",
+   "email": "info@gratus-manus.de"
+  },
+  "location": {
+   "lat": 49.6750786,
+   "lon": 12.3351222
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059429",
+    "name": "Waldthurn"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-krankenpflege-sozialstation-der-kath-kir-neustadt-an-d",
+  "cat": "pflege",
+  "quelle": "https://pflegen-helfen-beraten.de/impressum (2026-12-22)",
+  "tags": {
+   "name": "Ambulante Krankenpflege-Sozialstation der Kath. Kirchenstiftung St. Georg Neustadt a.d. Waldnaab",
+   "addr:street": "Am Schulbühl",
+   "addr:housenumber": "8",
+   "addr:postcode": "92660",
+   "addr:city": "Neustadt an der Waldnaab",
+   "phone": "+49 9602 2399",
+   "website": "https://pflegen-helfen-beraten.de/",
+   "email": "sozialstation-new@pflegen-helfen-beraten.de"
+  },
+  "location": {
+   "lat": 49.7297785,
+   "lon": 12.1701968
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059448",
+    "name": "Neustadt an der Waldnaab"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-gloria-godlewski-mit-herz-waerme-waidhaus",
+  "cat": "pflege",
+  "quelle": "https://www.menschlich-herzlich-nah.de/impressum (2026-12-22)",
+  "tags": {
+   "name": "Pflegedienst Gloria Godlewski mit Herz & Wärme",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "92726",
+   "addr:city": "Waidhaus",
+   "phone": "+49 9652 8159503",
+   "website": "https://www.menschlich-herzlich-nah.de/",
+   "email": "info@menschlich-herzlich-nah.de"
+  },
+  "location": {
+   "lat": 49.6415331,
+   "lon": 12.4946357
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059443",
+    "name": "Waidhaus"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeoberpfalz-pmr-gmbh-pflegedienst-waldthurn-waldthurn",
+  "cat": "pflege",
+  "quelle": "https://www.pflege-oberpfalz.de/impressum/ (2026-12-22)",
+  "tags": {
+   "name": "PflegeOberpfalz PMR GmbH (Pflegedienst Waldthurn)",
+   "addr:street": "Poststraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "92727",
+   "addr:city": "Waldthurn",
+   "phone": "+49 9657 7409077",
+   "website": "https://www.pflege-oberpfalz.de/",
+   "email": "info@pflege-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.6711842,
+   "lon": 12.3323964
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059429",
+    "name": "Waldthurn"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-sozialstation-vohenstrauss-ambulante-kranken-u-vohenstrauss",
+  "cat": "pflege",
+  "quelle": "https://awo-vohenstrauss.de/impressum/ (2026-12-22)",
+  "tags": {
+   "name": "AWO Sozialstation Vohenstrauß – Ambulante Kranken- und Altenpflege (Arbeiterwohlfahrt Ortsverein Vohenstrauß e.V.)",
+   "addr:street": "Braunetsriether Weg",
+   "addr:housenumber": "34",
+   "addr:postcode": "92648",
+   "addr:city": "Vohenstrauß",
+   "phone": "+49 9651 91230",
+   "website": "https://awo-vohenstrauss.de/",
+   "email": "info@awo-voh.de"
+  },
+  "location": {
+   "lat": 49.6199379,
+   "lon": 12.3502815
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059462",
+    "name": "Vohenstrauß"
+   }
+  }
+ },
+ {
+  "id": "extra/seniorcare-gmbh-standort-weiden-alltagsbegleitung--neustadt-an-d",
+  "cat": "pflege",
+  "quelle": "https://www.seniorcare-gmbh.de/standorte/weiden/ (2026-12-22)",
+  "tags": {
+   "name": "Seniorcare GmbH – Standort Weiden (Alltagsbegleitung & Haushaltshilfe)",
+   "addr:street": "Naabstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "92660",
+   "addr:city": "Neustadt an der Waldnaab",
+   "phone": "+49 9659 6679790",
+   "website": "https://www.seniorcare-gmbh.de/standorte/weiden/",
+   "email": "weiden@seniorcare-gmbh.de"
+  },
+  "location": {
+   "lat": 49.7301841,
+   "lon": 12.16714
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059448",
+    "name": "Neustadt an der Waldnaab"
+   }
+  }
+ },
+ {
+  "id": "extra/hwf-hauswirtschaftlicher-fachservice-stadt-weiden--kirchendemenr",
+  "cat": "pflege",
+  "quelle": "https://hwf-weiden.de/kontakt/ (2026-12-22)",
+  "tags": {
+   "name": "HWF – Hauswirtschaftlicher Fachservice Stadt Weiden/Oberpfalz Nord",
+   "addr:street": "Obersdorf",
+   "addr:housenumber": "16",
+   "addr:postcode": "92665",
+   "addr:city": "Kirchendemenreuth",
+   "phone": "+49 9602 939205",
+   "website": "https://hwf-weiden.de/",
+   "email": "info@hwf-weiden.de"
+  },
+  "location": {
+   "lat": 49.765372,
+   "lon": 12.1110055
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/975339",
+    "name": "Landkreis Neustadt an der Waldnaab"
+   },
+   "8": {
+    "id": "relation/1059430",
+    "name": "Kirchendemenreuth"
+   }
+  }
  }
 ]

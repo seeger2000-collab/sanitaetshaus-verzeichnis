@@ -325,5 +325,21 @@
  "node/13015061799": {
   "postcode": "04105",
   "_quelle": "https://physiotherapie-elisabethgerlach.de/rehasport-in-leipzig-physiotherapie-elisabeth-gerlach/ (2026-12-20)"
+ },
+ "node/1735873848": {
+  "_quelle": "https://www.sozialstation-sonnenschein.de/about/ (2026-12-22)",
+  "street": "Bahnhofstraße 1",
+  "postcode": "92706",
+  "phone": "+49 9607 911555",
+  "website": "https://www.sozialstation-sonnenschein.de/",
+  "email": "info@sozialstation-sonnenschein.de",
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
  }
 }
