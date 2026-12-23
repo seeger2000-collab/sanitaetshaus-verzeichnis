@@ -56676,5 +56676,722 @@
     "name": "Essen"
    }
   }
+ },
+ {
+  "id": "extra/arv-pflegedienst-tirschenreuth-tirschenreuth",
+  "cat": "pflege",
+  "quelle": "https://www.arv-opf.de/pflege/pflegedienste (2026-12-23)",
+  "tags": {
+   "name": "ARV Pflegedienst Tirschenreuth",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "49",
+   "addr:postcode": "95643",
+   "addr:city": "Tirschenreuth",
+   "phone": "+49 9631 703520",
+   "website": "https://www.arv-opf.de/pflege/pflegedienste",
+   "email": "pflegedienst-tir@arv-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.8783219,
+   "lon": 12.3334996
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968889",
+    "name": "Tirschenreuth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/arv-pflegedienst-tirschenreuth-tirschenreuth",
+  "cat": "fahrt",
+  "quelle": "https://www.arv-opf.de/pflege/pflegedienste (2026-12-23)",
+  "tags": {
+   "name": "ARV Pflegedienst Tirschenreuth",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "49",
+   "addr:postcode": "95643",
+   "addr:city": "Tirschenreuth",
+   "phone": "+49 9631 703520",
+   "website": "https://www.arv-opf.de/pflege/pflegedienste",
+   "email": "pflegedienst-tir@arv-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.8783219,
+   "lon": 12.3334996
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968889",
+    "name": "Tirschenreuth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/arv-pflegedienst-erbendorf-erbendorf",
+  "cat": "pflege",
+  "quelle": "https://www.arv-opf.de/pflege/pflegedienste (2026-12-23)",
+  "tags": {
+   "name": "ARV Pflegedienst Erbendorf",
+   "addr:street": "Im Gewerbepark",
+   "addr:housenumber": "3a",
+   "addr:postcode": "92681",
+   "addr:city": "Erbendorf",
+   "phone": "+49 9682 9156860",
+   "website": "https://www.arv-opf.de/pflege/pflegedienste",
+   "email": "pflegedienst-erb@arv-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.8329296,
+   "lon": 12.063808
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/975241",
+    "name": "Erbendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/arv-pflegedienst-erbendorf-erbendorf",
+  "cat": "fahrt",
+  "quelle": "https://www.arv-opf.de/pflege/pflegedienste (2026-12-23)",
+  "tags": {
+   "name": "ARV Pflegedienst Erbendorf",
+   "addr:street": "Im Gewerbepark",
+   "addr:housenumber": "3a",
+   "addr:postcode": "92681",
+   "addr:city": "Erbendorf",
+   "phone": "+49 9682 9156860",
+   "website": "https://www.arv-opf.de/pflege/pflegedienste",
+   "email": "pflegedienst-erb@arv-oberpfalz.de"
+  },
+  "location": {
+   "lat": 49.8329296,
+   "lon": 12.063808
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/975241",
+    "name": "Erbendorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/awo-ambulante-krankenpflege-mitterteich-awo-kreisv-mitterteich",
+  "cat": "pflege",
+  "quelle": "https://www.awo-tir.de/seite/779900/unser-pflegeteam.html (2026-12-23)",
+  "tags": {
+   "name": "AWO Ambulante Krankenpflege Mitterteich (AWO Kreisverband Tirschenreuth e.V.)",
+   "addr:street": "Marktredwitzer Straße",
+   "addr:housenumber": "57a",
+   "addr:postcode": "95666",
+   "addr:city": "Mitterteich",
+   "phone": "+49 9633 9346430",
+   "website": "https://www.awo-tir.de/seite/779893/ambulante-krankenpflege.html",
+   "email": "kontakt@awo-mitterteich.de"
+  },
+  "location": {
+   "lat": 49.9486195,
+   "lon": 12.2261219
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981016",
+    "name": "Mitterteich (VGem)"
+   },
+   "8": {
+    "id": "relation/975234",
+    "name": "Mitterteich"
+   }
+  }
+ },
+ {
+  "id": "extra/elisabethenverein-tirschenreuth-ambulante-krankenp-tirschenreuth",
+  "cat": "pflege",
+  "quelle": "https://elisabethenverein.de/impressum (2026-12-23)",
+  "tags": {
+   "name": "Elisabethenverein Tirschenreuth – Ambulante Krankenpflege (Caritas)",
+   "addr:street": "Hospitalstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "95643",
+   "addr:city": "Tirschenreuth",
+   "phone": "+49 9631 79130",
+   "website": "https://elisabethenverein.de/",
+   "email": "info@elisabethenverein.de"
+  },
+  "location": {
+   "lat": 49.8798768,
+   "lon": 12.3362284
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968889",
+    "name": "Tirschenreuth"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-st-elisabeth-mitterteich-t-mitterteich",
+  "cat": "pflege",
+  "quelle": "https://www.altenheim-konnersreuth.de/kontakt (2026-12-23)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst St. Elisabeth Mitterteich (Theresianum, Deutscher Orden)",
+   "addr:street": "Kirchplatz",
+   "addr:housenumber": "3",
+   "addr:postcode": "95666",
+   "addr:city": "Mitterteich",
+   "phone": "+49 9633 4490",
+   "website": "https://www.altenheim-konnersreuth.de/pflegedienst",
+   "email": "st-elisabeth.mitterteich@deutscher-orden.de"
+  },
+  "location": {
+   "lat": 49.9508187,
+   "lon": 12.242504
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981016",
+    "name": "Mitterteich (VGem)"
+   },
+   "8": {
+    "id": "relation/975234",
+    "name": "Mitterteich"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-tirschenreuth-brk-kreisverban-tirschenreuth",
+  "cat": "pflege",
+  "quelle": "https://www.kvtirschenreuth.brk.de/footer-menue-deutsch/service/impressum.html (2026-12-23)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Tirschenreuth (BRK-Kreisverband Tirschenreuth)",
+   "addr:street": "Egerstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "95643",
+   "addr:city": "Tirschenreuth",
+   "phone": "+49 9631 2222",
+   "website": "https://www.kvtirschenreuth.brk.de/angebote/betreuung-und-pflege/ambulante-pflege.html",
+   "email": "info@kvtirschenreuth.brk.de"
+  },
+  "location": {
+   "lat": 49.8860147,
+   "lon": 12.3464826
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968889",
+    "name": "Tirschenreuth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-tirschenreuth-brk-kreisverban-tirschenreuth",
+  "cat": "fahrt",
+  "quelle": "https://www.kvtirschenreuth.brk.de/footer-menue-deutsch/service/impressum.html (2026-12-23)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Tirschenreuth (BRK-Kreisverband Tirschenreuth)",
+   "addr:street": "Egerstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "95643",
+   "addr:city": "Tirschenreuth",
+   "phone": "+49 9631 2222",
+   "website": "https://www.kvtirschenreuth.brk.de/angebote/betreuung-und-pflege/ambulante-pflege.html",
+   "email": "info@kvtirschenreuth.brk.de"
+  },
+  "location": {
+   "lat": 49.8860147,
+   "lon": 12.3464826
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968889",
+    "name": "Tirschenreuth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/curanitas-gbr-ambulanter-pflegedienst-kemnath",
+  "cat": "pflege",
+  "quelle": "https://curanitas.de/kontakt/ (2026-12-23)",
+  "tags": {
+   "name": "Curanitas GbR – Ambulanter Pflegedienst",
+   "addr:street": "Alte Amberger Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "95478",
+   "addr:city": "Kemnath",
+   "phone": "+49 9642 5169954",
+   "website": "https://curanitas.de/",
+   "email": "info@curanitas.de"
+  },
+  "location": {
+   "lat": 49.865718,
+   "lon": 11.8886989
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981014",
+    "name": "Kemnath (VGem)"
+   },
+   "8": {
+    "id": "relation/975236",
+    "name": "Kemnath"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/curanitas-gbr-ambulanter-pflegedienst-kemnath",
+  "cat": "fahrt",
+  "quelle": "https://curanitas.de/kontakt/ (2026-12-23)",
+  "tags": {
+   "name": "Curanitas GbR – Ambulanter Pflegedienst",
+   "addr:street": "Alte Amberger Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "95478",
+   "addr:city": "Kemnath",
+   "phone": "+49 9642 5169954",
+   "website": "https://curanitas.de/",
+   "email": "info@curanitas.de"
+  },
+  "location": {
+   "lat": 49.865718,
+   "lon": 11.8886989
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981014",
+    "name": "Kemnath (VGem)"
+   },
+   "8": {
+    "id": "relation/975236",
+    "name": "Kemnath"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/das-ambulante-pflegeteam-martina-gruber-tirschenreuth",
+  "cat": "pflege",
+  "quelle": "https://www.das-ambulante-pflegeteam-gruber.de/impressum (2026-12-23)",
+  "tags": {
+   "name": "Das ambulante Pflegeteam Martina Gruber",
+   "addr:street": "Dammstraße",
+   "addr:housenumber": "11",
+   "addr:postcode": "95643",
+   "addr:city": "Tirschenreuth",
+   "phone": "+49 9631 799328",
+   "website": "https://www.das-ambulante-pflegeteam-gruber.de/",
+   "email": "info@das-ambulante-pflegeteam-gruber.de"
+  },
+  "location": {
+   "lat": 49.8806105,
+   "lon": 12.3398684
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968889",
+    "name": "Tirschenreuth"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeteam-kemnath-pflegeteam-franken-kemnath",
+  "cat": "pflege",
+  "quelle": "https://pflegeteam-kemnath.de/kontakt/ (2026-12-23)",
+  "tags": {
+   "name": "Pflegeteam Kemnath (Pflegeteam Franken)",
+   "addr:street": "Hinter dem Kloster",
+   "addr:housenumber": "12",
+   "addr:postcode": "95478",
+   "addr:city": "Kemnath",
+   "phone": "+49 9642 7034953",
+   "website": "https://pflegeteam-kemnath.de/",
+   "email": "info@pflegeteam-kemnath.de"
+  },
+  "location": {
+   "lat": 49.8738792,
+   "lon": 11.8935252
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981014",
+    "name": "Kemnath (VGem)"
+   },
+   "8": {
+    "id": "relation/975236",
+    "name": "Kemnath"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-der-privatpflege-und-klini-kemnath",
+  "cat": "pflege",
+  "quelle": "https://www.privatpflege-rossmann.de/kontakt (2026-12-23)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst der Privatpflege und Klinikpersonal Roßmann GmbH",
+   "addr:street": "Stadtplatz",
+   "addr:housenumber": "32",
+   "addr:postcode": "95478",
+   "addr:city": "Kemnath",
+   "phone": "+49 9642 7037030",
+   "website": "https://www.privatpflege-rossmann.de/",
+   "email": "info@privatpflege-rossmann.de"
+  },
+  "location": {
+   "lat": 49.8704335,
+   "lon": 11.8890891
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981014",
+    "name": "Kemnath (VGem)"
+   },
+   "8": {
+    "id": "relation/975236",
+    "name": "Kemnath"
+   }
+  }
+ },
+ {
+  "id": "extra/karbstein-care-ambulante-intensivpflege-mitterteich",
+  "cat": "pflege",
+  "quelle": "https://www.karbstein.care/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "Karbstein Care – Ambulante Intensivpflege",
+   "addr:street": "Großbüchlberger Straße",
+   "addr:housenumber": "23",
+   "addr:postcode": "95666",
+   "addr:city": "Mitterteich",
+   "phone": "+49 9633 9237010",
+   "website": "https://www.karbstein.care/intensivpflege-zuhause/",
+   "email": "post@karbstein.care"
+  },
+  "location": {
+   "lat": 49.9519663,
+   "lon": 12.2387409
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "7": {
+    "id": "relation/2981016",
+    "name": "Mitterteich (VGem)"
+   },
+   "8": {
+    "id": "relation/975234",
+    "name": "Mitterteich"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-pflege-lavie-ug-haftungsbeschraenkt-waldsassen",
+  "cat": "pflege",
+  "quelle": "https://ambulantepflege-lavie.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "Ambulante Pflege LaVie UG (haftungsbeschränkt)",
+   "addr:street": "Konnersreuther Straße",
+   "addr:housenumber": "6g",
+   "addr:postcode": "95652",
+   "addr:city": "Waldsassen",
+   "phone": "+49 9632 6708225",
+   "website": "https://ambulantepflege-lavie.de/",
+   "email": "verwaltung@ambulantepflege-lavie.de"
+  },
+  "location": {
+   "lat": 50.0049651,
+   "lon": 12.2944436
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62575",
+    "name": "Landkreis Tirschenreuth"
+   },
+   "8": {
+    "id": "relation/968887",
+    "name": "Waldsassen"
+   }
+  }
+ },
+ {
+  "id": "extra/sozialteam-pflegemobil-weiden-weiden-in-der-oberpfalz",
+  "cat": "pflege",
+  "quelle": "https://www.sozialteam.de/standorte/weiden-senioren (2026-12-23)",
+  "tags": {
+   "name": "Sozialteam PflegeMobil Weiden",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "37",
+   "addr:postcode": "92637",
+   "addr:city": "Weiden in der Oberpfalz",
+   "phone": "+49 961 7878490",
+   "website": "https://www.sozialteam.de/standorte/weiden-senioren/pflegemobil-weiden",
+   "email": "pm.weiden@sozialteam.de"
+  },
+  "location": {
+   "lat": 49.6714411,
+   "lon": 12.1556486
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17596",
+    "name": "Oberpfalz"
+   },
+   "6": {
+    "id": "relation/62554",
+    "name": "Weiden in der Oberpfalz"
+   }
+  }
  }
 ]
