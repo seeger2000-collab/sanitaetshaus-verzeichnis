@@ -57393,5 +57393,991 @@
     "name": "Weiden in der Oberpfalz"
    }
   }
+ },
+ {
+  "id": "extra/atsv-sebaldsbrueck-von-1905-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://atsv-sebaldsbrueck.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "ATSV Sebaldsbrück von 1905 e.V.",
+   "addr:street": "Sebaldstraße",
+   "addr:housenumber": "3a",
+   "addr:postcode": "28309",
+   "addr:city": "Bremen",
+   "phone": "+49 421 414059",
+   "website": "https://atsv-sebaldsbrueck.de/kursangebote/rehabilitationssport/",
+   "email": "info@atsv-sebaldsbrueck.de"
+  },
+  "location": {
+   "lat": 53.061297,
+   "lon": 8.894044
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/allgemeiner-turn-und-sportverein-habenhausen-e-v-a-bremen",
+  "cat": "reha",
+  "quelle": "https://atsvhabenhausen.de/abteilungen/reha-sport/ (2026-12-23)",
+  "tags": {
+   "name": "Allgemeiner Turn- und Sportverein Habenhausen e.V. (ATSV Habenhausen)",
+   "addr:street": "Kästnerstraße",
+   "addr:housenumber": "35",
+   "addr:postcode": "28279",
+   "addr:city": "Bremen",
+   "phone": "+49 421 8306120",
+   "website": "https://atsvhabenhausen.de/abteilungen/reha-sport/",
+   "email": "info@atsvhabenhausen.de"
+  },
+  "location": {
+   "lat": 53.0528138,
+   "lon": 8.8485186
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/bremen-1860-turn-und-sportverein-bremen-von-1860-bremen",
+  "cat": "reha",
+  "quelle": "https://bremen1860.de/sportarten/reha-sport/ (2026-12-23)",
+  "tags": {
+   "name": "Bremen 1860 (Turn- und Sportverein Bremen von 1860)",
+   "addr:street": "Baumschulenweg",
+   "addr:housenumber": "6",
+   "addr:postcode": "28213",
+   "addr:city": "Bremen",
+   "phone": "+49 421 2025232",
+   "website": "https://bremen1860.de/sportarten/reha-sport/",
+   "email": "reha@bremen1860.de"
+  },
+  "location": {
+   "lat": 53.0949377,
+   "lon": 8.8440749
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/bremer-hockey-club-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.bremerhockeyclub.de/impressum (2026-12-23)",
+  "tags": {
+   "name": "Bremer Hockey-Club e.V.",
+   "addr:street": "Heinrich-Baden-Weg",
+   "addr:housenumber": "25",
+   "addr:postcode": "28355",
+   "addr:city": "Bremen",
+   "phone": "+49 421 33650010",
+   "website": "https://www.bremerhockeyclub.de/fitness/senioren-rehasport"
+  },
+  "location": {
+   "lat": 53.0804918,
+   "lon": 8.9278356
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/christlicher-sportverein-fit-fuers-leben-e-v-csv-b-bremen",
+  "cat": "reha",
+  "quelle": "https://wp.csv-bremen.de/sportarten/reha-sport/ (2026-12-23)",
+  "tags": {
+   "name": "Christlicher Sportverein „Fit fürs Leben“ e.V. (CSV Bremen)",
+   "addr:street": "Schwarzer Weg",
+   "addr:housenumber": "94a",
+   "addr:postcode": "28239",
+   "addr:city": "Bremen",
+   "phone": "+49 421 6190150",
+   "website": "https://wp.csv-bremen.de/sportarten/reha-sport/",
+   "email": "info@csv-bremen.de"
+  },
+  "location": {
+   "lat": 53.1272174,
+   "lon": 8.7554446
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/bremer-sportfreunde-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.rehasportbremen.de/ (2026-12-23)",
+  "tags": {
+   "name": "Bremer Sportfreunde e.V.",
+   "addr:street": "Wilhelm-Leuschner-Straße",
+   "addr:housenumber": "27",
+   "addr:postcode": "28329",
+   "addr:city": "Bremen",
+   "phone": "+49 151 45555400",
+   "website": "https://www.rehasportbremen.de/",
+   "email": "info@rehasportbremen.de"
+  },
+  "location": {
+   "lat": 53.0758549,
+   "lon": 8.8859198
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/landesbetriebssportverband-bremen-e-v-lbsv-bremen",
+  "cat": "reha",
+  "quelle": "https://lbsv-bremen.de/sportarten/rehasport/ (2026-12-23)",
+  "tags": {
+   "name": "Landesbetriebssportverband Bremen e.V. (LBSV)",
+   "addr:street": "Volkmannstraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "28201",
+   "addr:city": "Bremen",
+   "phone": "+49 421 555021",
+   "website": "https://lbsv-bremen.de/sportarten/rehasport/",
+   "email": "info@lbsv-bremen.de"
+  },
+  "location": {
+   "lat": 53.0552198,
+   "lon": 8.8078297
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/reha-und-gesundheitssport-bremen-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://reha-gesundheit-bremen.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "Reha- und Gesundheitssport Bremen e.V.",
+   "addr:street": "Fleetrade",
+   "addr:housenumber": "51",
+   "addr:postcode": "28207",
+   "addr:city": "Bremen",
+   "phone": "+49 421 69546072",
+   "website": "https://reha-gesundheit-bremen.de/kurse/",
+   "email": "reha-und-gesundheit@gmx.de"
+  },
+  "location": {
+   "lat": 53.0646694,
+   "lon": 8.8639324
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/physiopraxis-bannas-von-der-wehl-rehasport-im-vier-bremen",
+  "cat": "reha",
+  "quelle": "https://physio-bannas.de/ (2026-12-23)",
+  "tags": {
+   "name": "Physiopraxis Bannas & von der Wehl (Rehasport im Viertel e.V.)",
+   "addr:street": "Brunnenstraße",
+   "addr:housenumber": "15/16",
+   "addr:postcode": "28203",
+   "addr:city": "Bremen",
+   "phone": "+49 421 700093",
+   "website": "https://physio-bannas.de/",
+   "email": "info@physio-bannas.de"
+  },
+  "location": {
+   "lat": 53.0715785,
+   "lon": 8.8278663
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/sportgemeinschaft-bremen-ost-e-v-sgbo-bremen",
+  "cat": "reha",
+  "quelle": "https://sgbo.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "Sportgemeinschaft Bremen-Ost e.V. (SGBO)",
+   "addr:street": "Arberger Heerstraße",
+   "addr:housenumber": "111",
+   "addr:postcode": "28307",
+   "addr:city": "Bremen",
+   "phone": "+49 421 480437",
+   "website": "https://sgbo.de/service/rehasport/",
+   "email": "info@sgbo.de"
+  },
+  "location": {
+   "lat": 53.0381493,
+   "lon": 8.9263261
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportverein-grambke-oslebshausen-e-v-svgo-bremen",
+  "cat": "reha",
+  "quelle": "https://www.svgo-bremen.de/impressum (2026-12-23)",
+  "tags": {
+   "name": "Sportverein Grambke-Oslebshausen e.V. (SVGO)",
+   "addr:street": "Sperberstraße",
+   "addr:housenumber": "3/5",
+   "addr:postcode": "28239",
+   "addr:city": "Bremen",
+   "phone": "+49 421 6449361",
+   "website": "https://www.svgo-bremen.de/sportangebot/zur-uebersicht/sportangebot-detailseite/gesundheitssport",
+   "email": "info@svgo-bremen.de"
+  },
+  "location": {
+   "lat": 53.1335931,
+   "lon": 8.7442926
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-lesum-burgdamm-von-1876-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tsv-lesum.de/impressum.html (2026-12-23)",
+  "tags": {
+   "name": "TSV Lesum-Burgdamm von 1876 e.V.",
+   "addr:street": "Hindenburgstraße",
+   "addr:housenumber": "46A",
+   "addr:postcode": "28717",
+   "addr:city": "Bremen",
+   "phone": "+49 421 637290",
+   "website": "https://www.tsv-lesum.de/abteilungen/reha-sport.html",
+   "email": "info@tsv-lesum.de"
+  },
+  "location": {
+   "lat": 53.169675,
+   "lon": 8.6880031
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tv-bremen-walle-1875-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tv1875.de/impressum (2026-12-23)",
+  "tags": {
+   "name": "TV Bremen-Walle 1875 e.V.",
+   "addr:street": "Hans-Böckler-Straße",
+   "addr:housenumber": "1a",
+   "addr:postcode": "28217",
+   "addr:city": "Bremen",
+   "phone": "+49 421 3807733",
+   "website": "https://www.tv1875.de/fitness-gesundheit/reha-sport",
+   "email": "info@tv1875.de"
+  },
+  "location": {
+   "lat": 53.0860371,
+   "lon": 8.7942529
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/turn-und-rasensportverein-bremen-e-v-tura-bremen-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tura-bremen.de/impressum.html (2026-12-23)",
+  "tags": {
+   "name": "Turn- und Rasensportverein Bremen e.V. (TURA Bremen)",
+   "addr:street": "Lissaer Straße",
+   "addr:housenumber": "60",
+   "addr:postcode": "28237",
+   "addr:city": "Bremen",
+   "phone": "+49 421 613410",
+   "website": "https://www.tura-bremen.de/gesundheitswerkstatt.html",
+   "email": "info@tura-bremen.de"
+  },
+  "location": {
+   "lat": 53.1156245,
+   "lon": 8.7731865
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/tsv-osterholz-tenever-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.otbremen.de/de/rechtliches/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "TSV Osterholz-Tenever e.V.",
+   "addr:street": "Walliser Straße",
+   "addr:housenumber": "119",
+   "addr:postcode": "28325",
+   "addr:city": "Bremen",
+   "phone": "+49 421 425471",
+   "website": "https://www.otbremen.de/de/sportangebot/sportangebote-und-abteilungen/gesundheitssport/trainingsgruppen/reha-herzsport/",
+   "email": "ot@otbremen.de"
+  },
+  "location": {
+   "lat": 53.0694799,
+   "lon": 8.9551957
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-komet-arsten-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tus-komet-arsten.de/kurse/reha-sport/ (2026-12-23)",
+  "tags": {
+   "name": "TuS Komet Arsten e.V.",
+   "addr:street": "Egon-Kähler-Straße",
+   "addr:housenumber": "145",
+   "addr:postcode": "28279",
+   "addr:city": "Bremen",
+   "phone": "+49 421 82820211",
+   "website": "https://www.tus-komet-arsten.de/kurse/reha-sport/",
+   "email": "reha@tuskometarsten.de"
+  },
+  "location": {
+   "lat": 53.0267293,
+   "lon": 8.8340265
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-eiche-horn-von-1899-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.eiche-horn.de/der-verein/impressum.html (2026-12-23)",
+  "tags": {
+   "name": "Turnverein Eiche Horn von 1899 e.V.",
+   "addr:street": "Berckstraße",
+   "addr:housenumber": "87",
+   "addr:postcode": "28359",
+   "addr:city": "Bremen",
+   "phone": "+49 421 231010",
+   "website": "https://www.eiche-horn.de/fitness-studio/rehasport-t-rena.html",
+   "email": "maximum@eiche-horn.de"
+  },
+  "location": {
+   "lat": 53.0966,
+   "lon": 8.883383
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/turnverein-oberneuland-e-v-tvo-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tv-oberneuland.de/sportart/reha-sport/ (2026-12-23)",
+  "tags": {
+   "name": "Turnverein Oberneuland e.V. (TVO)",
+   "addr:street": "Vinnenweg",
+   "addr:housenumber": "91",
+   "addr:postcode": "28355",
+   "addr:city": "Bremen",
+   "phone": "+49 421 259272",
+   "website": "https://www.tv-oberneuland.de/sportart/reha-sport/",
+   "email": "tvo@tv-oberneuland.de"
+  },
+  "location": {
+   "lat": 53.080888,
+   "lon": 8.9325047
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/vegesacker-turnverein-von-1861-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://vegesacker-tv.de/sportangebote/reha-herzsport/ (2026-12-23)",
+  "tags": {
+   "name": "Vegesacker Turnverein von 1861 e.V.",
+   "addr:street": "Gerhard-Rohlfs-Straße",
+   "addr:housenumber": "47",
+   "addr:postcode": "28757",
+   "addr:city": "Bremen",
+   "phone": "+49 421 656868",
+   "website": "https://vegesacker-tv.de/sportangebote/reha-herzsport/",
+   "email": "info@vegesacker-tv.de"
+  },
+  "location": {
+   "lat": 53.1749617,
+   "lon": 8.6131458
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/turn-und-sportverein-huchting-von-1904-e-v-tus-huc-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tus-huchting.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "Turn- und Sportverein Huchting von 1904 e.V. (TuS Huchting)",
+   "addr:street": "Obervielander Straße",
+   "addr:housenumber": "76",
+   "addr:postcode": "28259",
+   "addr:city": "Bremen",
+   "phone": "+49 421 585588",
+   "website": "https://www.tus-huchting.de/reha/",
+   "email": "info@tus-huchting.de"
+  },
+  "location": {
+   "lat": 53.0525582,
+   "lon": 8.7287128
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/selbsthilfegruppe-osteoporose-bremen-e-v-shgo-brem-bremen",
+  "cat": "reha",
+  "quelle": "https://www.osteoporose-bremen.com/funktionstraining (2026-12-23)",
+  "tags": {
+   "name": "Selbsthilfegruppe Osteoporose Bremen e.V. (SHGO Bremen)",
+   "addr:street": "Leinestraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "28199",
+   "addr:city": "Bremen",
+   "phone": "+49 421 5486711",
+   "website": "https://www.osteoporose-bremen.com/funktionstraining",
+   "email": "info@osteoporose-bremen.com"
+  },
+  "location": {
+   "lat": 53.0699505,
+   "lon": 8.8020592
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/patty-s-gym-fitnessstudio-fuer-frauen-bremen",
+  "cat": "reha",
+  "quelle": "https://www.pattysgym.de/impressum.html (2026-12-23)",
+  "tags": {
+   "name": "Patty's Gym – Fitnessstudio für Frauen",
+   "addr:street": "Münchener Straße",
+   "addr:housenumber": "142/144",
+   "addr:postcode": "28215",
+   "addr:city": "Bremen",
+   "phone": "+49 421 43741122",
+   "website": "https://www.pattysgym.de/kurse.html",
+   "email": "fitness@pattysgym.de"
+  },
+  "location": {
+   "lat": 53.0945998,
+   "lon": 8.8008043
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/skip-rehasport-e-v-bremen-bremen",
+  "cat": "reha",
+  "quelle": "https://skip-rehasport.de/ (2026-12-23)",
+  "tags": {
+   "name": "SKIP Rehasport e.V. Bremen",
+   "addr:street": "Bremer Heerstraße",
+   "addr:housenumber": "8b",
+   "addr:postcode": "28719",
+   "addr:city": "Bremen",
+   "phone": "+49 421 641688",
+   "website": "https://skip-rehasport.de/",
+   "email": "info@skip-rehasport.de"
+  },
+  "location": {
+   "lat": 53.1671217,
+   "lon": 8.7022464
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/drk-kreisverband-bremen-e-v-zentrum-fuer-gesundhei-bremen",
+  "cat": "reha",
+  "quelle": "https://www.drk-bremen.de/fitness-kurse/reha-sport/ (2026-12-23)",
+  "tags": {
+   "name": "DRK-Kreisverband Bremen e.V. – Zentrum für Gesundheitsförderung",
+   "addr:street": "Löwenhof",
+   "addr:housenumber": "1",
+   "addr:postcode": "28217",
+   "addr:city": "Bremen",
+   "phone": "+49 421 34030",
+   "website": "https://www.drk-bremen.de/fitness-kurse/reha-sport/",
+   "email": "gesundheitsfoerderung@drk-bremen.de"
+  },
+  "location": {
+   "lat": 53.085027,
+   "lon": 8.7897635
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/diako-gesundheitsimpulse-ev-diakonie-krankenhaus-b-bremen",
+  "cat": "reha",
+  "quelle": "https://www.diakobremen.de/kontakt/ (2026-12-23)",
+  "tags": {
+   "name": "DIAKO Gesundheitsimpulse (Ev. Diakonie-Krankenhaus Bremen)",
+   "addr:street": "Gröpelinger Heerstraße",
+   "addr:housenumber": "406",
+   "addr:postcode": "28239",
+   "addr:city": "Bremen",
+   "phone": "+49 421 61022101",
+   "website": "https://www.diakobremen.de/diako-gesundheitsimpulse/bewegung/reha-sport/",
+   "email": "gesundheitsimpulse@diako-bremen.de"
+  },
+  "location": {
+   "lat": 53.1258855,
+   "lon": 8.7453869
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
+ },
+ {
+  "id": "extra/luessumer-sportverein-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://luessumer-sv.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "Lüssumer Sportverein e.V.",
+   "addr:street": "Jagdweg",
+   "addr:housenumber": "16",
+   "addr:postcode": "28779",
+   "addr:city": "Bremen",
+   "phone": "+49 421 603790",
+   "website": "https://luessumer-sv.de/gesundheitssport/",
+   "email": "sport@luessumer-sv.de"
+  },
+  "location": {
+   "lat": 53.2057188,
+   "lon": 8.5750897
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-st-magnus-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.tsv-stmagnus.de/impressum/ (2026-12-23)",
+  "tags": {
+   "name": "TSV St. Magnus e.V.",
+   "addr:street": "Hasenhöft",
+   "addr:housenumber": "10",
+   "addr:postcode": "28759",
+   "addr:city": "Bremen",
+   "phone": "+49 421 6207666",
+   "website": "https://www.tsv-stmagnus.de/sportangebot/koronarsport/",
+   "email": "info@tsv-stmagnus.de"
+  },
+  "location": {
+   "lat": 53.1700944,
+   "lon": 8.6608122
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-landesverband-bremen-e-v-bremen",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-bremen.de/kontakt/geschaeftstelle-bremen/ (2026-12-23)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga Landesverband Bremen e.V.",
+   "addr:street": "Jakobistraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "28195",
+   "addr:city": "Bremen",
+   "phone": "+49 421 16895200",
+   "website": "https://www.rheuma-liga-bremen.de/rheuma-aktiv/warmwassergymnastik/",
+   "email": "info@rheuma-liga-bremen.de"
+  },
+  "location": {
+   "lat": 53.0798989,
+   "lon": 8.8023397
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehazentrum-bremen-gmbh-aktivgesund-bremen",
+  "cat": "reha",
+  "quelle": "https://rehazentrum-bremen.de/ (2026-12-23)",
+  "tags": {
+   "name": "RehaZentrum Bremen GmbH – AktivGesund",
+   "addr:street": "Senator-Weßling-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "28277",
+   "addr:city": "Bremen",
+   "phone": "+49 421 806063",
+   "website": "https://rehazentrum-bremen.de/leistungen/herzsport/",
+   "email": "info@rehazentrum-bremen.de"
+  },
+  "location": {
+   "lat": 53.0357981,
+   "lon": 8.8187376
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/mrs-vita-sport-und-rehazentrum-fuer-frauen-bremen",
+  "cat": "reha",
+  "quelle": "https://www.mrsvita.de/ (2026-12-23)",
+  "tags": {
+   "name": "Mrs. Vita Sport- und Rehazentrum für Frauen",
+   "addr:street": "Kapitän-Dallmann-Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "28779",
+   "addr:city": "Bremen",
+   "phone": "+49 421 6028434",
+   "website": "https://www.mrsvita.de/"
+  },
+  "location": {
+   "lat": 53.1821206,
+   "lon": 8.5722221
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62718",
+    "name": "Bremen"
+   },
+   "6": {
+    "id": "relation/62559",
+    "name": "Bremen"
+   }
+  }
  }
 ]
