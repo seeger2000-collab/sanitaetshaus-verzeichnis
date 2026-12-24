@@ -43,3 +43,9 @@ export const ANALYTICS = {
 // JS 8.12.2026 (Qualitäts-Check Punkt 6): Apotheken und Hausärzte liegen am weitesten vom Kern „Hilfsmittel und Pflege“
 // und treffen auf sehr starke Konkurrenz. Für Besucher bleiben die Seiten erreichbar. Nach der Erholung einzeln wieder freigeben.
 export const NOINDEX_CATS: string[] = ['apotheke', 'arzt'];
+
+// Ab wie vielen Einträgen im Ort eine Orts-, Stadt- oder Leistungsseite in den Google-Index darf.
+// 27.11.2026: 3 (JS). 24.12.2026: 5, weil Google die Seite seit 29.10.2026 kaum zeigt und von rund 3.000 Ortsseiten
+// über die Hälfte nur 3 oder 4 Einträge hatte (Wunsch JS: „nicht wegen der vielen kleinen Seiten ausgeschlossen werden“).
+// Für Besucher bleiben alle Seiten erreichbar. Nach der Erholung schrittweise wieder senken.
+export const INDEX_MIN_EINTRAEGE = 5;

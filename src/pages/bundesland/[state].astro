@@ -8,9 +8,10 @@ export function getStaticPaths() {
 const { state } = Astro.props;
 const list = cities.filter((c) => c.state === state.name).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'de'));
 const inState = shops.filter((s) => s.state === state.name);
+// noindex (24.12.2026): nur eine Liste von Ortsnamen, kaum eigener Inhalt. Links bleiben (follow).
 const feats = features.map((f) => ({ ...f, n: inState.filter((s) => s.features.includes(f.key)).length })).filter((f) => f.n > 0);
 ---
-<Base title={`Sanitätshäuser in ${state.name}: Adressen nach Ort`} description={`Sanitätshäuser in ${state.name} nach Städten und Gemeinden, mit Leistungen wie Hausbesuch, Kompression und Reha-Technik.`} crumbs={[{ href: '/bundesland/', label: 'Bundesländer' }, { href: `/bundesland/${state.slug}/`, label: state.name }]} jsonLd={[{ '@context': 'https://schema.org', '@type': 'ItemList', name: `Sanitätshäuser in ${state.name}`, itemListElement: list.slice(0, 50).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, url: new URL(u(`/stadt/${c.slug}/`), Astro.site).href })) }]}>
+<Base noindex title={`Sanitätshäuser in ${state.name}: Adressen nach Ort`} description={`Sanitätshäuser in ${state.name} nach Städten und Gemeinden, mit Leistungen wie Hausbesuch, Kompression und Reha-Technik.`} crumbs={[{ href: '/bundesland/', label: 'Bundesländer' }, { href: `/bundesland/${state.slug}/`, label: state.name }]} jsonLd={[{ '@context': 'https://schema.org', '@type': 'ItemList', name: `Sanitätshäuser in ${state.name}`, itemListElement: list.slice(0, 50).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, url: new URL(u(`/stadt/${c.slug}/`), Astro.site).href })) }]}>
   <h1>Sanitätshäuser in {state.name}</h1>
   <p class="lead">Sanitätshäuser in {state.name}, nach Ort sortiert.{feats.length > 0 && ` Am häufigsten genannte Leistungen: ${feats.slice().sort((a, b) => b.n - a.n).slice(0, 3).map((f) => f.label).join(', ')}.`}</p>
   <p>Wählen Sie Ihren Ort, um alle Häuser mit Adresse, Telefon, Öffnungszeiten und erkannten Leistungen zu sehen. Auf jeder Ortsseite können Sie nach Leistungen wie Hausbesuch, Flachstrick-Kompression oder Rollstuhl-Service filtern.</p>

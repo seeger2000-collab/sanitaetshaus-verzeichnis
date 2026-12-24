@@ -24,3 +24,4 @@ Die Startseiten-Suche (src/components/Finder.astro) baut ihre Liste in JavaScrip
 
 ## Google-Index (JS 27.11.2026)
 - Ortsseiten (Kategorie-, Stadt- und Leistungsseiten) mit weniger als 3 Einträgen im Ort bekommen noindex und fehlen in der Sitemap (Integration `sitemapOhneNoindex` in astro.config.mjs). Grund: Google hatte nur 6 % der Seiten indexiert und die Seite ab 29.10.2026 kaum noch gezeigt; dünne Seiten ziehen die ganze Domain herunter. Neue Kategorien folgen derselben Grenze.
+- Grenze ab 24.12.2026: weniger als 5 Einträge = noindex (Konstante INDEX_MIN_EINTRAEGE in src/config.ts, Wunsch JS 24.12.: „nicht wegen der vielen kleinen Seiten ausgeschlossen werden“). PLZ-Bereichs- und Bundesland-Seiten sind reine Sammellisten und ebenfalls noindex. Erst nach sichtbarer Erholung in der Search Console wieder senken.
