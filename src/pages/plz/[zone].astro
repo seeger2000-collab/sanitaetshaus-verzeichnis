@@ -17,8 +17,10 @@ const inZone = shops.filter((s) => zoneOf(s.postcode) === z.zone).sort((a, b) =>
 const others = otherCategories.map((c) => ({ c, items: providers.filter((p) => p.cat === c.key && zoneOf(p.postcode) === z.zone).sort((a, b) => (a.postcode ?? '').localeCompare(b.postcode ?? '')).map((p) => ({ p })) })).filter((o) => o.items.length);
 const idx = zones.findIndex((x) => x.zone === z.zone);
 const prev = zones[idx - 1], next = zones[idx + 1];
+// noindex (24.12.2026): reine Sammellisten, die nur wiederholen, was auf den Ortsseiten steht. Besucher und Links (follow) bleiben.
 ---
 <Base
+  noindex
   title={fit([`Sanitätshaus PLZ ${z.zone}: ${z.label} und Umgebung`, `Sanitätshaus PLZ ${z.zone}xxx: Adressen und Telefon`, `Sanitätshaus PLZ ${z.zone}xxx`])}
   description={`Sanitätshäuser, Physiotherapie, Pflegedienste und Krankenfahrten im Postleitzahlbereich ${z.zone} (${z.label}): Adresse, Telefon, Öffnungszeiten und Route.`}
   crumbs={[{ href: '/plz/', label: 'Postleitzahlen' }, { href: `/plz/${z.zone}/`, label: `PLZ ${z.zone}` }]}>
