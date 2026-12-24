@@ -344,5 +344,15 @@
  },
  "way/667112546": {
   "_ausblenden": "Caritas-Sozialstation Mitterteich: keine eigene Website, nicht mehr auf caritas.de und nicht im Seniorenwegweiser des Landratsamts 08/2026, kein Telefon (geprüft 23.12.2026)"
+ },
+ "node/7015696630": {
+  "street": "Bautzner Landstraße 291",
+  "postcode": "01328",
+  "_quelle": "https://www.bewegung-in-sachsen.de/kontakt/ (2026-12-24)"
+ },
+ "node/2880800505": {
+  "street": "Markt 1",
+  "postcode": "01328",
+  "_quelle": "https://www.bewegung-in-sachsen.de/kontakt/ (2026-12-24)"
  }
 }

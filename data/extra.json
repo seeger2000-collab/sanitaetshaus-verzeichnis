@@ -59599,5 +59599,980 @@
     "name": "Nürnberg"
    }
   }
+ },
+ {
+  "id": "extra/medsax-webergasse-dresdner-rehabilitations-und-ges-dresden",
+  "cat": "reha",
+  "quelle": "https://medsax.com/kontakt (2026-12-24)",
+  "tags": {
+   "name": "MEDsax Webergasse / Dresdner Rehabilitations- und Gesundheitssportverein e.V.",
+   "addr:street": "Webergasse",
+   "addr:housenumber": "1",
+   "addr:postcode": "01067",
+   "addr:city": "Dresden",
+   "phone": "+49 351 2058693",
+   "website": "https://medsax.com/therapie/rehabilitationssport",
+   "email": "webergasse@medsax.com"
+  },
+  "location": {
+   "lat": 51.0483207,
+   "lon": 13.7352649
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/dresdner-sportclub-1898-e-v-abteilung-gesundheitss-dresden",
+  "cat": "reha",
+  "quelle": "https://www.dsc1898.de/abteilungen/gesundheitssport/abteilung (2026-12-24)",
+  "tags": {
+   "name": "Dresdner Sportclub 1898 e.V. – Abteilung Gesundheitssport",
+   "addr:street": "Magdeburger Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "01067",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4382274",
+   "website": "https://www.dsc1898.de/abteilungen/gesundheitssport/rehasport",
+   "email": "gesundheitssport@dsc1898.de"
+  },
+  "location": {
+   "lat": 51.0630683,
+   "lon": 13.7211218
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/koerperwerk-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://www.koerperwerk-dresden.de/kontakt (2026-12-24)",
+  "tags": {
+   "name": "Körperwerk Dresden e.V.",
+   "addr:street": "Hertha-Lindner-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "01067",
+   "addr:city": "Dresden",
+   "phone": "+49 351 42645149",
+   "website": "https://www.koerperwerk-dresden.de/",
+   "email": "info@koerperwerk-dresden.de"
+  },
+  "location": {
+   "lat": 51.0520056,
+   "lon": 13.7286986
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/megafit-rehasport-e-v-megafit-dresden-dresden",
+  "cat": "reha",
+  "quelle": "https://megafit-fitness.de/megafit-dresden/ (2026-12-24)",
+  "tags": {
+   "name": "Megafit Rehasport e.V. (Megafit Dresden)",
+   "addr:street": "Gompitzer Höhe",
+   "addr:housenumber": "1",
+   "addr:postcode": "01156",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4109682",
+   "website": "https://megafit-fitness.de/rehasport/"
+  },
+  "location": {
+   "lat": 51.0388294,
+   "lon": 13.632444
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/sport-jugend-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://sport-jugend-dresden.de/gesundheits-und-rehasport/ (2026-12-24)",
+  "tags": {
+   "name": "Sport & Jugend Dresden e.V.",
+   "addr:street": "Schandauer Straße",
+   "addr:housenumber": "64",
+   "addr:postcode": "01277",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4702987",
+   "website": "https://sport-jugend-dresden.de/gesundheits-und-rehasport/",
+   "email": "geschaeftsstelle@sport-jugend-dresden.de"
+  },
+  "location": {
+   "lat": 51.0410632,
+   "lon": 13.8005664
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/mediwe-dresden-trainingsverein-gesundheit-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://mediwe.de/standorte/dresden/ (2026-12-24)",
+  "tags": {
+   "name": "mediwe Dresden (Trainingsverein Gesundheit e.V.)",
+   "addr:street": "Wolgaster Straße",
+   "addr:housenumber": "4",
+   "addr:postcode": "01109",
+   "addr:city": "Dresden",
+   "phone": "+49 351 7959450",
+   "website": "https://mediwe.de/rehasport/",
+   "email": "info@mediwe.de"
+  },
+  "location": {
+   "lat": 51.1155752,
+   "lon": 13.7888262
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/vfb-hellerau-klotzsche-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://vfb-hellerau-klotzsche.de/kontakt/ (2026-12-24)",
+  "tags": {
+   "name": "VfB Hellerau-Klotzsche e.V.",
+   "addr:street": "Karl-Liebknecht-Straße",
+   "addr:housenumber": "53",
+   "addr:postcode": "01109",
+   "addr:city": "Dresden",
+   "phone": "+49 351 8805565",
+   "website": "https://vfb-hellerau-klotzsche.de/rehasport/",
+   "email": "vorstand@vfb-hellerau-klotzsche.de"
+  },
+  "location": {
+   "lat": 51.1112766,
+   "lon": 13.7565466
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/sv-motor-mickten-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://www.motor-mickten.de/de/verein/geschaeftsstelle/ (2026-12-24)",
+  "tags": {
+   "name": "SV Motor Mickten-Dresden e.V.",
+   "addr:street": "Pestalozziplatz",
+   "addr:housenumber": "20",
+   "addr:postcode": "01127",
+   "addr:city": "Dresden",
+   "phone": "+49 351 847140",
+   "website": "https://www.motor-mickten.de/de/aktuelles/newsroom/gesundheits--und-rehasport-ab-051126/",
+   "email": "rehasport@motor-mickten.de"
+  },
+  "location": {
+   "lat": 51.0799815,
+   "lon": 13.7337787
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/k-c-rehasport-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://www.kcreha.de/kontakt/ (2026-12-24)",
+  "tags": {
+   "name": "k.c. Rehasport Dresden e.V.",
+   "addr:street": "Breitscheidstraße",
+   "addr:housenumber": "40",
+   "addr:postcode": "01237",
+   "addr:city": "Dresden",
+   "phone": "+49 173 9286775",
+   "website": "https://www.kcreha.de/",
+   "email": "info@kcreha.de"
+  },
+  "location": {
+   "lat": 51.0149683,
+   "lon": 13.805918
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/1-dresdner-gesundheits-und-seniorensportverein-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://www.gesundheitssport-dresden.de/impressum (2026-12-24)",
+  "tags": {
+   "name": "1. Dresdner Gesundheits- und Seniorensportverein e.V.",
+   "addr:street": "Räcknitzhöhe",
+   "addr:housenumber": "50-52",
+   "addr:postcode": "01217",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4763273",
+   "website": "https://www.gesundheitssport-dresden.de/",
+   "email": "verein@gesundheitssport-dresden.de"
+  },
+  "location": {
+   "lat": 51.0232655,
+   "lon": 13.7425659
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/usv-tu-dresden-e-v-abteilung-rehasport-dresden",
+  "cat": "reha",
+  "quelle": "https://www.usv-tu-dresden.de/abteilungen/gesundheitssport/rehasport.html (2026-12-24)",
+  "tags": {
+   "name": "USV TU Dresden e.V. – Abteilung Rehasport",
+   "addr:street": "Freiberger Straße",
+   "addr:housenumber": "31",
+   "addr:postcode": "01067",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4965810",
+   "website": "https://www.usv-tu-dresden.de/abteilungen/gesundheitssport/rehasport.html",
+   "email": "mitglieder@usv-tu-dresden.de"
+  },
+  "location": {
+   "lat": 51.0495064,
+   "lon": 13.7230466
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/kneipp-verein-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://kneipp-dresden.de/impressum.php (2026-12-24)",
+  "tags": {
+   "name": "Kneipp-Verein Dresden e.V.",
+   "addr:street": "Wettiner Platz",
+   "addr:housenumber": "10",
+   "addr:postcode": "01067",
+   "addr:city": "Dresden",
+   "phone": "+49 351 2814789",
+   "website": "https://kneipp-dresden.de/angebote.php",
+   "email": "verein@kneipp-dresden.de"
+  },
+  "location": {
+   "lat": 51.0539721,
+   "lon": 13.723903
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/lebenshilfe-dresden-e-v-sport-dresden",
+  "cat": "reha",
+  "quelle": "https://www.lebenshilfe-dresden.de/de/wir-unterstuetzen/ferien-freizeit/sport/ (2026-12-24)",
+  "tags": {
+   "name": "Lebenshilfe Dresden e.V. – Sport",
+   "addr:street": "Josephinenstraße",
+   "addr:housenumber": "31",
+   "addr:postcode": "01069",
+   "addr:city": "Dresden",
+   "phone": "+49 351 32027738",
+   "website": "https://www.lebenshilfe-dresden.de/de/wir-unterstuetzen/ferien-freizeit/sport/",
+   "email": "sport@lebenshilfe-dresden.de"
+  },
+  "location": {
+   "lat": 51.0448016,
+   "lon": 13.7314643
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/yofit-dresden-reha-verein-dresden-sued-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://yofit-dresden.de/kontakt/ (2026-12-24)",
+  "tags": {
+   "name": "Yofit Dresden (Reha-Verein Dresden Süd e.V.)",
+   "addr:street": "Tharandter Straße",
+   "addr:housenumber": "41",
+   "addr:postcode": "01159",
+   "addr:city": "Dresden",
+   "phone": "+49 351 43832548",
+   "website": "https://yofit-dresden.de/rehasport-kurse/",
+   "email": "info@yofit-dresden.de"
+  },
+  "location": {
+   "lat": 51.0370566,
+   "lon": 13.7053788
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/reha-zentrum-dresden-strehlen-dresden",
+  "cat": "reha",
+  "quelle": "https://reha-zentrum-dresden.de/kontakt/ (2026-12-24)",
+  "tags": {
+   "name": "Reha-Zentrum Dresden-Strehlen",
+   "addr:street": "Lockwitzer Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "01219",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4778740",
+   "website": "https://reha-zentrum-dresden.de/fit-und-kurse/",
+   "email": "info@reha-zentrum-dresden.de"
+  },
+  "location": {
+   "lat": 51.0253302,
+   "lon": 13.7618785
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/arc-dresden-ambulantes-reha-centrum-dresden-dresden",
+  "cat": "reha",
+  "quelle": "https://www.rehacentrum-dresden.de/impressum.html (2026-12-24)",
+  "tags": {
+   "name": "ARC Dresden – Ambulantes Reha-Centrum Dresden",
+   "addr:street": "Fiedlerstraße",
+   "addr:housenumber": "34",
+   "addr:postcode": "01307",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4504600",
+   "website": "https://www.rehacentrum-dresden.de/fitness-gesundheit.html",
+   "email": "info@rehacentrum-dresden.de"
+  },
+  "location": {
+   "lat": 51.053908,
+   "lon": 13.7803942
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportpark-dresden-dresden",
+  "cat": "reha",
+  "quelle": "https://www.sportpark-dresden.de/rechtliches/impressum.html (2026-12-24)",
+  "tags": {
+   "name": "Sportpark Dresden",
+   "addr:street": "Südhöhe",
+   "addr:housenumber": "28",
+   "addr:postcode": "01217",
+   "addr:city": "Dresden",
+   "phone": "+49 351 403700",
+   "website": "https://www.sportpark-dresden.de/fitness-und-gesundheit/rehasport.html",
+   "email": "info@sportpark-dresden.de"
+  },
+  "location": {
+   "lat": 51.0200882,
+   "lon": 13.7419793
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheitszentrum-dresden-buehlau-dresden",
+  "cat": "reha",
+  "quelle": "https://gesundheit-dresden.net/impressum/ (2026-12-24)",
+  "tags": {
+   "name": "Gesundheitszentrum Dresden-Bühlau",
+   "addr:street": "Ullersdorfer Platz",
+   "addr:housenumber": "1B",
+   "addr:postcode": "01324",
+   "addr:city": "Dresden",
+   "phone": "+49 351 2641607",
+   "website": "https://gesundheit-dresden.net/rehasport/dresden/",
+   "email": "info@gesundheit-dresden.net"
+  },
+  "location": {
+   "lat": 51.061425,
+   "lon": 13.8545158
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/rheuma-liga-sachsen-e-v-ag-dresden-dresden",
+  "cat": "reha",
+  "quelle": "https://www.rheumaliga-sachsen.de/gruppe/ag-dresden (2026-12-24)",
+  "tags": {
+   "name": "Rheuma-Liga Sachsen e.V. – AG Dresden",
+   "addr:street": "Industriestraße",
+   "addr:housenumber": "21-21a",
+   "addr:postcode": "01129",
+   "addr:city": "Dresden",
+   "phone": "+49 151 67578253",
+   "website": "https://www.rheumaliga-sachsen.de/gruppe/ag-dresden",
+   "email": "agdresden@rheumaliga-sachsen.de"
+  },
+  "location": {
+   "lat": 51.0888686,
+   "lon": 13.7122097
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/therapiezentrum-elbflorenz-striesen-dresden",
+  "cat": "reha",
+  "quelle": "https://therapiezentrum-elbflorenz.de/impressum (2026-12-24)",
+  "tags": {
+   "name": "Therapiezentrum Elbflorenz Striesen",
+   "addr:street": "Schandauer Straße",
+   "addr:housenumber": "26",
+   "addr:postcode": "01309",
+   "addr:city": "Dresden",
+   "phone": "+49 351 3360171",
+   "website": "https://therapiezentrum-elbflorenz.de/fitness/rehasport",
+   "email": "striesen@therapiezentrum-elbflorenz.de"
+  },
+  "location": {
+   "lat": 51.0431453,
+   "lon": 13.7891033
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/ksb-gesundheitssport-sporttherapie-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://ksb-gesundheitssport.de/ (2026-12-24)",
+  "tags": {
+   "name": "KSB Gesundheitssport-Sporttherapie Dresden e.V.",
+   "addr:street": "Bodenbacher Straße",
+   "addr:housenumber": "154",
+   "addr:postcode": "01277",
+   "addr:city": "Dresden",
+   "phone": "+49 351 25085304",
+   "website": "https://ksb-gesundheitssport.de/angebote-therapie/",
+   "email": "info@ksb-gesundheitssport.de"
+  },
+  "location": {
+   "lat": 51.0224663,
+   "lon": 13.8086018
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "funktionstraining",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehaaktivvital-dresden-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://www.rehastudio-dd.de/impressum (2026-12-24)",
+  "tags": {
+   "name": "RehaAktivVital Dresden e.V.",
+   "addr:street": "Leipziger Straße",
+   "addr:housenumber": "178",
+   "addr:postcode": "01139",
+   "addr:city": "Dresden",
+   "phone": "+49 351 8496705",
+   "website": "https://www.rehastudio-dd.de/",
+   "email": "info@rehastudio-dd.de"
+  },
+  "location": {
+   "lat": 51.0815729,
+   "lon": 13.7133115
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/athletik45-sportstudio-e-v-dresden",
+  "cat": "reha",
+  "quelle": "https://athletik45.de/rehasport/ (2026-12-24)",
+  "tags": {
+   "name": "Athletik45 Sportstudio e.V.",
+   "addr:street": "Dresdner Straße",
+   "addr:housenumber": "45",
+   "addr:postcode": "01156",
+   "addr:city": "Dresden",
+   "phone": "+49 351 45419471",
+   "website": "https://athletik45.de/rehasport/",
+   "email": "info@athletik45.de"
+  },
+  "location": {
+   "lat": 51.0875293,
+   "lon": 13.6383947
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/pure-fit-gesundheitszentrum-dresden-dresden",
+  "cat": "reha",
+  "quelle": "https://purefit-dresden.de/kurse/ (2026-12-24)",
+  "tags": {
+   "name": "Pure Fit Gesundheitszentrum Dresden",
+   "addr:street": "Wiener Straße",
+   "addr:housenumber": "40",
+   "addr:postcode": "01069",
+   "addr:city": "Dresden",
+   "phone": "+49 351 5019930",
+   "website": "https://purefit-dresden.de/rehasport-im-wasser/",
+   "email": "info@purefit-dresden.de"
+  },
+  "location": {
+   "lat": 51.036287,
+   "lon": 13.7461695
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/women-sports-dresden-nausslitz-activ-fitness-dresden",
+  "cat": "reha",
+  "quelle": "https://www.activ-fitness-deutschland.de/dresden-nausslitz/reha/ (2026-12-24)",
+  "tags": {
+   "name": "Women Sports Dresden Naußlitz (activ fitness)",
+   "addr:street": "Kesselsdorfer Straße",
+   "addr:housenumber": "81",
+   "addr:postcode": "01159",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4269722",
+   "website": "https://www.activ-fitness-deutschland.de/dresden-nausslitz/reha/"
+  },
+  "location": {
+   "lat": 51.0414382,
+   "lon": 13.6834659
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/activsports-premium-fitness-dresden-blasewitz-dresden",
+  "cat": "reha",
+  "quelle": "https://www.activ-fitness-deutschland.de/dresden-blasewitz/reha/ (2026-12-24)",
+  "tags": {
+   "name": "activsports Premium Fitness Dresden Blasewitz",
+   "addr:street": "Blasewitzer Straße",
+   "addr:housenumber": "43",
+   "addr:postcode": "01307",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4526600",
+   "website": "https://www.activ-fitness-deutschland.de/dresden-blasewitz/reha/"
+  },
+  "location": {
+   "lat": 51.0534512,
+   "lon": 13.780508
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/activsports-dresden-niedersedlitz-dresden",
+  "cat": "reha",
+  "quelle": "https://www.activ-fitness-deutschland.de/dresden-niedersedlitz/reha/ (2026-12-24)",
+  "tags": {
+   "name": "activsports Dresden Niedersedlitz",
+   "addr:street": "Bosewitzer Straße",
+   "addr:housenumber": "22",
+   "addr:postcode": "01259",
+   "addr:city": "Dresden",
+   "phone": "+49 351 26068701",
+   "website": "https://www.activ-fitness-deutschland.de/dresden-niedersedlitz/reha/"
+  },
+  "location": {
+   "lat": 50.997583,
+   "lon": 13.8369751
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/zenloft-dresden-rehasport-striesen-dresden",
+  "cat": "reha",
+  "quelle": "https://zenloft.de/kurse-events/rehasport-dresden-striesen/ (2026-12-24)",
+  "tags": {
+   "name": "Zenloft Dresden – Rehasport Striesen",
+   "addr:street": "Altenberger Platz",
+   "addr:housenumber": "5",
+   "addr:postcode": "01277",
+   "addr:city": "Dresden",
+   "phone": "+49 152 56444111",
+   "website": "https://zenloft.de/kurse-events/rehasport-dresden-striesen/",
+   "email": "reha@zenloft.de"
+  },
+  "location": {
+   "lat": 51.0353356,
+   "lon": 13.8079558
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/sg-gesundheit-dresden-trainingsstaette-verein-fuer-dresden",
+  "cat": "reha",
+  "quelle": "https://www.sg-gesundheitstraining-dresden.de/leistungsspektrum/rehasport/ (2026-12-24)",
+  "tags": {
+   "name": "SG Gesundheit Dresden (Trainingsstätte Verein für Gesundheitssport in Köln e.V.)",
+   "addr:street": "Leipziger Straße",
+   "addr:housenumber": "294",
+   "addr:postcode": "01139",
+   "addr:city": "Dresden",
+   "phone": "+49 351 82146380",
+   "website": "https://www.sg-gesundheitstraining-dresden.de/leistungsspektrum/rehasport/"
+  },
+  "location": {
+   "lat": 51.0893722,
+   "lon": 13.7039896
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheits-rehasport-frank-neumann-dresden",
+  "cat": "reha",
+  "quelle": "https://www.gesundheits-rehasport-neumann.de/impressum/ (2026-12-24)",
+  "tags": {
+   "name": "Gesundheits- & Rehasport Frank Neumann",
+   "addr:street": "Papstdorfer Straße",
+   "addr:housenumber": "23",
+   "addr:postcode": "01277",
+   "addr:city": "Dresden",
+   "phone": "+49 162 2531207",
+   "website": "https://www.gesundheits-rehasport-neumann.de/"
+  },
+  "location": {
+   "lat": 51.0337833,
+   "lon": 13.7846964
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
+ },
+ {
+  "id": "extra/physio-gesundheitszentrum-dresden-west-pk-fit-gesu-dresden",
+  "cat": "reha",
+  "quelle": "https://www.physio-gesundheitszentrum-dresden.de/impressum/ (2026-12-24)",
+  "tags": {
+   "name": "Physio- & Gesundheitszentrum Dresden West / PK Fit & Gesund (Rehabilitationssportverein Dresden West e.V.)",
+   "addr:street": "Gompitzer Höhe",
+   "addr:housenumber": "2",
+   "addr:postcode": "01156",
+   "addr:city": "Dresden",
+   "phone": "+49 351 4102195",
+   "website": "https://www.physio-gesundheitszentrum-dresden.de/rehabilitationssportverein-dresden-west-e-v/",
+   "email": "info@physio-gesundheitszentrum-dresden.de"
+  },
+  "location": {
+   "lat": 51.0401699,
+   "lon": 13.6332351
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62467",
+    "name": "Sachsen"
+   },
+   "6": {
+    "id": "relation/191645",
+    "name": "Dresden"
+   }
+  }
  }
 ]
