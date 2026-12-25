@@ -61728,5 +61728,543 @@
     "name": "Nürnberg"
    }
   }
+ },
+ {
+  "id": "extra/basic-sports-e-v-hannover-hannover",
+  "cat": "reha",
+  "quelle": "https://basic-sports.net/IMPRESSUM/ (2026-12-25)",
+  "tags": {
+   "name": "Basic-Sports e.V. Hannover",
+   "addr:street": "Trojanstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "30177",
+   "addr:city": "Hannover",
+   "phone": "+49 511 4508708",
+   "website": "https://basic-sports.net/Rehasport_Funktionstraining/",
+   "email": "basic.sports.ev@gmail.com"
+  },
+  "location": {
+   "lat": 52.3993837,
+   "lon": 9.7736604
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "herz",
+    "lunge",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/morbus-bechterew-vereinigung-in-hannover-e-v-hannover",
+  "cat": "reha",
+  "quelle": "https://www.bechterew-hannover.de/kontakt.htm (2026-12-25)",
+  "tags": {
+   "name": "Morbus Bechterew Vereinigung in Hannover e.V.",
+   "addr:street": "Omptedastraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "30165",
+   "addr:city": "Hannover",
+   "phone": "+49 511 624019",
+   "website": "https://www.bechterew-hannover.de/"
+  },
+  "location": {
+   "lat": 52.3966324,
+   "lon": 9.731762
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/polizei-sportverein-hannover-e-v-koronarer-herzspo-hannover",
+  "cat": "reha",
+  "quelle": "https://psv-hannover.de/kontakt/ (2026-12-25)",
+  "tags": {
+   "name": "Polizei-Sportverein Hannover e.V. – Koronarer Herzsport",
+   "addr:street": "Nußriede",
+   "addr:housenumber": "4",
+   "addr:postcode": "30627",
+   "addr:city": "Hannover",
+   "phone": "+49 511 44459455",
+   "website": "https://psv-hannover.de/fitness-uns-gesundheit/koronarer-herzsport/",
+   "email": "psv-hannover@t-online.de"
+  },
+  "location": {
+   "lat": 52.3880035,
+   "lon": 9.8085044
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/pur-praevention-rehabilitation-sportverein-hannove-hannover",
+  "cat": "reha",
+  "quelle": "https://www.pursport-hannover.de/kontakt_impressum.html (2026-12-25)",
+  "tags": {
+   "name": "PuR Prävention-Rehabilitation Sportverein Hannover e.V.",
+   "addr:street": "Rampenstraße",
+   "addr:housenumber": "7D",
+   "addr:postcode": "30449",
+   "addr:city": "Hannover",
+   "phone": "+49 511 70031690",
+   "website": "https://www.pursport-hannover.de/",
+   "email": "info@pursport-hannover.de"
+  },
+  "location": {
+   "lat": 52.369215,
+   "lon": 9.7111347
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser",
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/rollstuhl-sportgemeinschaft-hannover-94-e-v-hannover",
+  "cat": "reha",
+  "quelle": "https://rsghannover.de/reha-sport (2026-12-25)",
+  "tags": {
+   "name": "Rollstuhl-Sportgemeinschaft Hannover '94 e.V.",
+   "addr:street": "Karl-Thiele-Weg",
+   "addr:housenumber": "17",
+   "addr:postcode": "30169",
+   "addr:city": "Hannover",
+   "phone": "+49 511 30035670",
+   "website": "https://rsghannover.de/reha-sport",
+   "email": "info@rsghannover.de"
+  },
+  "location": {
+   "lat": 52.3544761,
+   "lon": 9.739546
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportvereinigung-ahlem-von-1908-e-v-gesundheitsspo-hannover",
+  "cat": "reha",
+  "quelle": "https://www.sv-ahlem.de/kontakt (2026-12-25)",
+  "tags": {
+   "name": "Sportvereinigung Ahlem von 1908 e.V. – Gesundheitssport",
+   "addr:street": "Petit-Couronne-Straße",
+   "addr:housenumber": "23",
+   "addr:postcode": "30453",
+   "addr:city": "Hannover",
+   "phone": "+49 511 4860622",
+   "website": "https://www.sv-ahlem.de/sparten/gesundheitssport",
+   "email": "geschaeftsstelle@sv-ahlem.de"
+  },
+  "location": {
+   "lat": 52.3799168,
+   "lon": 9.6573787
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge",
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-wettbergen-e-v-von-1909-reha-sport-hannover",
+  "cat": "reha",
+  "quelle": "https://www.tus-wettbergen.de/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "TuS Wettbergen e.V. von 1909 – Reha-Sport",
+   "addr:street": "Deveser Straße",
+   "addr:housenumber": "32",
+   "addr:postcode": "30457",
+   "addr:city": "Hannover",
+   "phone": "+49 511 467242",
+   "website": "https://www.tus-wettbergen.de/reha-sport-aktuelles-allgemein/",
+   "email": "info@tus-wettbergen.de"
+  },
+  "location": {
+   "lat": 52.3232728,
+   "lon": 9.6998802
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/turn-klubb-zu-hannover-tkh-reha-sport-hannover",
+  "cat": "reha",
+  "quelle": "https://turn-klubb.de/sport/reha-sport/ (2026-12-25)",
+  "tags": {
+   "name": "Turn-Klubb zu Hannover (TKH) – Reha-Sport",
+   "addr:street": "Maschstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "30169",
+   "addr:city": "Hannover",
+   "phone": "+49 511 70035050",
+   "website": "https://turn-klubb.de/sport/reha-sport/",
+   "email": "reha-sport@turn-klubb.de"
+  },
+  "location": {
+   "lat": 52.3662222,
+   "lon": 9.7429217
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "herz",
+    "krebs",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-victoria-linden-e-v-von-1900-gesundheitssport-hannover",
+  "cat": "reha",
+  "quelle": "https://victoria-linden.de/impressum (2026-12-25)",
+  "tags": {
+   "name": "TSV Victoria Linden e.V. von 1900 – Gesundheitssport",
+   "addr:street": "Fösseweg",
+   "addr:housenumber": "5",
+   "addr:postcode": "30453",
+   "addr:city": "Hannover",
+   "phone": "+49 511 2103266",
+   "website": "https://victoria-linden.de/category/gesundheitssport/",
+   "email": "info@victoria-linden.de"
+  },
+  "location": {
+   "lat": 52.3699161,
+   "lon": 9.6963344
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
+ },
+ {
+  "id": "extra/hannoverscher-sportverein-von-1896-e-v-fit-kids-re-hannover",
+  "cat": "reha",
+  "quelle": "https://www.hannover96.de/kontakt (2026-12-25)",
+  "tags": {
+   "name": "Hannoverscher Sportverein von 1896 e.V. – Fit & Kids Reha-Sport",
+   "addr:street": "Stadionbrücke",
+   "addr:housenumber": "9",
+   "addr:postcode": "30459",
+   "addr:city": "Hannover",
+   "phone": "+49 511 96900900",
+   "website": "https://www.hannover96.de/verein/abteilungen/fitundkids",
+   "email": "verein@hannover1896.de"
+  },
+  "location": {
+   "lat": 52.3580578,
+   "lon": 9.724119
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  }
+ },
+ {
+  "id": "extra/tus-bothfeld-04-e-v-rehabilitationssport-hannover",
+  "cat": "reha",
+  "quelle": "https://tusbothfeld.de/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "TuS Bothfeld 04 e.V. – Rehabilitationssport",
+   "addr:street": "Carl-Loges-Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "30657",
+   "addr:city": "Hannover",
+   "phone": "+49 511 6046960",
+   "website": "https://tusbothfeld.de/gesundheitssport/rehabilitationssport",
+   "email": "info@tus-bothfeld.de"
+  },
+  "location": {
+   "lat": 52.4191838,
+   "lon": 9.7936697
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/medizinische-hochschule-hannover-fachbereich-sport-hannover",
+  "cat": "reha",
+  "quelle": "https://www.mhh.de/sportmedizin (2026-12-25)",
+  "tags": {
+   "name": "Medizinische Hochschule Hannover – Fachbereich Sportmedizin (Rehabilitationssport)",
+   "addr:street": "Carl-Neuberg-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "30625",
+   "addr:city": "Hannover",
+   "phone": "+49 511 5325499",
+   "website": "https://www.mhh.de/sportmedizin/rehabilitationssport",
+   "email": "Sportmedizin@mh-hannover.de"
+  },
+  "location": {
+   "lat": 52.3856938,
+   "lon": 9.8046759
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tonisport-e-v-funktionstraining-hannover",
+  "cat": "reha",
+  "quelle": "https://tonisport.org/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "Tonisport e.V. – Funktionstraining",
+   "addr:street": "Hildesheimer Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "30169",
+   "addr:city": "Hannover",
+   "phone": "+49 511 7005220",
+   "website": "https://tonisport.org/angebote-funktionstraing/funktionstraining/",
+   "email": "info@tonisport.org"
+  },
+  "location": {
+   "lat": 52.3675509,
+   "lon": 9.7453216
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/therapiezentrum-waldhausen-funktionstraining-rehab-hannover",
+  "cat": "reha",
+  "quelle": "https://www.therapiezentrum-waldheim.de/kontakt-termin/ (2026-12-25)",
+  "tags": {
+   "name": "Therapiezentrum Waldhausen (Funktionstraining/Rehabilitationssport)",
+   "addr:street": "Hildesheimer Straße",
+   "addr:housenumber": "183",
+   "addr:postcode": "30173",
+   "addr:city": "Hannover",
+   "phone": "+49 511 8401198",
+   "website": "https://www.therapiezentrum-waldheim.de/spezialisierungen/funktionstraining/"
+  },
+  "location": {
+   "lat": 52.3484718,
+   "lon": 9.7619559
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62771",
+    "name": "Niedersachsen"
+   },
+   "6": {
+    "id": "relation/62764",
+    "name": "Region Hannover"
+   },
+   "8": {
+    "id": "relation/59418",
+    "name": "Hannover"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining"
+   ]
+  }
  }
 ]
