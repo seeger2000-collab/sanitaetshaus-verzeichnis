@@ -60574,5 +60574,1159 @@
     "name": "Dresden"
    }
   }
+ },
+ {
+  "id": "extra/johanna-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.johanna-pflegedienst.de/ (2026-12-25)",
+  "tags": {
+   "name": "\"Johanna\" Ambulanter Pflegedienst",
+   "addr:street": "Ostendstraße",
+   "addr:housenumber": "240",
+   "addr:postcode": "90482",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 5404292",
+   "website": "https://www.johanna-pflegedienst.de/",
+   "email": "info@johanna-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.460667,
+   "lon": 11.132922
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/morgenstern-care-pflegedienst-nuernberg-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://morgenstern.care/kontakt/ (2026-12-25)",
+  "tags": {
+   "name": "Morgenstern Care – Pflegedienst Nürnberg",
+   "addr:street": "Katzwanger Straße",
+   "addr:housenumber": "150",
+   "addr:postcode": "90461",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 21655241",
+   "website": "https://morgenstern.care/",
+   "email": "info@morgenstern.care"
+  },
+  "location": {
+   "lat": 49.42355,
+   "lon": 11.081225
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-rono-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-rono.de/kontakt/ (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst RONO",
+   "addr:street": "Erhardstraße",
+   "addr:housenumber": "3",
+   "addr:postcode": "90482",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 565043",
+   "website": "https://pflegedienst-rono.de/",
+   "email": "rono@ronoweb.de"
+  },
+  "location": {
+   "lat": 49.456212,
+   "lon": 11.117339
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-pflege-mit-herz-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.ihr-pflegedienst.org/kontakt (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst „Pflege mit Herz“",
+   "addr:street": "Kopernikusstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "90459",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 4508272",
+   "website": "https://www.ihr-pflegedienst.org/",
+   "email": "kontakt@ihr-pflegedienst.info"
+  },
+  "location": {
+   "lat": 49.438586,
+   "lon": 11.083932
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-elisa-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-elisa.de/ (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst ELISA",
+   "addr:street": "Holzwiesenstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "90441",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 24974612",
+   "website": "https://pflegedienst-elisa.de/",
+   "email": "elisa2012@gmx.net"
+  },
+  "location": {
+   "lat": 49.431529,
+   "lon": 11.046648
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-goldzeit-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://pflegedienst-goldzeit.de/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Goldzeit",
+   "addr:street": "Lamprechtstraße",
+   "addr:housenumber": "1a",
+   "addr:postcode": "90478",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 56149822",
+   "website": "https://pflegedienst-goldzeit.de/",
+   "email": "goldzeit@gmx.info"
+  },
+  "location": {
+   "lat": 49.444728,
+   "lon": 11.092552
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ampfa-ambulante-medizinische-pflege-fuer-alle-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.ampfa.de/impressum (2026-12-25)",
+  "tags": {
+   "name": "AMPFA – Ambulante medizinische Pflege für alle",
+   "addr:street": "Wirthstraße",
+   "addr:housenumber": "4",
+   "addr:postcode": "90459",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 99449985",
+   "website": "https://www.ampfa.de/",
+   "email": "info@ampfa.de"
+  },
+  "location": {
+   "lat": 49.443281,
+   "lon": 11.086552
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-katzwang-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.kadiwo-evangelisch.de/angebote/begleitung-lebenslagen/diakoniestation-katzwang (2026-12-25)",
+  "tags": {
+   "name": "Diakoniestation Katzwang",
+   "addr:street": "Weiherhauser Straße",
+   "addr:housenumber": "13",
+   "addr:postcode": "90455",
+   "addr:city": "Nürnberg",
+   "phone": "+49 9122 62615",
+   "website": "https://www.kadiwo-evangelisch.de/angebote/begleitung-lebenslagen/diakoniestation-katzwang",
+   "email": "zd.katzwang@diakonie-sf.de"
+  },
+  "location": {
+   "lat": 49.355697,
+   "lon": 11.055167
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/assistenz4you-gmbh-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://assistenz4you.de/ (2026-12-25)",
+  "tags": {
+   "name": "Assistenz4You GmbH",
+   "addr:street": "Eibacher Hauptstraße",
+   "addr:housenumber": "111",
+   "addr:postcode": "90451",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 98800113",
+   "website": "https://assistenz4you.de/",
+   "email": "kontakt@assistenz4you.de"
+  },
+  "location": {
+   "lat": 49.398719,
+   "lon": 11.037892
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/auk-pflege-mobil-gmbh-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.auk-pflege-mobil.de/ (2026-12-25)",
+  "tags": {
+   "name": "AuK Pflege-mobil GmbH",
+   "addr:street": "Hainstraße",
+   "addr:housenumber": "25",
+   "addr:postcode": "90461",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 18098760",
+   "website": "https://www.auk-pflege-mobil.de/",
+   "email": "info@auk-pflege-mobil.de"
+  },
+  "location": {
+   "lat": 49.44075,
+   "lon": 11.103226
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-diakonie-moegeldorf-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-moegeldorf.de/leistungen/alter/ambulante-pflege/ (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Diakonie Mögeldorf",
+   "addr:street": "Ostendstraße",
+   "addr:housenumber": "127-129",
+   "addr:postcode": "90482",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 239588123",
+   "website": "https://www.diakonie-moegeldorf.de/leistungen/alter/ambulante-pflege/",
+   "email": "ambulantepflege@diakonie-moegeldorf.de"
+  },
+  "location": {
+   "lat": 49.457525,
+   "lon": 11.120448
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-von-herz-zu-seele-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://vonherzzuseele-pflegedienst.de/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst von Herz zu Seele",
+   "addr:street": "Südwestpark",
+   "addr:housenumber": "37-41",
+   "addr:postcode": "90449",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 37678720",
+   "website": "https://vonherzzuseele-pflegedienst.de/",
+   "email": "info@vonherzzuseele-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.428315,
+   "lon": 11.022044
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-pflege-fuer-seele-und-koer-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.daniela-burciu-pflegedienst.de/ (2026-12-25)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst „Pflege für Seele und Körper“ Daniela Burciu Beta",
+   "addr:street": "Ernst-Sachs-Straße",
+   "addr:housenumber": "10a",
+   "addr:postcode": "90441",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 97554900",
+   "website": "https://www.daniela-burciu-pflegedienst.de/",
+   "email": "pflegedienst-beta@t-online.de"
+  },
+  "location": {
+   "lat": 49.427161,
+   "lon": 11.054999
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/die-frankenschwestern-nuernberg-ambulanter-pfleged-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://charleston.de/einrichtung/frankenschwestern-nuernberg/kontakt (2026-12-25)",
+  "tags": {
+   "name": "Die Frankenschwestern Nürnberg – Ambulanter Pflegedienst",
+   "addr:street": "Rollnerstraße",
+   "addr:housenumber": "76",
+   "addr:postcode": "90408",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 5072380",
+   "website": "https://charleston.de/einrichtung/frankenschwestern-nuernberg/willkommen"
+  },
+  "location": {
+   "lat": 49.465775,
+   "lon": 11.082305
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/freie-sozialstation-palliativ-care-team-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.freie-sozialstation.de/content/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "Freie Sozialstation – Palliativ Care Team",
+   "addr:street": "Allersberger Straße",
+   "addr:housenumber": "135",
+   "addr:postcode": "90461",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 3658181",
+   "website": "https://www.freie-sozialstation.de/",
+   "email": "info@freie-sozialstation.de"
+  },
+  "location": {
+   "lat": 49.436105,
+   "lon": 11.092248
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/fries-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "http://fries-pflegedienst.de/ (2026-12-25)",
+  "tags": {
+   "name": "FRIES Ambulanter Pflegedienst",
+   "addr:street": "Görlitzer Straße",
+   "addr:housenumber": "22",
+   "addr:postcode": "90473",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 49016286",
+   "website": "http://fries-pflegedienst.de/",
+   "email": "fries.ambulanterpflegedienst@gmail.com"
+  },
+  "location": {
+   "lat": 49.397205,
+   "lon": 11.134018
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/hayat-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-hayat.de/kontakt/ (2026-12-25)",
+  "tags": {
+   "name": "HAYAT Ambulanter Pflegedienst",
+   "addr:street": "Rheinstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "90451",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 92350340",
+   "website": "https://www.pflegedienst-hayat.de/",
+   "email": "info@pflegedienst-hayat.de"
+  },
+  "location": {
+   "lat": 49.413955,
+   "lon": 11.05742
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/home-instead-nuernberg-hin-seniorenbetreuung-nuern-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://homeinstead.de/nuernberg/ (2026-12-25)",
+  "tags": {
+   "name": "Home Instead Nürnberg (HIN Seniorenbetreuung Nürnberg GmbH)",
+   "addr:street": "Oedenberger Straße",
+   "addr:housenumber": "65a",
+   "addr:postcode": "90491",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 46277460",
+   "website": "https://homeinstead.de/nuernberg/",
+   "email": "nuernberg@homeinstead.de"
+  },
+  "location": {
+   "lat": 49.467771,
+   "lon": 11.110145
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-sonnenschein-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegezentrum-sonnenschein.de/ (2026-12-25)",
+  "tags": {
+   "name": "Pflegedienst Sonnenschein",
+   "addr:street": "Eibacher Hauptstraße",
+   "addr:housenumber": "79",
+   "addr:postcode": "90451",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 23980841",
+   "website": "https://www.pflegezentrum-sonnenschein.de/",
+   "email": "pflege@pflegezentrum-sonnenschein.de"
+  },
+  "location": {
+   "lat": 49.407696,
+   "lon": 11.035457
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/kur-mobile-fachpflege-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://kur-fachpflege.de/ (2026-12-25)",
+  "tags": {
+   "name": "KuR Mobile Fachpflege",
+   "addr:street": "Zweibrückener Straße",
+   "addr:housenumber": "71",
+   "addr:postcode": "90441",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 91943392",
+   "website": "https://kur-fachpflege.de/",
+   "email": "info@kur-fachpflege.de"
+  },
+  "location": {
+   "lat": 49.42683,
+   "lon": 11.043466
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/human-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.human-ambulant.de/kontakt (2026-12-25)",
+  "tags": {
+   "name": "HUMAN Ambulanter Pflegedienst",
+   "addr:street": "Emmericher Straße",
+   "addr:housenumber": "2a",
+   "addr:postcode": "90411",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 93113407",
+   "website": "https://www.human-ambulant.de/",
+   "email": "pflegedienst@human-ambulant.de"
+  },
+  "location": {
+   "lat": 49.488337,
+   "lon": 11.10113
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/homecare-die-alltagshelfer-nuernberg-nord-l-care-n-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://homecare-alltagshelfer.de/nuernberg-nord/kontakt/ (2026-12-25)",
+  "tags": {
+   "name": "HOMECARE – die Alltagshelfer Nürnberg-Nord (L Care Nürnberg Nord GmbH)",
+   "addr:street": "Pretzfelder Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "90425",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 47766100",
+   "website": "https://homecare-alltagshelfer.de/nuernberg-nord/",
+   "email": "nuernberg-nord@homecare-alltagshelfer.de"
+  },
+  "location": {
+   "lat": 49.471866,
+   "lon": 11.064715
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/medcare-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-medcare.de/ (2026-12-25)",
+  "tags": {
+   "name": "MedCare Pflegedienst",
+   "addr:street": "Bertastraße",
+   "addr:housenumber": "34",
+   "addr:postcode": "90480",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 13054362",
+   "website": "https://www.pflegedienst-medcare.de/",
+   "email": "info@medcare-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.444833,
+   "lon": 11.114398
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/medplus-gmbh-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.medplusgmbh.com/ (2026-12-25)",
+  "tags": {
+   "name": "MedPlus GmbH Ambulanter Pflegedienst",
+   "addr:street": "Wettersteinstraße",
+   "addr:housenumber": "43",
+   "addr:postcode": "90471",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 25481592",
+   "website": "https://www.medplusgmbh.com/",
+   "email": "info@medplusgmbh.com"
+  },
+  "location": {
+   "lat": 49.411608,
+   "lon": 11.12124
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/met-medik-gmbh-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://met-medik.de/kontakt/ (2026-12-25)",
+  "tags": {
+   "name": "MET-MEDIK GmbH – Ambulanter Pflegedienst",
+   "addr:street": "Bogenstraße",
+   "addr:housenumber": "1-3",
+   "addr:postcode": "90459",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 64114960",
+   "website": "https://met-medik.de/",
+   "email": "info@met-medik.de"
+  },
+  "location": {
+   "lat": 49.442503,
+   "lon": 11.076025
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/mps-melissa-s-pflege-service-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.mps-nbg.de/ (2026-12-25)",
+  "tags": {
+   "name": "MPS Melissa’s Pflege Service",
+   "addr:street": "Eibacher Hauptstraße",
+   "addr:housenumber": "50",
+   "addr:postcode": "90451",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 39400610",
+   "website": "https://www.mps-nbg.de/",
+   "email": "mps-office@web.de"
+  },
+  "location": {
+   "lat": 49.404085,
+   "lon": 11.034766
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/natura-pflegedienst-gmbh-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.naturapflegedienst.de/ (2026-12-25)",
+  "tags": {
+   "name": "Natura Pflegedienst GmbH",
+   "addr:street": "Rieterstraße",
+   "addr:housenumber": "21",
+   "addr:postcode": "90419",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 25353164",
+   "website": "https://www.naturapflegedienst.de/",
+   "email": "info@naturapflegedienst.de"
+  },
+  "location": {
+   "lat": 49.462807,
+   "lon": 11.067863
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-kirschbluete-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.kirschbluete-pflegedienst.com/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "Pflegedienst Kirschblüte",
+   "addr:street": "Bayreuther Straße",
+   "addr:housenumber": "36",
+   "addr:postcode": "90489",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 47794370",
+   "website": "https://www.kirschbluete-pflegedienst.com/",
+   "email": "info@kirschbluete-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.462363,
+   "lon": 11.093714
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-maximus-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.maximus-pflegedienst.de/ (2026-12-25)",
+  "tags": {
+   "name": "Pflegedienst Maximus",
+   "addr:street": "Kölner Straße",
+   "addr:housenumber": "31",
+   "addr:postcode": "90425",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 86049885",
+   "website": "https://www.maximus-pflegedienst.de/",
+   "email": "maximus.pflege@web.de"
+  },
+  "location": {
+   "lat": 49.467428,
+   "lon": 11.057307
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/regenbogen-grit-wenzl-medizinischer-pflegedienst-g-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.regenbogen-pflegedienst.de/impressum/ (2026-12-25)",
+  "tags": {
+   "name": "Regenbogen Grit Wenzl Medizinischer Pflegedienst GmbH",
+   "addr:street": "Schupferstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "90482",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 5978878",
+   "website": "https://www.regenbogen-pflegedienst.de/",
+   "email": "info@regenbogen-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.463593,
+   "lon": 11.16871
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/sano-pflege-gmbh-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.sanopflege.com/ (2026-12-25)",
+  "tags": {
+   "name": "SANO Pflege GmbH",
+   "addr:street": "Harsdörfferplatz",
+   "addr:housenumber": "12",
+   "addr:postcode": "90478",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 21010610",
+   "website": "https://www.sanopflege.com/",
+   "email": "info@sanopflege.com"
+  },
+  "location": {
+   "lat": 49.442849,
+   "lon": 11.092118
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/smart-pflegeteam-damir-cuturic-ambulanter-pflegedi-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.smart-pflegeteam.de/ (2026-12-25)",
+  "tags": {
+   "name": "Smart Pflegeteam Damir Cuturic – Ambulanter Pflegedienst",
+   "addr:street": "Schönweißstraße",
+   "addr:housenumber": "16d",
+   "addr:postcode": "90461",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 43954994",
+   "website": "https://www.smart-pflegeteam.de/",
+   "email": "info@smart-pflegeteam.de"
+  },
+  "location": {
+   "lat": 49.434818,
+   "lon": 11.087892
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/volksmed-gmbh-ambulanter-und-intensivpflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://www.volksmed-intensivpflegedienst.de/ (2026-12-25)",
+  "tags": {
+   "name": "Volksmed GmbH – Ambulanter und Intensivpflegedienst",
+   "addr:street": "Trebnitzer Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "90473",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 66483598",
+   "website": "https://www.volksmed-intensivpflegedienst.de/",
+   "email": "info@volksmed-ambulantepflege.de"
+  },
+  "location": {
+   "lat": 49.402943,
+   "lon": 11.132021
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-und-betreuung-zu-hause-ursula-sockel-nuernberg",
+  "cat": "pflege",
+  "quelle": "http://www.pflege-kornburg.de/impressum.html (2026-12-25)",
+  "tags": {
+   "name": "Pflege und Betreuung zu Hause – Ursula Sockel",
+   "addr:street": "Kornburger Hauptstraße",
+   "addr:housenumber": "27",
+   "addr:postcode": "90455",
+   "addr:city": "Nürnberg",
+   "phone": "+49 9129 1439746",
+   "website": "https://www.pflege-kornburg.de/",
+   "email": "info@pflege-kornburg.de"
+  },
+  "location": {
+   "lat": 49.356268,
+   "lon": 11.099047
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/una-vida-ambulanter-pflegedienst-nuernberg",
+  "cat": "pflege",
+  "quelle": "https://unavida.de/impressum (2026-12-25)",
+  "tags": {
+   "name": "una vida Ambulanter Pflegedienst",
+   "addr:street": "Ajtoschstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "90459",
+   "addr:city": "Nürnberg",
+   "phone": "+49 911 13325708",
+   "website": "https://unavida.de/",
+   "email": "info@unavida.de"
+  },
+  "location": {
+   "lat": 49.43242,
+   "lon": 11.083876
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62780",
+    "name": "Nürnberg"
+   }
+  }
  }
 ]
