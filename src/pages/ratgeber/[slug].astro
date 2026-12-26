@@ -91,6 +91,20 @@ const related = (g.related || []).map((s) => GUIDES.find((x) => x.slug === s)).f
         ))}
       </section>
     )}
+    {g.partner && (
+      <aside class="card partner" data-eid={g.partner.eid} data-n={g.partner.name}>
+        <p class="partner-label">Werbung · Kooperation</p>
+        <h2>{g.partner.name}</h2>
+        {g.partner.bilder && (
+          <div class="partner-bilder">
+            {g.partner.bilder.map((b) => <figure><img src={u(b.src)} alt={b.alt} width={b.w} height={b.h} loading="lazy" decoding="async" /><figcaption>{b.caption} <span class="muted">(Foto: ZOXBIKES)</span></figcaption></figure>)}
+          </div>
+        )}
+        {g.partner.text.map((t) => <p set:html={t} />)}
+        <p><a class="btn k" href={g.partner.href} rel="sponsored noopener" target="_blank">{g.partner.cta}</a></p>
+        <p class="muted"><small>{g.partner.hinweis}</small></p>
+      </aside>
+    )}
     {g.buy && <Kaufen items={g.buy} />}
     {g.pflegebox && <PflegeboxHinweis />}
     {g.hausnotruf && AFFILIATE.hausnotrufUrl && (
@@ -139,6 +153,17 @@ const related = (g.related || []).map((s) => GUIDES.find((x) => x.slug === s)).f
   .begriff-term { font-weight: 700; color: var(--brand); }
   .begriff-quelle { margin: 0 !important; color: var(--muted); }
   h3 { font-size: 1rem; margin: 1em 0 0.3em; }
+  .partner { border: 2px solid var(--line); margin: 1.5em 0; }
+  .partner { font-size: 0.9rem; }
+  .partner h2 { margin-top: 0.2em; font-size: 1.1rem; }
+  .partner .btn { font-size: 0.9rem; }
+  .partner small { font-size: 0.8rem; }
+  .partner-bilder { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0.6em 0 1em; }
+  .partner-bilder figure { margin: 0; }
+  .partner-bilder img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); display: block; }
+  .partner-bilder figcaption { font-size: 0.8rem; margin-top: 4px; }
+  @media (max-width: 600px) { .partner-bilder { grid-template-columns: minmax(0, 1fr); } }
+  .partner-label { display: inline-block; margin: 0; padding: 2px 8px; border: 1px solid var(--muted); border-radius: var(--radius); font-size: 0.75rem; color: var(--muted); }
   /* Handy: Tabelle als Karten, eine Zeile je Kasten, Spaltenname davor */
   @media (max-width: 600px) {
     thead { display: none; }
