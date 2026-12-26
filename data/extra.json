@@ -63317,5 +63317,34 @@
     "name": "Duisburg"
    }
   }
+ },
+ {
+  "id": "extra/praxis-alraune-hilke-angermann-rostock",
+  "cat": "physio",
+  "quelle": "https://www.alraune-online.de/impressum.htm + Mail der Inhaberin 26.12.2026 (2026-12-26)",
+  "tags": {
+   "name": "Praxis alraune – Hilke Angermann",
+   "addr:street": "Stolteraer Weg",
+   "addr:housenumber": "51",
+   "addr:postcode": "18119",
+   "addr:city": "Rostock",
+   "phone": "+49 381 2009193",
+   "website": "https://www.alraune-online.de/",
+   "email": "info@alraune-online.de"
+  },
+  "location": {
+   "lat": 54.1706522,
+   "lon": 12.0273192
+  },
+  "admin": {
+   "4": {
+    "id": "relation/28322",
+    "name": "Mecklenburg-Vorpommern"
+   },
+   "6": {
+    "id": "relation/62405",
+    "name": "Rostock"
+   }
+  }
  }
 ]
