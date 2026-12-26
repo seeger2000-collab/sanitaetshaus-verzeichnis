@@ -62839,5 +62839,483 @@
     "name": "Fürth"
    }
   }
+ },
+ {
+  "id": "extra/vsg-duisburg-e-v-verein-fuer-sport-und-gesundheit--duisburg",
+  "cat": "reha",
+  "quelle": "https://www.vsgduisburg.de/impressum.html (2026-12-26)",
+  "tags": {
+   "name": "VSG Duisburg e.V. (Verein für Sport und Gesundheit Duisburg)",
+   "addr:street": "Kalkweg",
+   "addr:housenumber": "145",
+   "addr:postcode": "47055",
+   "addr:city": "Duisburg",
+   "phone": "+49 203 724774",
+   "website": "https://www.vsgduisburg.de/",
+   "email": "info@vsgduisburg.de"
+  },
+  "location": {
+   "lat": 51.4013936,
+   "lon": 6.7839342
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/homberger-turnverein-von-1878-e-v-duisburg",
+  "cat": "reha",
+  "quelle": "https://hombergertv.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "Homberger Turnverein von 1878 e.V.",
+   "addr:street": "Friesenplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "47198",
+   "addr:city": "Duisburg",
+   "phone": "+49 2066 22860",
+   "website": "https://hombergertv.de/rehasport/",
+   "email": "reha@hombergertv.de"
+  },
+  "location": {
+   "lat": 51.434999,
+   "lon": 6.759562
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "herz",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportgemeinschaft-duisburg-neudorf-e-v-duisburg",
+  "cat": "reha",
+  "quelle": "https://www.sgdn.de/impressum (2026-12-26)",
+  "tags": {
+   "name": "Sportgemeinschaft Duisburg-Neudorf e.V.",
+   "addr:street": "Espenweg",
+   "addr:housenumber": "31",
+   "addr:postcode": "47228",
+   "addr:city": "Duisburg",
+   "phone": "+49 2065 82242",
+   "website": "https://www.sgdn.de/rehasport",
+   "email": "vorstand@sgdn.de"
+  },
+  "location": {
+   "lat": 51.4128879,
+   "lon": 6.671171
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/osc-04-rheinhausen-e-v-sportwelt-rheinhausen-duisburg",
+  "cat": "reha",
+  "quelle": "https://www.osc-rheinhausen.de/abteilungen/rehasport/erwachsene.html (2026-12-26)",
+  "tags": {
+   "name": "OSC 04 Rheinhausen e.V. (Sportwelt Rheinhausen)",
+   "addr:street": "Gartenstraße",
+   "addr:housenumber": "9",
+   "addr:postcode": "47228",
+   "addr:city": "Duisburg",
+   "phone": "+49 2065 6878406",
+   "website": "https://www.osc-rheinhausen.de/abteilungen/rehasport/erwachsene.html",
+   "email": "reha@osc-rheinhausen.de"
+  },
+  "location": {
+   "lat": 51.4086261,
+   "lon": 6.7068433
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/fc-rumeln-kaldenhausen-1955-e-v-duisburg",
+  "cat": "reha",
+  "quelle": "https://fc-rumeln-kaldenhausen.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "FC Rumeln-Kaldenhausen 1955 e.V.",
+   "addr:street": "An den Wieen",
+   "addr:housenumber": "17",
+   "addr:postcode": "47239",
+   "addr:city": "Duisburg",
+   "phone": "+49 2151 408922",
+   "website": "https://fc-rumeln-kaldenhausen.de/reha-und-breitensport/",
+   "email": "info@fcr1955.de"
+  },
+  "location": {
+   "lat": 51.4069622,
+   "lon": 6.6627223
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/duisburger-schwimm-und-sport-club-09-20-e-v-duisburg",
+  "cat": "reha",
+  "quelle": "https://www.dssc0920.de/index.php/impessum (2026-12-26)",
+  "tags": {
+   "name": "Duisburger Schwimm- und Sport-Club 09/20 e.V.",
+   "addr:street": "Schillerstraße",
+   "addr:housenumber": "160",
+   "addr:postcode": "47198",
+   "addr:city": "Duisburg",
+   "phone": "+49 2066 9930488",
+   "website": "https://www.dssc0920.de/index.php/abteilungen/breitensport"
+  },
+  "location": {
+   "lat": 51.4601152,
+   "lon": 6.6993787
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/medifit-verein-zur-gesundheitsfoerderung-e-v-im-sp-duisburg",
+  "cat": "reha",
+  "quelle": "https://www.sportcenter-seeyou.de/medifit-rehasport (2026-12-26)",
+  "tags": {
+   "name": "MediFit Verein zur Gesundheitsförderung e.V. (im Sportcenter SEEYOU)",
+   "addr:street": "Lohfelder Weg",
+   "addr:housenumber": "99",
+   "addr:postcode": "47239",
+   "addr:city": "Duisburg",
+   "phone": "+49 2151 4019334",
+   "website": "https://www.sportcenter-seeyou.de/medifit-rehasport",
+   "email": "info@medifit-seeyou.de"
+  },
+  "location": {
+   "lat": 51.4084288,
+   "lon": 6.6670748
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportbildungswerk-duisburg-sportbildungswerk-nrw-e-duisburg",
+  "cat": "reha",
+  "quelle": "https://sbw-nrw.de/duisburg (2026-12-26)",
+  "tags": {
+   "name": "SportBildungswerk Duisburg (SportBildungswerk NRW e.V.)",
+   "addr:street": "Bertaallee",
+   "addr:housenumber": "8b",
+   "addr:postcode": "47055",
+   "addr:city": "Duisburg",
+   "phone": "+49 203 3000880",
+   "website": "https://sbw-nrw.de/duisburg",
+   "email": "sportbildungswerk@ssb-duisburg.de"
+  },
+  "location": {
+   "lat": 51.4084826,
+   "lon": 6.7814722
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-e-v-arbeitsgemeinschaft-d-duisburg",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/duisburg/ (2026-12-26)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW e.V. – Arbeitsgemeinschaft Duisburg",
+   "addr:street": "Zu den Rehwiesen",
+   "addr:housenumber": "3",
+   "addr:postcode": "47055",
+   "addr:city": "Duisburg",
+   "phone": "+49 201 827977051",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/duisburg/",
+   "email": "ag-duisburg@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 51.3977983,
+   "lon": 6.7842058
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/rehavital-institut-fuer-gesundheitsfoerderung-und--duisburg",
+  "cat": "reha",
+  "quelle": "https://rehavital-duisburg.de/impressum (2026-12-26)",
+  "tags": {
+   "name": "RehaVital – Institut für Gesundheitsförderung und Sporttherapie (IGS) SANA Kliniken Duisburg e.V.",
+   "addr:street": "Zu den Rehwiesen",
+   "addr:housenumber": "9",
+   "addr:postcode": "47055",
+   "addr:city": "Duisburg",
+   "phone": "+49 203 7332901",
+   "website": "https://rehavital-duisburg.de/",
+   "email": "kurse@rehavital-duisburg.de"
+  },
+  "location": {
+   "lat": 51.3971153,
+   "lon": 6.7821052
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/emeis-therapiezentrum-duisburg-huckingen-duisburg",
+  "cat": "reha",
+  "quelle": "https://salvea.de/standorte/therapiezentrum-duisburg-huckingen (2026-12-26)",
+  "tags": {
+   "name": "emeis Therapiezentrum Duisburg-Huckingen",
+   "addr:street": "Albertus-Magnus-Straße",
+   "addr:housenumber": "33",
+   "addr:postcode": "47259",
+   "addr:city": "Duisburg",
+   "phone": "+49 203 87843010",
+   "website": "https://salvea.de/standorte/therapiezentrum-duisburg-huckingen"
+  },
+  "location": {
+   "lat": 51.3646634,
+   "lon": 6.7547033
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  }
+ },
+ {
+  "id": "extra/vita-kaiserberg-vita-sport-gmbh-duisburg",
+  "cat": "reha",
+  "quelle": "https://vita-gesundheit.de/ (2026-12-26)",
+  "tags": {
+   "name": "VITA Kaiserberg (VITA Sport GmbH)",
+   "addr:street": "Schweizer Straße",
+   "addr:housenumber": "80",
+   "addr:postcode": "47058",
+   "addr:city": "Duisburg",
+   "phone": "+49 203 393790",
+   "website": "https://vita-gesundheit.de/leistungen/#Rehasport",
+   "email": "kaiserberg@vita-gesundheit.de"
+  },
+  "location": {
+   "lat": 51.439237,
+   "lon": 6.796302
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  }
+ },
+ {
+  "id": "extra/vita-am-sittardsberg-duisburg",
+  "cat": "reha",
+  "quelle": "https://vita-gesundheit.de/ (2026-12-26)",
+  "tags": {
+   "name": "VITA am Sittardsberg",
+   "addr:street": "Düsseldorfer Landstraße",
+   "addr:housenumber": "181",
+   "addr:postcode": "47249",
+   "addr:city": "Duisburg",
+   "phone": "+49 203 7090070",
+   "website": "https://vita-gesundheit.de/leistungen/#Rehasport",
+   "email": "sittardsberg@vita-gesundheit.de"
+  },
+  "location": {
+   "lat": 51.3755665,
+   "lon": 6.7585766
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62456",
+    "name": "Duisburg"
+   }
+  }
  }
 ]
