@@ -354,5 +354,16 @@
   "street": "Markt 1",
   "postcode": "01328",
   "_quelle": "https://www.bewegung-in-sachsen.de/kontakt/ (2026-12-24)"
+ },
+ "node/11874969570": {
+  "_ausblenden": "Nessim alte Adresse Stadelner Hauptstraße 89; laut eigener Website jetzt Am Regnitzhang 16 (node/14106130269), geprüft 26.12.2026"
+ },
+ "node/10787233191": {
+  "_quelle": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-fuerth/ (2026-12-26)",
+  "street": "Friedrich-Ebert-Straße 51",
+  "postcode": "90766",
+  "phone": "+49 911 47772800",
+  "website": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-fuerth/",
+  "email": "ds-fuerth@diakonie-fuerth.de"
  }
 }

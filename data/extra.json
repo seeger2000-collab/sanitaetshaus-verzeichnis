@@ -62266,5 +62266,578 @@
     "funktionstraining"
    ]
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-fuerth-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.caritas-fuerth.de/so-helfen-wir/pflegebeduerftige/ambulante_pflege/ (2026-12-26)",
+  "tags": {
+   "name": "Caritas-Sozialstation Fürth",
+   "addr:street": "Karolinenstraße",
+   "addr:housenumber": "108",
+   "addr:postcode": "90763",
+   "addr:city": "Fürth",
+   "phone": "+49 911 23605550",
+   "website": "https://www.caritas-fuerth.de/so-helfen-wir/pflegebeduerftige/ambulante_pflege/",
+   "email": "sozialstation@caritas-fuerth.de"
+  },
+  "location": {
+   "lat": 49.467216,
+   "lon": 10.998672
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-haeusliche-pflege-fuerth-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.awo-fuerth.de/navid.3/hausliche-pflege-pflegedienst-awo-furth.htm (2026-12-26)",
+  "tags": {
+   "name": "AWO Häusliche Pflege Fürth",
+   "addr:street": "Friedrich-Ebert-Straße",
+   "addr:housenumber": "158-162",
+   "addr:postcode": "90766",
+   "addr:city": "Fürth",
+   "phone": "+49 911 8910-2000",
+   "website": "https://www.awo-fuerth.de/navid.3/hausliche-pflege-pflegedienst-awo-furth.htm",
+   "email": "sst@awo-fuerth.de"
+  },
+  "location": {
+   "lat": 49.489635,
+   "lon": 10.975113
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-fuerth-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.brk-fuerth.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-26)",
+  "tags": {
+   "name": "BRK Sozialstation Fürth",
+   "addr:street": "Henri-Dunant-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "90762",
+   "addr:city": "Fürth",
+   "phone": "+49 911 77981-32",
+   "website": "https://www.brk-fuerth.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.479098,
+   "lon": 10.991029
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-fuerth-fuerth",
+  "cat": "fahrt",
+  "quelle": "https://www.brk-fuerth.de/angebote/alltagshilfen/ambulante-pflege.html (2026-12-26)",
+  "tags": {
+   "name": "BRK Sozialstation Fürth",
+   "addr:street": "Henri-Dunant-Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "90762",
+   "addr:city": "Fürth",
+   "phone": "+49 911 77981-32",
+   "website": "https://www.brk-fuerth.de/angebote/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.479098,
+   "lon": 10.991029
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulantes-pflegeteam-frank-brief-fuerth",
+  "cat": "pflege",
+  "quelle": "https://pflegeteam-frankbrief.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "Ambulantes Pflegeteam Frank Brief",
+   "addr:street": "Kaiserstraße",
+   "addr:housenumber": "36",
+   "addr:postcode": "90763",
+   "addr:city": "Fürth",
+   "phone": "+49 911 710065",
+   "website": "https://pflegeteam-frankbrief.de/"
+  },
+  "location": {
+   "lat": 49.46227,
+   "lon": 10.98728
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulantes-pflegeteam-marcel-kempfe-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeteam-kempfe.de/page/kontakt.php (2026-12-26)",
+  "tags": {
+   "name": "Ambulantes Pflegeteam Marcel Kempfe",
+   "addr:street": "Hardstraße",
+   "addr:housenumber": "72",
+   "addr:postcode": "90766",
+   "addr:city": "Fürth",
+   "phone": "+49 911 9761080",
+   "website": "https://www.pflegeteam-kempfe.de/",
+   "email": "mail@pflegeteam-kempfe.de"
+  },
+  "location": {
+   "lat": 49.478335,
+   "lon": 10.971118
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/der-pflegetroll-betreuungs-und-pflegedienst-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.pflegetroll.de/kontakt (2026-12-26)",
+  "tags": {
+   "name": "Der Pflegetroll Betreuungs- und Pflegedienst",
+   "addr:street": "Amalienstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "90763",
+   "addr:city": "Fürth",
+   "phone": "+49 911 14968758",
+   "website": "https://www.pflegetroll.de/",
+   "email": "mail@pflegetroll.de"
+  },
+  "location": {
+   "lat": 49.468203,
+   "lon": 10.987449
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/home-instead-fuerth-dh-familien-und-seniorenbetreu-fuerth",
+  "cat": "pflege",
+  "quelle": "https://homeinstead.de/fuerth/ (2026-12-26)",
+  "tags": {
+   "name": "Home Instead Fürth (DH Familien- und Seniorenbetreuungs GmbH)",
+   "addr:street": "Würzburger Straße",
+   "addr:housenumber": "171",
+   "addr:postcode": "90766",
+   "addr:city": "Fürth",
+   "phone": "+49 911 99099890",
+   "website": "https://homeinstead.de/fuerth/",
+   "email": "Fuerth@homeinstead.de"
+  },
+  "location": {
+   "lat": 49.483439,
+   "lon": 10.959268
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/g-a-k-gmbh-ganzheitliche-alten-und-krankenpflege-fuerth",
+  "cat": "pflege",
+  "quelle": "https://gak-gmbh.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "G.A.K. GmbH Ganzheitliche Alten- und Krankenpflege",
+   "addr:street": "Ronhofer Hauptstraße",
+   "addr:housenumber": "191",
+   "addr:postcode": "90765",
+   "addr:city": "Fürth",
+   "phone": "+49 911 748374",
+   "website": "https://gak-gmbh.de/",
+   "email": "info@gak-gmbh.de"
+  },
+  "location": {
+   "lat": 49.496274,
+   "lon": 11.006967
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/die-pflege-partner-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.die-pflege-partner.de/impressum (2026-12-26)",
+  "tags": {
+   "name": "Die Pflege-Partner",
+   "addr:street": "Würzburger Straße",
+   "addr:housenumber": "530",
+   "addr:postcode": "90768",
+   "addr:city": "Fürth",
+   "phone": "+49 911 3759850",
+   "website": "https://www.die-pflege-partner.de/",
+   "email": "info@die-pflege-partner.de"
+  },
+  "location": {
+   "lat": 49.489177,
+   "lon": 10.922243
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/mac-medical-ambulance-care-gmbh-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.ma-care.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "MAC medical ambulance care GmbH",
+   "addr:street": "Hardstraße",
+   "addr:housenumber": "150",
+   "addr:postcode": "90766",
+   "addr:city": "Fürth",
+   "phone": "+49 911 37780080",
+   "website": "https://www.ma-care.de/",
+   "email": "info@ma-care.de"
+  },
+  "location": {
+   "lat": 49.477377,
+   "lon": 10.957231
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/mvm-intensiv-und-heimbeatmungsdienst-gmbh-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.mvm-intensiv24.de/impressum.html (2026-12-26)",
+  "tags": {
+   "name": "MVM Intensiv und Heimbeatmungsdienst GmbH",
+   "addr:street": "Schwabacher Straße",
+   "addr:housenumber": "510",
+   "addr:postcode": "90763",
+   "addr:city": "Fürth",
+   "phone": "+49 911 52094440",
+   "website": "https://www.mvm-intensiv24.de/",
+   "email": "info@mvm-intensiv24.de"
+  },
+  "location": {
+   "lat": 49.438146,
+   "lon": 10.993254
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/petras-pflege-service-gmbh-fuerth",
+  "cat": "pflege",
+  "quelle": "https://pps-fuerth.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "Petras Pflege-Service GmbH",
+   "addr:street": "Herboldshofer Straße",
+   "addr:housenumber": "8",
+   "addr:postcode": "90765",
+   "addr:city": "Fürth",
+   "phone": "+49 911 3682602",
+   "website": "https://pps-fuerth.de/",
+   "email": "kontakt@pps-fuerth.de"
+  },
+  "location": {
+   "lat": 49.512991,
+   "lon": 10.975861
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-marienkaefer-ambulante-senioren-und-k-fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-marienkaefer.de/Impressum/ (2026-12-26)",
+  "tags": {
+   "name": "Pflegedienst Marienkäfer ambulante Senioren- und Krankenpflege",
+   "addr:street": "Vacher Straße",
+   "addr:housenumber": "128",
+   "addr:postcode": "90766",
+   "addr:city": "Fürth",
+   "phone": "+49 911 97793970",
+   "website": "https://www.pflegedienst-marienkaefer.de/",
+   "email": "info@pflegedienst-marienkaefer.de"
+  },
+  "location": {
+   "lat": 49.491661,
+   "lon": 10.977893
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegezentrum-gueruez-gueruez-pflegedienst-ug-fuerth",
+  "cat": "pflege",
+  "quelle": "https://pflegezentrum-gueruez.de/impressum/ (2026-12-26)",
+  "tags": {
+   "name": "Pflegezentrum Gürüz (Gürüz Pflegedienst UG)",
+   "addr:street": "Flößaustraße",
+   "addr:housenumber": "141",
+   "addr:postcode": "90763",
+   "addr:city": "Fürth",
+   "phone": "+49 911 25598400",
+   "website": "https://pflegezentrum-gueruez.de/",
+   "email": "info@pflegezentrum-gueruez.de"
+  },
+  "location": {
+   "lat": 49.463448,
+   "lon": 10.998494
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/sicher-und-sozial-dienste-ambulanter-pflegedienst--fuerth",
+  "cat": "pflege",
+  "quelle": "https://www.sicher-sozial.de/ (2026-12-26)",
+  "tags": {
+   "name": "Sicher und Sozial Dienste – Ambulanter Pflegedienst Fürth (Haus Foerstermühle)",
+   "addr:street": "Foerstermühle",
+   "addr:housenumber": "4",
+   "addr:postcode": "90762",
+   "addr:city": "Fürth",
+   "phone": "+49 911 733079400",
+   "website": "https://www.sicher-sozial.de/"
+  },
+  "location": {
+   "lat": 49.479933,
+   "lon": 10.980778
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-rosalie-gesellschaft-fuer-ambulante-d-fuerth",
+  "cat": "pflege",
+  "quelle": "https://g-adv.de/haeusliche-pflege/pflegedienst-rosalie/ (2026-12-26)",
+  "tags": {
+   "name": "Pflegedienst Rosalie (Gesellschaft für ambulante Demenzversorgung)",
+   "addr:street": "In der Lohe",
+   "addr:housenumber": "26",
+   "addr:postcode": "90765",
+   "addr:city": "Fürth",
+   "phone": "+49 911 70100790",
+   "website": "https://g-adv.de/haeusliche-pflege/pflegedienst-rosalie/",
+   "email": "info@g-adv.de"
+  },
+  "location": {
+   "lat": 49.495704,
+   "lon": 11.004731
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62374",
+    "name": "Fürth"
+   }
+  }
  }
 ]
