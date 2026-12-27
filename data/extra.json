@@ -63744,5 +63744,286 @@
     "name": "Erlangen"
    }
   }
+ },
+ {
+  "id": "extra/linden-dahlhauser-turnverein-1876-1888-e-v-bochum",
+  "cat": "reha",
+  "quelle": "https://www.ldt-bochum.de/impressum/ (2026-12-27)",
+  "tags": {
+   "name": "Linden-Dahlhauser Turnverein 1876/1888 e. V.",
+   "addr:street": "Hilligenstraße",
+   "addr:housenumber": "16",
+   "addr:postcode": "44879",
+   "addr:city": "Bochum",
+   "phone": "+49 234 495997",
+   "website": "https://www.ldt-bochum.de/sportangebot/reha-sport/",
+   "email": "kontakt@ldt-bochum.de"
+  },
+  "location": {
+   "lat": 51.4311453,
+   "lon": 7.161575
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/bsv-bochum-ost-e-v-bochum",
+  "cat": "reha",
+  "quelle": "https://www.bsvbochum-ost.de/kontakt/impressum/ (2026-12-27)",
+  "tags": {
+   "name": "BSV Bochum-Ost e.V.",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "157",
+   "addr:postcode": "44892",
+   "addr:city": "Bochum",
+   "phone": "+49 163 9810532",
+   "website": "https://www.bsvbochum-ost.de/",
+   "email": "info@bsvbochum-ost.de"
+  },
+  "location": {
+   "lat": 51.4767927,
+   "lon": 7.3253643
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  }
+ },
+ {
+  "id": "extra/ruhrsportreha-im-st-josef-hospital-bochumer-gesund-bochum",
+  "cat": "reha",
+  "quelle": "https://ruhrsportreha.de/impressum.html (2026-12-27)",
+  "tags": {
+   "name": "RuhrSportReha im St. Josef-Hospital (Bochumer Gesundheitssport e.V.)",
+   "addr:street": "Gudrunstraße",
+   "addr:housenumber": "56",
+   "addr:postcode": "44791",
+   "addr:city": "Bochum",
+   "phone": "+49 234 5095114",
+   "website": "https://ruhrsportreha.de/rehasport.html",
+   "email": "info@ruhrsportreha.de"
+  },
+  "location": {
+   "lat": 51.4936041,
+   "lon": 7.2282895
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  }
+ },
+ {
+  "id": "extra/gsv-ortho-mobile-e-v-rehasport-im-ortho-mobile-boc-bochum",
+  "cat": "reha",
+  "quelle": "https://www.orthomobile.de/rehaklinik/bochum/ (2026-12-27)",
+  "tags": {
+   "name": "GSV ortho-mobile e.V. – Rehasport im Ortho-Mobile Bochum",
+   "addr:street": "Kurt-Schumacher-Platz",
+   "addr:housenumber": "7",
+   "addr:postcode": "44787",
+   "addr:city": "Bochum",
+   "phone": "+49 234 92722710",
+   "website": "https://www.gsv-ortho-mobile.de/",
+   "email": "gsv@ortho-mobile.de"
+  },
+  "location": {
+   "lat": 51.4794658,
+   "lon": 7.2215274
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  }
+ },
+ {
+  "id": "extra/tv-wattenscheid-01-e-v-bochum",
+  "cat": "reha",
+  "quelle": "https://www.tv-wattenscheid-01.de/impressum (2026-12-27)",
+  "tags": {
+   "name": "TV Wattenscheid 01 e.V.",
+   "addr:street": "Hollandstraße",
+   "addr:housenumber": "95",
+   "addr:postcode": "44866",
+   "addr:city": "Bochum",
+   "phone": "+49 2327 933550",
+   "website": "https://www.tv-wattenscheid-01.de/gesundheitssport",
+   "email": "info@tv-wattenscheid-01.de"
+  },
+  "location": {
+   "lat": 51.4872263,
+   "lon": 7.1198477
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  }
+ },
+ {
+  "id": "extra/koerperwerkstatt-bochum",
+  "cat": "reha",
+  "quelle": "https://koerperwerkstatt.de/impressum (2026-12-27)",
+  "tags": {
+   "name": "Körperwerkstatt",
+   "addr:street": "Hermannshöhe",
+   "addr:housenumber": "7b",
+   "addr:postcode": "44789",
+   "addr:city": "Bochum",
+   "phone": "+49 234 311568",
+   "website": "https://koerperwerkstatt.de/rehasport",
+   "email": "kontakt@koerperwerkstatt.de"
+  },
+  "location": {
+   "lat": 51.4764485,
+   "lon": 7.219643
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  }
+ },
+ {
+  "id": "extra/behindertensportgemeinschaft-bochum-suedwest-e-v-bochum",
+  "cat": "reha",
+  "quelle": "http://www.bsg-bochum-suedwest.de/html/kontakt/index.html (2026-12-27)",
+  "tags": {
+   "name": "Behindertensportgemeinschaft Bochum-Südwest e.V.",
+   "addr:street": "Keilstraße",
+   "addr:housenumber": "40",
+   "addr:postcode": "44879",
+   "addr:city": "Bochum",
+   "phone": "+49 234 491264",
+   "website": "http://www.bsg-bochum-suedwest.de/",
+   "email": "kontakt@bsg-bochum-suedwest.de"
+  },
+  "location": {
+   "lat": 51.4278803,
+   "lon": 7.1518955
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-e-v-arbeitsgemeinschaft-b-bochum",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/bochum/ (2026-12-27)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW e.V. – Arbeitsgemeinschaft Bochum",
+   "addr:street": "Alsenstraße",
+   "addr:housenumber": "19a",
+   "addr:postcode": "44789",
+   "addr:city": "Bochum",
+   "phone": "+49 201 82797749",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/bochum/",
+   "email": "ag-bochum@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 51.4759739,
+   "lon": 7.2298038
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73340",
+    "name": "Regierungsbezirk Arnsberg"
+   },
+   "6": {
+    "id": "relation/62644",
+    "name": "Bochum"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
  }
 ]
