@@ -63346,5 +63346,403 @@
     "name": "Rostock"
    }
   }
+ },
+ {
+  "id": "extra/diakoniestation-erlangen-sued-erlangen",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst (2026-12-27)",
+  "tags": {
+   "name": "Diakoniestation Erlangen Süd",
+   "addr:street": "Rathenaustraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 6301400",
+   "website": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst",
+   "email": "diakoniestation@diakonie-erlangen.de"
+  },
+  "location": {
+   "lat": 49.583706,
+   "lon": 11.004631
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-erlangen-west-erlangen",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst (2026-12-27)",
+  "tags": {
+   "name": "Diakoniestation Erlangen West",
+   "addr:street": "Dompfaffstraße",
+   "addr:housenumber": "123",
+   "addr:postcode": "91056",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 6301460",
+   "website": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst",
+   "email": "diakoniestation@diakonie-erlangen.de"
+  },
+  "location": {
+   "lat": 49.598579,
+   "lon": 10.975782
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/diakonie-aktiv-demenzbetreuung-einzelbetreuung-zuh-erlangen",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/demenzbetreuung (2026-12-27)",
+  "tags": {
+   "name": "Diakonie AKTIV Demenzbetreuung (Einzelbetreuung zuhause)",
+   "addr:street": "Daimlerstraße",
+   "addr:housenumber": "44",
+   "addr:postcode": "91058",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 6301520",
+   "website": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/demenzbetreuung"
+  },
+  "location": {
+   "lat": 49.571015,
+   "lon": 10.99868
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-ambulanter-pflegedienst-erlangen-bubenreut-erlangen",
+  "cat": "pflege",
+  "quelle": "https://caritas-erlangen.de/hilfe/pflege/ambulante-pflege/ (2026-12-27)",
+  "tags": {
+   "name": "Caritas Ambulanter Pflegedienst Erlangen/Bubenreuth",
+   "addr:street": "Hammerbacherstraße",
+   "addr:housenumber": "11",
+   "addr:postcode": "91058",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 120890",
+   "website": "https://caritas-erlangen.de/hilfe/pflege/ambulante-pflege/",
+   "email": "pflege.erlangen@caritas-regio.de"
+  },
+  "location": {
+   "lat": 49.572233,
+   "lon": 11.01621
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-sozialstation-erlangen-ambulante-senioren-und--erlangen",
+  "cat": "pflege",
+  "quelle": "https://www.awo-erlangen.de/ambulante-pflege/ (2026-12-27)",
+  "tags": {
+   "name": "AWO Sozialstation Erlangen – Ambulante Senioren- und Krankenpflege",
+   "addr:street": "Michael-Vogel-Straße",
+   "addr:housenumber": "26",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 715312",
+   "website": "https://www.awo-erlangen.de/ambulante-pflege/",
+   "email": "pdl@awo-erlangen.de"
+  },
+  "location": {
+   "lat": 49.583095,
+   "lon": 10.998488
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/auxilia-pflege-soziale-dienste-erlangen",
+  "cat": "pflege",
+  "quelle": "https://auxilia-erlangen.de/impressum/ (2026-12-27)",
+  "tags": {
+   "name": "auxilia Pflege & Soziale Dienste",
+   "addr:street": "Hertleinstraße",
+   "addr:housenumber": "8",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 9088016",
+   "website": "https://auxilia-erlangen.de/"
+  },
+  "location": {
+   "lat": 49.585712,
+   "lon": 10.997517
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegemobil-erlangen-gmbh-erlangen",
+  "cat": "pflege",
+  "quelle": "https://pflegemobil-erlangen.de/impressum/ (2026-12-27)",
+  "tags": {
+   "name": "PflegeMobil Erlangen GmbH",
+   "addr:street": "Drausnickstraße",
+   "addr:housenumber": "27",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 8277404",
+   "website": "https://pflegemobil-erlangen.de/",
+   "email": "info@pflegemobil-erlangen.de"
+  },
+  "location": {
+   "lat": 49.595999,
+   "lon": 11.033332
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/acasa-ambulante-pflege-gmbh-co-kg-buero-erlangen-erlangen",
+  "cat": "pflege",
+  "quelle": "https://acasa-pflege.de/neuer-pflegedienst-in-erlangen-wer-ist-acasa/ (2026-12-27)",
+  "tags": {
+   "name": "acasa ambulante Pflege GmbH & Co. KG – Büro Erlangen",
+   "addr:street": "Gebbertstraße",
+   "addr:housenumber": "37",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9191 9762600",
+   "website": "https://acasa-pflege.de/",
+   "email": "verwaltung@acasa-pflege.de"
+  },
+  "location": {
+   "lat": 49.593137,
+   "lon": 11.017795
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-team-becker-gmbh-erlangen",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeteam-becker.de/impressum (2026-12-27)",
+  "tags": {
+   "name": "Pflege Team Becker GmbH",
+   "addr:street": "Heckenweg",
+   "addr:housenumber": "3",
+   "addr:postcode": "91056",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 6106550",
+   "website": "https://www.pflegeteam-becker.de/",
+   "email": "info@pflegeteam-becker.de"
+  },
+  "location": {
+   "lat": 49.589899,
+   "lon": 10.964623
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-und-betreuungsdienst-talisman-gmbh-erlangen",
+  "cat": "pflege",
+  "quelle": "https://erlangen-talisman.de/impressum/ (2026-12-27)",
+  "tags": {
+   "name": "Pflege- und Betreuungsdienst Talisman GmbH",
+   "addr:street": "Widerlichstraße",
+   "addr:housenumber": "36",
+   "addr:postcode": "91058",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 4006634",
+   "website": "https://erlangen-talisman.de/",
+   "email": "pflegedienst@erlangen-talisman.de"
+  },
+  "location": {
+   "lat": 49.56401,
+   "lon": 10.993104
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/cpd-intensivpflegedienst-claudia-schiefer-gmbh-bue-erlangen",
+  "cat": "pflege",
+  "quelle": "https://cpd24.de/kontakt/ (2026-12-27)",
+  "tags": {
+   "name": "CPD Intensivpflegedienst Claudia Schiefer GmbH – Büro Erlangen",
+   "addr:street": "Am Weichselgarten",
+   "addr:housenumber": "21",
+   "addr:postcode": "91058",
+   "addr:city": "Erlangen",
+   "phone": "+49 89 20804030",
+   "website": "https://cpd24.de/",
+   "email": "info@cpd24.de"
+  },
+  "location": {
+   "lat": 49.542238,
+   "lon": 11.026714
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
+ },
+ {
+  "id": "extra/hw-service-hauswirtschaftsdienst-der-diakonie-erla-erlangen",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/service-dienstleistungen/hw-service (2026-12-27)",
+  "tags": {
+   "name": "HW-Service – Hauswirtschaftsdienst der Diakonie Erlangen und Stadtmission Nürnberg",
+   "addr:street": "Am Röthelheim",
+   "addr:housenumber": "2",
+   "addr:postcode": "91052",
+   "addr:city": "Erlangen",
+   "phone": "+49 9131 613341",
+   "website": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/service-dienstleistungen/hw-service"
+  },
+  "location": {
+   "lat": 49.584966,
+   "lon": 11.010326
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62403",
+    "name": "Erlangen"
+   }
+  }
  }
 ]

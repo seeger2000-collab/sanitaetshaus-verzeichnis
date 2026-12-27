@@ -382,5 +382,20 @@
  },
  "node/4053022735": {
   "_ausblenden": "Hilke Angermann alte Adresse Doberaner Straße 155; laut Inhaberin (Mail 26.12.2026) und eigener Website jetzt Stolteraer Weg 51, 18119 Rostock (extra/praxis-alraune-hilke-angermann-rostock), geprüft 26.12.2026"
+ },
+ "node/8600166222": {
+  "_ausblenden": "Diakoniestation Erlangen West falsche Adresse (Obere Gasse 7b); laut diakonie-erlangen.de Dompfaffstraße 123, neu in extra.json, geprüft 27.12.2026"
+ },
+ "node/9171793642": {
+  "_ausblenden": "Diakoniestation Erlangen Süd falsche Adresse (Daimlerstraße 44 = Diakonie AKTIV); laut eigener Website Rathenaustraße 17, neu in extra.json, geprüft 27.12.2026"
+ },
+ "node/9498164746": {
+  "_ausblenden": "Diakoniestation ohne Adresse, nicht zuzuordnen (Pflegebereich Mitte aufgelöst), geprüft 27.12.2026"
+ },
+ "node/13593319218": {
+  "_ausblenden": "VdK Kreisverband Erlangen: nur Sozialrechtsberatung, keine Pflege, geprüft 27.12.2026"
+ },
+ "node/8320547884": {
+  "_ausblenden": "acasa ohne Adresse; Büro Erlangen Gebbertstraße 37 neu in extra.json, geprüft 27.12.2026"
  }
 }
