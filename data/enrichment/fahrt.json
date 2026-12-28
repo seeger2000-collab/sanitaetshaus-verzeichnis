@@ -7729,16 +7729,16 @@
   "status": "ok"
  },
  "node/13325910676": {
-  "checkedAt": "2026-11-23T07:13:09.647Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.seniorenhilfe-sonnenschein.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
   "status": "error",
-  "error": "ENOTFOUND"
+  "error": "TypeError"
  },
  "node/12069919079": {
-  "checkedAt": "2026-11-23T07:13:09.644Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://leben360.com/",
   "features": [],
   "kassen": [],
@@ -7750,17 +7750,18 @@
   "status": "ok"
  },
  "node/10961947562": {
-  "checkedAt": "2026-11-23T07:13:09.640Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.seniorendienst-benning.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
   "finalUrl": "https://www.seniorendienst-benning.de/",
-  "pagesChecked": 2,
+  "phone": "+4923365819",
+  "pagesChecked": 1,
   "status": "ok"
  },
  "node/11581833167": {
-  "checkedAt": "2026-11-23T07:13:09.642Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.bgl-nhv.de/",
   "features": [],
   "kassen": [],
@@ -7770,7 +7771,7 @@
   "status": "ok"
  },
  "node/10709852909": {
-  "checkedAt": "2026-11-23T07:13:09.639Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.seniorendienst-hohenlohe.de/",
   "features": [],
   "kassen": [],
@@ -7781,7 +7782,7 @@
   "status": "ok"
  },
  "node/12837279925": {
-  "checkedAt": "2026-11-23T07:13:09.646Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://nbh-garching.de/",
   "features": [],
   "kassen": [],
@@ -7793,7 +7794,7 @@
   "status": "ok"
  },
  "node/2450707802": {
-  "checkedAt": "2026-11-23T07:13:10.091Z",
+  "checkedAt": "2026-12-28T07:01:46.464Z",
   "website": "https://www.engelindernot.de/",
   "features": [],
   "kassen": [],
@@ -7804,7 +7805,7 @@
   "status": "ok"
  },
  "node/13995519063": {
-  "checkedAt": "2026-11-23T07:13:09.649Z",
+  "checkedAt": "2026-12-28T07:01:45.896Z",
   "website": "https://nhv-dresden.de/",
   "features": [
    "begleitfahrt"
@@ -7820,7 +7821,7 @@
   "status": "ok"
  },
  "node/12615575668": {
-  "checkedAt": "2026-11-23T07:13:09.644Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://nachbarschaftshilfe-sonnenblume.de/",
   "features": [],
   "kassen": [],
@@ -7830,7 +7831,7 @@
   "status": "ok"
  },
  "node/4893934027": {
-  "checkedAt": "2026-11-23T07:13:11.726Z",
+  "checkedAt": "2026-12-28T07:01:48.356Z",
   "website": "http://nachbarschaftshilfe-alling.de/",
   "features": [],
   "kassen": [],
@@ -7840,7 +7841,7 @@
   "status": "ok"
  },
  "node/3224611725": {
-  "checkedAt": "2026-11-23T07:13:11.015Z",
+  "checkedAt": "2026-12-28T07:01:47.789Z",
   "website": "https://www.nbh-haar.de/",
   "features": [
    "begleitfahrt"
@@ -7854,7 +7855,7 @@
   "status": "ok"
  },
  "node/11105236803": {
-  "checkedAt": "2026-11-23T07:13:09.641Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://seniorenhilfe-lichtblick.de/buero-deggendorf/",
   "features": [],
   "kassen": [],
@@ -7862,7 +7863,7 @@
   "status": "http-404"
  },
  "node/1783982004": {
-  "checkedAt": "2026-11-23T07:13:09.649Z",
+  "checkedAt": "2026-12-28T07:01:45.896Z",
   "website": "https://xn--nachbarschaftshilfe-sdost-zwc.de/",
   "features": [
    "begleitfahrt"
@@ -7877,7 +7878,7 @@
   "status": "ok"
  },
  "node/2381782940": {
-  "checkedAt": "2026-11-23T07:13:09.650Z",
+  "checkedAt": "2026-12-28T07:01:45.896Z",
   "website": "https://www.nbh-hallbergmoos.de/",
   "features": [],
   "kassen": [],
@@ -7887,7 +7888,7 @@
   "status": "ok"
  },
  "node/5240783092": {
-  "checkedAt": "2026-11-23T07:13:11.752Z",
+  "checkedAt": "2026-12-28T07:01:48.518Z",
   "website": "https://www.nbh-hallbergmoos.de/",
   "features": [],
   "kassen": [],
@@ -7897,7 +7898,7 @@
   "status": "ok"
  },
  "node/3224611724": {
-  "checkedAt": "2026-11-23T07:13:10.917Z",
+  "checkedAt": "2026-12-28T07:01:47.728Z",
   "website": "https://www.nbh-haar.de/",
   "features": [
    "begleitfahrt"
@@ -7911,15 +7912,16 @@
   "status": "ok"
  },
  "node/7035975967": {
-  "checkedAt": "2026-11-23T07:13:12.812Z",
+  "checkedAt": "2026-12-28T07:01:49.314Z",
   "website": "https://www.nbh-lahr.de/",
   "features": [],
   "kassen": [],
   "evidence": {},
-  "status": "http-503"
+  "status": "error",
+  "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
  },
  "node/7221146723": {
-  "checkedAt": "2026-11-23T07:13:12.817Z",
+  "checkedAt": "2026-12-28T07:01:49.429Z",
   "website": "http://www.nbh-moorenweis.de/",
   "features": [],
   "kassen": [],
@@ -7929,7 +7931,7 @@
   "status": "ok"
  },
  "node/5443884026": {
-  "checkedAt": "2026-11-23T07:13:11.890Z",
+  "checkedAt": "2026-12-28T07:01:48.633Z",
   "website": "https://nbh-oha.de/",
   "features": [
    "begleitfahrt"
@@ -7944,7 +7946,7 @@
   "status": "ok"
  },
  "node/5921592631": {
-  "checkedAt": "2026-11-23T07:13:12.281Z",
+  "checkedAt": "2026-12-28T07:01:48.952Z",
   "website": "https://www.nbh-fuerstenfeldbruck.de/",
   "features": [],
   "kassen": [],
@@ -7954,7 +7956,7 @@
   "status": "ok"
  },
  "node/8824357895": {
-  "checkedAt": "2026-11-23T07:13:13.025Z",
+  "checkedAt": "2026-12-28T07:01:50.219Z",
   "website": "https://www.die-steinheimer-nachbarschaftshilfe-ev.de/",
   "features": [],
   "kassen": [],
@@ -7965,7 +7967,7 @@
   "status": "ok"
  },
  "node/7574624097": {
-  "checkedAt": "2026-11-23T07:13:12.889Z",
+  "checkedAt": "2026-12-28T07:01:49.461Z",
   "website": "https://www.seniorendienst-ev.de/",
   "features": [
    "begleitfahrt"
@@ -7979,7 +7981,7 @@
   "status": "ok"
  },
  "node/5730395549": {
-  "checkedAt": "2026-11-23T07:13:12.214Z",
+  "checkedAt": "2026-12-28T07:01:48.891Z",
   "website": "http://msm-peichl.de/",
   "features": [],
   "kassen": [],
@@ -7989,7 +7991,7 @@
   "status": "ok"
  },
  "node/2625350973": {
-  "checkedAt": "2026-11-23T07:13:10.617Z",
+  "checkedAt": "2026-12-28T07:01:46.716Z",
   "website": "https://www.nbh-erding.de/",
   "features": [
    "begleitfahrt"
@@ -8005,7 +8007,7 @@
   "status": "ok"
  },
  "way/152171064": {
-  "checkedAt": "2026-11-23T07:13:13.847Z",
+  "checkedAt": "2026-12-28T07:01:50.758Z",
   "website": "https://www.awo-kv-bs.de/pages/angebote/begegnungsstaetten/begegnungsstaette-weststadt.php",
   "features": [],
   "kassen": [],
@@ -8015,7 +8017,7 @@
   "status": "ok"
  },
  "node/6003160205": {
-  "checkedAt": "2026-11-23T07:13:12.498Z",
+  "checkedAt": "2026-12-28T07:01:49.000Z",
   "website": "https://www.elidiefee.de/haushaltshilfe-hattingen-sprockhoevel",
   "features": [
    "krankenfahrt",
@@ -8029,11 +8031,11 @@
   "finalUrl": "https://www.elidiefee.de/haushaltshilfe-hattingen-sprockhoevel",
   "email": "info@elidiefee.de",
   "phone": "023249778740",
-  "pagesChecked": 5,
+  "pagesChecked": 6,
   "status": "ok"
  },
  "node/5743825396": {
-  "checkedAt": "2026-11-23T07:13:12.264Z",
+  "checkedAt": "2026-12-28T07:01:48.930Z",
   "website": "https://www.elidiefee.de/",
   "features": [
    "krankenfahrt",
@@ -8049,11 +8051,11 @@
   "finalUrl": "https://www.elidiefee.de/",
   "email": "info@elidiefee.de",
   "phone": "+492345872646",
-  "pagesChecked": 5,
+  "pagesChecked": 6,
   "status": "ok"
  },
  "node/2694571364": {
-  "checkedAt": "2026-11-23T07:13:10.794Z",
+  "checkedAt": "2026-12-28T07:01:47.590Z",
   "website": "https://elidiefee.de/haushaltshilfe-witten",
   "features": [
    "krankenfahrt",
@@ -8067,11 +8069,11 @@
   "finalUrl": "https://www.elidiefee.de/haushaltshilfe-witten",
   "email": "info@elidiefee.de",
   "phone": "023358874220",
-  "pagesChecked": 5,
+  "pagesChecked": 6,
   "status": "ok"
  },
  "node/4547641568": {
-  "checkedAt": "2026-11-23T07:13:11.383Z",
+  "checkedAt": "2026-12-28T07:01:47.865Z",
   "website": "https://www.seniorenhilfe-zeitz.de/",
   "features": [
    "begleitfahrt"
@@ -8086,7 +8088,7 @@
   "status": "ok"
  },
  "node/10314964396": {
-  "checkedAt": "2026-11-23T07:13:09.638Z",
+  "checkedAt": "2026-12-28T07:01:45.894Z",
   "website": "https://www.nbh-grosskarolinenfeld.de/leistungen",
   "features": [],
   "kassen": [],
@@ -8096,7 +8098,7 @@
   "status": "ok"
  },
  "node/11887222377": {
-  "checkedAt": "2026-11-23T07:13:09.643Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.drk-kv-bs-sz.de/nbh",
   "features": [
    "krankenfahrt"
@@ -8110,7 +8112,7 @@
   "status": "ok"
  },
  "way/170342202": {
-  "checkedAt": "2026-11-23T07:13:13.888Z",
+  "checkedAt": "2026-12-28T07:01:50.785Z",
   "website": "https://www.nachbarschaftshilfe-winterbach.de/",
   "features": [
    "begleitfahrt"
@@ -8126,7 +8128,7 @@
   "status": "ok"
  },
  "node/12734625281": {
-  "checkedAt": "2026-11-23T07:13:09.645Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.nachbarschaftshilfe-bad-nauheim.de/",
   "features": [
    "begleitfahrt"
@@ -8140,7 +8142,7 @@
   "status": "ok"
  },
  "node/8941348182": {
-  "checkedAt": "2026-11-23T07:13:13.075Z",
+  "checkedAt": "2026-12-28T07:01:50.234Z",
   "website": "https://www.sufw.de/kurse.html",
   "features": [
    "begleitfahrt"
@@ -8155,7 +8157,7 @@
   "status": "ok"
  },
  "way/65417695": {
-  "checkedAt": "2026-11-23T07:13:14.329Z",
+  "checkedAt": "2026-12-28T07:01:51.437Z",
   "website": "https://www.nachbarschaftshilfe-tfk-uhg.de/",
   "features": [],
   "kassen": [],
@@ -8167,7 +8169,7 @@
   "status": "ok"
  },
  "node/7647463451": {
-  "checkedAt": "2026-11-23T07:13:12.984Z",
+  "checkedAt": "2026-12-28T07:01:49.977Z",
   "website": "https://www.nachbarschaftshilfe-bad-nauheim.de/",
   "features": [
    "begleitfahrt"
@@ -8181,7 +8183,7 @@
   "status": "ok"
  },
  "way/629271136": {
-  "checkedAt": "2026-11-23T07:13:14.264Z",
+  "checkedAt": "2026-12-28T07:01:51.272Z",
   "website": "https://st-gereon.info/",
   "features": [
    "begleitfahrt",
@@ -8199,7 +8201,7 @@
   "status": "ok"
  },
  "node/12877729841": {
-  "checkedAt": "2026-11-23T07:13:09.646Z",
+  "checkedAt": "2026-12-28T07:01:45.895Z",
   "website": "https://www.nbh-ush.de/",
   "features": [],
   "kassen": [],
@@ -8211,7 +8213,7 @@
   "status": "ok"
  },
  "way/29343351": {
-  "checkedAt": "2026-11-23T07:13:14.140Z",
+  "checkedAt": "2026-12-28T07:01:51.050Z",
   "website": "https://www.seniorenhilfe-dresden.de/begegnungs-und-beratungszentrum/",
   "features": [],
   "kassen": [],
@@ -8219,7 +8221,7 @@
   "status": "http-404"
  },
  "node/9183959596": {
-  "checkedAt": "2026-11-23T07:13:13.125Z",
+  "checkedAt": "2026-12-28T07:01:50.296Z",
   "website": "https://nachbarschaftshilfe-ev-rhein-sieg.de/index.php/standorte/sankt-augustin-buisdorf",
   "features": [],
   "kassen": [],
@@ -8229,7 +8231,7 @@
   "status": "ok"
  },
  "node/13432589158": {
-  "checkedAt": "2026-11-23T07:13:09.648Z",
+  "checkedAt": "2026-12-28T07:01:45.896Z",
   "website": "https://www.nachbarschaftstreff-au.de/",
   "features": [],
   "kassen": [],
@@ -8239,7 +8241,7 @@
   "status": "ok"
  },
  "way/130190777": {
-  "checkedAt": "2026-11-23T07:13:13.283Z",
+  "checkedAt": "2026-12-28T07:01:50.443Z",
   "website": "https://www.nachbarschaftshilfe-ev.de/",
   "features": [],
   "kassen": [],
@@ -8249,7 +8251,7 @@
   "status": "ok"
  },
  "node/4769750106": {
-  "checkedAt": "2026-11-23T07:13:11.466Z",
+  "checkedAt": "2026-12-28T07:01:47.939Z",
   "website": "https://www.nachbarschaftshilfe-ev.de/",
   "features": [],
   "kassen": [],
