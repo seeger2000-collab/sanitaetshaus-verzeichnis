@@ -64327,5 +64327,412 @@
     "name": "Schwabach"
    }
   }
+ },
+ {
+  "id": "extra/versehrtensportgemeinschaft-wuppertal-1945-e-v-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.vsg-sport.de/kontakt-und-impressum (2026-12-28)",
+  "tags": {
+   "name": "Versehrtensportgemeinschaft Wuppertal 1945 e.V.",
+   "addr:street": "Schützenstraße",
+   "addr:housenumber": "80",
+   "addr:postcode": "42281",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 2541250",
+   "website": "https://www.vsg-sport.de/abteilungen/reha-sport",
+   "email": "info@vsg-sport.de"
+  },
+  "location": {
+   "lat": 51.2796258,
+   "lon": 7.1917511
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/vohwinkeler-stv-1865-80-e-v-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.vstv.de/de/kontakt/impressum/ (2026-12-28)",
+  "tags": {
+   "name": "Vohwinkeler STV 1865/80 e.V.",
+   "addr:street": "Zur Waldkampfbahn",
+   "addr:housenumber": "100",
+   "addr:postcode": "42327",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 736067",
+   "website": "https://www.vstv.de/de/sportangebot/unsere-abteilungen/rehasport/",
+   "email": "info@vstv.de"
+  },
+  "location": {
+   "lat": 51.234176,
+   "lon": 7.0550956
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "krebs",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/stadtsportbund-wuppertal-e-v-sport-und-gesundheits-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.stadtsportbund-wuppertal.de/sport_agesundheitszentrum.html (2026-12-28)",
+  "tags": {
+   "name": "Stadtsportbund Wuppertal e.V. – Sport- und Gesundheitszentrum",
+   "addr:street": "Bundesallee",
+   "addr:housenumber": "247",
+   "addr:postcode": "42103",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 456056",
+   "website": "https://www.stadtsportbund-wuppertal.de/sport_agesundheitszentrum.html",
+   "email": "ludenberg@stadtsportbund-wuppertal.de"
+  },
+  "location": {
+   "lat": 51.2564968,
+   "lon": 7.1558322
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  }
+ },
+ {
+  "id": "extra/sv-bayer-wuppertal-e-v-rehasport-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.sv-bayer.de/impressum/ (2026-12-28)",
+  "tags": {
+   "name": "SV Bayer Wuppertal e.V. – Rehasport",
+   "addr:street": "Unten Vorm Steeg",
+   "addr:housenumber": "5",
+   "addr:postcode": "42329",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 7492240",
+   "website": "https://www.sv-bayer.de/rehasport/",
+   "email": "reha@sv-bayer.de"
+  },
+  "location": {
+   "lat": 51.2362744,
+   "lon": 7.0942209
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/sportcenter-rauental-reha-sport-rauental-wuppertal-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.sportcenter-rauental.de/impressum/ (2026-12-28)",
+  "tags": {
+   "name": "Sportcenter Rauental / Reha Sport Rauental Wuppertal e.V.",
+   "addr:street": "Badische Straße",
+   "addr:housenumber": "70",
+   "addr:postcode": "42389",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 2602120",
+   "website": "https://www.sportcenter-rauental.de/rehasport-wuppertal/",
+   "email": "info@sportcenter-rauental.de"
+  },
+  "location": {
+   "lat": 51.2706869,
+   "lon": 7.2358204
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  }
+ },
+ {
+  "id": "extra/dmsg-ortsvereinigung-wuppertal-und-umgebung-e-v-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.dmsg-wuppertal.de/kontakt/ (2026-12-28)",
+  "tags": {
+   "name": "DMSG Ortsvereinigung Wuppertal und Umgebung e.V.",
+   "addr:street": "Auf der Bleiche",
+   "addr:housenumber": "47",
+   "addr:postcode": "42289",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 887068",
+   "website": "https://www.dmsg-wuppertal.de/",
+   "email": "info@dmsg-wuppertal.de"
+  },
+  "location": {
+   "lat": 51.2718705,
+   "lon": 7.2275761
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-e-v-arbeitsgemeinschaft-w-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/wuppertal/ (2026-12-28)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW e.V. – Arbeitsgemeinschaft Wuppertal",
+   "addr:street": "Zur Schafbrücke",
+   "addr:housenumber": "51",
+   "addr:postcode": "42283",
+   "addr:city": "Wuppertal",
+   "phone": "+49 201 82797725",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/wuppertal/",
+   "email": "ag-wuppertal@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 51.2714986,
+   "lon": 7.1919819
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/cellitinnen-rtz-regionales-therapie-zentrum-am-st--wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.rtz-online.de/fitnessangebot/rehabilitationssport/ (2026-12-28)",
+  "tags": {
+   "name": "Cellitinnen-RTZ Regionales Therapie-Zentrum am St. Petrus-Krankenhaus",
+   "addr:street": "Carnaper Straße",
+   "addr:housenumber": "48",
+   "addr:postcode": "42283",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 2992801",
+   "website": "https://www.rtz-online.de/fitnessangebot/rehabilitationssport/",
+   "email": "info@rtz-online.de"
+  },
+  "location": {
+   "lat": 51.2758661,
+   "lon": 7.1918608
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/cellitinnen-rtz-regionales-therapie-zentrum-am-kra-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.rtz-online.de/fitnessangebot/rehabilitationssport/ (2026-12-28)",
+  "tags": {
+   "name": "Cellitinnen-RTZ Regionales Therapie-Zentrum am Krankenhaus St. Josef",
+   "addr:street": "Bergstraße",
+   "addr:housenumber": "6-12",
+   "addr:postcode": "42105",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 4852514",
+   "website": "https://www.rtz-online.de/fitnessangebot/rehabilitationssport/",
+   "email": "info@rtz-online.de"
+  },
+  "location": {
+   "lat": 51.259783,
+   "lon": 7.1433656
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/agaplesion-bethesda-krankenhaus-wuppertal-physioth-wuppertal",
+  "cat": "reha",
+  "quelle": "https://www.bethesda-wuppertal.de/leistungsspektrum/physiotherapie (2026-12-28)",
+  "tags": {
+   "name": "AGAPLESION Bethesda Krankenhaus Wuppertal – Physiotherapie/Rehasport",
+   "addr:street": "Hainstraße",
+   "addr:housenumber": "35",
+   "addr:postcode": "42109",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 2902782",
+   "website": "https://www.bethesda-wuppertal.de/leistungsspektrum/physiotherapie"
+  },
+  "location": {
+   "lat": 51.268337,
+   "lon": 7.1304659
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  }
+ },
+ {
+  "id": "extra/gesundheit-und-sport-wuppertal-e-v-rehasport-cente-wuppertal",
+  "cat": "reha",
+  "quelle": "https://rehasport-wuppertal.de/ (2026-12-28)",
+  "tags": {
+   "name": "Gesundheit und Sport Wuppertal e.V. – Rehasport-Center",
+   "addr:street": "Hofaue",
+   "addr:housenumber": "46",
+   "addr:postcode": "42103",
+   "addr:city": "Wuppertal",
+   "phone": "+49 202 76965029",
+   "website": "https://rehasport-wuppertal.de/",
+   "email": "info@rehasport-wuppertal.de"
+  },
+  "location": {
+   "lat": 51.2577318,
+   "lon": 7.152386
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63306",
+    "name": "Regierungsbezirk Düsseldorf"
+   },
+   "6": {
+    "id": "relation/62478",
+    "name": "Wuppertal"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
  }
 ]
