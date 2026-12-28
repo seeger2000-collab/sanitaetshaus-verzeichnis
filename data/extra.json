@@ -64025,5 +64025,307 @@
     "wasser"
    ]
   }
+ },
+ {
+  "id": "extra/mein-leben-ambulanter-pflegedienst-schwabach",
+  "cat": "pflege",
+  "quelle": "https://meinleben-pflegedienst.de/impressum/ (2026-12-28)",
+  "tags": {
+   "name": "MEIN LEBEN Ambulanter Pflegedienst",
+   "addr:street": "O'Brien-Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 6930975",
+   "website": "https://meinleben-pflegedienst.de/",
+   "email": "info@meinleben-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.337946,
+   "lon": 11.015375
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-pflegedienst-schwabach-schwabach",
+  "cat": "pflege",
+  "quelle": "https://www.awo-mfrs.de/senioren-pflege/ambulante-pflege (2026-12-28)",
+  "tags": {
+   "name": "AWO Pflegedienst Schwabach",
+   "addr:street": "Abenberger Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 9341500",
+   "website": "https://www.awo-mfrs.de/senioren-pflege/ambulante-pflege",
+   "email": "pflegedienst.schwabach@awo-mfrs.de"
+  },
+  "location": {
+   "lat": 49.336231,
+   "lon": 11.012645
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulante-alten-und-krankenpflege-sabine-reif-schwabach",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-srsabine.de/impressum (2026-12-28)",
+  "tags": {
+   "name": "Ambulante Alten- und Krankenpflege Sabine Reif",
+   "addr:street": "Ebersbergerstraße",
+   "addr:housenumber": "11",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 86900",
+   "website": "https://www.pflegedienst-srsabine.de/",
+   "email": "info@pflegedienst-srsabine.de"
+  },
+  "location": {
+   "lat": 49.325124,
+   "lon": 11.020197
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/bayliss-pflege-gmbh-schwabach",
+  "cat": "pflege",
+  "quelle": "https://www.bayliss-pflege.de/ (2026-12-28)",
+  "tags": {
+   "name": "Bayliss Pflege GmbH",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "29",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 174 5722474",
+   "website": "https://www.bayliss-pflege.de/",
+   "email": "bayliss-pflege@gmx.de"
+  },
+  "location": {
+   "lat": 49.328322,
+   "lon": 11.027029
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/nobis-care-ambulanter-pflegedienst-schwabach-schwabach",
+  "cat": "pflege",
+  "quelle": "https://www.nobiscare.de/impressum-nobis-care (2026-12-28)",
+  "tags": {
+   "name": "Nobis Care – Ambulanter Pflegedienst Schwabach",
+   "addr:street": "Limbacher Straße",
+   "addr:housenumber": "12e",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 8882686",
+   "website": "https://www.nobiscare.de/",
+   "email": "info@nobiscare.de"
+  },
+  "location": {
+   "lat": 49.330411,
+   "lon": 11.02659
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/efa-entlastung-fuer-angehoerige-schwabach",
+  "cat": "pflege",
+  "quelle": "https://efa-betreuung.de/impressum/ (2026-12-28)",
+  "tags": {
+   "name": "EfA – Entlastung für Angehörige",
+   "addr:street": "Wilhelm-Dümmler-Straße",
+   "addr:housenumber": "116A",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 13706",
+   "website": "https://efa-betreuung.de/",
+   "email": "info@efa-betreuung.de"
+  },
+  "location": {
+   "lat": 49.341936,
+   "lon": 11.011892
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeagentur-eberle-alltagsbegleitung-stundenweis-schwabach",
+  "cat": "pflege",
+  "quelle": "https://pflegeagentur-eberle.de/impressum/ (2026-12-28)",
+  "tags": {
+   "name": "Pflegeagentur Eberle – Alltagsbegleitung stundenweise zu Hause",
+   "addr:street": "O'Brien-Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 8071057",
+   "website": "https://pflegeagentur-eberle.de/",
+   "email": "info@pflegeagentur-eberle.de"
+  },
+  "location": {
+   "lat": 49.33783,
+   "lon": 11.016113
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/prusakcare-alltagsunterstuetzung-schwabach",
+  "cat": "pflege",
+  "quelle": "https://www.prusak-care.de/impressum (2026-12-28)",
+  "tags": {
+   "name": "PrusakCare – Alltagsunterstützung",
+   "addr:street": "Am Hochgericht",
+   "addr:housenumber": "15",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 171 2200004",
+   "website": "https://www.prusak-care.de/",
+   "email": "info@prusak-care.de"
+  },
+  "location": {
+   "lat": 49.33562,
+   "lon": 11.029866
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-schwabach-oekumenische-kontakt-schwabach",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-sf.de/hilfe-und-beratung/nachbarschaftshilfe-schwabach/ (2026-12-28)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Schwabach – Ökumenische Kontakt- und Helferbörse (Diakonie Südfranken)",
+   "addr:street": "Flurstraße",
+   "addr:housenumber": "52c",
+   "addr:postcode": "91126",
+   "addr:city": "Schwabach",
+   "phone": "+49 9122 6939879",
+   "website": "https://www.diakonie-sf.de/hilfe-und-beratung/nachbarschaftshilfe-schwabach/",
+   "email": "nachbarschaftshilfe.sc@diakonie-sf.de"
+  },
+  "location": {
+   "lat": 49.333308,
+   "lon": 11.043798
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62720",
+    "name": "Schwabach"
+   }
+  }
  }
 ]
