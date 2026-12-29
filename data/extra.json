@@ -65140,5 +65140,683 @@
     "name": "Ansbach"
    }
   }
+ },
+ {
+  "id": "extra/bielefelder-turngemeinde-von-1848-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.btg-bielefeld.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Bielefelder Turngemeinde von 1848 e.V.",
+   "addr:street": "Am Brodhagen",
+   "addr:housenumber": "54",
+   "addr:postcode": "33613",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 9867630",
+   "website": "https://www.btg-bielefeld.de/sportangebot/herzsportgruppe/",
+   "email": "info@btg-bielefeld.de"
+  },
+  "location": {
+   "lat": 52.0434648,
+   "lon": 8.5155988
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/herzgruppe-bielefeld-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://herzgruppe-bielefeld.de/ (2026-12-29)",
+  "tags": {
+   "name": "Herzgruppe Bielefeld e. V.",
+   "addr:street": "Stapenhorststraße",
+   "addr:housenumber": "102",
+   "addr:postcode": "33615",
+   "addr:city": "Bielefeld",
+   "phone": "+49 160 92464219",
+   "website": "https://herzgruppe-bielefeld.de/",
+   "email": "info@herzgruppe-bielefeld.de"
+  },
+  "location": {
+   "lat": 52.0306745,
+   "lon": 8.5151737
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/polizei-sportverein-bielefeld-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.psv-bielefeld.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Polizei-Sportverein Bielefeld e. V.",
+   "addr:street": "Bleichstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "33607",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 64455",
+   "website": "https://www.psv-bielefeld.de/rehasport/allgemeines/",
+   "email": "psvbi@t-online.de"
+  },
+  "location": {
+   "lat": 52.0233952,
+   "lon": 8.5408634
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/tsve-1890-bielefeld-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.tsve.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "TSVE 1890 Bielefeld e.V.",
+   "addr:street": "Siegfriedplatz",
+   "addr:housenumber": "1",
+   "addr:postcode": "33615",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 886000",
+   "website": "https://www.tsve.de/rehabilitationssport-start/",
+   "email": "tsve@tsve.de"
+  },
+  "location": {
+   "lat": 52.0285179,
+   "lon": 8.5229874
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesundheitszentrum-marcus-krueger-bielefeld",
+  "cat": "reha",
+  "quelle": "https://gmk-bielefeld.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Gesundheitszentrum Marcus Krüger",
+   "addr:street": "Carl-Severing-Straße",
+   "addr:housenumber": "77",
+   "addr:postcode": "33649",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 9238490",
+   "website": "https://gmk-bielefeld.de/rehasport/",
+   "email": "kontakt@gmk-bielefeld.de"
+  },
+  "location": {
+   "lat": 51.9978017,
+   "lon": 8.4888585
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/rehasport-brake-e-v-im-all-sports-brake-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.sportundgesundheitszentrum-brake.de/reha/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Rehasport Brake e.V. (im All Sports Brake)",
+   "addr:street": "Glückstädter Straße",
+   "addr:housenumber": "19",
+   "addr:postcode": "33729",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 9774277",
+   "website": "https://www.sportundgesundheitszentrum-brake.de/reha/",
+   "email": "info@all-sports-brake.de"
+  },
+  "location": {
+   "lat": 52.0736211,
+   "lon": 8.5939418
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/tus-joellenbeck-e-v-koronarsport-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.tus-joellenbeck.de/impressum (2026-12-29)",
+  "tags": {
+   "name": "TuS Jöllenbeck e.V. – Koronarsport",
+   "addr:street": "Amtsstraße",
+   "addr:housenumber": "13",
+   "addr:postcode": "33739",
+   "addr:city": "Bielefeld",
+   "phone": "+49 5206 6786",
+   "website": "https://www.tus-joellenbeck.de/koronarsport2"
+  },
+  "location": {
+   "lat": 52.0953153,
+   "lon": 8.5156006
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-einigkeit-hillegossen-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.tushillegossen.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "TuS „Einigkeit“ Hillegossen e.V.",
+   "addr:street": "Detmolder Straße",
+   "addr:housenumber": "579",
+   "addr:postcode": "33699",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 3296505",
+   "website": "https://www.tushillegossen.de/rehasport/angebote/",
+   "email": "info@tus-hillegossen.de"
+  },
+  "location": {
+   "lat": 51.9932948,
+   "lon": 8.6068692
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sv-ubbedissen-09-e-v-abteilung-gesundheitssport-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.sv-ubbedissen.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "SV Ubbedissen 09 e.V. – Abteilung Gesundheitssport",
+   "addr:street": "Pyrmonter Straße",
+   "addr:housenumber": "9",
+   "addr:postcode": "33699",
+   "addr:city": "Bielefeld",
+   "phone": "+49 176 53660423",
+   "website": "https://www.sv-ubbedissen.de/sportarten/gesundheitssport/",
+   "email": "gesundheitssport@sv-ubbedissen.de"
+  },
+  "location": {
+   "lat": 51.9868048,
+   "lon": 8.6341671
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/integra-bielefeld-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.integra-bielefeld.de/impressum/index.php (2026-12-29)",
+  "tags": {
+   "name": "integra Bielefeld e.V.",
+   "addr:street": "Ebenezerweg",
+   "addr:housenumber": "18",
+   "addr:postcode": "33617",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 1446827",
+   "website": "https://www.integra-bielefeld.de/"
+  },
+  "location": {
+   "lat": 52.0022376,
+   "lon": 8.5296797
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/breitensport-gemeinschaft-grossdornberg-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.bgg-dornberg.de/ (2026-12-29)",
+  "tags": {
+   "name": "Breitensport Gemeinschaft Großdornberg e.V.",
+   "addr:street": "Forellenweg",
+   "addr:housenumber": "29",
+   "addr:postcode": "33619",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 1642250",
+   "website": "https://www.bgg-dornberg.de/",
+   "email": "bgg-dornberg@t-online.de"
+  },
+  "location": {
+   "lat": 52.0453176,
+   "lon": 8.4720253
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/sportbildungswerk-bielefeld-sportbildungswerk-nrw--bielefeld",
+  "cat": "reha",
+  "quelle": "https://sbw-nrw.de/bielefeld (2026-12-29)",
+  "tags": {
+   "name": "SportBildungswerk Bielefeld (SportBildungswerk NRW e.V.)",
+   "addr:street": "August-Bebel-Straße",
+   "addr:housenumber": "57",
+   "addr:postcode": "33602",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 5251510",
+   "website": "https://sbw-nrw.de/bielefeld/sportkurse/gesundheit-bewegung",
+   "email": "info@sportbundbielefeld.de"
+  },
+  "location": {
+   "lat": 52.0279152,
+   "lon": 8.5399736
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/zar-bielefeld-rehasport-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.zar.de/bielefeld/rehasport (2026-12-29)",
+  "tags": {
+   "name": "ZAR Bielefeld – Rehasport",
+   "addr:street": "Grenzweg",
+   "addr:housenumber": "3",
+   "addr:postcode": "33617",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 5575900",
+   "website": "https://www.zar.de/bielefeld/rehasport",
+   "email": "rehasport@zar-bielefeld.de"
+  },
+  "location": {
+   "lat": 52.0128993,
+   "lon": 8.5291287
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/fitnessstudio-body-talk-body-talk-gmbh-bielefeld",
+  "cat": "reha",
+  "quelle": "https://bodytalk-bielefeld.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Fitnessstudio Body Talk (Body-Talk GmbH)",
+   "addr:street": "Stadtring",
+   "addr:housenumber": "5",
+   "addr:postcode": "33647",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 433228",
+   "website": "https://bodytalk-bielefeld.de/reha-sport/"
+  },
+  "location": {
+   "lat": 51.9798417,
+   "lon": 8.522994
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/tg-schildesche-05-e-v-abteilung-rehasport-bielefeld",
+  "cat": "reha",
+  "quelle": "https://tg-schildesche.de/verein/kontakt/ (2026-12-29)",
+  "tags": {
+   "name": "TG Schildesche 05 e.V. – Abteilung Rehasport",
+   "addr:street": "Lindenplatz",
+   "addr:housenumber": "6",
+   "addr:postcode": "33609",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 85988",
+   "website": "https://tg-schildesche.de/reha/herzsport/",
+   "email": "rehasport@tg-schildesche.de"
+  },
+  "location": {
+   "lat": 52.0369645,
+   "lon": 8.5464317
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/gesund-durch-bewegung-e-v-bielefeld",
+  "cat": "reha",
+  "quelle": "http://www.rehasport-bielefeld.de/Impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Gesund durch Bewegung e.V.",
+   "addr:street": "Schneidemühler Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "33605",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 2383795",
+   "website": "http://www.rehasport-bielefeld.de/",
+   "email": "gesund.durch.bewegung@web.de"
+  },
+  "location": {
+   "lat": 52.0016752,
+   "lon": 8.5910567
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
+ },
+ {
+  "id": "extra/deutsche-rheuma-liga-nrw-arbeitsgemeinschaft-biele-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/bielefeld/ (2026-12-29)",
+  "tags": {
+   "name": "Deutsche Rheuma-Liga NRW – Arbeitsgemeinschaft Bielefeld",
+   "addr:street": "Kiskerstraße",
+   "addr:housenumber": "26",
+   "addr:postcode": "33615",
+   "addr:city": "Bielefeld",
+   "phone": "+49 201 82797718",
+   "website": "https://www.rheuma-liga-nrw.de/arbeitsgemeinschaft/bielefeld/",
+   "email": "ag-bielefeld@rheuma-liga-nrw.de"
+  },
+  "location": {
+   "lat": 52.0226864,
+   "lon": 8.5227616
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "funktionstraining",
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-ost-bielefeld-freie-turn-und-sportvereinigung--bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.tus-ost.de/impressum (2026-12-29)",
+  "tags": {
+   "name": "TuS Ost Bielefeld (Freie Turn- und Sportvereinigung Ost e. V.)",
+   "addr:street": "Bleichstraße",
+   "addr:housenumber": "151a",
+   "addr:postcode": "33607",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 37922",
+   "website": "https://www.tus-ost.de/der-verein/rehabilitationssport",
+   "email": "rehasport@tus-ost.de"
+  },
+  "location": {
+   "lat": 52.0279295,
+   "lon": 8.5622085
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/ortho-training-gmbh-bielefeld",
+  "cat": "reha",
+  "quelle": "https://www.orthotraining-bielefeld.de/impressum.html (2026-12-29)",
+  "tags": {
+   "name": "ORTHO Training GmbH",
+   "addr:street": "Niederwall",
+   "addr:housenumber": "2",
+   "addr:postcode": "33602",
+   "addr:city": "Bielefeld",
+   "phone": "+49 521 9679696",
+   "website": "https://www.orthotraining-bielefeld.de/rehasport/was-ist-rehasport.html",
+   "email": "mail@ortho-training.com"
+  },
+  "location": {
+   "lat": 52.0222657,
+   "lon": 8.5331897
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/73347",
+    "name": "Regierungsbezirk Detmold"
+   },
+   "6": {
+    "id": "relation/62646",
+    "name": "Bielefeld"
+   }
+  }
  }
 ]
