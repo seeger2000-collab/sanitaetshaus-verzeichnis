@@ -64734,5 +64734,411 @@
     "lunge"
    ]
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-ansbach-ambulante-krankenpfl-ansbach",
+  "cat": "pflege",
+  "quelle": "https://caritas-ansbach.de/ich-suche-hilfe/Pflege/sozialstation-ansbach/ (2026-12-29)",
+  "tags": {
+   "name": "Caritas Sozialstation Ansbach (Ambulante Krankenpflegestation)",
+   "addr:street": "Bahnhofsplatz",
+   "addr:housenumber": "11",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 9716830",
+   "website": "https://caritas-ansbach.de/ich-suche-hilfe/Pflege/sozialstation-ansbach/",
+   "email": "ambulante-krankenpflege@caritas-ansbach.de"
+  },
+  "location": {
+   "lat": 49.2990044,
+   "lon": 10.577023
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-kreisverband-ansbach-ansbach",
+  "cat": "pflege",
+  "quelle": "https://www.kvansbach.brk.de/leistungen/alltagshilfen/ambulante-pflege.html (2026-12-29)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Kreisverband Ansbach",
+   "addr:street": "Henry-Dunant-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 4611531",
+   "website": "https://www.kvansbach.brk.de/leistungen/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.2984681,
+   "lon": 10.5561298
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-ambulante-pflege-kreisverband-ansbach-ansbach",
+  "cat": "fahrt",
+  "quelle": "https://www.kvansbach.brk.de/leistungen/alltagshilfen/ambulante-pflege.html (2026-12-29)",
+  "tags": {
+   "name": "BRK Ambulante Pflege Kreisverband Ansbach",
+   "addr:street": "Henry-Dunant-Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 4611531",
+   "website": "https://www.kvansbach.brk.de/leistungen/alltagshilfen/ambulante-pflege.html"
+  },
+  "location": {
+   "lat": 49.2984681,
+   "lon": 10.5561298
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakoniestation-ansbach-haeusliche-kranken-und-alt-ansbach",
+  "cat": "pflege",
+  "quelle": "https://www.diakoniestation-ansbach.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Diakoniestation Ansbach – häusliche Kranken- und Altenpflege",
+   "addr:street": "Brauhausstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 4874440",
+   "website": "https://www.diakoniestation-ansbach.de/",
+   "email": "info@diakoniestation-ansbach.de"
+  },
+  "location": {
+   "lat": 49.3058608,
+   "lon": 10.5726134
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakoniestation-ansbach-haeusliche-kranken-und-alt-ansbach",
+  "cat": "fahrt",
+  "quelle": "https://www.diakoniestation-ansbach.de/impressum/ (2026-12-29)",
+  "tags": {
+   "name": "Diakoniestation Ansbach – häusliche Kranken- und Altenpflege",
+   "addr:street": "Brauhausstraße",
+   "addr:housenumber": "22",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 4874440",
+   "website": "https://www.diakoniestation-ansbach.de/",
+   "email": "info@diakoniestation-ansbach.de"
+  },
+  "location": {
+   "lat": 49.3058608,
+   "lon": 10.5726134
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/herzblatt-pflege-service-ansbach",
+  "cat": "pflege",
+  "quelle": "https://www.herzblatt-pflege.de/impressum (2026-12-29)",
+  "tags": {
+   "name": "Herzblatt Pflege + Service",
+   "addr:street": "Nürnberger Straße",
+   "addr:housenumber": "38",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 2035367",
+   "website": "https://www.herzblatt-pflege.de/",
+   "email": "info@herzblatt-pflege.de"
+  },
+  "location": {
+   "lat": 49.3036687,
+   "lon": 10.5806216
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/herzblatt-pflege-service-ansbach",
+  "cat": "fahrt",
+  "quelle": "https://www.herzblatt-pflege.de/impressum (2026-12-29)",
+  "tags": {
+   "name": "Herzblatt Pflege + Service",
+   "addr:street": "Nürnberger Straße",
+   "addr:housenumber": "38",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 2035367",
+   "website": "https://www.herzblatt-pflege.de/",
+   "email": "info@herzblatt-pflege.de"
+  },
+  "location": {
+   "lat": 49.3036687,
+   "lon": 10.5806216
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulance-service-jakob-ansbach",
+  "cat": "pflege",
+  "quelle": "https://www.ambulance-pflege.com/Startseite (2026-12-29)",
+  "tags": {
+   "name": "Ambulance Service Jakob",
+   "addr:street": "Heilig-Kreuz-Straße",
+   "addr:housenumber": "6",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 66454",
+   "website": "https://www.ambulance-pflege.com/"
+  },
+  "location": {
+   "lat": 49.29607,
+   "lon": 10.5704167
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  }
+ },
+ {
+  "id": "extra/maschinenring-landkreis-ansbach-haushaltshilfe-all-ansbach",
+  "cat": "pflege",
+  "quelle": "https://mr-ansbach.de/kontakt.html (2026-12-29)",
+  "tags": {
+   "name": "Maschinenring Landkreis Ansbach – Haushaltshilfe & Alltagsbegleitung",
+   "addr:street": "Dr.-Zumach-Ring",
+   "addr:housenumber": "16",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 4878740",
+   "website": "https://mr-ansbach.de/haushaltshilfe-alltagsbegleitung.html"
+  },
+  "location": {
+   "lat": 49.2664892,
+   "lon": 10.510802
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  }
+ },
+ {
+  "id": "extra/lebenshilfe-ansbach-familienunterstuetzender-diens-ansbach",
+  "cat": "pflege",
+  "quelle": "https://www.lebenshilfe-ansbach.de/wohnen-und-leben/familien-unterstuetzender-dienst/ (2026-12-29)",
+  "tags": {
+   "name": "Lebenshilfe Ansbach – Familienunterstützender Dienst (Offene Hilfen)",
+   "addr:street": "Karlstraße",
+   "addr:housenumber": "7",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 46631701",
+   "website": "https://www.lebenshilfe-ansbach.de/wohnen-und-leben/familien-unterstuetzender-dienst/"
+  },
+  "location": {
+   "lat": 49.3004435,
+   "lon": 10.5748878
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-kugler-ansbach",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-kugler.de/impressum (2026-12-29)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst KUGLER",
+   "addr:street": "Feuchtwanger Straße",
+   "addr:housenumber": "15",
+   "addr:postcode": "91522",
+   "addr:city": "Ansbach",
+   "phone": "+49 981 4608547",
+   "website": "https://www.pflegedienst-kugler.de/",
+   "email": "info@ap-kugler.de"
+  },
+  "location": {
+   "lat": 49.2974208,
+   "lon": 10.5655219
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62654",
+    "name": "Ansbach"
+   }
+  }
  }
 ]
