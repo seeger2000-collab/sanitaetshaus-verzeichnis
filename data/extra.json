@@ -66540,5 +66540,218 @@
     "name": "Oberasbach"
    }
   }
+ },
+ {
+  "id": "extra/bonner-herzsportgruppen-fuer-praevention-und-rehab-bonn",
+  "cat": "reha",
+  "quelle": "https://www.bonner-herzsport.de/dreifachturnhalle-an-der-josefshoehe-50/ (2026-12-30)",
+  "tags": {
+   "name": "Bonner Herzsportgruppen für Prävention und Rehabilitation e. V.",
+   "addr:street": "An der Josefshöhe",
+   "addr:housenumber": "50",
+   "addr:postcode": "53117",
+   "addr:city": "Bonn",
+   "phone": "+49 176 45883483",
+   "website": "https://www.bonner-herzsport.de/",
+   "email": "kontakt@bonner-herzsport.de"
+  },
+  "location": {
+   "lat": 50.7531016,
+   "lon": 7.0809682
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62508",
+    "name": "Bonn"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/sv-olympia-bonn-1888-95-e-v-bonn",
+  "cat": "reha",
+  "quelle": "https://www.olympia-bonn.de/impressum/ (2026-12-30)",
+  "tags": {
+   "name": "SV Olympia Bonn 1888/95 e.V.",
+   "addr:street": "Am Burggraben",
+   "addr:housenumber": "11",
+   "addr:postcode": "53121",
+   "addr:city": "Bonn",
+   "phone": "+49 170 1888950",
+   "website": "https://www.olympia-bonn.de/herzsport/",
+   "email": "sv.olympia@web.de"
+  },
+  "location": {
+   "lat": 50.7254284,
+   "lon": 7.0723664
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62508",
+    "name": "Bonn"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/fc-rot-weiss-lessenich-e-v-1951-herzsport-und-reha-bonn",
+  "cat": "reha",
+  "quelle": "https://rot-weiss-lessenich.de/impressum (2026-12-30)",
+  "tags": {
+   "name": "FC Rot-Weiß Lessenich e.V. 1951 (Herzsport und Rehasport)",
+   "addr:street": "Im Grünen Winkel",
+   "addr:housenumber": "30",
+   "addr:postcode": "53123",
+   "addr:city": "Bonn",
+   "phone": "+49 174 9856656",
+   "website": "https://rot-weiss-lessenich.de/sportabteilungen",
+   "email": "herzsport@rot-weiss-lessenich.de"
+  },
+  "location": {
+   "lat": 50.719511,
+   "lon": 7.0502943
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62508",
+    "name": "Bonn"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/koerperraum-fischer-und-koehler-gbr-bonn",
+  "cat": "reha",
+  "quelle": "https://koerperraum-bonn.de/impressum/ (2026-12-30)",
+  "tags": {
+   "name": "körperRAUM Fischer und Köhler GbR",
+   "addr:street": "Mallwitzstraße",
+   "addr:housenumber": "14a",
+   "addr:postcode": "53177",
+   "addr:city": "Bonn",
+   "phone": "+49 228 97897689",
+   "website": "https://koerperraum-bonn.de/kurse/",
+   "email": "info@koerperraum-bonn.de"
+  },
+  "location": {
+   "lat": 50.6683939,
+   "lon": 7.1766031
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62508",
+    "name": "Bonn"
+   }
+  }
+ },
+ {
+  "id": "extra/foerderverein-psychomotorik-e-v-bonn-bonn",
+  "cat": "reha",
+  "quelle": "https://www.psychomotorik-bonn.de/impressum (2026-12-30)",
+  "tags": {
+   "name": "Förderverein Psychomotorik e.V. Bonn",
+   "addr:street": "Wernher-von-Braun-Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "53113",
+   "addr:city": "Bonn",
+   "phone": "+49 228 2433940",
+   "website": "https://www.psychomotorik-bonn.de/foerderverein-psychomotorik-e-v/kurse/step-mit-aerztlicher-verordnung/",
+   "email": "info@psychomotorik-bonn.de"
+  },
+  "location": {
+   "lat": 50.7216064,
+   "lon": 7.1098744
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62508",
+    "name": "Bonn"
+   }
+  }
+ },
+ {
+  "id": "extra/blinden-und-sehbehindertenverein-bonn-rhein-sieg-e-bonn",
+  "cat": "reha",
+  "quelle": "https://bsv-bonn.de/aktuelles/sportangebote (2026-12-30)",
+  "tags": {
+   "name": "Blinden- und Sehbehindertenverein Bonn/Rhein-Sieg e.V. (Rehasport/Gymnastik)",
+   "addr:street": "Helmholtzstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "53123",
+   "addr:city": "Bonn",
+   "phone": "+49 228 692200",
+   "website": "https://bsv-bonn.de/aktuelles/sportangebote",
+   "email": "bsv-bonn@t-online.de"
+  },
+  "location": {
+   "lat": 50.7211668,
+   "lon": 7.0560806
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/72022",
+    "name": "Regierungsbezirk Köln"
+   },
+   "6": {
+    "id": "relation/62508",
+    "name": "Bonn"
+   }
+  }
  }
 ]
