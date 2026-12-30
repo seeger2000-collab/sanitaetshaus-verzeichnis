@@ -65818,5 +65818,727 @@
     "name": "Bielefeld"
    }
   }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-para-medik-stein",
+  "cat": "pflege",
+  "quelle": "https://www.paramedik.de/impressum/ (2026-12-30)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst PARA MEDIK",
+   "addr:street": "Schillerstraße",
+   "addr:housenumber": "31",
+   "addr:postcode": "90547",
+   "addr:city": "Stein",
+   "phone": "+49 911 49079946",
+   "website": "https://www.paramedik.de/",
+   "email": "info@paramedik.de"
+  },
+  "location": {
+   "lat": 49.4007735,
+   "lon": 11.0164414
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016405",
+    "name": "Stein"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoneo-ambulanter-pflegedienst-stein-stein",
+  "cat": "pflege",
+  "quelle": "https://www.diakoneo.de/senioren/ambulanter-pflegedienst/stein (2026-12-30)",
+  "tags": {
+   "name": "Diakoneo Ambulanter Pflegedienst Stein",
+   "addr:street": "Martin-Luther-Platz",
+   "addr:housenumber": "1",
+   "addr:postcode": "90547",
+   "addr:city": "Stein",
+   "phone": "+49 911 683103",
+   "website": "https://www.diakoneo.de/senioren/ambulanter-pflegedienst/stein",
+   "email": "info@ambulantepflege-stein.de"
+  },
+  "location": {
+   "lat": 49.4140519,
+   "lon": 11.0149235
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016405",
+    "name": "Stein"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-zirndorf-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-zirndorf/ (2026-12-30)",
+  "tags": {
+   "name": "Diakoniestation Zirndorf",
+   "addr:street": "Schwabacher Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 6003607",
+   "website": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-zirndorf/",
+   "email": "ds-zirndorf@diakonie-fuerth.de"
+  },
+  "location": {
+   "lat": 49.4406067,
+   "lon": 10.9528774
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-cadolzburg-cadolzburg",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-cadolzburg/ (2026-12-30)",
+  "tags": {
+   "name": "Diakoniestation Cadolzburg",
+   "addr:street": "Marktplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "90556",
+   "addr:city": "Cadolzburg",
+   "phone": "+49 9103 1660",
+   "website": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-cadolzburg/",
+   "email": "ds-cadolzburg@diakonie-fuerth.de"
+  },
+  "location": {
+   "lat": 49.4580631,
+   "lon": 10.8519115
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016404",
+    "name": "Cadolzburg"
+   }
+  }
+ },
+ {
+  "id": "extra/pektus-pflegedienst-langenzenn",
+  "cat": "pflege",
+  "quelle": "https://www.pektus-pflegedienst.de/impressum/ (2026-12-30)",
+  "tags": {
+   "name": "PEKTUS Pflegedienst",
+   "addr:street": "Am Galgenberg",
+   "addr:housenumber": "1",
+   "addr:postcode": "90579",
+   "addr:city": "Langenzenn",
+   "phone": "+49 9101 9020840",
+   "website": "https://pflegedienst-veitsbronn-langenzenn.de/",
+   "email": "info@pektus-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.4965944,
+   "lon": 10.81327
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016398",
+    "name": "Langenzenn"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-stein-rosstal-e-v-stein",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/stein-rosstal (2026-12-30)",
+  "tags": {
+   "name": "Caritas-Sozialstation Stein/Roßtal e. V.",
+   "addr:street": "Winterstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "90547",
+   "addr:city": "Stein",
+   "phone": "+49 911 685784",
+   "website": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/stein-rosstal",
+   "email": "caritas-stein-rosstal@nefkom.net"
+  },
+  "location": {
+   "lat": 49.4074376,
+   "lon": 11.0095589
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016405",
+    "name": "Stein"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-stein-rosstal-aussenstelle-r-rosstal",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/stein-rosstal (2026-12-30)",
+  "tags": {
+   "name": "Caritas-Sozialstation Stein/Roßtal – Außenstelle Roßtal",
+   "addr:street": "Sichersdorfer Straße",
+   "addr:housenumber": "7b",
+   "addr:postcode": "90574",
+   "addr:city": "Roßtal",
+   "phone": "+49 9127 5478",
+   "website": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/stein-rosstal",
+   "email": "caritas-stein-rosstal@nefkom.net"
+  },
+  "location": {
+   "lat": 49.3992034,
+   "lon": 10.8921574
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016400",
+    "name": "Roßtal"
+   }
+  }
+ },
+ {
+  "id": "extra/msk-mobile-senioren-und-krankenpflege-hermannstaed-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://www.msk-hermannstaedter.de/ (2026-12-30)",
+  "tags": {
+   "name": "MSK Mobile Senioren- und Krankenpflege Hermannstädter",
+   "addr:street": "Volkhardtstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 38427205",
+   "website": "https://www.msk-hermannstaedter.de/",
+   "email": "info@msk-hermannstaedter.de"
+  },
+  "location": {
+   "lat": 49.4393737,
+   "lon": 10.9546631
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  }
+ },
+ {
+  "id": "extra/kara-pflegedienst-gmbh-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://kara-pflegedienst.de/ (2026-12-30)",
+  "tags": {
+   "name": "Kara Pflegedienst GmbH",
+   "addr:street": "Weiherhofer Hauptstraße",
+   "addr:housenumber": "23",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 37709800",
+   "website": "https://kara-pflegedienst.de/",
+   "email": "info@kara-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.4593943,
+   "lon": 10.9292617
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  }
+ },
+ {
+  "id": "extra/beates-pflegeservice-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://beates-pflegeservice.de/ (2026-12-30)",
+  "tags": {
+   "name": "Beates Pflegeservice",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "8",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 9651703",
+   "website": "https://beates-pflegeservice.de/",
+   "email": "kutil@beates-pflegeservice.de"
+  },
+  "location": {
+   "lat": 49.4437023,
+   "lon": 10.9573292
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  }
+ },
+ {
+  "id": "extra/vitolus-zirndorf-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://www.vitolus.de/standorte/zirndorf (2026-12-30)",
+  "tags": {
+   "name": "Vitolus Zirndorf",
+   "addr:street": "Jahnstraße",
+   "addr:housenumber": "31",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 47764488",
+   "website": "https://www.vitolus.de/standorte/zirndorf",
+   "email": "zirndorf@vitolus.de"
+  },
+  "location": {
+   "lat": 49.4425905,
+   "lon": 10.969907
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-seukendorf-rummelsberger-d-seukendorf",
+  "cat": "pflege",
+  "quelle": "https://www.rummelsberger-diakonie.de/einrichtungen/ambulanter-pflegedienst-seukendorf (2026-12-30)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Seukendorf (Rummelsberger Diakonie)",
+   "addr:street": "Cadolzburger Straße",
+   "addr:housenumber": "2",
+   "addr:postcode": "90556",
+   "addr:city": "Seukendorf",
+   "phone": "+49 911 753411",
+   "website": "https://www.rummelsberger-diakonie.de/einrichtungen/ambulanter-pflegedienst-seukendorf",
+   "email": "pflegedienst-seukendorf@rummelsberger.net"
+  },
+  "location": {
+   "lat": 49.4859546,
+   "lon": 10.878568
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "7": {
+    "id": "relation/2985198",
+    "name": "Veitsbronn (VGem)"
+   },
+   "8": {
+    "id": "relation/1016393",
+    "name": "Seukendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/pflege-direkt-gmbh-ambulante-dienste-grosshabersdorf",
+  "cat": "pflege",
+  "quelle": "https://pflege-direkt.de/ (2026-12-30)",
+  "tags": {
+   "name": "Pflege Direkt GmbH – Ambulante Dienste",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "90613",
+   "addr:city": "Großhabersdorf",
+   "phone": "+49 9105 9081",
+   "website": "https://pflege-direkt.de/",
+   "email": "info@pflege-direkt.de"
+  },
+  "location": {
+   "lat": 49.4033971,
+   "lon": 10.7899399
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016394",
+    "name": "Großhabersdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-klupper-laicht-rosstal",
+  "cat": "pflege",
+  "quelle": "https://klupper-laicht.de/ (2026-12-30)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Klupper & Laicht",
+   "addr:street": "Alter Steig",
+   "addr:housenumber": "2",
+   "addr:postcode": "90574",
+   "addr:city": "Roßtal",
+   "phone": "+49 9127 951433",
+   "website": "https://klupper-laicht.de/",
+   "email": "info@klupper-laicht.de"
+  },
+  "location": {
+   "lat": 49.4032898,
+   "lon": 10.9062426
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016400",
+    "name": "Roßtal"
+   }
+  }
+ },
+ {
+  "id": "extra/ihre-pflege-zirndorf-gmbh-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://www.ihre-pflege.de/impressum/ (2026-12-30)",
+  "tags": {
+   "name": "Ihre Pflege Zirndorf GmbH",
+   "addr:street": "Nürnberger Straße",
+   "addr:housenumber": "29a",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 9606030",
+   "website": "https://www.ihre-pflege.de/",
+   "email": "info@ihre-pflege.de"
+  },
+  "location": {
+   "lat": 49.4411642,
+   "lon": 10.9623261
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  }
+ },
+ {
+  "id": "extra/herzilein-ambulanter-pflegedienst-langenzenn",
+  "cat": "pflege",
+  "quelle": "http://herzilein-pflegedienst.de/impressum/ (2026-12-30)",
+  "tags": {
+   "name": "Herzilein – ambulanter Pflegedienst",
+   "addr:street": "Klosterstraße",
+   "addr:housenumber": "10",
+   "addr:postcode": "90579",
+   "addr:city": "Langenzenn",
+   "phone": "+49 9101 9068320",
+   "website": "http://herzilein-pflegedienst.de/"
+  },
+  "location": {
+   "lat": 49.4948007,
+   "lon": 10.7942221
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016398",
+    "name": "Langenzenn"
+   }
+  }
+ },
+ {
+  "id": "extra/franken-seniorenbetreuung24-alltagsbegleitung-zirndorf",
+  "cat": "pflege",
+  "quelle": "https://franken-seniorenbetreuung24.de/kontakt/ (2026-12-30)",
+  "tags": {
+   "name": "Franken Seniorenbetreuung24 (Alltagsbegleitung)",
+   "addr:street": "Am Grasweg",
+   "addr:housenumber": "3",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 65647207",
+   "website": "https://franken-seniorenbetreuung24.de/",
+   "email": "info@franken-seniorenbetreuung24.de"
+  },
+  "location": {
+   "lat": 49.4428561,
+   "lon": 10.949959
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/franken-seniorenbetreuung24-alltagsbegleitung-zirndorf",
+  "cat": "fahrt",
+  "quelle": "https://franken-seniorenbetreuung24.de/kontakt/ (2026-12-30)",
+  "tags": {
+   "name": "Franken Seniorenbetreuung24 (Alltagsbegleitung)",
+   "addr:street": "Am Grasweg",
+   "addr:housenumber": "3",
+   "addr:postcode": "90513",
+   "addr:city": "Zirndorf",
+   "phone": "+49 911 65647207",
+   "website": "https://franken-seniorenbetreuung24.de/",
+   "email": "info@franken-seniorenbetreuung24.de"
+  },
+  "location": {
+   "lat": 49.4428561,
+   "lon": 10.949959
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/3351257",
+    "name": "Zirndorf"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakoniestation-oberasbach-oberasbach",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-oberasbach/ (2026-12-30)",
+  "tags": {
+   "name": "Diakoniestation Oberasbach",
+   "addr:street": "Friedhofsweg",
+   "addr:housenumber": "5",
+   "addr:postcode": "90522",
+   "addr:city": "Oberasbach",
+   "phone": "+49 911 694651",
+   "website": "https://www.diakonie-fuerth.de/uebersichtskarte/diakoniestation-oberasbach/",
+   "email": "ds-oberasbach@diakonie-fuerth.de"
+  },
+  "location": {
+   "lat": 49.420661,
+   "lon": 10.9852038
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62778",
+    "name": "Landkreis Fürth"
+   },
+   "8": {
+    "id": "relation/1016396",
+    "name": "Oberasbach"
+   }
+  }
  }
 ]
