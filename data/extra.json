@@ -66753,5 +66753,505 @@
     "name": "Bonn"
    }
   }
+ },
+ {
+  "id": "extra/caritas-ambulanter-pflegedienst-herzogenaurach-herzogenaurach",
+  "cat": "pflege",
+  "quelle": "https://caritas-erlangen.de/hilfe/pflege/ambulante-pflege/ (2026-12-31)",
+  "tags": {
+   "name": "Caritas Ambulanter Pflegedienst Herzogenaurach",
+   "addr:street": "Langenzenner Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "91074",
+   "addr:city": "Herzogenaurach",
+   "phone": "+49 9132 1667",
+   "website": "https://caritas-erlangen.de/hilfe/pflege/ambulante-pflege/",
+   "email": "pflege.herzogenaurach@caritas-regio.de"
+  },
+  "location": {
+   "lat": 49.566899,
+   "lon": 10.877356
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016504",
+    "name": "Herzogenaurach"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-herzogenaurach-herzogenaurach",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst (2026-12-31)",
+  "tags": {
+   "name": "Diakoniestation Herzogenaurach",
+   "addr:street": "Beethovenstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "91074",
+   "addr:city": "Herzogenaurach",
+   "phone": "+49 9132 8361061",
+   "website": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst",
+   "email": "diakoniestation@diakonie-erlangen.de"
+  },
+  "location": {
+   "lat": 49.560275,
+   "lon": 10.873633
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016504",
+    "name": "Herzogenaurach"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-uttenreuth-uttenreuth",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst (2026-12-31)",
+  "tags": {
+   "name": "Diakoniestation Uttenreuth",
+   "addr:street": "Esperstraße",
+   "addr:housenumber": "25a",
+   "addr:postcode": "91080",
+   "addr:city": "Uttenreuth",
+   "phone": "+49 9131 6301440",
+   "website": "https://www.diakonie-erlangen.de/ich-brauche-hilfe/hilfen-im-alter/ambulanter-pflegedienst",
+   "email": "diakoniestation@diakonie-erlangen.de"
+  },
+  "location": {
+   "lat": 49.598357,
+   "lon": 11.076592
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "7": {
+    "id": "relation/2985203",
+    "name": "Uttenreuth (VGem)"
+   },
+   "8": {
+    "id": "relation/1016527",
+    "name": "Uttenreuth"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-baiersdorf-oekumenischer-diakoniev-baiersdorf",
+  "cat": "pflege",
+  "quelle": "https://diakoniestation-baiersdorf.de/ (2026-12-31)",
+  "tags": {
+   "name": "Diakoniestation Baiersdorf (ökumenischer Diakonieverein Baiersdorf e. V.)",
+   "addr:street": "Kirchenplatz",
+   "addr:housenumber": "11",
+   "addr:postcode": "91083",
+   "addr:city": "Baiersdorf",
+   "phone": "+49 9133 603728",
+   "website": "https://diakoniestation-baiersdorf.de/",
+   "email": "info@diakoniestation-baiersdorf.de"
+  },
+  "location": {
+   "lat": 49.657075,
+   "lon": 11.030679
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016531",
+    "name": "Baiersdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-weisendorf-weisendorf",
+  "cat": "pflege",
+  "quelle": "https://www.weisendorf-evangelisch.de/einrichtungen/diakonie (2026-12-31)",
+  "tags": {
+   "name": "Diakoniestation Weisendorf",
+   "addr:street": "Kirchenstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "91085",
+   "addr:city": "Weisendorf",
+   "phone": "+49 9135 8206",
+   "website": "https://www.weisendorf-evangelisch.de/einrichtungen/diakonie",
+   "email": "diakoniestation@weisendorf-evangelisch.de"
+  },
+  "location": {
+   "lat": 49.620753,
+   "lon": 10.821206
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016533",
+    "name": "Weisendorf"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-martha-maria-eckental-eckental",
+  "cat": "pflege",
+  "quelle": "https://sz-eckental.martha-maria.de/diakoniestation (2026-12-31)",
+  "tags": {
+   "name": "Diakoniestation Martha-Maria Eckental",
+   "addr:street": "Dr.-Rolf-Filler-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "90542",
+   "addr:city": "Eckental",
+   "phone": "+49 9126 2949222",
+   "website": "https://sz-eckental.martha-maria.de/diakoniestation",
+   "email": "diakoniestation.eckental@martha-maria.de"
+  },
+  "location": {
+   "lat": 49.589515,
+   "lon": 11.226471
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016515",
+    "name": "Eckental"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-eckental-und-umgebung-fuereina-eckental",
+  "cat": "pflege",
+  "quelle": "https://nachbarschaftshilfe-eckental.de/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Eckental und Umgebung „Füreinander – Miteinander“ e.V.",
+   "addr:street": "Bismarckstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "90542",
+   "addr:city": "Eckental",
+   "phone": "+49 170 7192809",
+   "website": "https://nachbarschaftshilfe-eckental.de/",
+   "email": "kontakt@nachbarschaftshilfe-eckental.de"
+  },
+  "location": {
+   "lat": 49.58943,
+   "lon": 11.22126
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016515",
+    "name": "Eckental"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-eckental-und-umgebung-fuereina-eckental",
+  "cat": "fahrt",
+  "quelle": "https://nachbarschaftshilfe-eckental.de/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Eckental und Umgebung „Füreinander – Miteinander“ e.V.",
+   "addr:street": "Bismarckstraße",
+   "addr:housenumber": "18",
+   "addr:postcode": "90542",
+   "addr:city": "Eckental",
+   "phone": "+49 170 7192809",
+   "website": "https://nachbarschaftshilfe-eckental.de/",
+   "email": "kontakt@nachbarschaftshilfe-eckental.de"
+  },
+  "location": {
+   "lat": 49.58943,
+   "lon": 11.22126
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016515",
+    "name": "Eckental"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/awo-ambulante-pflege-herzogenaurach-awo-kreisverba-herzogenaurac",
+  "cat": "pflege",
+  "quelle": "https://www.awo-erlangen.de/ambulante-pflege/ (2026-12-31)",
+  "tags": {
+   "name": "AWO Ambulante Pflege Herzogenaurach (AWO Kreisverband Erlangen-Höchstadt e.V.)",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "91074",
+   "addr:city": "Herzogenaurach",
+   "phone": "+49 9132 7381496",
+   "website": "https://www.awo-erlangen.de/ambulante-pflege/",
+   "email": "pdl-hza@awo-erlangen.de"
+  },
+  "location": {
+   "lat": 49.568492,
+   "lon": 10.882409
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016504",
+    "name": "Herzogenaurach"
+   }
+  }
+ },
+ {
+  "id": "extra/asb-alltagsretter-haushaltsnahe-dienstleistungen-a-herzogenaurac",
+  "cat": "pflege",
+  "quelle": "https://www.asb-erlangen.de/unsere-angebote1/alltagsretter (2026-12-31)",
+  "tags": {
+   "name": "ASB-Alltagsretter – Haushaltsnahe Dienstleistungen (ASB-Regionalverband Erlangen-Höchstadt e.V.)",
+   "addr:street": "Werner-Heisenberg-Straße",
+   "addr:housenumber": "8",
+   "addr:postcode": "91074",
+   "addr:city": "Herzogenaurach",
+   "phone": "+49 9131 6251217",
+   "website": "https://www.asb-erlangen.de/unsere-angebote1/alltagsretter"
+  },
+  "location": {
+   "lat": 49.580099,
+   "lon": 10.881511
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016504",
+    "name": "Herzogenaurach"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegedienst-a-nette-kalchreuth",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienst-a-nette.de/ (2026-12-31)",
+  "tags": {
+   "name": "Pflegedienst A-nette",
+   "addr:street": "Unterschöllenbacher Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "90562",
+   "addr:city": "Kalchreuth",
+   "phone": "+49 911 5192208",
+   "website": "https://www.pflegedienst-a-nette.de/",
+   "email": "info@pflegedienst-anette.de"
+  },
+  "location": {
+   "lat": 49.567048,
+   "lon": 11.14614
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016507",
+    "name": "Kalchreuth"
+   }
+  }
+ },
+ {
+  "id": "extra/herzwertschafft-gmbh-hauswirtschaft-fuer-andersmac-baiersdorf",
+  "cat": "pflege",
+  "quelle": "https://www.herzwertschafft.de/ (2026-12-31)",
+  "tags": {
+   "name": "HerzWertSchafft GmbH – Hauswirtschaft für Andersmacher",
+   "addr:street": "Am Kreuzbach",
+   "addr:housenumber": "12",
+   "addr:postcode": "91083",
+   "addr:city": "Baiersdorf",
+   "phone": "+49 9133 8919998",
+   "website": "https://www.herzwertschafft.de/",
+   "email": "kontakt@herzwertschafft.de"
+  },
+  "location": {
+   "lat": 49.67232,
+   "lon": 11.046227
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016531",
+    "name": "Baiersdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/vita-serviceagentur-e-k-roettenbach",
+  "cat": "pflege",
+  "quelle": "https://www.vita-serviceagentur.de/kontakt.html (2026-12-31)",
+  "tags": {
+   "name": "Vita-Serviceagentur e.K.",
+   "addr:street": "Erlanger Straße",
+   "addr:housenumber": "5",
+   "addr:postcode": "91341",
+   "addr:city": "Röttenbach",
+   "phone": "+49 9195 9296888",
+   "website": "https://www.vita-serviceagentur.de/",
+   "email": "info@vita-serviceagentur.de"
+  },
+  "location": {
+   "lat": 49.664977,
+   "lon": 10.92272
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62448",
+    "name": "Landkreis Erlangen-Höchstadt"
+   },
+   "8": {
+    "id": "relation/1016512",
+    "name": "Röttenbach"
+   }
+  }
  }
 ]

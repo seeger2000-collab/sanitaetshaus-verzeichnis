@@ -406,5 +406,28 @@
  },
  "way/347143861": {
   "_ausblenden": "Diakonieverein Oberasbach = Diakoniestation Oberasbach, neu in extra.json, geprüft 30.12.2026"
+ },
+ "node/11933416862": {
+  "_ausblenden": "Caritas Herzogenaurach alte Adresse Erlanger Str. 14, jetzt Langenzenner Str. 3 (neu in extra.json, geprüft 31.12.2026)"
+ },
+ "node/6068953760": {
+  "_quelle": "https://caritas-erlangen.de/hilfe/pflege/ambulante-pflege/ (2026-12-31)",
+  "street": "Steinwegstraße 2",
+  "postcode": "91315",
+  "phone": "+49 9193 501260",
+  "website": "https://caritas-erlangen.de/hilfe/pflege/ambulante-pflege/",
+  "email": "pflege.hoechstadt@caritas-regio.de",
+  "name": "Caritas Ambulanter Pflegedienst Höchstadt/Aisch"
+ },
+ "node/718693227": {
+  "_quelle": "https://pflegemobil-erlangen.de/kontakt/ (2026-12-31)",
+  "street": "Hauptstraße 75",
+  "postcode": "90562",
+  "phone": "+49 911 95668566",
+  "website": "https://pflegemobil-erlangen.de/",
+  "email": "info@pflegemobil-heroldsberg.de"
+ },
+ "node/7706811485": {
+  "_ausblenden": "Diakonie Sozialstation Baiersdorf ohne Adresse, jetzt Kirchenplatz 11 (neu in extra.json, geprüft 31.12.2026)"
  }
 }
