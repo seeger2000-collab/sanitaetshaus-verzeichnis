@@ -67253,5 +67253,361 @@
     "name": "Röttenbach"
    }
   }
+ },
+ {
+  "id": "extra/sv-blau-weiss-aasee-e-v-muenster",
+  "cat": "reha",
+  "quelle": "https://blau-weiss-aasee.de/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "SV Blau-Weiß Aasee e.V.",
+   "addr:street": "Bonhoefferstraße",
+   "addr:housenumber": "54",
+   "addr:postcode": "48151",
+   "addr:city": "Münster",
+   "phone": "+49 251 5308 9966",
+   "website": "https://blau-weiss-aasee.de/sportarten/rehabilitationssport/",
+   "email": "gesundheitssport@blau-weiss-aasee.de"
+  },
+  "location": {
+   "lat": 51.9412819,
+   "lon": 7.6032242
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  }
+ },
+ {
+  "id": "extra/tv-wolbeck-von-1962-e-v-muenster",
+  "cat": "reha",
+  "quelle": "https://www.tvwolbeck.de/de/fitness-und-rehasport/rehasport/ (2026-12-31)",
+  "tags": {
+   "name": "TV Wolbeck von 1962 e.V.",
+   "addr:street": "Brandhoveweg",
+   "addr:housenumber": "97",
+   "addr:postcode": "48167",
+   "addr:city": "Münster",
+   "phone": "+49 2506 302102",
+   "website": "https://www.tvwolbeck.de/de/fitness-und-rehasport/rehasport/",
+   "email": "info@tvwolbeck.de"
+  },
+  "location": {
+   "lat": 51.9147585,
+   "lon": 7.7130578
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "neuro"
+   ]
+  }
+ },
+ {
+  "id": "extra/tus-hiltrup-1930-e-v-muenster",
+  "cat": "reha",
+  "quelle": "https://www.tus-hiltrup.de/de/rechtliches/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "TuS Hiltrup 1930 e.V.",
+   "addr:street": "Moränenstraße",
+   "addr:housenumber": "14",
+   "addr:postcode": "48165",
+   "addr:city": "Münster",
+   "phone": "+49 2501 8888",
+   "website": "https://www.tus-hiltrup.de/de/Sportangebot/sportangebote-und-abteilungen/reha-sport/",
+   "email": "reha@tushiltrup.de"
+  },
+  "location": {
+   "lat": 51.9055735,
+   "lon": 7.6445514
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/tsv-handorf-1926-64-e-v-muenster",
+  "cat": "reha",
+  "quelle": "https://www.tsv-handorf.de/de/service/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "TSV Handorf 1926/64 e.V.",
+   "addr:street": "Hobbeltstraße",
+   "addr:housenumber": "132",
+   "addr:postcode": "48157",
+   "addr:city": "Münster",
+   "phone": "+49 251 142592",
+   "website": "https://www.tsv-handorf.de/de/aktiv-tsvhandorf/rehasport/",
+   "email": "info@tsv-handorf.de"
+  },
+  "location": {
+   "lat": 51.9913225,
+   "lon": 7.7126351
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  }
+ },
+ {
+  "id": "extra/turngemeinde-muenster-von-1862-e-v-muenster",
+  "cat": "reha",
+  "quelle": "https://tg-muenster.de/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "Turngemeinde Münster von 1862 e.V.",
+   "addr:street": "Lotharingerstraße",
+   "addr:housenumber": "17",
+   "addr:postcode": "48147",
+   "addr:city": "Münster",
+   "phone": "+49 251 40180",
+   "website": "https://tg-muenster.de/sportangebote/judo-2/",
+   "email": "info@tg-muenster.de"
+  },
+  "location": {
+   "lat": 51.9659451,
+   "lon": 7.6320057
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/zar-zentrum-fuer-ambulante-rehabilitation-muenster-muenster",
+  "cat": "reha",
+  "quelle": "https://www.zar-ms.de/impressum (2026-12-31)",
+  "tags": {
+   "name": "ZaR Zentrum für ambulante Rehabilitation Münster",
+   "addr:street": "Grevener Straße",
+   "addr:housenumber": "182",
+   "addr:postcode": "48159",
+   "addr:city": "Münster",
+   "phone": "+49 251 987670",
+   "website": "https://www.zar-ms.de/praevention-nachsorge/rehasport",
+   "email": "info@zar-ms.de"
+  },
+  "location": {
+   "lat": 51.9791336,
+   "lon": 7.6128792
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  }
+ },
+ {
+  "id": "extra/power-sports-muenster-muenster",
+  "cat": "reha",
+  "quelle": "https://power-sports-muenster.de/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "Power Sports Münster",
+   "addr:street": "Hafenweg",
+   "addr:housenumber": "10",
+   "addr:postcode": "48155",
+   "addr:city": "Münster",
+   "phone": "+49 251 664909",
+   "website": "https://power-sports-muenster.de/reha-kurse-muenster-greven-emsdetten/"
+  },
+  "location": {
+   "lat": 51.9519055,
+   "lon": 7.6393672
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  }
+ },
+ {
+  "id": "extra/emeis-therapiezentrum-muenster-salvea-muenster",
+  "cat": "reha",
+  "quelle": "https://salvea.de/standorte/therapiezentrum-muenster (2026-12-31)",
+  "tags": {
+   "name": "emeis Therapiezentrum Münster (salvea)",
+   "addr:street": "Hohenzollernring",
+   "addr:housenumber": "68-70",
+   "addr:postcode": "48145",
+   "addr:city": "Münster",
+   "phone": "+49 251 9353985",
+   "website": "https://salvea.de/standorte/therapiezentrum-muenster"
+  },
+  "location": {
+   "lat": 51.9575731,
+   "lon": 7.6479567
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  }
+ },
+ {
+  "id": "extra/behinderten-sport-muenster-e-v-bsm-muenster",
+  "cat": "reha",
+  "quelle": "https://www.bsm1955.de/impressum (2026-12-31)",
+  "tags": {
+   "name": "Behinderten-Sport Münster e.V. (BSM)",
+   "addr:street": "Brockmannstraße",
+   "addr:housenumber": "146",
+   "addr:postcode": "48163",
+   "addr:city": "Münster",
+   "phone": "+49 251 20881768",
+   "website": "https://www.bsm1955.de/rehasport",
+   "email": "bsm@muenster.org"
+  },
+  "location": {
+   "lat": 51.9290226,
+   "lon": 7.5798209
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
+ },
+ {
+  "id": "extra/djk-gruen-weiss-amelsbueren-1928-e-v-muenster",
+  "cat": "reha",
+  "quelle": "https://djk-gwa.net/impressum/ (2026-12-31)",
+  "tags": {
+   "name": "DJK Grün-Weiß Amelsbüren 1928 e.V.",
+   "addr:street": "Zum Häpper",
+   "addr:housenumber": "24",
+   "addr:postcode": "48163",
+   "addr:city": "Münster",
+   "phone": "+49 2501 588170",
+   "website": "https://djk-gwa.net/gesundheits-rehasport/",
+   "email": "geschaeftsstelle@djk-gwa.de"
+  },
+  "location": {
+   "lat": 51.8857057,
+   "lon": 7.6112789
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62761",
+    "name": "Nordrhein-Westfalen"
+   },
+   "5": {
+    "id": "relation/63594",
+    "name": "Regierungsbezirk Münster"
+   },
+   "6": {
+    "id": "relation/62591",
+    "name": "Münster"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "wasser"
+   ]
+  }
  }
 ]
