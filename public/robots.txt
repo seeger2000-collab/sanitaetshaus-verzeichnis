@@ -1,3 +1,7 @@
+# Alle Suchmaschinen und KI-Dienste dürfen die Seite lesen (JS, 01.01.2027: Seite soll auch in KI-Antworten erscheinen).
+# KI-Suche: OAI-SearchBot, ChatGPT-User (ChatGPT), PerplexityBot, Claude-SearchBot, Claude-User, Googlebot (AI Overviews), Bingbot (Copilot).
+# Kurzüberblick für KI-Dienste: https://sanitaetshaus-suche.de/llms.txt
 User-agent: *
 Allow: /
+
 Sitemap: https://sanitaetshaus-suche.de/sitemap-index.xml
