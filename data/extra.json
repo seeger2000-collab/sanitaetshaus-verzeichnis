@@ -68492,5 +68492,325 @@
     "name": "Lauf an der Pegnitz"
    }
   }
+ },
+ {
+  "id": "extra/tsg-seckenheim-e-v-mannheim",
+  "cat": "reha",
+  "quelle": "https://www.tsg-seckenheim.de/de/rechtliches/impressum/ (2027-01-01)",
+  "tags": {
+   "name": "TSG Seckenheim e.V.",
+   "addr:street": "Seckenheimer Hauptstraße",
+   "addr:housenumber": "68",
+   "addr:postcode": "68239",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 4814877",
+   "website": "https://www.tsg-seckenheim.de/de/fit--gesund/reha-sport/",
+   "email": "gesundheitssport@tsg-seckenheim.de"
+  },
+  "location": {
+   "lat": 49.4649256,
+   "lon": 8.5665861
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "lunge",
+    "neuro",
+    "krebs"
+   ]
+  }
+ },
+ {
+  "id": "extra/sport-und-kultur-verein-sandhofen-e-v-skv-sandhofe-mannheim",
+  "cat": "reha",
+  "quelle": "https://www.skv-sandhofen.de/de/rechtliches/impressum/ (2027-01-01)",
+  "tags": {
+   "name": "Sport und Kultur Verein Sandhofen e.V. (SKV Sandhofen)",
+   "addr:street": "Gaswerkstraße",
+   "addr:housenumber": "25",
+   "addr:postcode": "68307",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 77735725",
+   "website": "https://www.skv-sandhofen.de/de/sport-und-kulturangebote/sportangebote-und-abteilungen/gymnastik/rehasport-erwachsene/",
+   "email": "geschaeftsstelle@skv-sandhofen.de"
+  },
+  "location": {
+   "lat": 49.537802,
+   "lon": 8.4460095
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  }
+ },
+ {
+  "id": "extra/mtg-mannheim-mannheimer-turn-und-sportgesellschaft-mannheim",
+  "cat": "reha",
+  "quelle": "https://mtg-mannheim.de/impressum (2027-01-01)",
+  "tags": {
+   "name": "MTG Mannheim (Mannheimer Turn- und Sportgesellschaft 1899 e.V.)",
+   "addr:street": "Im Pfeifferswörth",
+   "addr:housenumber": "13",
+   "addr:postcode": "68167",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 377451",
+   "website": "https://mtg-mannheim.de/gesundheitssport",
+   "email": "info@mtg-mannheim.de"
+  },
+  "location": {
+   "lat": 49.4865933,
+   "lon": 8.5082563
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz"
+   ]
+  }
+ },
+ {
+  "id": "extra/turnverein-1877-mannheim-waldhof-e-v-gesundheitsze-mannheim",
+  "cat": "reha",
+  "quelle": "https://tv-waldhof.de/abteilungen/gesundheitszentrum/ (2027-01-01)",
+  "tags": {
+   "name": "Turnverein 1877 Mannheim-Waldhof e.V. – Gesundheitszentrum",
+   "addr:street": "Boehringerstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "68307",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 7889038",
+   "website": "https://tv-waldhof.de/abteilungen/gesundheitszentrum/",
+   "email": "gesundheitssport@tv-waldhof.de"
+  },
+  "location": {
+   "lat": 49.5347095,
+   "lon": 8.4803648
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  }
+ },
+ {
+  "id": "extra/tv-1880-kaefertal-e-v-mannheim",
+  "cat": "reha",
+  "quelle": "https://tv-kaefertal.de/impressum (2027-01-01)",
+  "tags": {
+   "name": "TV 1880 Käfertal e.V.",
+   "addr:street": "Wachenheimer Straße",
+   "addr:housenumber": "75",
+   "addr:postcode": "68309",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 724378",
+   "website": "https://tv-kaefertal.de/gymwelt",
+   "email": "geschaeft@tv-kaefertal.de"
+  },
+  "location": {
+   "lat": 49.5034212,
+   "lon": 8.5151523
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  }
+ },
+ {
+  "id": "extra/pfitzenmeier-premium-resort-mit-aquadome-mannheim--mannheim",
+  "cat": "reha",
+  "quelle": "https://www.pfitzenmeier.de/index/rehasport/wo-kann-ich-am-rehasport-teilnehmen/ (2027-01-01)",
+  "tags": {
+   "name": "Pfitzenmeier Premium Resort mit AquaDome Mannheim City Airport",
+   "addr:street": "Seckenheimer Landstraße",
+   "addr:housenumber": "166",
+   "addr:postcode": "68163",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 32494317",
+   "website": "https://www.pfitzenmeier.de/index/rehasport/wo-kann-ich-am-rehasport-teilnehmen/",
+   "email": "rehasport.neuostheim@pfitzenmeier.de"
+  },
+  "location": {
+   "lat": 49.4770972,
+   "lon": 8.5214834
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  }
+ },
+ {
+  "id": "extra/tsv-mannheim-von-1846-e-v-gesundheitssport-mannheim",
+  "cat": "reha",
+  "quelle": "https://www.tsvmannheim.de/impressum/ (2027-01-01)",
+  "tags": {
+   "name": "TSV Mannheim von 1846 e.V. – Gesundheitssport",
+   "addr:street": "Hans-Reschke-Ufer",
+   "addr:housenumber": "4a",
+   "addr:postcode": "68165",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 76211814",
+   "website": "https://www.tsvmannheim.de/gesundheitssport/",
+   "email": "gesundheitssport@tsvmannheim.de"
+  },
+  "location": {
+   "lat": 49.485834,
+   "lon": 8.4948433
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "herz",
+    "lunge"
+   ]
+  }
+ },
+ {
+  "id": "extra/viva-fitness-frauen-fitnessstudio-mannheim",
+  "cat": "reha",
+  "quelle": "https://viva-ma.de/kontakt/ (2027-01-01)",
+  "tags": {
+   "name": "VIVA Fitness (Frauen-Fitnessstudio)",
+   "addr:street": "Roßlauer Weg",
+   "addr:housenumber": "2-4",
+   "addr:postcode": "68309",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 12855085",
+   "website": "https://viva-ma.de/rehasport/",
+   "email": "info@viva-ma.de"
+  },
+  "location": {
+   "lat": 49.5148057,
+   "lon": 8.5470885
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  }
+ },
+ {
+  "id": "extra/zar-mannheim-zentrum-fuer-ambulante-rehabilitation-mannheim",
+  "cat": "reha",
+  "quelle": "https://www.zar.de/mannheim/rehasport (2027-01-01)",
+  "tags": {
+   "name": "ZAR Mannheim – Zentrum für ambulante Rehabilitation",
+   "addr:street": "Auf dem Sand",
+   "addr:housenumber": "75-77",
+   "addr:postcode": "68309",
+   "addr:city": "Mannheim",
+   "phone": "+49 621 32899611",
+   "website": "https://www.zar.de/mannheim/rehasport",
+   "email": "rehasport@zar-mannheim.de"
+  },
+  "location": {
+   "lat": 49.5147582,
+   "lon": 8.5080344
+  },
+  "admin": {
+   "4": {
+    "id": "relation/62611",
+    "name": "Baden-Württemberg"
+   },
+   "5": {
+    "id": "relation/22027",
+    "name": "Regierungsbezirk Karlsruhe"
+   },
+   "6": {
+    "id": "relation/62691",
+    "name": "Mannheim"
+   }
+  },
+  "featuresByCat": {
+   "reha": [
+    "wasser"
+   ]
+  }
  }
 ]
