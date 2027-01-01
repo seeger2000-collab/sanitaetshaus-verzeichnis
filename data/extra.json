@@ -67609,5 +67609,888 @@
     "wasser"
    ]
   }
+ },
+ {
+  "id": "extra/diakoniestation-altdorf-zentrale-diakoniestation-i-altdorf-bei-n",
+  "cat": "pflege",
+  "quelle": "https://zds-altdorf.de/ (2027-01-01)",
+  "tags": {
+   "name": "Diakoniestation Altdorf (Zentrale Diakoniestation im Dekanat Altdorf)",
+   "addr:street": "Meergasse",
+   "addr:housenumber": "22",
+   "addr:postcode": "90518",
+   "addr:city": "Altdorf bei Nürnberg",
+   "phone": "+49 9187 935190",
+   "website": "https://zds-altdorf.de/diakoniestation-altdorf/",
+   "email": "dsa@zds-altdorf.de"
+  },
+  "location": {
+   "lat": 49.388227,
+   "lon": 11.36207
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966164",
+    "name": "Altdorf bei Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-schwarzenbruck-zentrale-diakoniest-schwarzenbruc",
+  "cat": "pflege",
+  "quelle": "https://zds-altdorf.de/ (2027-01-01)",
+  "tags": {
+   "name": "Diakoniestation Schwarzenbruck (Zentrale Diakoniestation im Dekanat Altdorf)",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "2",
+   "addr:postcode": "90592",
+   "addr:city": "Schwarzenbruck",
+   "phone": "+49 9128 9240",
+   "website": "https://zds-altdorf.de/diakoniestation-schwarzenbruck/",
+   "email": "dss@zds-altdorf.de"
+  },
+  "location": {
+   "lat": 49.358978,
+   "lon": 11.24627
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966163",
+    "name": "Schwarzenbruck"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-burgthann-zentrale-diakoniestation-burgthann",
+  "cat": "pflege",
+  "quelle": "https://zds-altdorf.de/ (2027-01-01)",
+  "tags": {
+   "name": "Diakoniestation Burgthann (Zentrale Diakoniestation im Dekanat Altdorf)",
+   "addr:street": "Burgstraße",
+   "addr:housenumber": "28",
+   "addr:postcode": "90559",
+   "addr:city": "Burgthann",
+   "phone": "+49 9183 1865",
+   "website": "https://zds-altdorf.de/",
+   "email": "dsb@zds-altdorf.de"
+  },
+  "location": {
+   "lat": 49.354357,
+   "lon": 11.315774
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966147",
+    "name": "Burgthann"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-feucht-zentrale-diakoniestation-im-feucht",
+  "cat": "pflege",
+  "quelle": "https://zds-altdorf.de/ (2027-01-01)",
+  "tags": {
+   "name": "Diakoniestation Feucht (Zentrale Diakoniestation im Dekanat Altdorf)",
+   "addr:street": "Altdorfer Straße",
+   "addr:housenumber": "5-7",
+   "addr:postcode": "90537",
+   "addr:city": "Feucht",
+   "phone": "+49 9128 739090",
+   "website": "https://zds-altdorf.de/diakoniestation-feucht/",
+   "email": "dsf@zds-altdorf.de"
+  },
+  "location": {
+   "lat": 49.375491,
+   "lon": 11.214523
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/64626",
+    "name": "Feucht"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-st-peter-und-paul-neuhaus-neuhaus-an-der-p",
+  "cat": "pflege",
+  "quelle": "https://caritas-nuernberger-land.de/pflege-und-senioren/sozialstationen/Sozialstation-Neuhaus/ (2027-01-01)",
+  "tags": {
+   "name": "Caritas-Sozialstation St. Peter und Paul Neuhaus",
+   "addr:street": "Auerbacher Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "91284",
+   "addr:city": "Neuhaus an der Pegnitz",
+   "phone": "+49 9156 998937",
+   "website": "https://caritas-nuernberger-land.de/pflege-und-senioren/sozialstationen/Sozialstation-Neuhaus/",
+   "email": "sst-neuhaus@caritas-nuernberger-land.de"
+  },
+  "location": {
+   "lat": 49.630147,
+   "lon": 11.552941
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966149",
+    "name": "Neuhaus an der Pegnitz"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-st-kunigund-schnaittach-schnaittach",
+  "cat": "pflege",
+  "quelle": "https://caritas-nuernberger-land.de/pflege-und-senioren/sozialstationen/Sozialstation-Schnaittach/ (2027-01-01)",
+  "tags": {
+   "name": "Caritas-Sozialstation St. Kunigund Schnaittach",
+   "addr:street": "Erlanger Straße",
+   "addr:housenumber": "17",
+   "addr:postcode": "91220",
+   "addr:city": "Schnaittach",
+   "phone": "+49 9153 7328",
+   "website": "https://caritas-nuernberger-land.de/pflege-und-senioren/sozialstationen/Sozialstation-Schnaittach/",
+   "email": "sst-schnaittach@caritas-nuernberger-land.de"
+  },
+  "location": {
+   "lat": 49.559563,
+   "lon": 11.336808
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/365117",
+    "name": "Schnaittach"
+   }
+  }
+ },
+ {
+  "id": "extra/familienentlastungsdienst-fed-der-caritas-nuernber-lauf-an-der-p",
+  "cat": "pflege",
+  "quelle": "https://caritas-nuernberger-land.de/menschen-mit-behinderung/Familienentlastungsdienst/ (2027-01-01)",
+  "tags": {
+   "name": "Familienentlastungsdienst (FED) der Caritas Nürnberger Land",
+   "addr:street": "Altdorfer Straße",
+   "addr:housenumber": "45",
+   "addr:postcode": "91207",
+   "addr:city": "Lauf an der Pegnitz",
+   "phone": "+49 176 72059911",
+   "website": "https://caritas-nuernberger-land.de/menschen-mit-behinderung/Familienentlastungsdienst/",
+   "email": "fed@caritas-nuernberger-land.de"
+  },
+  "location": {
+   "lat": 49.50735,
+   "lon": 11.283411
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/163109",
+    "name": "Lauf an der Pegnitz"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-nachbarn-werden-hersbruck-diak-hersbruck",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-nah.de/fuer-sie-da/krisen-konflikte-notlagen/sozialberatung-kasa/nachbarschaftshilfe-nachbarn-werden-hersbruck (2027-01-01)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Nachbarn-Werden Hersbruck (Diakonie NAH)",
+   "addr:street": "Nikolaus-Selnecker-Platz",
+   "addr:housenumber": "2",
+   "addr:postcode": "91217",
+   "addr:city": "Hersbruck",
+   "phone": "+49 9151 837731",
+   "website": "https://www.diakonie-nah.de/fuer-sie-da/krisen-konflikte-notlagen/sozialberatung-kasa/nachbarschaftshilfe-nachbarn-werden-hersbruck",
+   "email": "Nachbarn-werden@diakonie-nah.de"
+  },
+  "location": {
+   "lat": 49.506679,
+   "lon": 11.430017
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/931290",
+    "name": "Hersbruck"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-nachbarn-werden-hersbruck-diak-hersbruck",
+  "cat": "fahrt",
+  "quelle": "https://www.diakonie-nah.de/fuer-sie-da/krisen-konflikte-notlagen/sozialberatung-kasa/nachbarschaftshilfe-nachbarn-werden-hersbruck (2027-01-01)",
+  "tags": {
+   "name": "Nachbarschaftshilfe Nachbarn-Werden Hersbruck (Diakonie NAH)",
+   "addr:street": "Nikolaus-Selnecker-Platz",
+   "addr:housenumber": "2",
+   "addr:postcode": "91217",
+   "addr:city": "Hersbruck",
+   "phone": "+49 9151 837731",
+   "website": "https://www.diakonie-nah.de/fuer-sie-da/krisen-konflikte-notlagen/sozialberatung-kasa/nachbarschaftshilfe-nachbarn-werden-hersbruck",
+   "email": "Nachbarn-werden@diakonie-nah.de"
+  },
+  "location": {
+   "lat": 49.506679,
+   "lon": 11.430017
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/931290",
+    "name": "Hersbruck"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/brk-sozialstation-kreisverband-nuernberger-land-lauf-an-der-pegn",
+  "cat": "pflege",
+  "quelle": "https://www.kvnl.brk.de/unsere-angebote/alltagshilfen/ambulante-pflege.html (2027-01-01)",
+  "tags": {
+   "name": "BRK-Sozialstation Kreisverband Nürnberger Land",
+   "addr:street": "Henry-Dunant-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "91207",
+   "addr:city": "Lauf an der Pegnitz",
+   "phone": "+49 9123 940327",
+   "website": "https://www.kvnl.brk.de/unsere-angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "sozialstation.kvnl@brk.de"
+  },
+  "location": {
+   "lat": 49.516438,
+   "lon": 11.291349
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/163109",
+    "name": "Lauf an der Pegnitz"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeteam-hohe-gmbh-feucht",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeteam-hohe.de/kontakt/ (2027-01-01)",
+  "tags": {
+   "name": "Pflegeteam Hohe GmbH",
+   "addr:street": "Burkhardtstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "90537",
+   "addr:city": "Feucht",
+   "phone": "+49 9128 9129418",
+   "website": "https://www.pflegeteam-hohe.de/",
+   "email": "info@pflegeteam-hohe.de"
+  },
+  "location": {
+   "lat": 49.378506,
+   "lon": 11.211837
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/64626",
+    "name": "Feucht"
+   }
+  }
+ },
+ {
+  "id": "extra/impuls-leben-sandra-dittebrand-gmbh-ambulante-inte-rueckersdorf",
+  "cat": "pflege",
+  "quelle": "https://impuls-leben.com/impressum/ (2027-01-01)",
+  "tags": {
+   "name": "Impuls Leben Sandra Dittebrand GmbH (Ambulante Intensivpflege)",
+   "addr:street": "Hauptstraße",
+   "addr:housenumber": "4",
+   "addr:postcode": "90607",
+   "addr:city": "Rückersdorf",
+   "phone": "+49 911 95151200",
+   "website": "https://impuls-leben.com/",
+   "email": "info@impuls-leben.com"
+  },
+  "location": {
+   "lat": 49.492318,
+   "lon": 11.238606
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966153",
+    "name": "Rückersdorf"
+   }
+  }
+ },
+ {
+  "id": "extra/frankensonne-pflegedienst-gmbh-winkelhaid",
+  "cat": "pflege",
+  "quelle": "https://frankensonne-pflegedienst.de/ (2027-01-01)",
+  "tags": {
+   "name": "Frankensonne Pflegedienst GmbH",
+   "addr:street": "Penzenhofener Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "90610",
+   "addr:city": "Winkelhaid",
+   "phone": "+49 9187 41552",
+   "website": "https://frankensonne-pflegedienst.de/",
+   "email": "info@frankensonne-pflegedienst.de"
+  },
+  "location": {
+   "lat": 49.387905,
+   "lon": 11.302872
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966151",
+    "name": "Winkelhaid"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-mohnbluete-gbr-roethenbach-an-der-pegnit",
+  "cat": "pflege",
+  "quelle": "https://www.pd-mohnbluete.de/kontakt (2027-01-01)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Mohnblüte GbR",
+   "addr:street": "Rückersdorfer Straße",
+   "addr:housenumber": "24a",
+   "addr:postcode": "90552",
+   "addr:city": "Röthenbach an der Pegnitz",
+   "phone": "+49 911 27866340",
+   "website": "https://www.pd-mohnbluete.de/",
+   "email": "info@pflegedienstmohnbluete.de"
+  },
+  "location": {
+   "lat": 49.487681,
+   "lon": 11.246477
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966170",
+    "name": "Röthenbach an der Pegnitz"
+   }
+  }
+ },
+ {
+  "id": "extra/helfende-haende-ambulanter-pflegedienst-jung-gbr-neunkirchen-am-",
+  "cat": "pflege",
+  "quelle": "https://www.helfendehaende-jung.de/kontakt/ (2027-01-01)",
+  "tags": {
+   "name": "Helfende Hände – Ambulanter Pflegedienst Jung GbR",
+   "addr:street": "Eisenstraße",
+   "addr:housenumber": "2a",
+   "addr:postcode": "91233",
+   "addr:city": "Neunkirchen am Sand",
+   "phone": "+49 9123 9991136",
+   "website": "https://www.helfendehaende-jung.de/",
+   "email": "helfendehaende-jung@t-online.de"
+  },
+  "location": {
+   "lat": 49.523282,
+   "lon": 11.31599
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/1017484",
+    "name": "Neunkirchen am Sand"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegemobil-hand-in-hand-silvia-batke-jessica-maer-burgthann",
+  "cat": "pflege",
+  "quelle": "https://www.pflegemobil-hand-in-hand.de/ (2027-01-01)",
+  "tags": {
+   "name": "PflegeMobil Hand in Hand Silvia Batke & Jessica Märkl GbR",
+   "addr:street": "Bergstraße",
+   "addr:housenumber": "43",
+   "addr:postcode": "90559",
+   "addr:city": "Burgthann",
+   "phone": "+49 9183 903880",
+   "website": "https://www.pflegemobil-hand-in-hand.de/",
+   "email": "info@pflegemobil-hand-in-hand.de"
+  },
+  "location": {
+   "lat": 49.356138,
+   "lon": 11.318255
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966147",
+    "name": "Burgthann"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-mueller-apm-schnaittach",
+  "cat": "pflege",
+  "quelle": "https://apm-franken.de/ (2027-01-01)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Müller (APM)",
+   "addr:street": "Badstraße",
+   "addr:housenumber": "40",
+   "addr:postcode": "91220",
+   "addr:city": "Schnaittach",
+   "phone": "+49 9153 924039",
+   "website": "https://apm-franken.de/",
+   "email": "info@apm-franken.de"
+  },
+  "location": {
+   "lat": 49.555001,
+   "lon": 11.336267
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/365117",
+    "name": "Schnaittach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-mueller-apm-schnaittach",
+  "cat": "fahrt",
+  "quelle": "https://apm-franken.de/ (2027-01-01)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst Müller (APM)",
+   "addr:street": "Badstraße",
+   "addr:housenumber": "40",
+   "addr:postcode": "91220",
+   "addr:city": "Schnaittach",
+   "phone": "+49 9153 924039",
+   "website": "https://apm-franken.de/",
+   "email": "info@apm-franken.de"
+  },
+  "location": {
+   "lat": 49.555001,
+   "lon": 11.336267
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/365117",
+    "name": "Schnaittach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/gemeindediakonie-schwaig-behringersdorf-e-v-ambula-schwaig-bei-n",
+  "cat": "pflege",
+  "quelle": "https://www.diakonieschwaig.de/ (2027-01-01)",
+  "tags": {
+   "name": "GemeindeDiakonie Schwaig-Behringersdorf e.V. – Ambulanter Pflegedienst",
+   "addr:street": "Behringersdorfer Straße",
+   "addr:housenumber": "7",
+   "addr:postcode": "90571",
+   "addr:city": "Schwaig bei Nürnberg",
+   "phone": "+49 911 505623",
+   "website": "https://www.diakonieschwaig.de/",
+   "email": "info@diakonieschwaig.de"
+  },
+  "location": {
+   "lat": 49.473091,
+   "lon": 11.198481
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966158",
+    "name": "Schwaig bei Nürnberg"
+   }
+  }
+ },
+ {
+  "id": "extra/agapeo-kinderintensivpflege-gmbh-niederlassung-feu-feucht",
+  "cat": "pflege",
+  "quelle": "https://www.agapeo.de/kontakt/ (2027-01-01)",
+  "tags": {
+   "name": "AGAPEO Kinderintensivpflege GmbH – Niederlassung Feucht",
+   "addr:street": "Gugelhammerweg",
+   "addr:housenumber": "13",
+   "addr:postcode": "90537",
+   "addr:city": "Feucht",
+   "phone": "+49 9128 7014910",
+   "website": "https://www.agapeo.de/",
+   "email": "info@agapeo.de"
+  },
+  "location": {
+   "lat": 49.367175,
+   "lon": 11.204165
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/64626",
+    "name": "Feucht"
+   }
+  }
+ },
+ {
+  "id": "extra/hand-in-hand-die-haushaltshilfe-agentur-roethenbach-an-der-pegni",
+  "cat": "pflege",
+  "quelle": "https://www.hih-site.de/impressum (2027-01-01)",
+  "tags": {
+   "name": "Hand in Hand – Die Haushaltshilfe Agentur",
+   "addr:street": "Friedrich-Wittmann-Straße",
+   "addr:housenumber": "3",
+   "addr:postcode": "90552",
+   "addr:city": "Röthenbach an der Pegnitz",
+   "phone": "+49 911 13004603",
+   "website": "https://www.hih-site.de/",
+   "email": "info.hih@yahoo.com"
+  },
+  "location": {
+   "lat": 49.491148,
+   "lon": 11.255396
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966170",
+    "name": "Röthenbach an der Pegnitz"
+   }
+  }
+ },
+ {
+  "id": "extra/alltagsbegleiter-herz-fuer-dich-pommelsbrunn",
+  "cat": "pflege",
+  "quelle": "https://www.herzfuerdich.de/impressum-/ (2027-01-01)",
+  "tags": {
+   "name": "Alltagsbegleiter – Herz für DICH",
+   "addr:street": "Buchäckerweg",
+   "addr:housenumber": "31",
+   "addr:postcode": "91224",
+   "addr:city": "Pommelsbrunn",
+   "phone": "+49 177 7376075",
+   "website": "https://www.herzfuerdich.de/",
+   "email": "info@herzfuerdich.de"
+  },
+  "location": {
+   "lat": 49.519533,
+   "lon": 11.489934
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/966145",
+    "name": "Pommelsbrunn"
+   }
+  }
+ },
+ {
+  "id": "extra/denacare-gmbh-pflege-und-betreuung-lauf-an-der-pegnitz",
+  "cat": "pflege",
+  "quelle": "https://denacare.de/ (2027-01-01)",
+  "tags": {
+   "name": "DenaCare GmbH – Pflege und Betreuung",
+   "addr:street": "Röthenbacher Straße",
+   "addr:housenumber": "9",
+   "addr:postcode": "91207",
+   "addr:city": "Lauf an der Pegnitz",
+   "phone": "+49 9123 9658321",
+   "website": "https://denacare.de/",
+   "email": "info@denacare.de"
+  },
+  "location": {
+   "lat": 49.504673,
+   "lon": 11.279576
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62744",
+    "name": "Landkreis Nürnberger Land"
+   },
+   "8": {
+    "id": "relation/163109",
+    "name": "Lauf an der Pegnitz"
+   }
+  }
  }
 ]

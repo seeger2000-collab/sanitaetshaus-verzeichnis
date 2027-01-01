@@ -429,5 +429,38 @@
  },
  "node/7706811485": {
   "_ausblenden": "Diakonie Sozialstation Baiersdorf ohne Adresse, jetzt Kirchenplatz 11 (neu in extra.json, geprüft 31.12.2026)"
+ },
+ "node/11830473975": {
+  "_ausblenden": "ohne Namen und Adresse in Hersbruck, nicht zuzuordnen, geprüft 01.01.2027"
+ },
+ "node/3784705157": {
+  "_ausblenden": "TIP mobiler Pflegedienst Feucht ohne Adresse, nirgends mehr zu finden, vermutlich geschlossen, geprüft 01.01.2027"
+ },
+ "node/11980352210": {
+  "_quelle": "https://caritas-sozialstation-feucht.de/kontakt/caritas-sozialstation-feucht-schwarzenbruck/ (2027-01-01)",
+  "street": "Pfinzingstraße 17",
+  "postcode": "90537",
+  "phone": "+49 9128 923440",
+  "website": "https://caritas-sozialstation-feucht.de/",
+  "email": "sst-feucht@caritas-nuernberger-land.de"
+ },
+ "way/48997785": {
+  "_quelle": "https://www.diakonie-nah.de/fuer-sie-da/pflegebedarf-und-demenz/haeusliche-pflege (2027-01-01)",
+  "street": "Hirtenbühlstraße 5",
+  "postcode": "91217",
+  "phone": "+49 9151 862880",
+  "website": "https://www.diakonie-nah.de/fuer-sie-da/pflegebedarf-und-demenz/haeusliche-pflege",
+  "email": "vdst@diakonie-nah.de"
+ },
+ "node/8243436289": {
+  "_quelle": "https://pflegemobil-erlangen.de/kontakt/ (Adresse in eingebetteter Karte, Tel. auf Startseite) (2027-01-01)",
+  "street": "Lohweg 1",
+  "postcode": "91217",
+  "phone": "+49 9151 822822",
+  "website": "https://pflegemobil-erlangen.de/",
+  "email": "info@pflegemobil-hersbruck.de"
+ },
+ "way/40645011": {
+  "_ausblenden": "Diakoniestation Burgthann alte Adresse Nürnberger Str. 60; laut zds-altdorf.de Burgstraße 28, neu in extra.json, geprüft 01.01.2027"
  }
 }
