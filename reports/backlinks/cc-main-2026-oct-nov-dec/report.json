@@ -1,0 +1,712 @@
+{
+ "graph": "cc-main-2026-oct-nov-dec",
+ "ziele": [
+  {
+   "domain": "gelbeseiten.de",
+   "rang": 45133,
+   "verweisendeDomains": 2435,
+   "davonDe": 1695,
+   "staerkste": [
+    "google.com (#3)",
+    "wikipedia.org (#14)",
+    "blogspot.com (#39)",
+    "wix.com (#60)",
+    "provenexpert.com (#648)",
+    "uni-goettingen.de (#931)",
+    "wikivoyage.org (#971)",
+    "wikiversity.org (#1304)",
+    "arbeitsagentur.de (#2202)",
+    "mpg.de (#2286)",
+    "ihk.de (#3039)",
+    "gencat.cat (#3053)",
+    "chip.de (#3092)",
+    "t-online.de (#3222)",
+    "ruhr-uni-bochum.de (#3306)"
+   ]
+  },
+  {
+   "domain": "seniorenportal.de",
+   "rang": 541025,
+   "verweisendeDomains": 403,
+   "davonDe": 201,
+   "staerkste": [
+    "wikipedia.org (#14)",
+    "blogspot.com (#39)",
+    "netlify.app (#141)",
+    "jotform.com (#768)",
+    "bayern.de (#2684)",
+    "faz.net (#3362)",
+    "cocolog-nifty.com (#5653)",
+    "uni-freiburg.de (#6523)",
+    "hexat.com (#7936)",
+    "pastelink.net (#15666)",
+    "fernuni-hagen.de (#16612)",
+    "phorum.pl (#16973)",
+    "drk.de (#19922)",
+    "vdk.de (#25345)",
+    "mimuw.edu.pl (#29063)"
+   ]
+  },
+  {
+   "domain": "sani-aktuell.de",
+   "rang": 9251396,
+   "verweisendeDomains": 126,
+   "davonDe": 97,
+   "staerkste": [
+    "bundestag.de (#1688)",
+    "personio.de (#11037)",
+    "podigee.io (#351815)",
+    "pressetext.com (#404425)",
+    "mitteldeutscherverlag.de (#529731)",
+    "verlag-reiffer.de (#754936)",
+    "abfallmanager-medizin.de (#1150330)",
+    "lindera.de (#1862983)",
+    "ot-world.com (#1985334)",
+    "update-seele.de (#3275934)",
+    "burbach-goetz.de (#3382786)",
+    "sanitaetshaus-raab.de (#3498983)",
+    "aktive-rentner.de (#6658724)",
+    "seoagentur.de (#6696505)",
+    "reha-team-leer.de (#6983998)"
+   ]
+  },
+  {
+   "domain": "joviva.de",
+   "rang": 11178074,
+   "verweisendeDomains": 80,
+   "davonDe": 62,
+   "staerkste": [
+    "personio.de (#11037)",
+    "personio.com (#13082)",
+    "cuelinks.com (#38694)",
+    "accio.com (#357945)",
+    "startupvalley.news (#503853)",
+    "rehacare.com (#985386)",
+    "sozialstation-sindelfingen.de (#1343962)",
+    "ot-world.com (#1985334)",
+    "sanitaetshaus-raab.de (#3498983)",
+    "remoterocketship.com (#5982887)",
+    "immittelstand.de (#6251558)",
+    "reha-team-leer.de (#6983998)",
+    "mein-gesundheitsmagazin.com (#7335864)",
+    "recara.de (#7932941)",
+    "vitalzentren.com (#7956295)"
+   ]
+  },
+  {
+   "domain": "rehavital.de",
+   "rang": 9077218,
+   "verweisendeDomains": 80,
+   "davonDe": 62,
+   "staerkste": [
+    "bundestag.de (#1688)",
+    "zhaw.ch (#8306)",
+    "eveeno.com (#10176)",
+    "weber-ai.com (#192460)",
+    "hansemerkur.de (#432166)",
+    "barmenia.de (#458825)",
+    "sitegeist.de (#1942246)",
+    "bvmed.de (#1958419)",
+    "ot-world.com (#1985334)",
+    "ransomnews.com (#2098136)",
+    "vorberg.law (#5953942)",
+    "ma-t.de (#6569970)",
+    "gws.ms (#6693676)",
+    "simplefit.de (#8002224)",
+    "seeger-gesundheit.de (#8133445)"
+   ]
+  },
+  {
+   "domain": "pflege-helfer24.de",
+   "rang": 7509934,
+   "verweisendeDomains": 77,
+   "davonDe": 56,
+   "staerkste": [
+    "trustpilot.com (#644)",
+    "elsevier.com (#1798)",
+    "marburger-bund.de (#60326)",
+    "debtist.com (#217816)",
+    "kreis-paderborn.de (#385764)",
+    "obk.de (#651108)",
+    "kirchheim-teck.de (#655615)",
+    "familiara.de (#841122)",
+    "der-indat.de (#856499)",
+    "antenne.nrw (#1120051)",
+    "dgb.co.za (#2704264)",
+    "platoniq.health (#6242681)",
+    "sepsis-stiftung.de (#6694407)",
+    "seoagentur.de (#6696505)",
+    "am-beratung.de (#7112845)"
+   ]
+  },
+  {
+   "domain": "pflegesuche.de",
+   "rang": 14265316,
+   "verweisendeDomains": 66,
+   "davonDe": 56,
+   "staerkste": [
+    "gelsenkirchen.de (#41111)",
+    "gapa.de (#54331)",
+    "topescortsite.com (#72472)",
+    "sftv.org (#77091)",
+    "tiger.ch (#77250)",
+    "schnurpsel.de (#518146)",
+    "familienratgeber.de (#592850)",
+    "obk.de (#651108)",
+    "burladingen.de (#999418)",
+    "chemiepark.de (#1033060)",
+    "fronhausen.de (#1099166)",
+    "em-strategy.com (#1592387)",
+    "krugermagazine.com (#2323270)",
+    "seoagentur.de (#6696505)",
+    "kulturgiesserei-saarburg.de (#7178495)"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-orthopaedie.de",
+   "rang": 31947733,
+   "verweisendeDomains": 22,
+   "davonDe": 17,
+   "staerkste": [
+    "kreis-dueren.de (#498059)",
+    "pflege-helfer24.de (#7509934)",
+    "healthcare-bayern.de (#9447723)",
+    "bad-iburg-marketing.de (#10785891)",
+    "froebelschule-fellbach.de (#11581510)",
+    "therapeutenteam.com (#12078867)",
+    "restaurant-haco.com (#12268236)",
+    "haspo-bayreuth.de (#15973848)",
+    "einloggen.net (#16335105)",
+    "pr-hospiz.de (#22475089)",
+    "rotary-glueckseisuche.de (#22761772)",
+    "oehringen-lieblingsstadt.de (#23208815)",
+    "vfb-artern.de (#23774426)",
+    "buergerbus-menden.de (#31578719)",
+    "lhf-ffm.de (#33769106)"
+   ]
+  },
+  {
+   "domain": "sanimio.de",
+   "rang": 50178421,
+   "verweisendeDomains": 10,
+   "davonDe": 8,
+   "staerkste": [
+    "digitaleseiten.de (#3286065)",
+    "ergoflix.de (#9187719)",
+    "2radblog.de (#13775368)",
+    "sislakdesign.de (#23425258)",
+    "presseportal.mobi (#27909663)",
+    "pflege.net (#32992084)",
+    "liora-pflege.de (#33671051)",
+    "pressemitteilung-profi.de (#36646476)",
+    "installateur-john.de (#59148283)",
+    "markthallemg.de (#64184686)"
+   ]
+  },
+  {
+   "domain": "scitrace.com",
+   "rang": 109484315,
+   "verweisendeDomains": 1,
+   "davonDe": 0,
+   "staerkste": [
+    "adressen-kaufen.online (#110391179)"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-suche.de",
+   "rang": 9402292,
+   "verweisendeDomains": 1,
+   "davonDe": 0,
+   "staerkste": [
+    "openstreetmap.org (#1508)"
+   ]
+  }
+ ],
+ "luecken": [
+  {
+   "domain": "seoagentur.de",
+   "rang": 6696505,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de",
+    "sani-aktuell.de",
+    "pflege-helfer24.de"
+   ]
+  },
+  {
+   "domain": "ot-world.com",
+   "rang": 1985334,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "360-ot.de",
+   "rang": 8974863,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "einloggen.net",
+   "rang": 16335105,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de",
+    "sanitaetshaus-orthopaedie.de"
+   ]
+  },
+  {
+   "domain": "bundestag.de",
+   "rang": 1688,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "personio.de",
+   "rang": 11037,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "kreis-paderborn.de",
+   "rang": 385764,
+   "verlinkt": [
+    "seniorenportal.de",
+    "pflege-helfer24.de"
+   ]
+  },
+  {
+   "domain": "schnurpsel.de",
+   "rang": 518146,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "obk.de",
+   "rang": 651108,
+   "verlinkt": [
+    "pflegesuche.de",
+    "pflege-helfer24.de"
+   ]
+  },
+  {
+   "domain": "dgb.co.za",
+   "rang": 2704264,
+   "verlinkt": [
+    "seniorenportal.de",
+    "pflege-helfer24.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-raab.de",
+   "rang": 3498983,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "aktive-rentner.de",
+   "rang": 6658724,
+   "verlinkt": [
+    "seniorenportal.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "reha-team-leer.de",
+   "rang": 6983998,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "pflegegesellschaft-rlp.de",
+   "rang": 7544814,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "wir-helfen-gemeinsam.de",
+   "rang": 7693068,
+   "verlinkt": [
+    "seniorenportal.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "recara.de",
+   "rang": 7932941,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "vitalzentren.com",
+   "rang": 7956295,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "marx-rieger.de",
+   "rang": 8055198,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "gesundheitsteam.com",
+   "rang": 8064009,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "begicare57.de",
+   "rang": 8093915,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "klemen-homecare.de",
+   "rang": 8101100,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "agvb.de",
+   "rang": 8423776,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "biv-ot.org",
+   "rang": 8543006,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "wirversorgendeutschland.de",
+   "rang": 9207054,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "firmenliste.info",
+   "rang": 10804549,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "wiesanha.de",
+   "rang": 10804813,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "nubedian.de",
+   "rang": 11232445,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "kt-reha.de",
+   "rang": 12557463,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "kurtze.de",
+   "rang": 13430694,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "darco.de",
+   "rang": 14189297,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "urban-kemmler.de",
+   "rang": 15371183,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-pauli.de",
+   "rang": 22351492,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-kersting.de",
+   "rang": 22875258,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "schaible-gmbh.de",
+   "rang": 23762857,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "demenz-region-swp.de",
+   "rang": 24056081,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "folkthemes.com",
+   "rang": 24080665,
+   "verlinkt": [
+    "seniorenportal.de",
+    "pflege-helfer24.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-hellwig.de",
+   "rang": 24134781,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "grotjahn.de",
+   "rang": 24202676,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "pierdolla.de",
+   "rang": 26086879,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "leonardoaward.com",
+   "rang": 26435744,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "gebauer-hilft.de",
+   "rang": 29240742,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "pflegeschulen-hofheim.de",
+   "rang": 30741733,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "pflege.net",
+   "rang": 32992084,
+   "verlinkt": [
+    "sanimio.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "zimmermann-team.de",
+   "rang": 33914085,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sani-speer.de",
+   "rang": 34927117,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-liebe.de",
+   "rang": 34944915,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "langermeier.de",
+   "rang": 37412560,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus-berg.de",
+   "rang": 37789082,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "kreuztal-senioren.de",
+   "rang": 38239654,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshaus.net",
+   "rang": 38749112,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "sanitaetshaus-orthopaedie.de"
+   ]
+  },
+  {
+   "domain": "springer-berlin.de",
+   "rang": 39962656,
+   "verlinkt": [
+    "sani-aktuell.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "starplusenergy.com.au",
+   "rang": 41769909,
+   "verlinkt": [
+    "seniorenportal.de",
+    "pflege-helfer24.de"
+   ]
+  },
+  {
+   "domain": "modetipps-maenner.de",
+   "rang": 50439317,
+   "verlinkt": [
+    "joviva.de",
+    "rehavital.de"
+   ]
+  },
+  {
+   "domain": "praxiswest.de",
+   "rang": 58855953,
+   "verlinkt": [
+    "pflegesuche.de",
+    "seniorenportal.de"
+   ]
+  },
+  {
+   "domain": "jobsforseo.com",
+   "rang": 58963799,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sani-klein.de",
+   "rang": 59119549,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sanitaetshausbauer.de",
+   "rang": 60286808,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "pflegendeangehoerige.org",
+   "rang": 60347011,
+   "verlinkt": [
+    "pflegesuche.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "sani-werner.de",
+   "rang": 63844251,
+   "verlinkt": [
+    "joviva.de",
+    "sani-aktuell.de"
+   ]
+  },
+  {
+   "domain": "alltagshilfe-oberbayern.de",
+   "rang": 68224677,
+   "verlinkt": [
+    "seniorenportal.de",
+    "pflege-helfer24.de"
+   ]
+  }
+ ]
+}

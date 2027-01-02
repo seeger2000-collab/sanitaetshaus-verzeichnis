@@ -11,7 +11,7 @@ export const sgb9 = (p: string, zusatz = '') => a(gii('sgb_9_2018', p), `§ ${p}
 export const podg = (p: string, zusatz = '') => a(gii('podg', p), `§ ${p}${zusatz ? ' ' + zusatz : ''} PodG`);
 export const barRV = a('https://www.bar-frankfurt.de/themen/rehasport-und-funktionstraining.html', 'Rahmenvereinbarung über den Rehabilitationssport und das Funktionstraining der BAR');
 export const heilmRL = a('https://www.g-ba.de/richtlinien/12/', 'Heilmittel-Richtlinie des G-BA');
-// Mit Paragraph: heilmRLp('§ 27 Abs. 1') → „§ 27 Abs. 1 Heilmittel-Richtlinie des G-BA“ (Fassung vom 15.05.2025, in Kraft seit 05.08.2025, geprüft am 8.12.2026)
+// Mit Paragraph: heilmRLp('§ 27 Abs. 1') → „§ 27 Abs. 1 Heilmittel-Richtlinie des G-BA“ (zuletzt geändert am 20.08.2026, in Kraft seit 01.01.2027, geprüft am 2.1.2027: §§ 11, 15, 27, 28 unverändert)
 export const heilmRLp = (p: string) => a('https://www.g-ba.de/richtlinien/12/', `${p} Heilmittel-Richtlinie des G-BA`);
 export const chronRL = a('https://www.g-ba.de/richtlinien/8/', 'Chroniker-Richtlinie des G-BA');
 export const ktRL = a('https://www.g-ba.de/richtlinien/25/', 'Krankentransport-Richtlinie des G-BA');
