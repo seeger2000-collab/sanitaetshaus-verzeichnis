@@ -7,6 +7,7 @@ import PflegeboxHinweis from '../../components/PflegeboxHinweis.astro';
 import { AFFILIATE } from '../../config';
 import { u } from '../../lib/url';
 import { GUIDES } from '../../lib/ratgeber';
+import { orgRef, websiteId } from '../../lib/schema';
 import { guideStand } from '../../lib/ratgeberStand';
 import { BEGRIFFE } from '../../lib/begriffe';
 import { meta, fmtDate, shops, allCities, featureByKey, categories } from '../../lib/data';
@@ -14,7 +15,11 @@ export function getStaticPaths() { return GUIDES.map((g) => ({ params: { slug: g
 const { g } = Astro.props;
 const stand = guideStand(g);
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) } })) };
-const article = { '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.description, dateModified: stand, inLanguage: 'de' };
+const pageUrl = new URL(u(`/ratgeber/${g.slug}/`), Astro.site).href;
+const article = { '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.description, dateModified: stand, inLanguage: 'de',
+  url: pageUrl, mainEntityOfPage: pageUrl, isAccessibleForFree: true, publisher: orgRef(Astro.site), isPartOf: { '@id': websiteId(Astro.site) },
+  // Wie die sichtbare Zeile unten auf jedem Ratgeber (JS 01.01.2027: auch maschinenlesbar)
+  reviewedBy: { '@type': 'Person', name: 'Jan Seeger', jobTitle: 'Rechtsanwalt', url: new URL(u('/impressum/'), Astro.site).href } };
 const begriffe = (g.begriffe || []).map((k) => BEGRIFFE[k]).filter(Boolean);
 const toc = g.sections.length >= 4;
 const anchor = (h: string) => h.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

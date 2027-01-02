@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { organisation, orgId, websiteId } from '../lib/schema';
 import { SITE } from '../config';
 import { u } from '../lib/url';
 import { cities, states, features, meta, otherCategories } from '../lib/data';
@@ -8,7 +9,7 @@ import Finder from '../components/Finder.astro';
 import PlzBloecke from '../components/PlzBloecke.astro';
 const topCities = [...cities].sort((a, b) => b.count - a.count).slice(0, 24);
 ---
-<Base title="Sanitätshaus in der Nähe finden: nach Bedarf, mit Telefon und Route" jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: new URL(u('/'), Astro.site).href }]} description={`Sanitätshaus, Hausarzt mit Hausbesuch, Apotheke, Physiotherapie, Fußpflege, Rehasport, Pflegedienst oder Pflegeheim in der Nähe finden: Ort eingeben, Karte, Telefon und Route. Auch Rollator, Pflegebett, Stützstrümpfe.`}>
+<Base title="Sanitätshaus in der Nähe finden: nach Bedarf, mit Telefon und Route" jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': websiteId(Astro.site), name: SITE.name, url: new URL(u('/'), Astro.site).href, inLanguage: 'de', publisher: { '@id': orgId(Astro.site) } }, organisation(Astro.site)]} description={`Sanitätshaus, Hausarzt mit Hausbesuch, Apotheke, Physiotherapie, Fußpflege, Rehasport, Pflegedienst oder Pflegeheim in der Nähe finden: Ort eingeben, Karte, Telefon und Route. Auch Rollator, Pflegebett, Stützstrümpfe.`}>
   <h1>Schnell die passende Hilfe in der Nähe finden</h1>
   <p class="lead">Geben Sie ein, was Sie brauchen und wo. Sie sehen sofort, wer in der Nähe ist, wie Sie anrufen und wie Sie hinkommen.</p>
 
