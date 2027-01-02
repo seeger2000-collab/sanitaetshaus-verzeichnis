@@ -68812,5 +68812,780 @@
     "wasser"
    ]
   }
+ },
+ {
+  "id": "extra/caritas-sozialstation-abenberg-spalt-e-v-spalt",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/abenberg-spalt (2027-01-02)",
+  "tags": {
+   "name": "Caritas-Sozialstation Abenberg/Spalt e.V.",
+   "addr:street": "Am Kirchplatz",
+   "addr:housenumber": "10",
+   "addr:postcode": "91174",
+   "addr:city": "Spalt",
+   "phone": "+49 9175 684",
+   "website": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/abenberg-spalt",
+   "email": "cs-abenberg-spalt@t-online.de"
+  },
+  "location": {
+   "lat": 49.175058,
+   "lon": 10.925648
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158420",
+    "name": "Spalt"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-ambulanter-pflegedienst-abenberg-abenberg",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/abenberg (2027-01-02)",
+  "tags": {
+   "name": "Caritas-Ambulanter Pflegedienst Abenberg",
+   "addr:street": "Marienburg",
+   "addr:housenumber": "5",
+   "addr:postcode": "91183",
+   "addr:city": "Abenberg",
+   "phone": "+49 9178 9981686",
+   "website": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/abenberg",
+   "email": "ambulanter-pflegedienst@caritas-abenberg.de"
+  },
+  "location": {
+   "lat": 49.236124,
+   "lon": 10.966042
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158409",
+    "name": "Abenberg"
+   }
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-greding-e-v-greding",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/greding (2027-01-02)",
+  "tags": {
+   "name": "Caritas-Sozialstation Greding e. V.",
+   "addr:street": "Kindinger Straße",
+   "addr:housenumber": "29",
+   "addr:postcode": "91171",
+   "addr:city": "Greding",
+   "phone": "+49 8463 9358",
+   "website": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/greding",
+   "email": "sozialstation@caritas-greding.de"
+  },
+  "location": {
+   "lat": 49.045845,
+   "lon": 11.358877
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158569",
+    "name": "Greding"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ]
+  }
+ },
+ {
+  "id": "extra/caritas-sozialstation-hilpoltstein-e-v-hilpoltstein",
+  "cat": "pflege",
+  "quelle": "https://www.pflegedienste-caritas.de/unsere-pflegedienste/hilpoltstein (2027-01-02)",
+  "tags": {
+   "name": "Caritas-Sozialstation Hilpoltstein e.V.",
+   "addr:street": "Heidecker Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "91161",
+   "addr:city": "Hilpoltstein",
+   "phone": "+49 9174 97770",
+   "website": "https://www.caritas-sozialstation-hilpoltstein.de",
+   "email": "sozialstation@caritas-hilpoltstein.info"
+  },
+  "location": {
+   "lat": 49.186477,
+   "lon": 11.191636
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158545",
+    "name": "Hilpoltstein"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-georgensgmuend-georgensgmuend",
+  "cat": "pflege",
+  "quelle": "https://www.evangeo.de/lebensstationen/pflege (2027-01-02)",
+  "tags": {
+   "name": "Diakoniestation Georgensgmünd",
+   "addr:street": "Mühlgäßlein",
+   "addr:housenumber": "2",
+   "addr:postcode": "91166",
+   "addr:city": "Georgensgmünd",
+   "phone": "+49 9172 69110",
+   "website": "https://www.evangeo.de/lebensstationen/pflege",
+   "email": "diakonie.georgensgmuend@t-online.de"
+  },
+  "location": {
+   "lat": 49.187239,
+   "lon": 11.013279
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158414",
+    "name": "Georgensgmünd"
+   }
+  }
+ },
+ {
+  "id": "extra/pflegeteam-schoen-ambulanter-pflegedienst-greding",
+  "cat": "pflege",
+  "quelle": "https://www.pflegeteam-schoen.de/impressum (2027-01-02)",
+  "tags": {
+   "name": "Pflegeteam Schön – Ambulanter Pflegedienst",
+   "addr:street": "Österberger Straße",
+   "addr:housenumber": "10a",
+   "addr:postcode": "91171",
+   "addr:city": "Greding",
+   "phone": "+49 151 72425615",
+   "website": "https://www.pflegeteam-schoen.de",
+   "email": "info@pflegeteam-schoen.de"
+  },
+  "location": {
+   "lat": 49.111946,
+   "lon": 11.311919
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158569",
+    "name": "Greding"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-pflegedienst-hilpoltstein-hilpoltstein",
+  "cat": "pflege",
+  "quelle": "https://www.awo-mfrs.de/senioren-pflege/ambulante-pflege (2027-01-02)",
+  "tags": {
+   "name": "AWO Pflegedienst Hilpoltstein",
+   "addr:street": "St.-Jakob-Straße",
+   "addr:housenumber": "12",
+   "addr:postcode": "91161",
+   "addr:city": "Hilpoltstein",
+   "phone": "+49 9171 966440",
+   "website": "https://www.awo-mfrs.de/senioren-pflege/ambulante-pflege",
+   "email": "pflegedienst.hilpoltstein@awo-mfrs.de"
+  },
+  "location": {
+   "lat": 49.19354,
+   "lon": 11.192424
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158545",
+    "name": "Hilpoltstein"
+   }
+  }
+ },
+ {
+  "id": "extra/awo-pflegedienst-roth-roth",
+  "cat": "pflege",
+  "quelle": "https://www.awo-mfrs.de/senioren-pflege/ambulante-pflege (2027-01-02)",
+  "tags": {
+   "name": "AWO Pflegedienst Roth",
+   "addr:street": "Drahtzieherstraße",
+   "addr:housenumber": "6",
+   "addr:postcode": "91154",
+   "addr:city": "Roth",
+   "phone": "+49 9171 966440",
+   "website": "https://www.awo-mfrs.de/senioren-pflege/ambulante-pflege",
+   "email": "pflegedienst.roth@awo-mfrs.de"
+  },
+  "location": {
+   "lat": 49.248036,
+   "lon": 11.121141
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158556",
+    "name": "Roth"
+   }
+  }
+ },
+ {
+  "id": "extra/diakoniestation-roth-schwabach-rednitzhembach",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/ (2027-01-02)",
+  "tags": {
+   "name": "Diakoniestation Roth-Schwabach",
+   "addr:street": "Steigerwaldstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "91126",
+   "addr:city": "Rednitzhembach",
+   "phone": "+49 9122 98414610",
+   "website": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/",
+   "email": "zd.roth-schwabach@diakonie-sf.de"
+  },
+  "location": {
+   "lat": 49.299892,
+   "lon": 11.057881
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158094",
+    "name": "Rednitzhembach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakoniestation-roth-schwabach-rednitzhembach",
+  "cat": "fahrt",
+  "quelle": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/ (2027-01-02)",
+  "tags": {
+   "name": "Diakoniestation Roth-Schwabach",
+   "addr:street": "Steigerwaldstraße",
+   "addr:housenumber": "1",
+   "addr:postcode": "91126",
+   "addr:city": "Rednitzhembach",
+   "phone": "+49 9122 98414610",
+   "website": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/",
+   "email": "zd.roth-schwabach@diakonie-sf.de"
+  },
+  "location": {
+   "lat": 49.299892,
+   "lon": 11.057881
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158094",
+    "name": "Rednitzhembach"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakoniestation-jura-zentrale-diakoniestation-thal-thalmaessing",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/ (2027-01-02)",
+  "tags": {
+   "name": "Diakoniestation Jura (Zentrale Diakoniestation Thalmässing)",
+   "addr:street": "Stettener Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "91177",
+   "addr:city": "Thalmässing",
+   "phone": "+49 9173 1300",
+   "website": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/",
+   "email": "zd.jura@diakonie-sf.de"
+  },
+  "location": {
+   "lat": 49.090887,
+   "lon": 11.221892
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158565",
+    "name": "Thalmässing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakoniestation-jura-zentrale-diakoniestation-thal-thalmaessing",
+  "cat": "fahrt",
+  "quelle": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/ (2027-01-02)",
+  "tags": {
+   "name": "Diakoniestation Jura (Zentrale Diakoniestation Thalmässing)",
+   "addr:street": "Stettener Straße",
+   "addr:housenumber": "11",
+   "addr:postcode": "91177",
+   "addr:city": "Thalmässing",
+   "phone": "+49 9173 1300",
+   "website": "https://www.diakonie-sf.de/pflege-und-betreutes-wohnen/ambulante-pflege/",
+   "email": "zd.jura@diakonie-sf.de"
+  },
+  "location": {
+   "lat": 49.090887,
+   "lon": 11.221892
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158565",
+    "name": "Thalmässing"
+   }
+  },
+  "featuresByCat": {
+   "pflege": [
+    "alltag"
+   ],
+   "fahrt": [
+    "begleitfahrt"
+   ]
+  }
+ },
+ {
+  "id": "extra/diakonieverein-rohr-und-umgebung-e-v-diakonie-rohr-rohr",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-rohr.de/impressum (2027-01-02)",
+  "tags": {
+   "name": "Diakonieverein Rohr und Umgebung e. V. (Diakonie Rohr)",
+   "addr:street": "Buchschwabacher Straße",
+   "addr:housenumber": "10",
+   "addr:postcode": "91189",
+   "addr:city": "Rohr",
+   "phone": "+49 9876 474",
+   "website": "https://www.diakonie-rohr.de",
+   "email": "pflege@diakonie-rohr.de"
+  },
+  "location": {
+   "lat": 49.341123,
+   "lon": 10.889536
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158272",
+    "name": "Rohr"
+   }
+  }
+ },
+ {
+  "id": "extra/brk-kreisverband-suedfranken-ambulante-pflege-team-roth",
+  "cat": "pflege",
+  "quelle": "https://www.kvsuedfranken.brk.de/angebote/alltagshilfen/ambulante-pflege.html (2027-01-02)",
+  "tags": {
+   "name": "BRK Kreisverband Südfranken – Ambulante Pflege Team Roth",
+   "addr:street": "Westring",
+   "addr:housenumber": "40",
+   "addr:postcode": "91154",
+   "addr:city": "Roth",
+   "phone": "+49 9171 840046",
+   "website": "https://www.kvsuedfranken.brk.de/angebote/alltagshilfen/ambulante-pflege.html",
+   "email": "pflege@brk-suedfranken.de"
+  },
+  "location": {
+   "lat": 49.237769,
+   "lon": 11.075736
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158556",
+    "name": "Roth"
+   }
+  }
+ },
+ {
+  "id": "extra/diakonieverein-schwanstetten-e-v-diakoniestation-s-schwanstetten",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-schwanstetten.de (2027-01-02)",
+  "tags": {
+   "name": "Diakonieverein Schwanstetten e. V. (Diakoniestation Schwanstetten)",
+   "addr:street": "Nürnberger Straße",
+   "addr:housenumber": "33",
+   "addr:postcode": "90596",
+   "addr:city": "Schwanstetten",
+   "phone": "+49 9170 2010",
+   "website": "https://www.diakonie-schwanstetten.de",
+   "email": "diakonie-schwanstetten@t-online.de"
+  },
+  "location": {
+   "lat": 49.300558,
+   "lon": 11.121444
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158256",
+    "name": "Schwanstetten"
+   }
+  }
+ },
+ {
+  "id": "extra/ambulanter-pflegedienst-schwester-inge-wendelstein",
+  "cat": "pflege",
+  "quelle": "https://www.schwester-inge.de (2027-01-02)",
+  "tags": {
+   "name": "Ambulanter Pflegedienst \"Schwester Inge\"",
+   "addr:street": "Feuchter Straße",
+   "addr:housenumber": "24",
+   "addr:postcode": "90530",
+   "addr:city": "Wendelstein",
+   "phone": "+49 9129 9089840",
+   "website": "https://www.schwester-inge.de",
+   "email": "pflegedienst@schwester-inge.de"
+  },
+  "location": {
+   "lat": 49.363524,
+   "lon": 11.176574
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/64627",
+    "name": "Wendelstein"
+   }
+  }
+ },
+ {
+  "id": "extra/diakonie-wendelstein-wendelstein",
+  "cat": "pflege",
+  "quelle": "https://www.diakonie-wendelstein.de/hilfe-zu-hause (2027-01-02)",
+  "tags": {
+   "name": "Diakonie Wendelstein",
+   "addr:street": "Wolfgang-Dinkler-Straße",
+   "addr:housenumber": "1",
+   "addr:postcode": "90530",
+   "addr:city": "Wendelstein",
+   "phone": "+49 9129 1473523",
+   "website": "https://www.diakonie-wendelstein.de/hilfe-zu-hause"
+  },
+  "location": {
+   "lat": 49.348867,
+   "lon": 11.160861
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/64627",
+    "name": "Wendelstein"
+   }
+  }
+ },
+ {
+  "id": "extra/vitolus-roth-roth",
+  "cat": "pflege",
+  "quelle": "https://www.vitolus.de/standorte/vitolus-roth (2027-01-02)",
+  "tags": {
+   "name": "Vitolus Roth",
+   "addr:street": "Nürnberger Straße",
+   "addr:housenumber": "37",
+   "addr:postcode": "91154",
+   "addr:city": "Roth",
+   "phone": "+49 9171 9574410",
+   "website": "https://www.vitolus.de/standorte/vitolus-roth",
+   "email": "roth@vitolus.de"
+  },
+  "location": {
+   "lat": 49.252113,
+   "lon": 11.086833
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158556",
+    "name": "Roth"
+   }
+  }
+ },
+ {
+  "id": "extra/nachbarschaftshilfe-der-stadt-roth-seniorenbuero-roth",
+  "cat": "pflege",
+  "quelle": "https://www.stadt-roth.de/fileadmin/Website_2024/Dateien/Bildung_Soz/Senioren/SR_Seniorenbrosch%C3%BCre2025_Herst-Winter_DINA5_RZ_web.pdf (2027-01-02)",
+  "tags": {
+   "name": "Nachbarschaftshilfe der Stadt Roth (Seniorenbüro)",
+   "addr:street": "Kirchplatz",
+   "addr:housenumber": "4",
+   "addr:postcode": "91154",
+   "addr:city": "Roth",
+   "phone": "+49 9171 848558",
+   "website": "https://www.stadt-roth.de"
+  },
+  "location": {
+   "lat": 49.245939,
+   "lon": 11.091285
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158556",
+    "name": "Roth"
+   }
+  }
+ },
+ {
+  "id": "extra/sanfe-ambulanter-pflegedienst-gmbh-greding",
+  "cat": "pflege",
+  "quelle": "https://www.sanfe.de/impressum/ (2027-01-02)",
+  "tags": {
+   "name": "Sanfe Ambulanter Pflegedienst GmbH",
+   "addr:street": "Bahnhofstraße",
+   "addr:housenumber": "5",
+   "addr:postcode": "91171",
+   "addr:city": "Greding",
+   "phone": "+49 8463 7673910",
+   "website": "https://www.sanfe.de",
+   "email": "info@sanfe.de"
+  },
+  "location": {
+   "lat": 49.044956,
+   "lon": 11.351729
+  },
+  "admin": {
+   "4": {
+    "id": "relation/2145268",
+    "name": "Bayern"
+   },
+   "5": {
+    "id": "relation/17614",
+    "name": "Mittelfranken"
+   },
+   "6": {
+    "id": "relation/62431",
+    "name": "Landkreis Roth"
+   },
+   "8": {
+    "id": "relation/158569",
+    "name": "Greding"
+   }
+  }
  }
 ]
